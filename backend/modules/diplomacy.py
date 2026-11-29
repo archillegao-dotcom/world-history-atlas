@@ -313,7 +313,7 @@ def _compose_ga(row: dict) -> dict | None:
     if not single and not dates and not ranged:
         return None
     display = (row.get("display") or row.get("symbol") or "").strip()
-    number = re.sub(r"(?i)^A/RES/", "", display).strip()
+    number = re.sub(r"(?i)^A/(?:RES|DEC)/", "", display).strip()
     number = number.replace("(", "（").replace(")", "）")
     title = (row.get("title") or "").strip() or "标题无记录"
     vote = (row.get("vote_zh") or "").strip() or "无"
@@ -324,7 +324,8 @@ def _compose_ga(row: dict) -> dict | None:
     if dates and not span and not single:
         span = "、".join(dates)
     when = span if (ranged or (dates and not single)) else ""
-    zh = f"第{number}号决议：{title}。"
+    word = "决定" if row.get("doc_kind") == "decision" else "决议"
+    zh = f"第{number}号{word}：{title}。"
     if when:
         zh += f"通过日期：{when}。"
     zh += f"表决：{vote}"
