@@ -11805,6 +11805,69 @@
     "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%B5%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0",
     "https://en.wikipedia.org/wiki/Far_Eastern_Republic"
    ]
+  },
+  {
+   "id": "mx_zapata_ayala_1911",
+   "group": "mexican_revolution",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "萨帕塔活动点（阿亚拉，发布计划）",
+   "name_en": "Zapata activity point at Ayala",
+   "controller": {"qid": null, "zh": "萨帕塔部（发布计划，不是莫雷洛斯全境）"},
+   "from": "1911-11-28",
+   "until": "1911-11-29",
+   "geometry": {"polygon": [[-99.00472, 18.74639], [-98.96472, 18.74639], [-98.96472, 18.78639], [-99.00472, 18.78639], [-99.00472, 18.74639]]},
+   "activity_points": [{"name_zh": "阿亚拉", "lat": 18.76639, "lon": -98.98472, "source": "https://en.wikipedia.org/wiki/Ciudad_Ayala"}],
+   "approx": true,
+   "dates_note": "英文维基「Plan of Ayala」写1911年11月28日在阿亚拉发布。只标这一天。1914年6月19日的修订不另标。1919年4月10日遇害不写成辖境易手。",
+   "note": "活动点，不是辖境。名义所属仍是墨西哥。不画莫雷洛斯，也不用今天的州界。此后他控制到哪一县待考。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Plan_of_Ayala",
+    "https://en.wikipedia.org/wiki/Ciudad_Ayala"
+   ]
+  },
+  {
+   "id": "mx_veracruz_evac_1914",
+   "group": "mexican_revolution",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "韦拉克鲁斯活动点（美军撤离，接城待考）",
+   "name_en": "Veracruz activity point on the US evacuation day",
+   "controller": {"qid": null, "zh": "不指定接城一方"},
+   "from": "1914-11-23",
+   "until": "1914-11-24",
+   "geometry": {"polygon": [[-96.17333, 19.17028], [-96.13333, 19.17028], [-96.13333, 19.21028], [-96.17333, 19.21028], [-96.17333, 19.17028]]},
+   "activity_points": [{"name_zh": "韦拉克鲁斯", "lat": 19.19028, "lon": -96.15333, "source": "https://en.wikipedia.org/wiki/Veracruz_(city)"}],
+   "approx": true,
+   "dates_note": "美国战争部1914年11月20日命令11月23日撤离韦拉克鲁斯，并写明不要做成承认卡兰萨对该城的管辖权。只标撤离这一天。谁在当天入城待考。",
+   "note": "活动点，不是辖境。不写成卡兰萨已经实控。名义所属仍是墨西哥。不画韦拉克鲁斯州。",
+   "sources": [
+    "https://history.state.gov/historicaldocuments/frus1914/d964",
+    "https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/wilson-to-veracruz.html"
+   ]
+  },
+  {
+   "id": "mx_celaya_1915",
+   "group": "mexican_revolution",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "塞拉亚战役活动点",
+   "name_en": "Celaya battle activity point",
+   "controller": {"qid": null, "zh": "战役（奥夫雷贡与比利亚），不是一方辖境"},
+   "from": "1915-04-06",
+   "until": "1915-04-16",
+   "geometry": {"polygon": [[-100.83389, 20.50306], [-100.79389, 20.50306], [-100.79389, 20.54306], [-100.83389, 20.54306], [-100.83389, 20.50306]]},
+   "activity_points": [{"name_zh": "塞拉亚", "lat": 20.52306, "lon": -100.81389, "source": "https://en.wikipedia.org/wiki/Celaya"}],
+   "approx": true,
+   "dates_note": "英文维基「Mexican Revolution」写塞拉亚战役从1915年4月6日打到15日。16日起不再标。这是战役的起止，不是入城日。",
+   "note": "活动点，不是辖境。不把瓜纳华托州画成奥夫雷贡或比利亚的实控。名义所属仍是墨西哥。大致。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mexican_Revolution",
+    "https://en.wikipedia.org/wiki/Celaya"
+   ]
   }
  ]
 }
