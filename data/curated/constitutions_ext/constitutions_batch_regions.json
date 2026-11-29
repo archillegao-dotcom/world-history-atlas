@@ -383,6 +383,52 @@
       "spans": [{"qid": "Q884", "from": "1988-02-25", "until": null}]
     },
     {
+      "id": "ext_br_1988",
+      "title_zh": "1988年巴西联邦共和国宪法",
+      "title_orig": "Constituição da República Federativa do Brasil",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1988-10-05",
+      "effective": "1988-10-05",
+      "repealed": null,
+      "summary_zh": "总统府法律库所刊文本在制宪会议主席乌利塞斯·吉马良斯等人署名处写明：Brasília, 5 de outubro de 1988。已打开的文本没有另写一个更晚的生效日，本图从署名日列入。10月4日还不列入。后来的宪法修正案不是新的一部宪法。",
+      "sources": [
+        {"label": "巴西总统府法律库：1988年宪法署名日", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"}
+      ],
+      "spans": [{"qid": "Q155", "from": "1988-10-05", "until": null}]
+    },
+    {
+      "id": "ext_mn_1992",
+      "title_zh": "1992年蒙古国宪法",
+      "title_orig": "Монгол Улсын Үндсэн Хууль",
+      "kind": "formal",
+      "adopted": "1992-01-13",
+      "promulgated": null,
+      "effective": "1992-02-12",
+      "repealed": null,
+      "summary_zh": "国家法律信息库所刊文本题为1992年1月13日于乌兰巴托。末条写明：自1992年2月12日12时起在全国施行。本图只有整日，从2月12日起列入，并写明法定时刻是当天12时。2月11日地图上仍是蒙古人民共和国，不列入。",
+      "sources": [
+        {"label": "蒙古国家法律信息库：1992年宪法题日与施行时刻", "url": "https://legalinfo.mn/mn/detail?lawId=367"}
+      ],
+      "spans": [{"qid": "Q711", "from": "1992-02-12", "until": null}]
+    },
+    {
+      "id": "ext_ph_1987",
+      "title_zh": "1987年菲律宾共和国宪法",
+      "title_orig": "Constitution of the Republic of the Philippines",
+      "kind": "formal",
+      "adopted": "1987-02-02",
+      "promulgated": null,
+      "effective": "1987-02-02",
+      "repealed": null,
+      "summary_zh": "官方公报所刊文本第18条第27款写明：本宪法经为此举行的全民投票以多数批准后立即生效，并取代以前的全部宪法。同一页写 Ratified: February 2, 1987。2月1日还不列入。1935年文本只证明制宪会议于1935年2月8日通过，没有写后来的施行日，所以不把2月8日写成已经生效。",
+      "sources": [
+        {"label": "菲律宾官方公报存档：1987年宪法第18条第27款及批准日", "url": "https://web.archive.org/web/2020/https://www.officialgazette.gov.ph/constitutions/1987-constitution/"},
+        {"label": "菲律宾官方公报存档：1935年宪法证明制宪会议于1935年2月8日通过", "url": "https://web.archive.org/web/2020/https://www.officialgazette.gov.ph/constitutions/the-1935-constitution/"}
+      ],
+      "spans": [{"qid": "Q928", "from": "1987-02-02", "until": null}]
+    },
+    {
       "id": "ext_lb_1926",
       "title_zh": "1926年黎巴嫩宪法",
       "title_orig": "Constitution du Liban",
@@ -421,8 +467,8 @@
     {
       "qids": ["Q155"],
       "from": null,
-      "until": null,
-      "note": "已核对巴西。Constitute 页面标题是1988年宪法。已打开的英文本写制宪会议颁布这部宪法，但没有写1988年10月5日。不编这个日子。"
+      "until": "1988-10-05",
+      "note": "已核对。总统府法律库文本的署名日是1988年10月5日，这一天还没到。更早各部宪法的生效日没有打开。"
     },
     {
       "qids": ["Q414"],
@@ -475,14 +521,14 @@
     {
       "qids": ["Q928"],
       "from": null,
-      "until": null,
-      "note": "已核对菲律宾。1935年和1987年宪法的官方公报页面没有打开。已打开的 Constitute 英文本写1987年宪法经全民投票批准后立即生效，但没有写投票日。不编1935年或1987年的日期。"
+      "until": "1987-02-02",
+      "note": "已核对。1987年宪法写明经全民投票批准后立即生效，官方公报页写批准日为1987年2月2日，这一天还没到。1935年文本只证明制宪会议于1935年2月8日通过，没有写施行日，所以不把那一天标成已经生效。"
     },
     {
-      "qids": ["Q212056", "Q711"],
+      "qids": ["Q212056"],
       "from": null,
       "until": null,
-      "note": "已核对蒙古。Constitute 页面标题是1992年宪法。已打开的英文本没有写生效日。不编1992年1月13日或2月12日。"
+      "note": "已核对。1992年宪法写明自1992年2月12日12时起施行，只挂在当天起的蒙古国，不套到蒙古人民共和国。更早文本的生效日没有打开。"
     },
     {
       "qids": ["Q193619"],
@@ -619,8 +665,8 @@
     {
       "qids": ["Q928"],
       "from": null,
-      "until": null,
-      "note": "已核对菲律宾。1987年文本写明经为该目的举行的全民投票以多数批准后立即生效，并取代以前的全部宪法。投票日没有写在已打开的文本里。比较宪法项目年表把1973、1987年记为新宪法，把1986年记为临时文本。不列出标题。"
+      "until": "1987-02-02",
+      "note": "已核对。1987年2月2日以前不把1987年宪法列为在行。官方公报页写批准日为这一天，第18条第27款写批准后立即生效。"
     },
     {
       "qids": ["Q836"],
