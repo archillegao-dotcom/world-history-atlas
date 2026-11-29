@@ -4448,5 +4448,67 @@
     "sources": [
       "https://assets.publishing.service.gov.uk/media/5a7c6f4bed915d696ccfcc12/Fisheries_Conv_March-April_1964.pdf"
     ]
+  },
+  "Q43391": {
+    "batch": "2026-11-28-b",
+    "signed": {"y": 1972, "m": 3, "d": 25, "p": 11},
+    "effective": {"y": 1975, "m": 8, "d": 8, "p": 11},
+    "status": "signed_then_effective",
+    "note": "修正一九六一年麻醉品单一公约的议定书。1972-03-25在日内瓦订立，1975-08-08生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=080000028002728d"
+    ]
+  },
+  "Q2496064": {
+    "batch": "2026-11-28-b",
+    "signed": {"y": 1992, "m": 4, "d": 9, "p": 11},
+    "effective": {"y": 2000, "m": 1, "d": 17, "p": 11},
+    "status": "signed_then_effective",
+    "note": "1992年保护波罗的海地区海洋环境公约。1992-04-09在赫尔辛基签署，开放至1992-10-09。2000-01-17生效。1974年旧约的日期不写入这一条。名单不补。",
+    "sources": [
+      "https://helcom.fi/wp-content/uploads/2026/10/Helsinki-Convention-1992_with-2022-amendments.pdf"
+    ]
+  },
+  "Q15885706": {
+    "batch": "2026-11-28-b",
+    "adopted": {"y": 1995, "m": 7, "d": 7, "p": 11},
+    "effective": {"y": 2012, "m": 9, "d": 29, "p": 11},
+    "status": "signed_then_effective",
+    "note": "1995年国际渔船船员培训、发证和值班标准公约。1995-07-07通过，2012-09-29生效。间隔是同一公约的生效登记，不是两个版本。名单不补。",
+    "sources": [
+      "https://www.imo.org/en/ourwork/humanelement/pages/stcw-f-convention.aspx"
+    ]
+  },
+  "Q5465289": {
+    "batch": "2026-11-28-b",
+    "adopted": {"y": 2012, "m": 4, "d": 25, "p": 11},
+    "signed": {"y": 2012, "m": 6, "d": 11, "p": 11},
+    "effective": {"y": 2013, "m": 1, "d": 1, "p": 11},
+    "status": "signed_then_effective",
+    "note": "粮食援助公约。2012-04-25在伦敦通过，2012-06-11起在纽约开放签署，2013-01-01生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=19&clang=_en&mtdsg_no=XIX-48&src=TREATY"
+    ]
+  },
+  "Q48734550": {
+    "batch": "2026-11-28-b",
+    "adopted": {"y": 2014, "m": 12, "d": 10, "p": 11},
+    "signed": {"y": 2015, "m": 3, "d": 17, "p": 11},
+    "effective": {"y": 2017, "m": 10, "d": 18, "p": 11},
+    "status": "signed_then_effective",
+    "note": "联合国投资者与国家间基于条约仲裁透明度公约。2014-12-10通过，2015-03-17在路易港开放签署，2017-10-18生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/pages/ViewDetails.aspx?chapter=22&clang=_en&mtdsg_no=XXII-3&src=TREATY"
+    ]
+  },
+  "Q17575240": {
+    "batch": "2026-11-28-b",
+    "adopted": {"y": 1996, "m": 10, "d": 19, "p": 11},
+    "effective": {"y": 2002, "m": 1, "d": 1, "p": 11},
+    "status": "signed_then_effective",
+    "note": "关于父母责任和保护儿童措施的海牙公约。1996-10-19在海牙订立，2002-01-01生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028007ed34"
+    ]
   }
 }

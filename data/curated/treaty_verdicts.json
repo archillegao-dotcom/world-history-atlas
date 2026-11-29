@@ -26,5 +26,14 @@
         "https://treaties.un.org/doc/Publication/UNTS/Volume%20605/volume-605-I-8768-English.pdf"
       ]
     }
+  },
+  "Q15885706": {
+    "long_gap": {
+      "verdict": "verified_ok",
+      "note": "国际海事组织写明1995-07-07通过、2012-09-29生效。十七年是同一公约的生效登记，不是把另一文本的日期写进来。",
+      "sources": [
+        "https://www.imo.org/en/ourwork/humanelement/pages/stcw-f-convention.aspx"
+      ]
+    }
   }
 }
