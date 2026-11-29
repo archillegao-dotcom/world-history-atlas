@@ -253,21 +253,27 @@
     {
       "id": "south_ossetia",
       "name_zh": "南奥塞梯",
-      "geom": null,
-      "precision_zh": "没有可用轮廓，不画。不把北奥塞梯或什达-卡特利的行政界拿来代替。",
+      "geom": "south_ossetia",
+      "precision_zh": "虚线是 OpenStreetMap 关系 1152717（ODbL）的行政轮廓，约 3900 平方公里，与公开记载的面积同级。大致，不是 2008 年 8 月的逐日控制线。不是北奥塞梯，也不是什达-卡特利全省。不填实控。",
       "statements": [
         {
           "role": "control",
           "from": "2008-08",
-          "text": "2008 年 8 月战争之后的实际控制线没有收进几何，标待考，不画。8 月 1 日不是停火日。",
+          "text": "2008 年 8 月战争之后的逐日控制线仍待考。虚线只是今天的行政轮廓，不把它填成已经换手的实控。8 月 1 日不是停火日。",
           "sources": ["https://en.wikipedia.org/wiki/Russo-Georgian_War"]
         },
         {
           "role": "claim",
           "from": "2008-08",
           "party": {"qid": "Q230", "zh": "格鲁吉亚"},
-          "text": "格鲁吉亚主张主权。范围待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Russo-Georgian_War"]
+          "draw": "dash",
+          "label": "格鲁吉亚声索，大致，不是逐日控制线",
+          "text": "格鲁吉亚主张主权。虚线是约 3900 平方公里的行政轮廓，不是 8 月战争的逐日线。8 月 1 日不是停火日。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Russo-Georgian_War",
+            "https://www.openstreetmap.org/relation/1152717",
+            "https://www.openstreetmap.org/copyright"
+          ]
         },
         {
           "role": "recognition",

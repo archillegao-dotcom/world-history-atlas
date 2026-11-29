@@ -124,7 +124,7 @@ ids = [i["id"] for i in feats("2010-06-01")]
 check("2010 阿布哈兹既有填色也有虚线", "abkhazia-control" in ids and "abkhazia-claim" in ids, ids)
 
 so = area("2010-06-01", "south_ossetia")
-check("南奥塞梯不画并标待考", so["probe"] is None and "待考" in text(so["rows"]) and not any(i["area"] == "south_ossetia" for i in feats("2010-06-01")), text(so["rows"])[:160])
+check("南奥塞梯有大致声索虚线、不填实控，并标待考", so["probe"] is not None and "待考" in text(so["rows"]) and "south_ossetia-claim" in [i["id"] for i in feats("2010-06-01")] and "south_ossetia-control" not in [i["id"] for i in feats("2010-06-01")], text(so["rows"])[:160])
 
 h = hit("1980-07-01", 35.34, 33.32)
 c, cl, rec = text(rows(h, "northern_cyprus", "control")), text(rows(h, "northern_cyprus", "claim")), text(rows(h, "northern_cyprus", "recognition"))
