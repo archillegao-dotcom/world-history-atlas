@@ -12637,6 +12637,85 @@
     "https://www.drnh.gov.tw/p/405-1003-13293,c169.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
+  },
+  {
+   "id": "shiji2936_longyan_1929",
+   "group": "ccp_base",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "共军控制区（龙岩）",
+   "name_en": "CCP-held Longyan",
+   "controller": {
+    "qid": "Q17427",
+    "zh": "中国共产党"
+   },
+   "from": "1929-06-04",
+   "until": "1929-06-05",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1305"
+    ]
+   },
+   "approx": true,
+   "note": "龙岩县域。1931年治所写作龙严。已核對《中華民國史事紀要》民國十八年五月至八月，印页三三五（PDF 第343页），页眉六月八日，标题共军朱德、毛泽东股在闽赣间复起。本月四日窜陷龙岩，大掠后五日弃城向上杭窜扰。收到六月五日，不含当天。上杭这一页没有写成已经入城。大致。县域为治所泰森多边形近似。",
+   "dates_note": "龙岩 1929-06-04 起，收到 1929-06-05。已核對印页三三五。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13293,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_wanzai_1929",
+   "group": "ccp_base",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "共军控制区（万载）",
+   "name_en": "CCP-held Wanzai",
+   "controller": {
+    "qid": "Q17427",
+    "zh": "中国共产党"
+   },
+   "from": "1929-08-21",
+   "until": "1929-09-08",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s513"
+    ]
+   },
+   "approx": true,
+   "note": "万载县域。已核對《中華民國史事紀要》民國十八年五月至八月，印页八〇六（PDF 第814页），页眉八月二十一日，标题共军彭德怀股攻陷万载县城，写本日攻陷万载。收复已核對民國十八年九月至十二月，印页四七（PDF 第57页），页眉九月八日，写本日由湘军危宿钟旅克复。同页又写八月二十九日攻陷万载。史事纪要内记载不一。地图用较早且写本日的八月二十一日。收到九月八日，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "万载 1929-08-21 起，收到 1929-09-08。陷城已核對印页八〇六，收复已核對印页四七。史事纪要内记载不一。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13293,c169.php?Lang=zh-tw",
+    "https://www.drnh.gov.tw/p/405-1003-13294,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_tongjiang_1929",
+   "group": "cer_1929",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "俄军占领区（同江）",
+   "name_en": "Soviet-held Tongjiang",
+   "controller": {
+    "qid": "Q15180",
+    "zh": "苏联"
+   },
+   "from": "1929-10-12",
+   "until": "1929-10-19",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1884"
+    ]
+   },
+   "approx": true,
+   "note": "同江县域。已核對《中華民國史事紀要》民國十八年九月至十二月，印页三〇九（PDF 第319页），页眉十月二十日，标题东北江防司令沈鸿烈电告收复同江。写本月十二日同江遭俄军侵占，十九日上午收复同江。本日是这封电报，不把二十日写成收复日。收到十月十九日，不含当天。满洲 1931 年以后的层不改。大致。县域为治所泰森多边形近似。",
+   "dates_note": "同江 1929-10-12 起，收到 1929-10-19。已核對印页三〇九。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13294,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
   }
  ]
 }
