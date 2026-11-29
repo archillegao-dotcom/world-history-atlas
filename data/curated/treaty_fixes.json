@@ -4510,5 +4510,15 @@
     "sources": [
       "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028007ed34"
     ]
+  },
+  "Q7333628": {
+    "batch": "2026-11-28-c",
+    "adopted": {"y": 1947, "m": 7, "d": 11, "p": 11},
+    "effective": {"y": 1953, "m": 7, "d": 1, "p": 11},
+    "status": "signed_then_effective",
+    "note": "结社权（非本部领土）公约，第84号。1947-07-11通过，1953-07-01生效。约文写「本年七月十一日」。名单不补。",
+    "sources": [
+      "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_norm/@normes/documents/publication/wcms_413175.pdf"
+    ]
   }
 }
