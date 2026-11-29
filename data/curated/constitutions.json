@@ -1074,6 +1074,51 @@
         {"qid": "Q2597352", "from": "1814-05-17", "until": null},
         {"qid": "Q20", "from": "1814-05-17", "until": null}
       ]
+    },
+    {
+      "id": "ch_1874",
+      "title_zh": "1874年瑞士联邦宪法",
+      "title_orig": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1874-05-29",
+      "effective": null,
+      "repealed": "2000-01-01",
+      "summary_zh": "联邦总理府汇订本第72页最后条款写明废止「1874年5月29日的瑞士联邦宪法」。这一册没有另印1874年文本的施行句，只给出这个日期，从这一天起列入。同页写新生效日期是2000年1月1日，这一天起不再列这一部。1848年宪法不在这一册，没有单列。",
+      "sources": [
+        {"label": "瑞士联邦法律汇编汇订本第72页：废止1874年5月29日宪法", "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20240101-de-pdf-a.pdf"}
+      ],
+      "spans": [{"qid": "Q39", "from": "1874-05-29", "until": "2000-01-01"}]
+    },
+    {
+      "id": "ch_1999",
+      "title_zh": "1999年瑞士联邦宪法",
+      "title_orig": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999",
+      "kind": "formal",
+      "adopted": "1999-04-18",
+      "promulgated": null,
+      "effective": "2000-01-01",
+      "repealed": null,
+      "summary_zh": "联邦总理府汇订本封面写「1999年4月18日」，首页脚注写1999年4月18日公民投票通过。第72页写「生效日期：2000年1月1日」，脚注155是1999年9月28日联邦决议（AS 1999 2555）。同页最后条款废止1874年宪法。封面「截至2024年1月1日」是汇订本的版本日，不是这部宪法的施行日。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "瑞士联邦法律汇编汇订本首页与第72页脚注155", "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20240101-de-pdf-a.pdf"}
+      ],
+      "spans": [{"qid": "Q39", "from": "2000-01-01", "until": null}]
+    },
+    {
+      "id": "dk_1953",
+      "title_zh": "1953年丹麦王国宪法",
+      "title_orig": "Danmarks Riges Grundlov",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1953-06-05",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "丹麦法律信息网这份记录的标题是《丹麦王国宪法》，年份1953，编号169，签署日字段是1953-06-05，状态为现行。这份摘录没有条文里的生效句，从签署日起列入，不把记录里的公布字段1999-01-22写成一部新宪法。1849年宪法不在这份记录里，没有单列。",
+      "sources": [
+        {"label": "丹麦法律信息网元数据：1953年第169号，签署日1953-06-05", "url": "https://www.retsinformation.dk/eli/lta/1953/169/xml"}
+      ],
+      "spans": [{"qid": "Q35", "from": "1953-06-05", "until": null}]
     }
   ],
   "gaps": [
@@ -1172,6 +1217,24 @@
       "from": null,
       "until": null,
       "note": "已核对：澳大利亚联邦立法登记册把《澳大利亚联邦宪法法》的制定日标为1900年7月9日，并标为现行。同一登记把“在行”的起始写成1900年1月1日，早于制定日，本批不采用。指定生效日的公告本批没有打开，所以不写1901年1月1日。"
+    },
+    {
+      "qids": ["Q39"],
+      "from": null,
+      "until": "1874-05-29",
+      "note": "已核对：这一册联邦法律汇编没有收入1848年宪法。1874年5月29日以前不把1874年文本提前列入。"
+    },
+    {
+      "qids": ["Q35"],
+      "from": null,
+      "until": "1953-06-05",
+      "note": "已核对：1953年第169号记录没有收入1849年宪法。1953年6月5日以前不把1953年文本提前列入。"
+    },
+    {
+      "qids": ["Q664"],
+      "from": null,
+      "until": null,
+      "note": "已核对：英国法令库《1852年新西兰宪法法》法题下印的御准日是1852年6月30日。同法写明由总督在新西兰公告之日起生效，公告日没有印出，本批不写生效日。1986年宪法法的官方法律页这次没有打开，没有写入。"
     },
     {
       "qids": ["Q869"],
