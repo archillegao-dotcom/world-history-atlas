@@ -4520,5 +4520,161 @@
     "sources": [
       "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_norm/@normes/documents/publication/wcms_413175.pdf"
     ]
+  },
+  "Q11146": {
+    "batch": "2026-11-29",
+    "effective": {"y": 1993, "m": 11, "d": 1, "p": 11},
+    "summary_zh": "1992年2月7日签署，1993年11月1日生效。",
+    "status": "signed_then_effective",
+    "note": "欧洲联盟条约。签署日沿用条目。生效日见欧盟法律数据库。",
+    "sources": [
+      "https://eur-lex.europa.eu/EN/legal-content/summary/treaty-of-maastricht-on-european-union.html"
+    ]
+  },
+  "Q194284": {
+    "batch": "2026-11-29",
+    "effective": {"y": 1948, "m": 1, "d": 1, "p": 11},
+    "summary_zh": "1947年10月30日签署的关税与贸易总协定，自1948年1月1日起按临时适用议定书适用。",
+    "status": "signed_then_effective",
+    "note": "这一日是临时适用，不是后来建立的世界贸易组织的生效日。签署日沿用条目。",
+    "sources": [
+      "https://www.wto.org/english/docs_e/legal_e/legalexplgatt1947_e.htm"
+    ]
+  },
+  "Q125371": {
+    "batch": "2026-11-29",
+    "signed": {"y": 1979, "m": 6, "d": 23, "p": 11},
+    "effective": {"y": 1983, "m": 11, "d": 1, "p": 11},
+    "summary_zh": "1979年6月23日在波恩订立，1983年11月1日生效。",
+    "status": "signed_then_effective",
+    "note": "保护野生动物迁徙物种公约。名单不改。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800bc2fb"
+    ]
+  },
+  "Q1468283": {
+    "batch": "2026-11-29",
+    "effective": {"y": 2009, "m": 7, "d": 15, "p": 11},
+    "summary_zh": "1996年4月11日开放签署，2009年7月15日生效。",
+    "status": "signed_then_effective",
+    "note": "非洲无核武器区条约。开放签署日沿用条目。",
+    "sources": [
+      "https://www.au.int/en/treaties/african-nuclear-weapon-free-zone-treaty-pelindaba-treaty",
+      "https://treaties.unoda.org/treaties"
+    ]
+  },
+  "Q2991463": {
+    "batch": "2026-11-29",
+    "effective": {"y": 1998, "m": 1, "d": 14, "p": 11},
+    "summary_zh": "1991年10月4日在马德里签署，1998年1月14日生效。",
+    "status": "signed_then_effective",
+    "note": "南极条约环境保护议定书。登记号5778。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=080000028006ab63"
+    ]
+  },
+  "Q5166252": {
+    "batch": "2026-11-29",
+    "effective": {"y": 1973, "m": 4, "d": 18, "p": 11},
+    "summary_zh": "1971年10月29日在日内瓦通过，1973年4月18日生效。",
+    "status": "signed_then_effective",
+    "note": "保护录音制品制作者公约。生效日是4月18日。名单不改。",
+    "sources": [
+      "https://treaties.un.org/pages/ViewDetails.aspx?chapter=14&clang=_en&mtdsg_no=XIV-4&src=TREATY"
+    ]
+  },
+  "Q7813861": {
+    "batch": "2026-11-29",
+    "effective": {"y": 1969, "m": 12, "d": 4, "p": 11},
+    "summary_zh": "1963年9月14日在东京签署，1969年12月4日生效。",
+    "status": "signed_then_effective",
+    "note": "东京公约。生效日按国际民航组织缔约方表，是12月4日。",
+    "sources": [
+      "https://www.icao.int/secretariat/legal/current-list-of-parties"
+    ]
+  },
+  "Q1576591": {
+    "batch": "2026-11-29",
+    "effective": {"y": 1975, "m": 5, "d": 6, "p": 11},
+    "summary_zh": "1969年11月29日通过，1975年5月6日生效。",
+    "status": "signed_then_effective",
+    "note": "国际干预公海油污事故公约。1973年的非油类物质议定书是另一件文书。",
+    "sources": [
+      "https://www.imo.org/en/about/conventions/pages/international-convention-relating-to-intervention-on-the-high-seas-in-cases-of-oil-pollution-casualties.aspx"
+    ]
+  },
+  "Q16069993": {
+    "batch": "2026-11-29",
+    "effective": {"y": 1967, "m": 3, "d": 5, "p": 11},
+    "summary_zh": "1965年4月9日在伦敦通过，1967年3月5日生效。",
+    "status": "signed_then_effective",
+    "note": "便利国际海上运输公约。登记号8564，第591卷第265页。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280129d04"
+    ]
+  },
+  "Q1667878": {
+    "batch": "2026-11-29",
+    "signed": {"y": 1946, "m": 12, "d": 2, "p": 11},
+    "effective": {"y": 1948, "m": 11, "d": 10, "p": 11},
+    "summary_zh": "1946年12月2日在华盛顿订立，1948年11月10日生效。",
+    "status": "signed_then_effective",
+    "note": "国际捕鲸管制公约。登记号2124，第161卷第72页。名单不改。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280150135"
+    ]
+  },
+  "Q16958997": {
+    "batch": "2026-11-29",
+    "effective": {"y": 1972, "m": 4, "d": 24, "p": 11},
+    "summary_zh": "1970年11月14日在巴黎通过，1972年4月24日生效。",
+    "status": "signed_then_effective",
+    "note": "关于禁止和防止非法进出口文化财产和非法转让其所有权的方法的公约。第21条。联合国登记号11806。",
+    "sources": [
+      "https://www.unesco.org/en/legal-affairs/convention-means-prohibiting-and-preventing-illicit-import-export-and-transfer-ownership-cultural"
+    ]
+  },
+  "Q506020": {
+    "batch": "2026-11-29",
+    "summary_zh": "1995年2月1日签署，1998年2月1日生效。后来的批准计数不写入这一条。",
+    "note": "保护少数民族框架公约。签署日和生效日沿用条目。后来的成员国计数从签署日视图拿掉。",
+    "sources": []
+  },
+  "Q10310960": {
+    "batch": "2026-11-29",
+    "summary_zh": "1867年3月30日在圣彼得堡签订。后来的交换条约不写入这一条。",
+    "note": "日俄桦太岛暂定规则。后来的交换是另一件文书。",
+    "sources": []
+  },
+  "Q5158919": {
+    "batch": "2026-11-29",
+    "summary_zh": "1940年5月7日葡萄牙与圣座签署。后来的协约不写入这一条。",
+    "note": "1940年协约。后来取代它的协约不写入签署日视图。",
+    "sources": []
+  },
+  "Q1113432": {
+    "batch": "2026-11-29",
+    "summary_zh": "1990年12月16日在里斯本签署。后来的加入不写入这一条。",
+    "note": "1990年葡萄牙语正字法协议。后来的加入不写入签署日视图。",
+    "sources": []
+  },
+  "Q15991222": {
+    "batch": "2026-11-29",
+    "summary_zh": "1965年8月7日马来西亚与新加坡签署。后来的英国法令不写入这一条。",
+    "note": "1965年新加坡独立协议。后来的英国法令是另一件文书。",
+    "sources": []
+  },
+  "Q850497": {
+    "batch": "2026-11-29",
+    "summary_zh": "1645年8月23日的布勒姆瑟布鲁条约。后来的和约不写入这一条。",
+    "note": "布勒姆瑟布鲁条约。签署日沿用条目。后来的和约是另一件文书。",
+    "sources": []
+  },
+  "Q1568837": {
+    "batch": "2026-11-29",
+    "desc": "1794年11月19日签署的美英条约。",
+    "summary_zh": "1794年11月19日签署的美英友好、商业和航海条约。",
+    "note": "杰伊条约。摘要和短注里与本条签署日不符的年份已拿掉。生效日未核。",
+    "sources": []
   }
 }
