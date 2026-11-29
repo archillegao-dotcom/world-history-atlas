@@ -4336,5 +4336,117 @@
     "sources": [
       "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch22subsubch2"
     ]
+  },
+  "Q2175079": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 2007, "m": 5, "d": 18, "p": 11},
+    "effective": {"y": 2015, "m": 4, "d": 14, "p": 11},
+    "status": "signed_then_effective",
+    "note": "内罗毕国际船舶残骸清除公约。2007-05-18在内罗毕订立，2015-04-14生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028053c3a0",
+      "https://www.imo.org/en/about/conventions/pages/nairobi-international-convention-on-the-removal-of-wrecks.aspx"
+    ]
+  },
+  "Q13733179": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 2001, "m": 10, "d": 5, "p": 11},
+    "effective": {"y": 2008, "m": 9, "d": 17, "p": 11},
+    "status": "signed_then_effective",
+    "note": "控制船舶有害防污底系统国际公约。2001-10-05在伦敦订立，2008-09-17生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028057e421"
+    ]
+  },
+  "Q16733689": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 1997, "m": 9, "d": 5, "p": 11},
+    "effective": {"y": 2001, "m": 6, "d": 18, "p": 11},
+    "status": "signed_then_effective",
+    "note": "乏燃料管理安全和放射性废物管理安全联合公约。1997-09-05在维也纳订立，2001-06-18生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280088ea3"
+    ]
+  },
+  "Q5166301": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 1946, "m": 2, "d": 13, "p": 11},
+    "effective": {"y": 1946, "m": 9, "d": 17, "p": 11},
+    "status": "signed_then_effective",
+    "note": "联合国特权和豁免公约。1946-02-13在纽约通过，1946-09-17对英国生效起算一般生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=080000028002c211"
+    ]
+  },
+  "Q15991244": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 1994, "m": 12, "d": 9, "p": 11},
+    "signed": {"y": 1994, "m": 12, "d": 15, "p": 11},
+    "effective": {"y": 1999, "m": 1, "d": 15, "p": 11},
+    "status": "signed_then_effective",
+    "note": "联合国人员和有关人员安全公约。1994-12-09通过，1994-12-15开放签署，1999-01-15生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/pages/ViewDetails.aspx?chapter=18&clang=_en&mtdsg_no=XVIII-8&src=TREATY"
+    ]
+  },
+  "Q1566360": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 1970, "m": 3, "d": 18, "p": 11},
+    "effective": {"y": 1972, "m": 10, "d": 7, "p": 11},
+    "status": "signed_then_effective",
+    "note": "关于从国外调取民事或商事证据的公约。1970-03-18在海牙订立，1972-10-07生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/pages/showDetails.aspx?objid=0800000280113621"
+    ]
+  },
+  "Q65053894": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 2019, "m": 7, "d": 2, "p": 11},
+    "effective": {"y": 2023, "m": 9, "d": 1, "p": 11},
+    "status": "signed_then_effective",
+    "note": "承认与执行外国民商事判决公约。2019-07-02在海牙订立，2023-09-01生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280626108"
+    ]
+  },
+  "Q2297360": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 2001, "m": 11, "d": 3, "p": 11},
+    "effective": {"y": 2004, "m": 6, "d": 29, "p": 11},
+    "status": "signed_then_effective",
+    "note": "粮食和农业植物遗传资源国际条约。2001-11-03在罗马通过，2004-06-29生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028006554e"
+    ]
+  },
+  "Q2583983": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 1961, "m": 10, "d": 26, "p": 11},
+    "effective": {"y": 1964, "m": 5, "d": 18, "p": 11},
+    "status": "signed_then_effective",
+    "note": "保护表演者、录音制品制作者和广播组织罗马公约。1961-10-26通过，1964-05-18生效。导出名单里有1961年尚未存在的国家，不改名单。",
+    "sources": [
+      "https://www.wipo.int/wipolex/en/treaties/collection"
+    ]
+  },
+  "Q5166240": {
+    "batch": "2026-11-28",
+    "adopted": {"y": 1974, "m": 5, "d": 21, "p": 11},
+    "effective": {"y": 1979, "m": 8, "d": 25, "p": 11},
+    "status": "signed_then_effective",
+    "note": "发送卫星传输节目信号布鲁塞尔公约。1974-05-21通过，1979-08-25生效。名单不补。",
+    "sources": [
+      "https://www.wipo.int/wipolex/en/treaties/collection"
+    ]
+  },
+  "Q31440053": {
+    "batch": "2026-11-28",
+    "signed": {"y": 1964, "m": 3, "d": 9, "p": 11},
+    "effective": {"y": 1966, "m": 3, "d": 15, "p": 11},
+    "status": "signed_then_effective",
+    "note": "伦敦渔业公约。1964-03-09起在伦敦开放签署，至1964-04-10。1966-03-15生效。序言所列政府不改写成今天的条目。",
+    "sources": [
+      "https://assets.publishing.service.gov.uk/media/5a7c6f4bed915d696ccfcc12/Fisheries_Conv_March-April_1964.pdf"
+    ]
   }
 }
