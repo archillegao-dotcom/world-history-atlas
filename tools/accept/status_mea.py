@@ -281,7 +281,7 @@ check("1976 戈兰脱离接触不画，写 350", gd["probe"] is None and "不画
 cb = area("1990-06-01", "cyprus_buffer")
 check("1990 塞浦路斯缓冲区不画，不是北塞浦路斯领土", cb["probe"] is None and "不画" in text(cb["rows"]) and "不归北塞浦路斯" in text(cb["rows"]), text(cb["rows"])[:140])
 kk = area("2012-06-01", "kafia_kingi")
-check("2012 卡菲亚金吉不画，苏丹行政、南苏丹按1956年声索", kk["probe"] is None and "不画" in text(kk["rows"]) and "苏丹" in text(kk["rows"]) and "南苏丹" in text(kk["rows"]) and "1956-01-01" in text(kk["rows"]), text(kk["rows"])[:160])
+check("2012 卡菲亚金吉有大致虚线、不填实控，南苏丹按1956年声索", kk["probe"] is not None and "不画" in text(kk["rows"]) and "南苏丹" in text(kk["rows"]) and "1956" in text(kk["rows"]) and ids_of("2012-06-01", "kafia_kingi") == ["kafia_kingi-claim"], text(kk["rows"])[:180] + " | " + str(ids_of("2012-06-01", "kafia_kingi")))
 il = area("2000-06-01", "ilemi")
 check("2000 伊勒米不画，肯尼亚行政、苏丹声索、承认待考", il["probe"] is None and "不画" in text(il["rows"]) and "肯尼亚" in text(il["rows"]) and "苏丹" in text(il["rows"]) and "待考" in text(il["rows"]), text(il["rows"])[:160])
 check("锡亚琴不写成克什米尔全境", "不是克什米尔全境" in text(area("1990-06-01", "siachen")["rows"]), "siachen scope")

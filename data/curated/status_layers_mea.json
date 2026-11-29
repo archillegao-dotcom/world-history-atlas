@@ -2064,31 +2064,38 @@
     {
       "id": "kafia_kingi",
       "name_zh": "卡菲亚金吉",
-      "geom": null,
-      "precision_zh": "没有这块飞地的轮廓。不用南达尔富尔或西加扎勒河整州代替。不画。阿卜耶伊是另一块，不并进来。",
+      "geom": "kafia_kingi",
+      "precision_zh": "虚线是 OpenStreetMap 关系 13500718（ODbL）的县界，约 12800 平方公里，大致是名为卡菲亚金吉的那一块，不是 1956 年测绘，也不是南达尔富尔全省。不填实控。阿卜耶伊不在里面。",
       "statements": [
         {
           "role": "control",
           "from": "1956-01-01",
           "party": {"zh": "苏丹"},
-          "text": "苏丹实际行政这块与中非共和国交界的地方。1960 年有把它从加扎勒河改划到达尔富尔的记载，法令日没有核到，不写成 1 月 1 日。2011-07-09 南苏丹独立没有改变这里的实际行政。不画。",
+          "text": "苏丹实际行政这块与中非共和国交界的地方。1960 年有把它从加扎勒河改划到达尔富尔的记载，法令日没有核到，不写成 1 月 1 日。2011-07-09 南苏丹独立没有改变这里的实际行政。虚线不是实控，不画成已经划定的省界。",
           "sources": ["https://en.wikipedia.org/wiki/Kafia_Kingi"]
         },
         {
           "role": "claim",
           "from": "2005-01-09",
+          "until": "2011-07-09",
           "party": {"zh": "苏丹人民解放运动"},
-          "text": "2005-01-09 的全面和平协议把边界写成 1956-01-01 的省界。南方据此主张卡菲亚金吉属于加扎勒河一侧。这是声索，不是已经移交。",
+          "draw": "dash",
+          "label": "按 1956 年省界的声索，大致，不是实控",
+          "text": "2005-01-09 的全面和平协议把边界写成 1956-01-01 的省界。南方据此主张卡菲亚金吉属于加扎勒河一侧。虚线是这块的大致范围，不是已经移交。",
           "sources": [
             "https://en.wikipedia.org/wiki/Kafia_Kingi",
-            "https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement"
+            "https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement",
+            "https://www.openstreetmap.org/relation/13500718",
+            "https://www.openstreetmap.org/copyright"
           ]
         },
         {
           "role": "claim",
           "from": "2011-07-09",
           "party": {"zh": "南苏丹"},
-          "text": "2011-07-09 起由南苏丹继承这项按 1956 年省界的声索。苏丹仍主张按后来的行政归属。两边都没有划定的线可画。",
+          "draw": "dash",
+          "label": "按 1956 年省界的声索，大致，不是实控",
+          "text": "2011-07-09 起由南苏丹继承这项按 1956 年省界的声索。苏丹仍主张按后来的行政归属。虚线不是实控。",
           "sources": ["https://en.wikipedia.org/wiki/Kafia_Kingi"]
         },
         {
@@ -2103,7 +2110,7 @@
       "id": "ilemi",
       "name_zh": "伊勒米三角",
       "geom": null,
-      "precision_zh": "1914 年巡逻线、后来的红线和肯尼亚实际巡逻的范围不是同一条。没有公有领域轮廓。不画。",
+      "precision_zh": "OpenStreetMap 关系 192797 约 3300 平方公里。英文维基写这块任意划定的范围约 11000 平方公里，肯尼亚实际行政到 1950 年苏丹巡逻线。两块对不上，不用该多边形。1914 年线和红线也不另画。",
       "statements": [
         {
           "role": "control",
