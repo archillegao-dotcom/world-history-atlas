@@ -1076,6 +1076,36 @@
       ]
     },
     {
+      "id": "be_coord_1994",
+      "title_zh": "比利时宪法",
+      "title_orig": "La Constitution belge",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1994-02-17",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "众议院法律与议会文献处出版物第3页写明，所收是1994年2月17日协调的宪法文本，并列出此后的修订。这一册没有印出1831年2月7日，本批不写那一天。协调不是新的一部宪法。从这一册写明的协调日起列入。",
+      "sources": [
+        {"label": "比利时众议院：宪法协调文本，第3页，1994年2月17日", "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/GrondwetFR.pdf"}
+      ],
+      "spans": [{"qid": "Q31", "from": "1994-02-17", "until": null}]
+    },
+    {
+      "id": "is_1944",
+      "title_zh": "1944年冰岛共和国宪法",
+      "title_orig": "Constitution of the Republic of Iceland",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1944-06-17",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "冰岛政府网站写《冰岛共和国宪法》第33号，日期1944年6月17日，并列出1984、1991、1995、1999年的修正。页面没有另写这部宪法的施行句。第79条写的是以后修正案的生效办法，不是1944年文本的施行日。1944年6月17日地图上雷克雅未克仍是冰岛王国，不把共和国宪法套到王国编号上。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "冰岛政府网站：宪法第33号，1944年6月17日", "url": "https://www.government.is/constitution/"}
+      ],
+      "spans": [{"qid": "Q189", "from": "1944-06-17", "until": null}]
+    },
+    {
       "id": "ch_1874",
       "title_zh": "1874年瑞士联邦宪法",
       "title_orig": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874",
@@ -1210,7 +1240,7 @@
       "qids": ["Q31"],
       "from": null,
       "until": null,
-      "note": "已核对：比利时参议院网站刊有现行宪法。打开的页面没有写1831年的通过日或生效日，本批不补一个日子。"
+      "note": "已核对：众议院出版物第3页只写1994年2月17日的协调文本，没有印出1831年2月7日。这一天以前不补1831年。"
     },
     {
       "qids": ["Q408"],
