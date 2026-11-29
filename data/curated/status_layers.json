@@ -2604,6 +2604,345 @@
           "sources": ["https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"]
         }
       ]
+    },
+    {
+      "id": "scarborough",
+      "name_zh": "黄岩岛",
+      "geom": "scarborough",
+      "precision_zh": "轮廓是 Natural Earth 的黄岩岛礁石，大致。不是九段线，不是整个南海，也不是 2012 年的舰位。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2012-04-08",
+          "until": "2012-06-16",
+          "text": "2012-04-08 菲律宾飞机发现中国渔船，对峙开始。在此之前两边都没有常驻。对峙期间不把礁石填成一方。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Scarborough_Shoal_standoff",
+            "https://globalnation.inquirer.net/40411/china-lauds-ph-pullout-from-shoal"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2012-06-16",
+          "party": {"qid": "Q148", "zh": "中华人民共和国"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "2012-06-15 夜菲律宾船只奉命离开。中国船只留下。本层从 2012-06-16 起记中华人民共和国实际控制。这不是主权。",
+          "sources": [
+            "https://globalnation.inquirer.net/40411/china-lauds-ph-pullout-from-shoal",
+            "https://globalnation.inquirer.net/41631/chinese-ships-never-left-scarborough-shoal-says-military"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2012-04-08",
+          "party": {"qid": "Q928", "zh": "菲律宾"},
+          "draw": "dash",
+          "label": "菲律宾声索，不是实控",
+          "text": "菲律宾继续声索。本层从对峙日记起，更早的主张不另编一个开始日。虚线不是实控。中华民国也有主张，开始日待考，不单列。",
+          "sources": ["https://en.wikipedia.org/wiki/Scarborough_Shoal_standoff"]
+        },
+        {
+          "role": "claim",
+          "from": "2012-04-08",
+          "party": {"qid": "Q148", "zh": "中华人民共和国"},
+          "text": "中华人民共和国主张黄岩岛。2012-06-16 以后的实际控制不改写菲律宾的声索。",
+          "sources": ["https://en.wikipedia.org/wiki/Scarborough_Shoal_standoff"]
+        },
+        {
+          "role": "recognition",
+          "from": "2012-04-08",
+          "until": "2016-07-12",
+          "text": "常设仲裁法院还没有作出裁决。对峙不是主权判决。",
+          "sources": ["https://en.wikipedia.org/wiki/South_China_Sea_Arbitration"]
+        },
+        {
+          "role": "recognition",
+          "from": "2016-07-12",
+          "text": "2016-07-12 南海仲裁庭裁决不决定黄岩岛的主权。它写传统捕鱼权，并否定中国对海域的历史性权利。这不是把礁石判给菲律宾，也不是承认中国的实控为主权。",
+          "sources": ["https://en.wikipedia.org/wiki/South_China_Sea_Arbitration"]
+        }
+      ]
+    },
+    {
+      "id": "somaliland",
+      "name_zh": "索马里兰",
+      "geom": "somaliland",
+      "precision_zh": "轮廓是 Natural Earth 的索马里兰现代范围，大致对应原英属索马里兰，不是 1991 年的控制线。拉斯阿诺德在这块里。东部县份的实控有变化，所以不整片填色。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1991-05-18",
+          "text": "1991-05-18 布拉奥会议宣布恢复独立。哈尔格萨、柏培拉由索马里兰管治。拉斯阿诺德也落在这块轮廓里，2023 年以后的东部战事没有逐县界线。不把整片涂成一方，不填色，标待考。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Somaliland",
+            "https://en.wikipedia.org/wiki/Somaliland_Declaration_of_Independence"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1991-05-18",
+          "party": {"qid": "Q34754", "zh": "索马里兰"},
+          "draw": "dash",
+          "label": "索马里兰声索，不是整片实控",
+          "text": "索马里兰声索原英属索马里兰的范围。虚线大于已经稳定管治的部分，不是实控线。",
+          "sources": ["https://en.wikipedia.org/wiki/Somaliland"]
+        },
+        {
+          "role": "claim",
+          "from": "1991-05-18",
+          "party": {"qid": "Q1045", "zh": "索马里"},
+          "text": "索马里主张这仍是本国领土。事实管治不改写这一行。",
+          "sources": ["https://en.wikipedia.org/wiki/Somaliland"]
+        },
+        {
+          "role": "recognition",
+          "from": "1991-05-18",
+          "text": "不是联合国会员。没有联合国会员国承认。个别往来不固化，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Foreign_relations_of_Somaliland"]
+        }
+      ]
+    },
+    {
+      "id": "guantanamo",
+      "name_zh": "关塔那摩湾",
+      "geom": "guantanamo",
+      "precision_zh": "轮廓是 Natural Earth 的美国海军基地范围，大致，不是 1903 年租约附图的重绘。不是古巴全境。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1903-02-23",
+          "party": {"qid": "Q30", "zh": "美国"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "租约有 1903-02-16 和 1903-02-23 两种签署记载。本层从 1903-02-23 起记美国实际控制，不把 2 月 16 日写成已经生效。1934-05-29 的条约确认租借继续，直到双方同意终止。这是租借，不是割让。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base",
+            "https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1903)"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1903-02-23",
+          "party": {"qid": "Q241", "zh": "古巴"},
+          "draw": "dash",
+          "label": "古巴主权，不是美国主权",
+          "text": "租约写明最终主权仍属古巴。1959-01-01 以后古巴要求归还，实控仍是美国。虚线不是美国已经取得主权。",
+          "sources": ["https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"]
+        },
+        {
+          "role": "claim",
+          "from": "1903-02-23",
+          "party": {"qid": "Q30", "zh": "美国"},
+          "text": "美国主张的是租借下的使用，不是把这块写成美国领土。",
+          "sources": ["https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1934)"]
+        },
+        {
+          "role": "recognition",
+          "from": "1903-02-23",
+          "until": "1934-05-29",
+          "text": "1903 年的租约是当时的依据。1934 年条约还没签。",
+          "sources": ["https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1903)"]
+        },
+        {
+          "role": "recognition",
+          "from": "1934-05-29",
+          "text": "1934-05-29 条约确认租借继续。这不是国际社会把主权判给美国。古巴的主权文句仍在。",
+          "sources": ["https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1934)"]
+        }
+      ]
+    },
+    {
+      "id": "bir_tawil",
+      "name_zh": "比尔泰维勒",
+      "geom": "bir_tawil",
+      "precision_zh": "轮廓是 Natural Earth 的比尔泰维勒三角，大致。不是哈拉伊卜三角。哈拉伊卜在这份图上落在埃及一侧，不在这块里，不拿这块代替。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1902-01-01",
+          "text": "1899 年和 1902 年两条边界线对调了这块和哈拉伊卜。埃及和苏丹都不声索比尔泰维勒。没有日常管治可填，不填色。1902-01-01 不是一份法令日，只表示不把后来的线回贴到 1 月 1 日以前。",
+          "sources": ["https://en.wikipedia.org/wiki/Bir_Tawil"]
+        },
+        {
+          "role": "claim",
+          "from": "1902-01-01",
+          "party": {"qid": "Q79", "zh": "埃及"},
+          "draw": "dash",
+          "label": "两边都不声索这块",
+          "text": "埃及主张 1899 年线，从而声索哈拉伊卜，不声索比尔泰维勒。虚线用来标出这块没有人声索，不是埃及的主权线。",
+          "sources": ["https://en.wikipedia.org/wiki/Bir_Tawil"]
+        },
+        {
+          "role": "claim",
+          "from": "1902-01-01",
+          "party": {"qid": "Q1049", "zh": "苏丹"},
+          "text": "苏丹主张 1902 年行政线，从而声索哈拉伊卜，不声索比尔泰维勒。",
+          "sources": ["https://en.wikipedia.org/wiki/Halaib_Triangle"]
+        },
+        {
+          "role": "recognition",
+          "from": "1902-01-01",
+          "text": "没有把这块判给任何一方的条约收进本层。哈拉伊卜由埃及管治，那是另一块，标待考其分界，不画在这里。",
+          "sources": ["https://en.wikipedia.org/wiki/Halaib_Triangle"]
+        }
+      ]
+    },
+    {
+      "id": "chagos",
+      "name_zh": "查戈斯群岛",
+      "geom": "chagos",
+      "precision_zh": "轮廓是 Natural Earth 的英属印度洋领地诸岛，含迪戈加西亚，大致。不是整个印度洋，也不是 1965 年的测绘。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1965-11-08",
+          "until": "2025-05-22",
+          "party": {"qid": "Q145", "zh": "英国"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "1965-11-08 英国设立英属印度洋领地，把查戈斯从毛里求斯划出。实际管治仍是英国。迪戈加西亚的美军基地不是美国主权。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory",
+            "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2025-05-22",
+          "party": {"qid": "Q145", "zh": "英国"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "2025-05-22 协定已经签署。英国刊印文本写明尚未生效。实控仍记英国，不把签署写成已经移交。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS_Mauritius_1.2025_Agreement_Chagos_Diego_Garcia.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1968-03-12",
+          "party": {"qid": "Q1027", "zh": "毛里求斯"},
+          "draw": "dash",
+          "label": "毛里求斯声索，不是实控",
+          "text": "毛里求斯于 1968-03-12 独立后主张查戈斯。1965 年脱离时的同意后来被指无效。虚线不是实控。",
+          "sources": ["https://en.wikipedia.org/wiki/Chagos_Archipelago"]
+        },
+        {
+          "role": "claim",
+          "from": "1965-11-08",
+          "party": {"qid": "Q145", "zh": "英国"},
+          "text": "英国把这里作为海外领地管治。这是实控一方的主张。",
+          "sources": ["https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"]
+        },
+        {
+          "role": "recognition",
+          "from": "1965-11-08",
+          "until": "2019-02-25",
+          "text": "国际法院的咨询意见还没有作出。脱离和独立不写成已经解决主权。",
+          "sources": ["https://en.wikipedia.org/wiki/Chagos_Archipelago"]
+        },
+        {
+          "role": "recognition",
+          "from": "2019-02-25",
+          "until": "2019-05-22",
+          "text": "国际法院 2019-02-25 的咨询意见认为英国应尽快结束管治。咨询意见没有拘束力，不是主权移交。",
+          "sources": ["https://www.icj-cij.org/case/169"]
+        },
+        {
+          "role": "recognition",
+          "from": "2019-05-22",
+          "until": "2025-05-22",
+          "text": "大会第 73/295 号决议于 2019-05-22 通过，要求英国在六个月内结束管治。英国没有照办。决议不是已经移交。",
+          "sources": ["https://press.un.org/en/2019/ga12146.doc.htm"]
+        },
+        {
+          "role": "recognition",
+          "from": "2025-05-22",
+          "text": "2025-05-22 英国和毛里求斯签署协定，约文写毛里求斯对整个查戈斯拥有主权，并授权英国为迪戈加西亚基地行使权利。英国刊印的文本写明协定尚未生效。不把签署写成实控已经变更。生效日待考。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS_Mauritius_1.2025_Agreement_Chagos_Diego_Garcia.pdf",
+            "https://questions-statements.parliament.uk/written-questions/detail/2025-07-22/69813/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patagonian_ice",
+      "name_zh": "南巴塔哥尼亚冰原未定段",
+      "geom": "patagonian_ice",
+      "precision_zh": "轮廓是 Natural Earth 标成未定的南巴塔哥尼亚冰原那一段，大致。不是 1881 年边界条约的重绘，也不是整条安第斯山。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1998-12-16",
+          "text": "1998-12-16 阿根廷和智利同意确定菲茨罗伊山到道代山这一段的走向。实地没有划完。不把整片填成一方，不填色。",
+          "sources": ["https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"]
+        },
+        {
+          "role": "claim",
+          "from": "1998-12-16",
+          "party": {"qid": "Q414", "zh": "阿根廷"},
+          "draw": "dash",
+          "label": "两国声索，不是实控分界",
+          "text": "阿根廷声索这一段里的部分。虚线是未定段的参照，不是已经划定的边界。",
+          "sources": ["https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"]
+        },
+        {
+          "role": "claim",
+          "from": "1998-12-16",
+          "party": {"qid": "Q298", "zh": "智利"},
+          "text": "智利声索这一段里的部分。1998 年的协议不是已经完成的划界。",
+          "sources": ["https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"]
+        },
+        {
+          "role": "recognition",
+          "from": "1998-12-16",
+          "text": "没有把这一段判给一方的国际判决收进本层。更早的 1881 年条约线不回贴到这块现代冰原上，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"]
+        }
+      ]
+    },
+    {
+      "id": "ceuta_melilla",
+      "name_zh": "休达与梅利利亚",
+      "geom": "ceuta_melilla",
+      "precision_zh": "轮廓是 Natural Earth 今天的休达和梅利利亚市界，大致。不是 15 世纪城墙，也不包括其他西班牙小岛。本层不把市界回贴到摩洛哥独立以前。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1956-03-02",
+          "party": {"qid": "Q29", "zh": "西班牙"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "1956-03-02 摩洛哥独立时，这两处仍由西班牙管治。更早的葡萄牙、西班牙占领不把今天的市界回贴。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ceuta",
+            "https://en.wikipedia.org/wiki/Melilla"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1956-03-02",
+          "party": {"qid": "Q1028", "zh": "摩洛哥"},
+          "draw": "dash",
+          "label": "摩洛哥声索，不是实控",
+          "text": "摩洛哥声索休达和梅利利亚。虚线不是实控。",
+          "sources": ["https://en.wikipedia.org/wiki/Ceuta"]
+        },
+        {
+          "role": "claim",
+          "from": "1956-03-02",
+          "party": {"qid": "Q29", "zh": "西班牙"},
+          "text": "西班牙主张这两处是本国城市。实控不改写成摩洛哥已经取得。",
+          "sources": ["https://en.wikipedia.org/wiki/Melilla"]
+        },
+        {
+          "role": "recognition",
+          "from": "1956-03-02",
+          "text": "没有把这两处判给摩洛哥的联合国决议收进本层。各国表态不逐一开列，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Ceuta"]
+        }
+      ]
     }
   ]
 }

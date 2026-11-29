@@ -41,6 +41,13 @@ SPECS = {
     "taiwan": ("admin0", ["TWN"]),
     "falklands": ("admin0", ["FLK"]),
     "gibraltar": ("admin0", ["GIB"]),
+    "scarborough": ("admin0", ["SCR"]),
+    "somaliland": ("admin0", ["SOL"]),
+    "guantanamo": ("admin0", ["USG"]),
+    "bir_tawil": ("admin0", ["BRT"]),
+    "chagos": ("admin0", ["IOT"]),
+    "patagonian_ice": ("admin0", ["SPI"]),
+    "ceuta_melilla": ("admin1", ["ES-CE", "ES-ML"]),
     "paracel": ("admin1", ["CN-X01~"]),
     "spratly": ("admin0", ["PGA"]),
     # 今下莱茵、上莱茵、摩泽尔。贝尔福不在上莱茵省。孚日省被割的两个县不在这里。
@@ -160,9 +167,10 @@ def main():
         if missing:
             raise SystemExit(f"{gid} missing {missing}")
         g = make_valid(unary_union([make_valid(shape(f["geometry"])) for f in fs]))
-        # 小岛用更小的简化距离，否则岛岸会离开可以点中的坐标。
-        tol = 0.0001 if g.area < 0.02 else 0.002
-        g = g.simplify(tol, preserve_topology=True)
+        # 礁石和租借地很小，简化会把点移出多边形。
+        if g.area >= 0.001:
+            tol = 0.0001 if g.area < 0.02 else 0.002
+            g = g.simplify(tol, preserve_topology=True)
         if g.is_empty:
             raise SystemExit(f"{gid} empty")
         p = g.representative_point()
