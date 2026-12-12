@@ -708,7 +708,7 @@ def main():
             "track": "dated",
             "hide_before": True,
             "role": "成员国",
-            "note": "1994年活动报告写：吉尔吉斯共和国于1994年1月20日交存《内罗毕公约》加入书后成为会员。退出、暂停无记录。",
+            "note": "1994年活动报告第2.1节（报告第1页）：吉尔吉斯共和国于1994年1月20日交存《内罗毕公约》加入书后成为会员。退出、暂停无记录。",
         },
         {
             "name": "Republic of Tajikistan",
@@ -716,43 +716,105 @@ def main():
             "track": "dated",
             "hide_before": True,
             "role": "成员国",
-            "note": "1994年活动报告写：塔吉克斯坦共和国于1994年4月28日交存《内罗毕公约》加入书后成为会员。退出、暂停无记录。",
+            "note": "1994年活动报告第2.1节（报告第1页）：塔吉克斯坦共和国于1994年4月28日交存《内罗毕公约》加入书后成为会员。退出、暂停无记录。",
         },
-        {"name": "Azerbaijani Republic", "from": "1992-04-10", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节：阿塞拜疆共和国1992年4月10日交存《内罗毕公约》加入书后成为会员。"},
-        {"name": "Republic of Estonia", "from": "1992-04-22", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节：爱沙尼亚共和国1992年4月22日成为会员。"},
-        {"name": "Republic of Croatia", "from": "1992-06-03", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节：克罗地亚共和国1992年6月3日成为会员。"},
-        {"name": "Republic of Slovenia", "from": "1992-06-16", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节：斯洛文尼亚共和国1992年6月16日成为会员。"},
-        {"name": "Republic of Armenia", "from": "1992-06-30", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节：亚美尼亚共和国1992年6月30日成为会员。"},
-        {"name": "Republic of Uzbekistan", "from": "1992-07-10", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节：乌兹别克斯坦共和国1992年7月10日成为会员。"},
-        {"name": "Republic of Moldova", "from": "1992-10-20", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节：摩尔多瓦共和国1992年10月20日成为会员。"},
-        {"name": "Republic of Bosnia and Herzegovina", "from": "1992-10-20", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节：波斯尼亚和黑塞哥维那共和国1992年10月20日成为会员。"},
-        {"name": "Republic of Georgia", "from": "1993-01-07", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节：格鲁吉亚共和国1993年1月7日成为会员。"},
-        {"name": "Republic of Kazakhstan", "from": "1993-02-23", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节：哈萨克斯坦共和国1993年2月23日成为会员。"},
-        {"name": "The Former Yugoslav Republic of Macedonia", "from": "1993-05-04", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节：前南斯拉夫的马其顿共和国1993年5月4日成为会员。报告用的是当时的名称。"},
-        {"name": "Turkmenistan", "from": "1993-05-07", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节：土库曼斯坦1993年5月7日成为会员。"},
+        {"name": "Azerbaijani Republic", "from": "1992-04-10", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：阿塞拜疆共和国1992年4月10日交存《内罗毕公约》加入书后成为会员。"},
+        {"name": "Republic of Estonia", "from": "1992-04-22", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：爱沙尼亚共和国1992年4月22日成为会员。"},
+        {"name": "Republic of Croatia", "from": "1992-06-03", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：克罗地亚共和国1992年6月3日成为会员。"},
+        {"name": "Republic of Slovenia", "from": "1992-06-16", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：斯洛文尼亚共和国1992年6月16日成为会员。"},
+        {"name": "Republic of Armenia", "from": "1992-06-30", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：亚美尼亚共和国1992年6月30日成为会员。"},
+        {"name": "Republic of Uzbekistan", "from": "1992-07-10", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：乌兹别克斯坦共和国1992年7月10日成为会员。"},
+        {"name": "Republic of Moldova", "from": "1992-10-20", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：摩尔多瓦共和国1992年10月20日成为会员。"},
+        {"name": "Republic of Bosnia and Herzegovina", "from": "1992-10-20", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：波斯尼亚和黑塞哥维那共和国1992年10月20日成为会员。"},
+        {"name": "Republic of Georgia", "from": "1993-01-07", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：格鲁吉亚共和国1993年1月7日成为会员。"},
+        {"name": "Republic of Kazakhstan", "from": "1993-02-23", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：哈萨克斯坦共和国1993年2月23日成为会员。"},
+        {"name": "The Former Yugoslav Republic of Macedonia", "from": "1993-05-04", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：前南斯拉夫的马其顿共和国1993年5月4日成为会员。报告用的是当时的名称。"},
+        {"name": "Turkmenistan", "from": "1993-05-07", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：土库曼斯坦1993年5月7日成为会员。"},
+        {"name": "Republic of the Gambia", "from": "1974-05-27", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：冈比亚共和国交存1965年蒙特勒公约加入书后，于1974年5月27日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "Commonwealth of the Bahamas", "from": "1974-08-19", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：巴哈马联邦1974年8月19日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "State of Bahrain", "from": "1975-01-01", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）与1983年活动报告第1页都写：巴林国交存1973年马拉加-托雷莫利诺斯公约加入书后，于1975年1月1日成为会员。这是报告写明的日子，不是把年份补成1月1日。"},
+        {"name": "Democratic People's Republic of Korea", "from": "1975-09-24", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：朝鲜民主主义人民共和国1975年9月24日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "Papua New Guinea", "from": "1975-10-31", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：巴布亚新几内亚1975年10月31日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "People's Republic of Mozambique", "from": "1975-11-04", "track": "dated", "hide_before": True, "role": "成员国", "note": "1983年活动报告第1页写1975年11月4日。1980年报告第3页同一行的日期被扫描粘成4.1 t. 75，与4.11.75相符，采用1983年这一页。"},
+        {"name": "Federal and Islamic Republic of the Comoros", "from": "1976-01-05", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第3页写 Federal and Islamic Republic of the Comoros，1976年1月5日成为会员。1983年报告第1页同一天写成 Islamic Federal Republic of the Comoros。日期相同，名称用1980年这一页。"},
+        {"name": "Republic of Guinea-Bissau", "from": "1976-01-15", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：几内亚比绍共和国1976年1月15日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "Republic of Suriname", "from": "1976-07-15", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：苏里南共和国1976年7月15日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "Democratic Republic of Sao Tome and Principe", "from": "1976-09-01", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第3页与1983年活动报告第1页都写：圣多美和普林西比民主共和国1976年9月1日成为会员。"},
+        {"name": "Republic of Cape Verde", "from": "1976-09-10", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：佛得角共和国1976年9月10日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "People's Republic of Angola", "from": "1976-10-13", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：安哥拉人民共和国1976年10月13日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "Republic of San Marino", "from": "1977-03-25", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：圣马力诺共和国1977年3月25日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "Republic of Djibouti", "from": "1977-11-22", "track": "dated", "hide_before": True, "role": "成员国", "note": "1980年活动报告第2节（报告第3页）：吉布提共和国1977年11月22日成为会员。1983年活动报告第1页复述同一天。"},
+        {"name": "Republic of Zimbabwe", "from": "1981-02-10", "track": "dated", "hide_before": True, "role": "成员国", "note": "1983年活动报告第1页：津巴布韦共和国交存1973年公约加入书后，于1981年2月10日成为会员。"},
+        {"name": "Grenada", "from": "1981-11-17", "track": "dated", "hide_before": True, "role": "成员国", "note": "1983年活动报告第1页：格林纳达1981年11月17日成为会员。"},
+        {"name": "Belize", "from": "1981-12-16", "track": "dated", "hide_before": True, "role": "成员国", "note": "1983年活动报告第1页：伯利兹1981年12月16日成为会员。"},
+        {"name": "Saint Vincent and the Grenadines", "from": "1983-03-25", "track": "dated", "hide_before": True, "role": "成员国", "note": "1983年活动报告第1页：圣文森特和格林纳丁斯1983年3月25日成为会员。"},
+        {"name": "Namibia, represented by the United Nations Council for Namibia", "from": "1984-01-25", "track": "dated", "hide_before": True, "role": "成员国", "note": "1984年活动报告第2.1节（报告第1页）：纳米比亚由联合国纳米比亚理事会代表，1984年1月25日成为会员。这不是后来的纳米比亚共和国，不改名，不挂政权编号。报告没有写这一席何时改由独立后的国家持有。"},
+        {"name": "Brunei Darussalam", "from": "1984-11-19", "track": "dated", "hide_before": True, "role": "成员国", "note": "1984年活动报告第2.1节（报告第1页）：文莱达鲁萨兰国1984年11月19日成为会员。"},
+        {"name": "Republic of Kiribati", "from": "1986-11-03", "track": "dated", "hide_before": True, "role": "成员国", "note": "1986年活动报告第2.1节（报告第1页）：基里巴斯共和国1986年11月3日交存《内罗毕公约》加入书，当天成为会员。1984年报告只写申请还在征询，不是加入日。"},
+        {"name": "Antigua and Barbuda", "from": "1987-02-04", "track": "dated", "hide_before": True, "role": "成员国", "note": "1987年活动报告第2.1节（报告第1页）：安提瓜和巴布达1987年2月4日成为会员。"},
+        {"name": "Solomon Islands", "from": "1987-07-27", "track": "dated", "hide_before": True, "role": "成员国", "note": "1987年活动报告第2.1节（报告第1页）：所罗门群岛1987年7月27日成为会员。"},
+        {"name": "Republic of Vanuatu", "from": "1988-03-30", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：瓦努阿图共和国1988年3月30日成为会员。"},
+        {"name": "Kingdom of Bhutan", "from": "1988-09-15", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：不丹王国1988年9月15日成为会员。"},
+        {"name": "Independent State of Western Samoa", "from": "1988-10-07", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：西萨摩亚独立国1988年10月7日成为会员。不改成后来的萨摩亚。"},
+        {"name": "Republic of Lithuania", "from": "1991-10-12", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：立陶宛共和国1991年10月12日交存《内罗毕公约》加入书后成为会员。"},
+        {"name": "Republic of Latvia", "from": "1991-11-11", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：拉脱维亚共和国1991年11月11日成为会员。"},
+        {"name": "Russian Federation", "from": "1991-12-24", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.2节（报告第1页）：1991年12月24日，前苏维埃社会主义共和国联盟作为会员的权利和义务由俄罗斯联邦承接。这不是新加入。1865年俄罗斯帝国签署方一行不因此结束。报告没有写苏联自己的加入日，不另开苏联一行。"},
+        {"name": "Czech Republic", "from": "1993-01-01", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：捷克共和国1993年1月1日成为会员。报告没有写捷克斯洛伐克会籍在这一天结束，不编结束日。"},
+        {"name": "Slovak Republic", "from": "1993-02-23", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：斯洛伐克共和国1993年2月23日成为会员。"},
+        {"name": "Federated States of Micronesia", "from": "1993-03-18", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：密克罗尼西亚联邦1993年3月18日成为会员。"},
+        {"name": "Eritrea", "from": "1993-08-06", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：厄立特里亚1993年8月6日成为会员。"},
+        {"name": "Principality of Andorra", "from": "1993-11-12", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：安道尔公国1993年11月12日成为会员。"},
+        {"name": "Republic of the Marshall Islands", "from": "1996-02-22", "track": "dated", "hide_before": True, "role": "成员国", "note": "1996年活动报告第2.1节（报告第1页）：马绍尔群岛共和国1996年2月22日交存日内瓦宪法和公约后成为会员。"},
+        {"name": "Tuvalu", "from": "1996-08-15", "track": "dated", "hide_before": True, "role": "成员国", "note": "1996年活动报告第2.1节（报告第1页）：图瓦卢1996年8月15日成为会员。"},
+        {"name": "Commonwealth of Dominica", "from": "1996-10-28", "track": "dated", "hide_before": True, "role": "成员国", "note": "1996年活动报告第2.1节（报告第1页）：多米尼克国1996年10月28日成为会员。"},
+        {"name": "Saint Lucia", "from": "1997-09-04", "track": "dated", "hide_before": True, "role": "成员国", "note": "1997年活动报告第2.1节（报告第1页）：圣卢西亚1997年9月4日交存日内瓦宪法和公约后成为会员国。"},
     ]
-    have_key = {(m.get("name"), m.get("from")) for m in itu.get("members") or []}
+    by_key = {(m.get("name"), m.get("from")): m for m in itu.get("members") or []}
     for row in extra_itu:
-        if (row["name"], row["from"]) not in have_key:
+        key = (row["name"], row["from"])
+        if key not in by_key:
             itu.setdefault("members", []).append(row)
+            by_key[key] = row
+        else:
+            by_key[key]["note"] = row["note"]
+            by_key[key]["hide_before"] = True
+            by_key[key]["track"] = "dated"
     itu["incomplete"] = True
     itu_link = link_polities(
         itu.get("members") or [],
         lambda m: m.get("track") == "dated",
     )
+    for member in itu.get("members") or []:
+        # 1991-12-24 报告写的是俄罗斯联邦承接苏联。政权链这一天仍是苏联，挂过去会把两个名称写成同一个。
+        if member.get("name") == "Russian Federation" and member.get("qid") == "Q15180":
+            member.pop("qid", None)
+            member.pop("match", None)
+            note = member.get("note") or ""
+            if "编号：" in note:
+                note = note.split("编号：", 1)[0]
+            member["note"] = note + "加入日当天政权链仍写成苏联，和报告里的俄罗斯联邦不是同一个名称，不挂编号。"
+            itu_link["linked"] -= 1
+            itu_link["unlinked"] += 1
     itu["list_note"] = (
         "名单不完整。20个签署方仍是签署方，后来的会籍未核，编号是1865年5月17日当时的政权。"
-        "1992年活动报告写了八个新会员，其中前苏联和前南斯拉夫的新国家是阿塞拜疆、爱沙尼亚、克罗地亚、斯洛文尼亚、亚美尼亚、乌兹别克斯坦、摩尔多瓦、波黑。"
-        "1993年活动报告里属于这两组的是格鲁吉亚、哈萨克斯坦、前南斯拉夫的马其顿共和国、土库曼斯坦。捷克、斯洛伐克不是这两组，不写进这一批。"
-        "1994年活动报告写吉尔吉斯1994-01-20、塔吉克斯坦1994-04-28。南苏丹是2011年10月3日。"
-        "这两份报告的成为会员名单里没有俄罗斯、乌克兰、白俄罗斯、拉脱维亚、立陶宛，不写继承。其余加入、退出、暂停无记录。"
+        "1973年马拉加-托雷莫利诺斯公约附件一的140国，活动报告只按组点名，没有逐国加入日，不写入。"
+        "有日子的后来会员来自活动报告里「成为会员」那一段，不用附件里扫坏的表。"
+        "1980年报告第3页和1983年报告第1页写了1974至1983年交存加入书的日子。"
+        "1984、1986、1987、1988、1991至1994、1996、1997年报告第1页写了当年的新会员。"
+        "1991年报告第2.2节写俄罗斯联邦在1991年12月24日承接苏联的权利义务，不是新加入。乌克兰、白俄罗斯这两年的成为会员段落里没有，不编。"
+        "1985、1989、1995、1998年报告写没有新入会。2000年、2001年报告第1页会员数仍是189，没有新会员。"
+        "1990年报告只说年内也门两国合并、民主德国加入联邦德国，会员从166减到164，没有写到日，不入库。"
+        "1999年报告只说塞舌尔成为新会员，没有写到日，不入库。"
+        "1993年报告新列9国、年末182个会员，没有写捷克斯洛伐克会籍何时结束，不编结束日。"
+        "纳米比亚1984年这一行是联合国纳米比亚理事会代表的席位，不挂后来的共和国。"
+        "退出、暂停仍无逐条日期。1932年改名生效日没有写到日。"
         f"有加入日的行里挂上编号{itu_link['linked']}行，对不上的不挂。"
     )
     itu["summary"] = (
         "1865年5月17日，20个国家在巴黎签署国际电报公约，成立万国电报联盟。"
         "1932年马德里会议另订国际电信公约。改名生效日没有写到日，名称仍用万国电报联盟。"
-        "1994年活动报告写吉尔吉斯1月20日、塔吉克斯坦4月28日成为会员。南苏丹2011年10月3日加入。"
-        "其余后来的加入、退出、暂停和继承没有逐条的官方日子，不编。"
+        "活动报告写明日子的后来会员已经按日写入，包括1991年12月24日俄罗斯联邦承接苏联会籍。"
+        "附件一的140国、1990年的也门和德国、1999年的塞舌尔没有写到日，不编。退出和暂停无逐条记录。"
     )
     itu_sources = list(itu.get("sources") or [])
     for label, url in (
@@ -760,6 +822,15 @@ def main():
         ("1994年活动报告：吉尔吉斯和塔吉克斯坦的加入日", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.145.62.en.100.pdf"),
         ("1992年活动报告：新会员", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.143.62.en.100.pdf"),
         ("1993年活动报告：新会员", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.144.62.en.100.pdf"),
+        ("1980年活动报告：1974至1977年的加入日", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.131.62.en.100.pdf"),
+        ("1983年活动报告：1974至1983年的加入日", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.134.62.en.100.pdf"),
+        ("1984年活动报告：纳米比亚与文莱", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.135.62.en.100.pdf"),
+        ("1986年活动报告：基里巴斯", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.137.62.en.100.pdf"),
+        ("1987年活动报告：安提瓜和巴布达、所罗门群岛", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.138.62.en.100.pdf"),
+        ("1988年活动报告：瓦努阿图、不丹、西萨摩亚", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.139.62.en.100.pdf"),
+        ("1991年活动报告：立陶宛、拉脱维亚与俄罗斯联邦承接", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.142.62.en.100.pdf"),
+        ("1996年活动报告：马绍尔群岛、图瓦卢、多米尼克", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.147.62.en.100.pdf"),
+        ("1997年活动报告：圣卢西亚", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.148.62.en.100.pdf"),
     ):
         if url not in {s["url"] for s in itu_sources}:
             itu_sources.append({"label": label, "url": url})
