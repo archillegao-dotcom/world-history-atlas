@@ -169,6 +169,8 @@ def vote_zh(lines: list[str]) -> tuple[str, str]:
     )
     if words and not tally:
         parts.append(f"{int(words.group(1))}票赞成、{int(words.group(2))}票反对、{int(words.group(3))}票弃权")
+    if "silence procedure" in low:
+        parts.append("以沉默程序通过")
     if re.search(r"without\s+(a\s+)?vote", low):
         parts.append("未经表决")
     if "unanimous" in low:
@@ -191,10 +193,9 @@ def vote_zh(lines: list[str]) -> tuple[str, str]:
 def vote_lines(cell: str, date_raw: str) -> list[str]:
     if not cell:
         return []
-    idx = cell.find(date_raw) if date_raw else -1
-    after = cell[idx + len(date_raw):] if idx >= 0 else cell
+    # 表决词有时写在日期前面。整格都看，只跳过日期和文号行。
     lines = []
-    for line in after.split("\n"):
+    for line in cell.split("\n"):
         line = line.strip(" ;,.")
         if not line:
             continue
