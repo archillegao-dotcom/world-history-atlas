@@ -3,7 +3,7 @@
   "source": "OpenHistoricalMap CC0；美国州和领地补 Newberry Atlas（现行许可 CC0，见国会图书馆 2018487899）",
   "license": "CC0 1.0",
   "license_url": "https://www.openhistoricalmap.org/copyright",
-  "feature_total": 931,
+  "feature_total": 983,
   "counts": {
     "british_india": 26,
     "ceylon": 8,
@@ -16,8 +16,8 @@
     "taiwan": 1,
     "indochina": 36,
     "mainland_sea": 24,
-    "dei": 27,
-    "africa": 177,
+    "dei": 33,
+    "africa": 206,
     "arabia": 1,
     "us_state": 264,
     "central_asia": 10,
@@ -32,7 +32,9 @@
     "viceroyalty_granada": 5,
     "viceroyalty_peru": 6,
     "levant_mandate": 13,
-    "oceania": 7
+    "oceania": 7,
+    "concession": 9,
+    "south_america": 8
   },
   "not_used": [
     "IPUMS NHGIS：条款写明未经许可不得再分发，不收。",
