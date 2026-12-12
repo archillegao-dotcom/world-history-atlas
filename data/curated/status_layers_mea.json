@@ -419,8 +419,8 @@
     {
       "id": "abyei",
       "name_zh": "阿卜耶伊",
-      "geom": null,
-      "precision_zh": "没有常设仲裁法院 2009 年裁决界的轮廓。不用南科尔多凡或北加扎勒代替。不画。",
+      "geom": "abyei_north",
+      "precision_zh": "虚线只转写 2009-07-22 裁决主文里的北界：北纬 10°10′00″，从东经 27°50′00″ 到东经 29°00′00″。东界、西界要接到 1956-01-01 的省界，交点没有收进本层，不闭合成面。不是地图社的附图。",
       "statements": [
         {
           "role": "control",
@@ -471,10 +471,21 @@
           ]
         },
         {
+          "role": "claim",
+          "from": "2009-07-22",
+          "draw": "dash",
+          "label": "裁决北界，不是整块",
+          "text": "2009-07-22 终局裁决把北界写成北纬 10°10′00″，从东经 27°50′00″ 到东经 29°00′00″。东界沿东经 29°00′00″ 向南、西界沿东经 27°50′00″ 向南，都接到 1956-01-01 的省界，南界也是那一天的省界。交点没有收进本层，不闭合成面。虚线只是北界这一段。",
+          "sources": ["https://pcacases.com/web/sendAttach/18820"]
+        },
+        {
           "role": "recognition",
           "from": "2009-07-22",
           "text": "2009-07-22 的裁决约束协议双方如何划界。它没有成为联合国把阿卜耶伊判给某一方的决议。单独公投没有举行。",
-          "sources": ["https://unmis.unmissions.org/en/unmis-0/22-july-abyei-arbitration-final-award-rendered"]
+          "sources": [
+            "https://pcacases.com/web/sendAttach/18820",
+            "https://unmis.unmissions.org/en/unmis-0/22-july-abyei-arbitration-final-award-rendered"
+          ]
         }
       ]
     },
@@ -539,7 +550,7 @@
         {
           "role": "recognition",
           "from": "1899-01-19",
-          "text": "没有一项联合国决议把三角区判给埃及或苏丹。两国的声索不互相取消。",
+          "text": "没有一项联合国决议把三角区判给埃及或苏丹。两国的声索不互相取消。比尔泰维勒在 1899 年线与 1902 年行政线对调的另一侧，两边都不声索。这块虚线不包括它。",
           "sources": ["https://en.wikipedia.org/wiki/Halaib_Triangle"]
         }
       ]
@@ -1140,7 +1151,7 @@
         {
           "role": "control",
           "from": "2015-08-01",
-          "text": "自 2015-07-31 午夜起，111 块原印度飞地归孟加拉国，51 块原孟加拉国飞地归印度。飞地这一层不再把它们写成境外飞地。不利占有地的亩数在同一份协定里，同样不画。",
+          "text": "自 2015-07-31 午夜起，111 块原印度飞地归孟加拉国，51 块原孟加拉国飞地归印度。飞地这一层不再把它们写成境外飞地。达哈格拉姆、安加尔波塔和贝鲁巴里不在这 111 块和 51 块里。不利占有地的亩数在同一份协定里，同样不画。",
           "sources": ["https://www.mea.gov.in/press-releases.htm?dtl%2F26048%2FExchange+of+enclaves+between+India+and+Bangladesh="]
         },
         {
@@ -1148,6 +1159,27 @@
           "from": "2015-08-01",
           "text": "过户以后，这些地块的主权跟所在国走。不再是飞地声索。",
           "sources": ["https://mea.gov.in/lok-sabha.htm?dtl%2F29207%2FQUESTION_NO901_EXCHANGE_OF_ENCLAVES="]
+        },
+        {
+          "role": "claim",
+          "from": "1974-05-16",
+          "party": {"zh": "印度"},
+          "text": "印度外交部小册子第 8 页：1974-05-16 的陆地边界协定使印度保留与本土相连的贝鲁巴里，孟加拉国保留达哈格拉姆和安加尔波塔。这两处不在后来交换的 111 块和 51 块里。贝鲁巴里起于拉德克利夫裁决漏写博达乡。1958 年尼赫鲁—努恩协定要把贝鲁巴里第 12 号联合村对半划分，没有在 1971 年以前办完。不画。",
+          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1992-06-26",
+          "party": {"zh": "孟加拉国"},
+          "text": "丁比加走廊按 1974 年协定第 1 条第 14 款，由印度永久租给孟加拉国，178 米乘 85 米。换文在 1982-10-07 和 1992-03-26。小册子第 7 页写租约于 1992-06-26 生效，连接达哈格拉姆、安加尔波塔和孟加拉国本土。2011 年 9 月同意全天通行，日待考。这两块飞地不在 2015-07-31 午夜交换的清单里。没有走廊多边形，不画。",
+          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1974-05-16",
+          "party": {"zh": "印度与孟加拉国"},
+          "text": "同一份小册子第 8 页：交换清单里孟加拉国的飞地都在西孟加拉的库奇比哈尔县。印度在孟加拉国境内的飞地在班乔戈尔、拉尔莫尼哈特、库里格拉姆、尼尔帕马里四县。不把县界画成飞地。",
+          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
         }
       ]
     },
@@ -1211,7 +1243,7 @@
         {
           "role": "recognition",
           "from": "1977-07-13",
-          "text": "索马里的军事占领没有被承认为主权转移。国际承认的主权仍在埃塞俄比亚。",
+          "text": "索马里的军事占领没有被承认为主权转移。国际承认的主权仍在埃塞俄比亚。北部豪德一带和 1977 年这片战场不是同一块。移交日的官方文本没有打开，不另写一天，不画。",
           "sources": ["https://en.wikipedia.org/wiki/Ogaden_War"]
         }
       ]
@@ -2153,6 +2185,198 @@
           "from": "1963-12-12",
           "text": "没有条约或联合国决议把伊勒米三角判给肯尼亚、苏丹或南苏丹。埃塞俄比亚是否仍对整片提出声索，没有核到现行官方文件，标待考，不写成已经放弃。",
           "sources": ["https://en.wikipedia.org/wiki/Ilemi_Triangle"]
+        }
+      ]
+    },
+    {
+      "id": "cpa_mile14",
+      "name_zh": "14 英里地带",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给两个端点，不是 14 英里宽的条带多边形。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "party": {"zh": "苏丹与苏丹人民解放运动"},
+          "text": "2005-01-09 的全面和平协议承认这是争议段之一，也叫萨马哈，在基尔河（阿拉伯河）以南、加扎勒河北缘，宽约 14 英里。英国地形说明第 3 页把范围写成北纬 10°22′27″、东经 25°55′59″ 与北纬 9°36′45″、东经 27°54′20″ 两点之间。这不是多边形，不画。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf",
+            "https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "text": "英国 2024 年地形说明写实际控制在苏丹，没有写从哪一天开始。2005-01-09 不是易手日。开始日待考，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议把这一段列为争议，没有把主权判给一方。不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement"]
+        }
+      ]
+    },
+    {
+      "id": "cpa_joda",
+      "name_zh": "乔达",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给两个端点。没有写哪一方实际控制。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "text": "2005-01-09 的全面和平协议把乔达（Jawda）列为争议段。英国地形说明第 3 页写在北纬 12°08′14″、东经 32°44′18″ 与北纬 12°12′12″、东经 33°17′29″ 两点之间。这不是多边形，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "text": "同一页没有写乔达由哪一方实际控制。不择一，标待考，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议承认争议，没有判决。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "cpa_jabal_megeinus",
+      "name_zh": "迈盖尼斯山",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给两个端点。没有写哪一方实际控制。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "text": "2005-01-09 的全面和平协议把迈盖尼斯山列为争议段。英国地形说明第 3 页写在北纬 11°57′13″、东经 32°44′37″ 与北纬 11°57′00″、东经 32°05′51″ 两点之间。这不是多边形，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "text": "同一页没有写迈盖尼斯山由哪一方实际控制。不择一，标待考，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议承认争议，没有判决。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "cpa_kaka",
+      "name_zh": "卡卡",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给白尼罗河港镇卡卡及周围的两个端点。不把上尼罗省拿来代替。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "text": "2005-01-09 的全面和平协议把卡卡列为争议段。英国地形说明第 3 页写它是白尼罗河上的港镇及周围，在北纬 10°44′11″、东经 32°09′04″ 与北纬 10°17′25″、东经 31°46′48″ 两点之间。这不是多边形，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "text": "同一页没有写卡卡由哪一方实际控制。不择一，标待考，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议承认争议，没有判决。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "heglig",
+      "name_zh": "黑格里格",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给一个中心点。不画圆，也不并进阿卜耶伊北界。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2011-07-09",
+          "text": "英国地形说明第 3 页把黑格里格中心写在北纬 10°00′00″、东经 29°24′00″，当地也叫潘托。这个点在 2009-07-22 裁决东界东经 29°00′00″ 以东，不在阿卜耶伊北界线段上。2005 年全面和平协议没有把它列为争议段。这是一个点，不画圆。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf",
+            "https://pcacases.com/web/sendAttach/18820"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2012-09-26",
+          "party": {"zh": "苏丹"},
+          "text": "同一页写 2012 年打过一场短战，2012-09-26 签署协议，南苏丹撤出。地形说明写实际控制在苏丹。9 月 26 日是协议日，不是一份进驻公报的时点，标大致。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2012-09-26",
+          "text": "地形说明写协议解决了冲突的大部分。没有把这个点收成一条边界几何。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "eebc_2002",
+      "name_zh": "埃厄边界委员会裁决",
+      "geom": null,
+      "precision_zh": "2002-04-13 的决定用河流、道路和点号描述整条边界。点的坐标表和附图没有转写。不把厄立特里亚或埃塞俄比亚全境拿来代替。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2002-04-13",
+          "text": "厄立特里亚—埃塞俄比亚边界委员会于 2002-04-13 一致决定两国边界线。决定书收录的协议第 15 段写明双方同意划界和标界的结果是终局的、有约束力的。主文从苏丹交界的塞提特河写起，分西段、中段、东段。坐标表没有收进本层，不画。巴德梅镇落在线的哪一侧，决定书正文没有用镇名下判词，不写成已经判给一方，标待考。地面界桩有没有立完，后续文件没有打开，标待考。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "2002-04-13",
+          "party": {"zh": "厄立特里亚与埃塞俄比亚"},
+          "text": "这是两国之间的划界，不是把奥加登或索马里州划进去。奥加登北部另记，不并进这条线。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2002-04-13",
+          "text": "划界决定不是当天的地面易手。谁实际站在线上，没有逐段打开，标待考，不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "doumeira",
+      "name_zh": "杜梅拉角与杜梅拉岛",
+      "geom": null,
+      "precision_zh": "没有杜梅拉角、杜梅拉岛的开放轮廓。不把吉布提或厄立特里亚全境拿来代替。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "1993-05-24",
+          "party": {"zh": "吉布提与厄立特里亚"},
+          "text": "争议在红海入口的杜梅拉角和杜梅拉岛。1900 年、1901 年法意协定与 1935 年没有互换批准书的协定，哪一份管这条线，这次没有打开协定原文，不择一，标待考。不画。",
+          "sources": ["https://www.aljazeera.net/encyclopedia/2017/6/18/%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%86-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a-%d8%a8%d9%8a%d9%86-%d8%ac%d9%8a%d8%a8%d9%88%d8%aa%d9%8a"]
+        },
+        {
+          "role": "control",
+          "from": "2008-06-10",
+          "text": "半岛电视台百科写 2008-06-10 开火，冲突持续约两天。安理会决议原文和卡塔尔 2010 年调解协议原文没有打开，不把决议号或协议日写成已经核对。2017-06-12 至 06-13 卡塔尔撤军、其后谁占领高地，同样只见于这篇转述，标待考。不画。",
+          "sources": ["https://www.aljazeera.net/encyclopedia/2017/6/18/%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%86-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a-%d8%a8%d9%8a%d9%86-%d8%ac%d9%8a%d8%a8%d9%88%d8%aa%d9%8a"]
+        },
+        {
+          "role": "recognition",
+          "from": "2008-06-10",
+          "text": "没有打开一份把杜梅拉角或岛判给一方的判决。不画。",
+          "sources": ["https://www.aljazeera.net/encyclopedia/2017/6/18/%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%86-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a-%d8%a8%d9%8a%d9%86-%d8%ac%d9%8a%d8%a8%d9%88%d8%aa%d9%8a"]
         }
       ]
     }

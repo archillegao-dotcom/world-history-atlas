@@ -112,7 +112,9 @@ check("1970-01-15 比夫拉投降", "投降" in text(area("1970-01-15", "biafra"
 
 ab = area("2011-06-01", "abyei")
 abt = text(ab["rows"])
-check("2011-06 阿卜耶伊不画，苏丹军队在镇上，1990 号决议还没写", ab["probe"] is None and "不画" in abt and "苏丹武装部队" in abt and "1990" not in abt and "2009-07-22" in abt, abt[:220])
+check("2011-06 阿卜耶伊只画北界、不成面，苏丹军队在镇上，1990 号决议还没写", ab["probe"] is not None and "不闭合成面" in abt and "10°10" in abt and "苏丹武装部队" in abt and "1990" not in abt and "2009-07-22" in abt and "abyei-claim" in ids_of("2011-06-01", "abyei") and "abyei-control" not in ids_of("2011-06-01", "abyei"), abt[:220])
+check("2009-07-21 阿卜耶伊北界还没画", "abyei-claim" not in ids_of("2009-07-21", "abyei"), ids_of("2009-07-21", "abyei"))
+check("阿卜耶伊镇不落在北界上", all(x["id"] != "abyei" for x in hit("2011-06-01", 9.59, 28.43)), "abyei town")
 check("2011-07 阿卜耶伊写 1990 且没有并进南苏丹", "1990" in text(area("2011-07-01", "abyei")["rows"]) and "没有把阿卜耶伊带进南苏丹" in text(area("2011-07-01", "abyei")["rows"]), "abyei jul")
 check("朱巴不是阿卜耶伊层", all(x["id"] != "abyei" for x in hit("2011-06-01", 4.859, 31.582)), "juba")
 
@@ -221,10 +223,20 @@ for aid, date, needle in (
     ("hatay_1938", "1938-10-01", "不是已经并入土耳其"),
     ("hatay_1938", "1939-07-22", "不写成法国当局已经走完"),
     ("hatay_1938", "1939-07-23", "土耳其实际控制"),
+    ("cpa_mile14", "2012-06-01", "不画"),
+    ("cpa_joda", "2012-06-01", "待考"),
+    ("cpa_jabal_megeinus", "2012-06-01", "待考"),
+    ("cpa_kaka", "2012-06-01", "待考"),
+    ("heglig", "2012-09-26", "不画"),
+    ("eebc_2002", "2002-04-13", "不画"),
+    ("doumeira", "2008-06-10", "不画"),
 ):
     a = area(date, aid)
     blob = text(a["rows"])
     check(f"{date} {aid} 含「{needle}」且不画", a["probe"] is None and needle in blob and not any(i["area"] == aid for i in feats(date)), blob[:180])
+
+enc = text(area("2015-08-01", "bd_enclaves")["rows"])
+check("2015-08-01 飞地过户不含达哈格拉姆和贝鲁巴里", "达哈格拉姆" in enc and "贝鲁巴里" in enc and "库奇比哈尔" in enc and "不再把它们写成境外飞地" in enc, enc[:240])
 
 # 西撒哈拉、北塞浦路斯只补空档；查戈斯、马约特画大致虚线；沙巴不画整州
 ws = area("1975-12-01", "western_sahara_to_1976")

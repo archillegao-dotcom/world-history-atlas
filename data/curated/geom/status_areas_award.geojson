@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "abyei_north",
+        "source": "Permanent Court of Arbitration, Government of Sudan v. SPLM/A, Final Award, 22 July 2009, dispositif (a)(3). Coordinates transcribed from the award text, not from the Terralink map.",
+        "source_url": "https://pcacases.com/web/sendAttach/18820",
+        "license": "Public arbitral award. The northern boundary is the only segment with both endpoints stated in the dispositif.",
+        "note": "Latitude 10°10'00\"N from longitude 27°50'00\"E to 29°00'00\"E. The east, west and south limits meet the 1 January 1956 provincial boundaries. Those intersections are not in this file, so the line is not closed into a polygon."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[27.833333, 10.166667], [29.0, 10.166667]]
+      }
+    }
+  ]
+}
