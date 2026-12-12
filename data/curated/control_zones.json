@@ -4459,7 +4459,6 @@
      "mcgd:s856",
      "mcgd:s858",
      "mcgd:s865",
-     "mcgd:s872",
      "mcgd:s883",
      "mcgd:s887"
     ]
@@ -11163,6 +11162,38 @@
    ]
   },
   {
+   "id": "sjw_cell_mcgd:s872_1937-11-12_上海",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（华中/华南）",
+   "name_en": "日军占领区（华中/华南）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1937-11-12",
+   "until": "1938-03-28",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s872"
+    ]
+   },
+   "approx": true,
+   "note": "上海县域。大致。县域为治所泰森多边形近似。不把沦陷日之前的色块扩到这个治所。未核对《中華民國史事紀要》。",
+   "dates_note": "上海 1937-11-12 起，收到下一块盖住这里的日期。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
+    "https://dhc.westpoint.edu/atlases/（USMA 历史系 Chinese Civil War 地图集：Japanese Occupation, 1940）",
+    "https://dhc.westpoint.edu/atlases/（USMA 历史系 Chinese Civil War 地图集：Situation at the End of World War II）",
+    "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+    "https://en.wikipedia.org/wiki/Japanese-occupied_areas_of_China",
+    "https://en.wikipedia.org/wiki/Battle_of_Shanghai",
+    "https://en.wikipedia.org/wiki/Battle_of_Nanking",
+    "https://en.wikipedia.org/wiki/Battle_of_Xuzhou"
+   ]
+  },
+  {
    "id": "sjw_cell_mcgd:s874_1937-12-13_南京",
    "group": "sino_japanese_war",
    "kind": "occupied",
@@ -11995,7 +12026,7 @@
    ]
   },
   {
-   "id": "sjw_cell_mcgd:s1215_1937-12-08_镇江",
+   "id": "sjw_cell_mcgd:s1215_1937-12-10_镇江",
    "group": "sino_japanese_war",
    "kind": "occupied",
    "as_polity": true,
@@ -12013,12 +12044,10 @@
     ]
    },
    "approx": true,
-   "note": "镇江县域。已核對《中華民國史事紀要》民國二十六年七月至十二月，印页七二一（PDF 第729页），页眉十二月十日，写本日日军开始对南京城垣总攻击，镇江、芜湖失陷。印页七二〇（PDF 第728页），页眉十二月八、九日，写进犯南京外围，没有镇江城。印页七一二（PDF 第720页）是国府会议，没有镇江。不把十二月八日写成已经入城。从1937-12-08改到1937-12-10。12月14日起并入南京那一块。大致。县域为治所泰森多边形近似。",
+   "note": "镇江县域。已核對《中華民國史事紀要》民國二十六年七月至十二月，印页七二一（PDF 第729页），页眉十二月十日，写本日镇江、芜湖失陷。印页七二〇，页眉十二月八、九日，没有镇江城。不把十二月八日写成已经失陷。12月14日起并入南京那一块。大致。县域为治所泰森多边形近似。",
    "dates_note": "镇江 1937-12-10 起，收到 1937-12-14。已核對印页七二一。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
-    "https://web.archive.org/web/20170809172042/http://www.jssdfz.gov.cn/book/jsz2/FL/FL.html",
-    "http://lyj.jiangsu.gov.cn/art/2021/4/21/art_81813_9762633.html",
     "https://zenodo.org/records/5721459"
    ]
   },
@@ -12518,6 +12547,32 @@
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13317.php?Lang=zh-tw",
     "https://www.drnh.gov.tw/p/404-1003-13320.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_s126_1941-02-04_南阳",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军军事占领区（南阳）",
+   "name_en": "日军军事占领区（南阳）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1941-02-04",
+   "until": "1941-02-06",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s126"
+    ]
+   },
+   "approx": true,
+   "note": "南阳县域。已核對《中華民國史事紀要》民國三十年一月至六月，印页一一三（PDF 第121页），页眉二月六日。写四日南阳失陷。同页写拂晓反攻克复南阳，并写六日晨克复。收到一九四一年二月六日，不含当天。唐河、方城不另画。大致。县域为治所泰森多边形近似。",
+   "dates_note": "南阳 1941-02-04 起，收到 1941-02-06。已核對印页一一三。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13323.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   },
