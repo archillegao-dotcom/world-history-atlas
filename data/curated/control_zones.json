@@ -11868,6 +11868,69 @@
     "https://en.wikipedia.org/wiki/Mexican_Revolution",
     "https://en.wikipedia.org/wiki/Celaya"
    ]
+  },
+  {
+   "id": "ru_makhno_huliaipole_1918",
+   "group": "russian_civil_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "绿军活动点（古利亚伊波列）",
+   "name_en": "Green army activity point at Huliaipole",
+   "controller": {"qid": null, "zh": "马赫诺部（驻地，不是自由区全境）"},
+   "from": "1918-11-27",
+   "until": "1918-11-28",
+   "geometry": {"polygon": [[36.247, 47.63], [36.287, 47.63], [36.287, 47.67], [36.247, 47.67], [36.247, 47.63]]},
+   "activity_points": [{"name_zh": "古利亚伊波列", "lat": 47.65, "lon": 36.267, "source": "https://en.wikipedia.org/wiki/Huliaipole"}],
+   "approx": true,
+   "dates_note": "英文维基「Makhnovshchina」在1918年11月革命之后的一节写，11月27日收回古利亚伊波列。俄文页「Вольная территория」也写11月27日占领该地。只标这一天。此后守到哪一天待考，不顺延。",
+   "note": "活动点，不是辖境。叶卡捷琳诺斯拉夫的占城日有1919年10月28日和11月11日两种记载，互相矛盾，不画。名义上不写成乌克兰人民共和国或苏维埃俄国的省。范围待考。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Makhnovshchina",
+    "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F"
+   ]
+  },
+  {
+   "id": "jp_okehazama_1560",
+   "group": "sengoku",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "桶狭间会战活动点",
+   "name_en": "Battle of Okehazama activity point",
+   "controller": {"qid": null, "zh": "会战当天（织田与今川），不是领国"},
+   "from": "1560-06-12",
+   "until": "1560-06-13",
+   "geometry": {"polygon": [[136.97667, 35.03028], [137.01667, 35.03028], [137.01667, 35.07028], [136.97667, 35.07028], [136.97667, 35.03028]]},
+   "activity_points": [{"name_zh": "桶狭间", "lat": 35.05028, "lon": 136.99667, "source": "https://en.wikipedia.org/wiki/Battle_of_Okehazama"}],
+   "approx": true,
+   "dates_note": "英文维基写1560年6月12日。美国国家公园管理局关原年表也写这一天。1582年以前按来源印出的儒略历记，不另换算成格里历。只标这一天。",
+   "note": "会战活动点，不是尾张国界，也不是大名领国。不用今天的县界。大致。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Okehazama",
+    "https://www.nps.gov/articles/000/sekigahara-timeline.htm"
+   ]
+  },
+  {
+   "id": "jp_sekigahara_1600",
+   "group": "sengoku",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "关原会战活动点",
+   "name_en": "Battle of Sekigahara activity point",
+   "controller": {"qid": null, "zh": "会战当天（东军与西军），不是领国"},
+   "from": "1600-10-21",
+   "until": "1600-10-22",
+   "geometry": {"polygon": [[136.4416, 35.3505], [136.4816, 35.3505], [136.4816, 35.3905], [136.4416, 35.3905], [136.4416, 35.3505]]},
+   "activity_points": [{"name_zh": "关原", "lat": 35.3705, "lon": 136.4616, "source": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"}],
+   "approx": true,
+   "dates_note": "庆长五年九月十五日。英文维基和美国国家公园管理局都写成公历1600年10月21日。只标这一天。",
+   "note": "会战活动点，不是东军或西军的领国。不用今天的县界。大致。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+    "https://www.nps.gov/articles/000/sekigahara-timeline.htm"
+   ]
   }
  ]
 }

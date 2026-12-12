@@ -57,7 +57,7 @@
       "name": "绿军（马赫诺等）",
       "nominal": "不把乌克兰人民共和国或苏维埃俄国写成他们的实控",
       "actual": "待考",
-      "why": "没有稳定界线。叶卡捷琳诺斯拉夫的进出日没有用第二处公开页核对，不画。",
+      "why": "古利亚伊波列只标1918年11月27日收回当天。叶卡捷琳诺斯拉夫占城日有1919年10月28日和11月11日两种记载，待考，不画。自由区范围不画。",
       "sources": ["https://en.wikipedia.org/wiki/Russian_Civil_War"]
     },
     {
@@ -81,8 +81,12 @@
       "name": "日本战国",
       "nominal": "不新造",
       "actual": "未画",
-      "why": "仓库里没有战国大名的实控图层。没有可再分发的历史界线，不新造，也不用今天的县界。",
-      "sources": []
+      "why": "桶狭间标1560年6月12日，关原标1600年10月21日，都是会战点。长篠的英文维基信息框写6月28日、正文写6月29日清晨，待考，不画。大名领国不新造，不用今天的县界。",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Battle_of_Okehazama",
+        "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+        "https://en.wikipedia.org/wiki/Battle_of_Nagashino"
+      ]
     }
   ]
 }

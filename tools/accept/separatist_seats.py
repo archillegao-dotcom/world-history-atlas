@@ -90,12 +90,25 @@ check("11月14日赤塔仍在", "ru_fer_chita_1920" in fer3, fer3)
 _, fer4 = ids("1922-11-15")
 check("11月15日远东共和国驻地拿掉", "ru_fer_chita_1920" not in fer4, fer4)
 
+_, hp = ids("1918-11-27")
+check("11月27日有古利亚伊波列", "ru_makhno_huliaipole_1918" in hp, hp)
+_, hp2 = ids("1918-11-28")
+check("11月28日不顺延古利亚伊波列", "ru_makhno_huliaipole_1918" not in hp2, hp2)
+_, okh = ids("1560-06-12")
+check("1560-06-12 有桶狭间", "jp_okehazama_1560" in okh, okh)
+_, okh2 = ids("1560-06-13")
+check("6月13日不留桶狭间", "jp_okehazama_1560" not in okh2, okh2)
+_, sk = ids("1600-10-21")
+check("1600-10-21 有关原", "jp_sekigahara_1600" in sk, sk)
+_, sk2 = ids("1600-10-22")
+check("10月22日不留关原", "jp_sekigahara_1600" not in sk2, sk2)
+
 undrawn = {i["id"] for i in pack.get("undrawn") or []}
 for key in ("mx-carranza", "mx-zapata", "mx-obregon", "ru-denikin", "ru-wrangel", "ru-green", "ru-fer", "ru-ethnic", "jp-sengoku"):
     check(f"未画清单有{key}", key in undrawn, sorted(undrawn))
 blob = json.dumps(pack.get("undrawn"), ensure_ascii=False)
 check("未画清单写明待考", "待考" in blob and "不画" in blob, blob[:180])
-check("日本战国不新造", "不新造" in blob, "")
+check("日本战国领国不新造", "不新造" in blob and "长篠" in blob, "")
 
 print("FAIL", FAIL)
 sys.exit(1 if FAIL else 0)
