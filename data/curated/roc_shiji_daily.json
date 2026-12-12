@@ -1131,6 +1131,71 @@
    ],
    "news": true,
    "events": true
+  },
+  {
+   "id": "1941-02-06-nanyang",
+   "date": "1941-02-06",
+   "title": "南阳于四日失陷，六日晨收复",
+   "text": "页眉二月六日。写四日南阳失陷，拂晓反攻克复南阳，并写六日晨克复。唐河、方城不另写。",
+   "cat": "会战",
+   "volume": "中華民國史事紀要民國三十年一月至六月",
+   "printed_page": "一一三",
+   "pdf_page": 121,
+   "catalog": "https://www.drnh.gov.tw/p/405-1003-13323,c169.php?Lang=zh-tw",
+   "places": [
+    [
+     112.538,
+     33.045,
+     "南阳"
+    ]
+   ],
+   "news": true,
+   "events": true
+  },
+  {
+   "id": "1945-08-14-sino-soviet",
+   "date": "1945-08-14",
+   "title": "中苏友好同盟条约在莫斯科签字",
+   "text": "页眉八月十四日。写谈判完成并正式签字。王世杰拒绝自签字之日起生效。约文写批准后立即生效，批准完成日没有写。",
+   "cat": "外交",
+   "volume": "中華民國史事紀要民國三十四年八月至九月",
+   "printed_page": "二六四",
+   "pdf_page": 276,
+   "catalog": "https://www.drnh.gov.tw/p/405-1003-13343,c169.php?Lang=zh-tw",
+   "places": [
+    [
+     37.617,
+     55.756,
+     "苏联"
+    ],
+    [
+     106.551,
+     29.563,
+     "重庆"
+    ]
+   ],
+   "news": true,
+   "events": true
+  },
+  {
+   "id": "1945-10-10-minutes",
+   "date": "1945-10-10",
+   "title": "政府与中共代表会谈纪要于午后签订",
+   "text": "页眉十月十日。写十月十日午后双方所订文件，外间叫做双十协定。这一页没有写生效。",
+   "cat": "政治",
+   "volume": "中華民國史事紀要民國三十四年十月至十二月",
+   "printed_page": "一七八",
+   "pdf_page": 188,
+   "catalog": "https://www.drnh.gov.tw/p/405-1003-13339,c169.php?Lang=zh-tw",
+   "places": [
+    [
+     106.551,
+     29.563,
+     "重庆"
+    ]
+   ],
+   "news": true,
+   "events": true
   }
  ]
 }
