@@ -13296,6 +13296,84 @@
    ]
   },
   {
+   "id": "sjw_cell_mcgd:s1858_1938-06-03_杞县",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（杞县）",
+   "name_en": "日军占领区（杞县）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1938-06-03",
+   "until": "1938-06-06",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1858"
+    ]
+   },
+   "approx": true,
+   "note": "杞县县域。已核對《中華民國史事紀要》民國27年1–6月，印页五二八（PDF 第532页），页眉六月三日，三日这一条写本日侵陷兰封南方之杞县，并陷通许。标题另支陷柘城。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "杞县 1938-06-03 起，收到 1938-06-06。已核對印页五二八。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1955_1938-06-03_柘城",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（柘城）",
+   "name_en": "日军占领区（柘城）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1938-06-03",
+   "until": "1938-06-06",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1955"
+    ]
+   },
+   "approx": true,
+   "note": "柘城县域。已核對《中華民國史事紀要》民國27年1–6月，印页五二八（PDF 第532页），页眉六月三日，三日这一条标题写另支陷柘城。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "柘城 1938-06-03 起，收到 1938-06-06。已核對印页五二八。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1877_1938-06-08_中牟",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（中牟）",
+   "name_en": "日军占领区（中牟）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1938-06-08",
+   "until": "1944-04-19",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1877"
+    ]
+   },
+   "approx": true,
+   "note": "中牟县域。已核對《中華民國史事紀要》民國27年1–6月，印页五三七（PDF 第541页），页眉六月八日，八日这一条写本日攻陷陇海路上开封至郑州的中牟县城。开封仍是六月六日。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "中牟 1938-06-08 起，收到 1944-04-19。已核對印页五三七。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
    "id": "sjw_cell_s453_1938-06-13_安庆",
    "group": "sino_japanese_war",
    "kind": "occupied",
@@ -13660,6 +13738,58 @@
    "dates_note": "柳州 1944-11-11 起，收到 1945-08-16。已核對《中華民國史事紀要》印页四二三。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13334.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_s1136_1938-03-08_平陆",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（平陆）",
+   "name_en": "日军占领区（平陆）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1938-03-08",
+   "until": "1938-05-30",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1136"
+    ]
+   },
+   "approx": true,
+   "note": "平陆县域。已核對《中華民國史事紀要》民國二十七年一月至六月，印页二四一（PDF 第247页），页眉三月八日，写本日再陷平陆、芮城。印页五〇四（PDF 第508页），页眉五月三十日，写本日克复芮城、平陆。不在既有大块里，收到克复日。运城不在一九三一年县名册里，不画。蒲州不是县。大致。县域为治所泰森多边形近似。",
+   "dates_note": "平陆 1938-03-08 起，收到 1938-05-30。已核對印页二四一、五〇四。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_s1046_1938-03-08_芮城",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（芮城）",
+   "name_en": "日军占领区（芮城）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1938-03-08",
+   "until": "1938-05-30",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1046"
+    ]
+   },
+   "approx": true,
+   "note": "芮城县域。已核對《中華民國史事紀要》民國二十七年一月至六月，印页二四一（PDF 第247页），页眉三月八日，写本日再陷平陆、芮城。印页五〇四（PDF 第508页），页眉五月三十日，写本日克复芮城、平陆。不在既有大块里，收到克复日。运城不在一九三一年县名册里，不画。蒲州不是县。大致。县域为治所泰森多边形近似。",
+   "dates_note": "芮城 1938-03-08 起，收到 1938-05-30。已核對印页二四一、五〇四。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   },
