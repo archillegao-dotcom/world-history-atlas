@@ -11833,19 +11833,21 @@
    "kind": "armed_presence",
    "as_polity": false,
    "activity_only": true,
-   "name_zh": "韦拉克鲁斯活动点（美军撤离，接城待考）",
-   "name_en": "Veracruz activity point on the US evacuation day",
-   "controller": {"qid": null, "zh": "不指定接城一方"},
+   "name_zh": "韦拉克鲁斯活动点（阿吉拉尔部入城）",
+   "name_en": "Veracruz activity point, Aguilar entry",
+   "controller": {"qid": null, "zh": "宪政派（坎迪多·阿吉拉尔部）"},
    "from": "1914-11-23",
-   "until": "1914-11-24",
+   "until": "1914-11-27",
    "geometry": {"polygon": [[-96.17333, 19.17028], [-96.13333, 19.17028], [-96.13333, 19.21028], [-96.17333, 19.21028], [-96.17333, 19.17028]]},
    "activity_points": [{"name_zh": "韦拉克鲁斯", "lat": 19.19028, "lon": -96.15333, "source": "https://en.wikipedia.org/wiki/Veracruz_(city)"}],
    "approx": true,
-   "dates_note": "美国战争部1914年11月20日命令11月23日撤离韦拉克鲁斯，并写明不要做成承认卡兰萨对该城的管辖权。只标撤离这一天。谁在当天入城待考。",
-   "note": "活动点，不是辖境。不写成卡兰萨已经实控。名义所属仍是墨西哥。不画韦拉克鲁斯州。",
+   "dates_note": "1914年11月23日美军撤离当天，宪政派坎迪多·阿吉拉尔的部队入城。美国驻韦拉克鲁斯领事11月26日下午1时电报写宪政派机构正在设立，阿吉拉尔已经来见，并写卡兰萨、奥夫雷贡、阿尔瓦拉多预定当天下午到达。这是预告，不写成卡兰萨本人已经入城。11月27日起不再标，此后是否仍驻待考，不把1915年的首都期顺延。",
+   "note": "活动点，不是辖境。名义所属仍是墨西哥。不画韦拉克鲁斯州。战争部命令只是说美方不要做成承认卡兰萨的管辖权，和谁走进城不是同一件事。",
    "sources": [
     "https://history.state.gov/historicaldocuments/frus1914/d964",
-    "https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/wilson-to-veracruz.html"
+    "https://history.state.gov/historicaldocuments/frus1914/d969",
+    "https://nebnewspapers.unl.edu/lccn/sn99021999/1914-11-24/ed-1/seq-1/",
+    "https://repositorio.inah.gob.mx/o-429187"
    ]
   },
   {
@@ -11930,6 +11932,134 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
     "https://www.nps.gov/articles/000/sekigahara-timeline.htm"
+   ]
+  },
+  {
+   "id": "mx_juarez_carranza_1915",
+   "group": "mexican_revolution",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "华雷斯活动点（卡兰萨部入城之夜）",
+   "name_en": "Juarez activity point, first night under Carranza",
+   "controller": {"qid": null, "zh": "宪政派（不是比利亚部）"},
+   "from": "1915-12-22",
+   "until": "1915-12-23",
+   "geometry": {"polygon": [[-106.5069, 31.7194], [-106.4669, 31.7194], [-106.4669, 31.7594], [-106.5069, 31.7594], [-106.5069, 31.7194]]},
+   "activity_points": [{"name_zh": "华雷斯", "lat": 31.7394, "lon": -106.4869, "source": "https://en.wikipedia.org/wiki/Ciudad_Ju%C3%A1rez"}],
+   "approx": true,
+   "dates_note": "《华盛顿晚报》1915年12月23日第1版写华雷斯度过了卡兰萨控制下的第一夜，所以从12月22日起不再标比利亚。12月25日是将领在华雷斯接受赦免，不是另一天易手。",
+   "note": "活动点，不是辖境。1913年11月16日到1915年12月21日是否连续由比利亚占领待考，不把两天连成一片，也不画奇瓦瓦州。名义所属仍是墨西哥。",
+   "sources": [
+    "https://www.historyworm.com/gazete/evening_star/1915-12-23/1",
+    "https://www.jornada.com.mx/2017/12/26/opinion/015a2pol"
+   ]
+  },
+  {
+   "id": "mx_villa_leaves_chihuahua_1915",
+   "group": "mexican_revolution",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "奇瓦瓦城活动点（比利亚离城）",
+   "name_en": "Chihuahua City activity point, Villa departs",
+   "controller": {"qid": null, "zh": "比利亚离城，不是卡兰萨入城日"},
+   "from": "1915-12-19",
+   "until": "1915-12-20",
+   "geometry": {"polygon": [[-106.1089, 28.6153], [-106.0689, 28.6153], [-106.0689, 28.6553], [-106.1089, 28.6553], [-106.1089, 28.6153]]},
+   "activity_points": [{"name_zh": "奇瓦瓦城", "lat": 28.6353, "lon": -106.0889, "source": "https://en.wikipedia.org/wiki/Chihuahua_City"}],
+   "approx": true,
+   "dates_note": "墨西哥文化部日历写1915年12月19日比利亚离开奇瓦瓦城。城交给卡兰萨军的日子有12月22日和12月23日两说，不择一，这两天不画成交接。",
+   "note": "活动点，不是辖境。不把1913年11月26日的攻占和这一天连成连续实控。不画奇瓦瓦州。名义所属仍是墨西哥。",
+   "sources": [
+    "https://www.cultura.gob.mx/efemerides-del-dia/?numero=237",
+    "https://www.jornada.com.mx/2017/12/26/opinion/015a2pol",
+    "https://www.historyworm.com/gazete/evening_star/1915-12-23/1",
+    "https://www.congresochihuahua.gob.mx/direccionArchivo/efemerides.php?pag=170"
+   ]
+  },
+  {
+   "id": "mx_zapata_chinameca_1919",
+   "group": "mexican_revolution",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "奇纳梅卡活动点（萨帕塔遇害）",
+   "name_en": "Chinameca activity point, Zapata killed",
+   "controller": {"qid": null, "zh": "遇害地点，不是一方辖境"},
+   "from": "1919-04-10",
+   "until": "1919-04-11",
+   "geometry": {"polygon": [[-99.01611, 18.60056], [-98.97611, 18.60056], [-98.97611, 18.64056], [-99.01611, 18.64056], [-99.01611, 18.60056]]},
+   "activity_points": [{"name_zh": "奇纳梅卡", "lat": 18.62056, "lon": -98.99611, "source": "https://es.wikipedia.org/wiki/Chinameca_(Morelos)"}],
+   "approx": true,
+   "dates_note": "1919年4月10日萨帕塔在奇纳梅卡庄园遇害。西班牙文维基写约下午2时，墨西哥国立自治大学革命页写早晨。时刻两说并存，不择一。日子和地点一致，只标这一天。",
+   "note": "遇害点，不是辖境易手，也不是莫雷洛斯州界。名义所属仍是墨西哥。",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Chinameca_(Morelos)",
+    "https://revolucionmexicana.educatic.unam.mx/revoluciones.html"
+   ]
+  },
+  {
+   "id": "ru_kolchak_ufa_1919",
+   "group": "russian_civil_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "乌法活动点（红军入城）",
+   "name_en": "Ufa activity point, Red Army entry",
+   "controller": {"qid": null, "zh": "红军入城当天，不是高尔察克全境"},
+   "from": "1919-06-09",
+   "until": "1919-06-10",
+   "geometry": {"polygon": [[55.9275, 54.70611], [55.9675, 54.70611], [55.9675, 54.74611], [55.9275, 54.74611], [55.9275, 54.70611]]},
+   "activity_points": [{"name_zh": "乌法", "lat": 54.72611, "lon": 55.9475, "source": "https://en.wikipedia.org/wiki/Ufa"}],
+   "approx": true,
+   "dates_note": "英文维基「Alexander Kolchak」写红军1919年6月9日占领乌法。只标这一天。他从哪一天起控制该城待考，不往前顺延。",
+   "note": "活动点，不是辖境，不是西伯利亚。底图上的俄国多边形不改。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_Kolchak",
+    "https://en.wikipedia.org/wiki/Ufa"
+   ]
+  },
+  {
+   "id": "ru_kolchak_chelyabinsk_1919",
+   "group": "russian_civil_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "车里雅宾斯克活动点（红军入城）",
+   "name_en": "Chelyabinsk activity point, Red Army entry",
+   "controller": {"qid": null, "zh": "红军入城当天，不是高尔察克全境"},
+   "from": "1919-07-25",
+   "until": "1919-07-26",
+   "geometry": {"polygon": [[61.35583, 55.13472], [61.39583, 55.13472], [61.39583, 55.17472], [61.35583, 55.17472], [61.35583, 55.13472]]},
+   "activity_points": [{"name_zh": "车里雅宾斯克", "lat": 55.15472, "lon": 61.37583, "source": "https://en.wikipedia.org/wiki/Chelyabinsk"}],
+   "approx": true,
+   "dates_note": "英文维基「Alexander Kolchak」写红军1919年7月25日占领车里雅宾斯克。只标这一天。起始日待考，不往前顺延。",
+   "note": "活动点，不是辖境，不是西伯利亚。底图上的俄国多边形不改。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexander_Kolchak",
+    "https://en.wikipedia.org/wiki/Chelyabinsk"
+   ]
+  },
+  {
+   "id": "ru_fer_vladivostok_1922",
+   "group": "russian_civil_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "符拉迪沃斯托克活动点（红军入城）",
+   "name_en": "Vladivostok activity point, Red Army entry",
+   "controller": {"qid": null, "zh": "红军入城当天，不是远东共和国全境"},
+   "from": "1922-10-25",
+   "until": "1922-10-26",
+   "geometry": {"polygon": [[131.8653, 43.095], [131.9053, 43.095], [131.9053, 43.135], [131.8653, 43.135], [131.8653, 43.095]]},
+   "activity_points": [{"name_zh": "符拉迪沃斯托克", "lat": 43.115, "lon": 131.8853, "source": "https://en.wikipedia.org/wiki/Vladivostok"}],
+   "approx": true,
+   "dates_note": "英文维基「Far Eastern Republic」写红军1922年10月25日占领符拉迪沃斯托克。只标这一天。此前该城是否由远东共和国连续控制待考，不往前顺延，也不画滨海州。",
+   "note": "活动点，不是辖境。不是4月6日宣告名单的实控。不用今天的州界。底图上的俄国多边形不改。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Far_Eastern_Republic",
+    "https://en.wikipedia.org/wiki/Vladivostok"
    ]
   }
  ]
