@@ -4895,5 +4895,141 @@
     "sources": [
       "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=11&mtdsg_no=XI-D-8&src=TREATY"
     ]
+  },
+  "Q16208241": {
+    "batch": "2026-12-12-b",
+    "signed": {"y": 1946, "m": 1, "d": 1, "p": 11},
+    "effective": {"y": 1946, "m": 1, "d": 1, "p": 11},
+    "summary_zh": "1946年1月1日在新加坡签署，同日按第24条生效。",
+    "status": "signed_then_effective",
+    "note": "英泰终止战争状态协定。联合国条约集第99卷，登记号1375。缔约方是英国、印度和暹罗，名单不补。",
+    "sources": [
+      "https://documentsdedroitinternational.fr/ressources/TdP/1946-01-01-TraitedeSingapour(GB-Siam).pdf"
+    ]
+  },
+  "Q5531658": {
+    "batch": "2026-12-12-b",
+    "signed": {"y": 1928, "m": 9, "d": 26, "p": 11},
+    "effective": {"y": 1929, "m": 8, "d": 16, "p": 11},
+    "summary_zh": "1928年9月26日在日内瓦订立，1929年8月16日生效。",
+    "status": "signed_then_effective",
+    "note": "和平解决国际争端总议定书。国际联盟条约集第93卷第343页，登记号2123。名单不补。",
+    "sources": [
+      "https://treaties.un.org/pages/LONViewDetails.aspx?chapter=30&clang=_en&id=580&src=LON"
+    ]
+  },
+  "Q7620900": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 1995, "m": 8, "d": 4, "p": 11},
+    "signed": {"y": 1995, "m": 12, "d": 4, "p": 11},
+    "effective": {"y": 2001, "m": 12, "d": 11, "p": 11},
+    "summary_zh": "1995年8月4日通过，1995年12月4日开放签署，2001年12月11日生效。",
+    "status": "signed_then_effective",
+    "note": "联合国鱼类种群协定。登记号37924，第2167卷第3页。名单不改。",
+    "sources": [
+      "https://treaties.un.org/pages/viewdetails.aspx?chapter=21&clang=_en&mtdsg_no=xxi-7&src=treaty"
+    ]
+  },
+  "Q16238237": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 1956, "m": 6, "d": 20, "p": 11},
+    "effective": {"y": 1957, "m": 5, "d": 25, "p": 11},
+    "summary_zh": "1956年6月20日在纽约通过，1957年5月25日生效。",
+    "status": "signed_then_effective",
+    "note": "国外追索抚养费公约。登记号3850，第268卷第3页。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=080000028003142c"
+    ]
+  },
+  "Q17986650": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 1974, "m": 6, "d": 14, "p": 11},
+    "signed": {"y": 1974, "m": 6, "d": 14, "p": 11},
+    "effective": {"y": 1988, "m": 8, "d": 1, "p": 11},
+    "summary_zh": "1974年6月14日在纽约通过并开放签署，1988年8月1日生效。",
+    "status": "signed_then_effective",
+    "note": "国际货物销售时效期限公约。登记号26119。后来的议定书不写入。名单不改。",
+    "sources": [
+      "https://treaties.un.org/pages/ViewDetails.aspx?chapter=10&clang=_en&mtdsg_no=X-7&src=TREATY"
+    ]
+  },
+  "Q3604191": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 1971, "m": 3, "d": 24, "p": 11},
+    "effective": {"y": 1975, "m": 10, "d": 7, "p": 11},
+    "summary_zh": "1971年3月24日在斯特拉斯堡订立，1975年10月7日生效。",
+    "status": "signed_then_effective",
+    "note": "国际专利分类斯特拉斯堡协定。登记号18337，第1160卷第483页。名单不改。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ef39f"
+    ]
+  },
+  "Q5644327": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 1978, "m": 3, "d": 31, "p": 11},
+    "effective": {"y": 1992, "m": 11, "d": 1, "p": 11},
+    "summary_zh": "1978年3月31日在汉堡通过，1992年11月1日生效。",
+    "status": "signed_then_effective",
+    "note": "联合国海上货物运输公约。登记号29215，第1695卷第3页。名单不补。",
+    "sources": [
+      "https://treaties.un.org/pages/showDetails.aspx?objid=0800000280042179"
+    ]
+  },
+  "Q109348541": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 1947, "m": 11, "d": 21, "p": 11},
+    "effective": {"y": 1948, "m": 12, "d": 2, "p": 11},
+    "summary_zh": "1947年11月21日在纽约通过，1948年12月2日生效。",
+    "status": "signed_then_effective",
+    "note": "专门机构特权和豁免公约。登记号521，第33卷第261页。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800507ae"
+    ]
+  },
+  "Q16257295": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 1972, "m": 12, "d": 2, "p": 11},
+    "effective": {"y": 1975, "m": 12, "d": 6, "p": 11},
+    "summary_zh": "1972年12月2日在日内瓦通过的集装箱海关公约，1975年12月6日生效。1956年的同名公约在本公约缔约方之间被取代，不把1956年写成这一条的生效日。",
+    "status": "signed_then_effective",
+    "note": "1972年集装箱海关公约。登记号14449。1956年公约登记号4834，1959年8月4日生效，在1972年公约缔约方之间终止。",
+    "sources": [
+      "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=11&clang=_en&mtdsg_no=XI-A-15&src=TREATY",
+      "https://treaties.un.org/pages/ViewDetails.aspx?chapter=11&clang=_en&mtdsg_no=XI-A-9&src=TREATY"
+    ]
+  },
+  "Q16257590": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 1950, "m": 6, "d": 17, "p": 11},
+    "signed": {"y": 1950, "m": 11, "d": 22, "p": 11},
+    "effective": {"y": 1952, "m": 5, "d": 21, "p": 11},
+    "summary_zh": "1950年6月17日在佛罗伦萨通过，1950年11月22日在成功湖开放签署，1952年5月21日生效。",
+    "status": "signed_then_effective",
+    "note": "进口教育、科学和文化资料的协定。登记号1734，第131卷第25页。名单不补。",
+    "sources": [
+      "https://www.unesco.org/en/legal-affairs/agreement-importation-educational-scientific-and-cultural-materials-annexes-e-and-protocol-annexed",
+      "https://treaties.un.org/pages/ViewDetails.aspx?chapter=14&clang=_en&mtdsg_no=XIV-2&src=TREATY"
+    ]
+  },
+  "Q16257613": {
+    "batch": "2026-12-12-b",
+    "signed": {"y": 1904, "m": 5, "d": 18, "p": 11},
+    "effective": {"y": 1905, "m": 7, "d": 18, "p": 11},
+    "summary_zh": "1904年5月18日在巴黎签署，1905年7月18日生效。",
+    "status": "signed_then_effective",
+    "note": "禁止贩卖白奴国际协定。国际联盟条约集第1卷第83页，登记号11。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=080000028004528d"
+    ]
+  },
+  "Q11421398": {
+    "batch": "2026-12-12-b",
+    "adopted": {"y": 2004, "m": 12, "d": 2, "p": 11},
+    "signed": {"y": 2005, "m": 1, "d": 17, "p": 11},
+    "summary_zh": "2004年12月2日通过，2005年1月17日开放签署。第三十份批准书尚未交齐，不写生效日。",
+    "note": "国家及其财产管辖豁免公约。第30条要求三十份文书。现有二十五份当事方，尚未生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=3&clang=_en&mtdsg_no=III-13&src=TREATY"
+    ]
   }
 }
