@@ -1210,6 +1210,41 @@
         {"label": "瑞典议会宪法委员会1974年第65号报告：1975年1月1日起全部适用", "url": "https://data.riksdagen.se/dokument/FX01KU65"}
       ],
       "spans": [{"qid": "Q34", "from": "1975-01-01", "until": null}]
+    },
+    {
+      "id": "at_1920",
+      "title_zh": "1920年奥地利联邦宪法",
+      "title_orig": "Gesetz vom 1. Oktober 1920, womit die Republik Österreich als Bundesstaat eingerichtet wird (Bundes-Verfassungsgesetz)",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1920-10-01",
+      "effective": "1920-11-10",
+      "repealed": null,
+      "summary_zh": "奥地利法律信息系统的1920年文本题名是「1920年10月1日的法律」，联邦法律公报第1号。第151条写本法在国民议会第一次会议之日生效，但第50条第1款和第66条第2款在公布之日生效。同一系统把整部的生效日写成1920年11月10日，本条从这一天起列。文档记录上的失效日1925年9月30日是1925年重新公布（联邦法律公报第367号）的著录，不是这部宪法的终止日。1934年宪法自1934年7月1日起另列，这一天起本条不再列。",
+      "sources": [
+        {"label": "奥地利法律信息系统：1920年联邦宪法，生效日1920年11月10日", "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR11000041/NOR11000041.html"},
+        {"label": "奥地利法律信息系统：1920年12月1日文本，第151条", "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&FassungVom=1920-12-01&Gesetzesnummer=10000041"}
+      ],
+      "spans": [
+        {"qid": "Q518101", "from": "1920-11-10", "until": "1934-05-01"},
+        {"qid": "Q176495", "from": "1934-05-01", "until": "1934-07-01"}
+      ]
+    },
+    {
+      "id": "at_1934",
+      "title_zh": "1934年奥地利宪法",
+      "title_orig": "Verfassung 1934",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1934-05-01",
+      "effective": "1934-07-01",
+      "repealed": null,
+      "summary_zh": "奥地利法律信息系统的旧公报记录：1934年5月1日联邦政府公告，宣布公布1934年宪法，公报日期1934年5月1日。同系统在联邦宪法1934年6月30日文本的说明里写，依照1934年宪法过渡法第3条第56款（联邦法律公报II第75号），1934年宪法除若干例外于1934年7月1日生效。本条从7月1日起列。地图上的联邦国这一行到1938年3月13日为止，这一天起不再列。本批没有打开废止这部宪法的法令。",
+      "sources": [
+        {"label": "奥地利法律信息系统：1934年5月1日公告，公布1934年宪法", "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAlt&Dokumentnummer=bgl1934_0001_00001"},
+        {"label": "奥地利法律信息系统：1934年6月30日文本说明，1934年7月1日生效", "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&FassungVom=1934-06-30&Gesetzesnummer=10000138"}
+      ],
+      "spans": [{"qid": "Q176495", "from": "1934-07-01", "until": "1938-03-13"}]
     }
   ],
   "gaps": [
@@ -1265,13 +1300,13 @@
       "qids": ["Q28513"],
       "from": null,
       "until": null,
-      "note": "已核对：奥匈帝国这一个多边形没有拆开奥地利和匈牙利。1867年十二月宪法本批没有打开，不把后来的奥地利联邦宪法套到帝国上。"
+      "note": "已核对：奥地利法律信息系统有《1867年12月21日关于一般公民权利的国家基本法》，帝国法律公报第142号，决议日1867年12月21日，公布日1867年12月22日，生效日字段1867年12月23日。题名写明只适用于在帝国议会有代表的各王国和地区，不是匈牙利的法律，也不是十二月宪法的全部。这张图的奥匈帝国没有拆开，不把这部法律铺到整个帝国上。"
     },
     {
       "qids": ["Q518101", "Q176495"],
       "from": null,
-      "until": null,
-      "note": "已核对：1920年联邦宪法的原始公布日和1934年5月宪法本批没有打开。不把1945年12月19日以后采用的文本提前套到第一共和国或联邦国。"
+      "until": "1920-11-10",
+      "note": "已核对：1920年联邦宪法从1920年11月10日起另列。这一天以前不列。不把1945年12月19日以后采用的文本提前套到这里。"
     },
     {
       "qids": ["Q596239"],
