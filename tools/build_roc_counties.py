@@ -1215,18 +1215,25 @@ def main():
                 "https://www.drnh.gov.tw/p/404-1003-13320.php?Lang=zh-tw",
                 "https://zenodo.org/records/5721459",
             ]
-        if name == "衡阳":
+        if name == "衡阳" and fall == "1944-08-08":
             supplements_extra["note"] = (
                 "衡阳县域。已核對《中華民國史事紀要》民國三十三年七月至九月，"
                 "印页三九六（PDF 第404页），页眉民国三十三年八月八日，"
                 "标题衡阳经四十七日血战沦陷，写日军本日突入中央银行、第十军军部。"
-                "原来的湖南手绘范围没有盖住这个治所。" + PHRASE
+                "原来的湖南手绘范围没有盖住这个治所。"
+                "收复已核對《中華民國史事紀要》民國三十四年八月至九月，"
+                "印页六六八（PDF 第680页），页眉八月二十九日，"
+                "写本日抵衡阳设立前进指挥所，李天霞部队同日开进衡阳城而宣告收复衡阳。"
+                "同册印页六六七写至本月九日伞兵降落。八月九日页（PDF 第134页）写再次降落衡阳红庙附近，是伞兵，不写成已经收复。"
+                "汪精卫政权这一格仍收到 1945-08-16。八月十六日至二十九日另记日军。" + PHRASE
             )
             supplements_extra["dates_note"] = (
-                "衡阳 1944-08-08 起，收到 1945-08-16。已核對《中華民國史事紀要》印页三九六。"
+                "衡阳 1944-08-08 起，收到 1945-08-16。沦陷已核對印页三九六。"
+                "收复是 1945-08-29，已核對印页六六八。八月十六日以后见日军那一格。"
             )
             supplements_extra["sources"] = [
                 "https://www.drnh.gov.tw/p/404-1003-13338.php?Lang=zh-tw",
+                "https://www.drnh.gov.tw/p/404-1003-13343.php?Lang=zh-tw",
                 "https://zenodo.org/records/5721459",
             ]
         if name == "海口" and fall == "1939-02-10":
@@ -1392,6 +1399,45 @@ def main():
                 "sources": [V33_1012, V34_57, ZENODO],
             })
             print("added nanning 1944", cid)
+
+    # 衡阳城是八月二十九日才开进。汪政权格仍收到八月十六日，不把那一格拆掉。
+    hengyang_tail = "sjw_cell_s538_1945-08-16_衡阳"
+    if not any(z.get("id") == hengyang_tail for z in doc["zones"]):
+        cid = cell_at(features, tree, 112.56975, 26.93801)
+        if not cid:
+            print("HENGYANG TAIL NO CELL")
+        else:
+            doc["zones"].append({
+                "id": hengyang_tail,
+                "group": "sino_japanese_war",
+                "kind": "occupied",
+                "as_polity": True,
+                "name_zh": "日军军事占领区（衡阳）",
+                "name_en": "日军军事占领区（衡阳）",
+                "controller": JP,
+                "from": "1945-08-16",
+                "until": "1945-08-29",
+                "geometry": {"roc_counties": [cid]},
+                "approx": True,
+                "note": (
+                    "衡阳县域。汪精卫政权那一格仍收到 1945-08-16。"
+                    "已核對《中華民國史事紀要》民國三十四年八月至九月，"
+                    "印页六六八（PDF 第680页），页眉八月二十九日，"
+                    "写本日抵衡阳设立前进指挥所，李天霞部队同日开进衡阳城而宣告收复衡阳。"
+                    "印页六六七（PDF 第679页）写至本月九日伞兵降落。"
+                    "八月九日页写本日再次派伞兵降落衡阳红庙附近，是伞兵，不写成已经收复。"
+                    "这一格收到八月二十九日，不含当天。" + PHRASE
+                ),
+                "dates_note": (
+                    "衡阳 1945-08-16 起，收到 1945-08-29。收复已核對印页六六八。"
+                    "八月九日的伞兵不写成已经收复。"
+                ),
+                "sources": [
+                    "https://www.drnh.gov.tw/p/404-1003-13343.php?Lang=zh-tw",
+                    "https://zenodo.org/records/5721459",
+                ],
+            })
+            print("added hengyang tail", cid)
 
     if not any(z["id"] == "sjw_ccp_central_soviet" for z in doc["zones"]):
         doc["zones"].append({
