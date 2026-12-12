@@ -1,0 +1,1263 @@
+{
+  "_doc": "第二批：非洲、中东、南亚东南亚、拉美其余国家、东欧（不含另一批正在做的中华民国、土耳其、奥地利、普鲁士、波兰、印度、巴西、墨西哥、阿根廷、伊朗、埃及、韩国/朝鲜、越南、泰国、瑞典、荷兰、比利时、瑞士、加拿大、澳大利亚）。只挂在点选时实际解析到的政权 QID 上。until 不含当天。生效日只写已打开文本里的日子。比较宪法项目年表（Elkins, Ginsburg, Melton 2026, Chronology v6）只到年，用来说明有过更替，不拿它填某一天。",
+  "instruments": [
+    {
+      "id": "ext_pk_1973",
+      "title_zh": "1973年巴基斯坦宪法",
+      "title_orig": "Constitution of the Islamic Republic of Pakistan",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "1973-08-14",
+      "repealed": null,
+      "summary_zh": "已打开的英文本写明：于一千九百七十三年八月十四日生效，或由总统以官方公报提前指定的日子生效，该日称为 commencing day。本批没有打开提前指定的公报，所以从条文所写的1973年8月14日起列入。8月13日还不列入。比较宪法项目年表把1973年记为新宪法的颁布年，并把1977年、1999年记为中止、1985年、2002年记为恢复。中止和恢复没有写到日，本图不另选一天把条目撤下，也不把中止写成这部宪法已经废止。1956年和1962年的文本本批没有打开到日。",
+      "sources": [
+        {"label": "Constitute：巴基斯坦1973年宪法（2018年修订本）生效条文", "url": "https://www.constituteproject.org/constitution/Pakistan_2018?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [{"qid": "Q843", "from": "1973-08-14", "until": null}],
+      "phases": [
+        {"from": "1973-08-14", "until": null, "force_zh": "文本所定生效日之后列入", "force_note": "条文允许总统提前指定生效日。提前指定的公报没有打开。年表所记的中止和恢复没有写到日，不另选一天撤下。"}
+      ]
+    },
+    {
+      "id": "ext_bd_1972",
+      "title_zh": "1972年孟加拉国宪法",
+      "title_orig": "Constitution of the People's Republic of Bangladesh",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "1972-12-16",
+      "repealed": null,
+      "summary_zh": "已打开的英文本写明：可称为《孟加拉人民共和国宪法》，于1972年12月16日生效，该日称为 commencement。12月15日还不列入。比较宪法项目年表把1972年记为新宪法，并把1982年记为中止、1986年记为恢复。中止和恢复没有写到日，本图不另选一天撤下。独立宣言的日期写在附表里，不是这部宪法的生效日。",
+      "sources": [
+        {"label": "Constitute：孟加拉国1972年宪法（2018年修订本）生效条文", "url": "https://www.constituteproject.org/constitution/Bangladesh_2018?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [{"qid": "Q902", "from": "1972-12-16", "until": null}]
+    },
+    {
+      "id": "ext_ng_1999",
+      "title_zh": "1999年尼日利亚宪法",
+      "title_orig": "Constitution of the Federal Republic of Nigeria 1999",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "1999-05-29",
+      "repealed": null,
+      "summary_zh": "已打开的英文本第319节写明可称为1999年《尼日利亚联邦共和国宪法》，第320节写明于1999年5月29日生效。5月28日还不列入。只挂在这一天地图上的尼日利亚，不挂到英国。1960年和1963年的文本，以及年表所记的中止，本批没有打开到日。",
+      "sources": [
+        {"label": "Constitute：尼日利亚1999年宪法（2023年修订本）第319、320节", "url": "https://www.constituteproject.org/constitution/Nigeria_2023?lang=en"}
+      ],
+      "spans": [{"qid": "Q1033", "from": "1999-05-29", "until": null}]
+    },
+    {
+      "id": "ext_my_1957",
+      "title_zh": "1957年马来亚联合邦宪法",
+      "title_orig": "Constitution of Malaysia",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "定义条款把 Merdeka Day 写为1957年8月31日，把 Malaysia Day 写为1963年9月16日。第4条写明：独立日之后制定的、与这部宪法抵触的法律，抵触的部分无效。已打开的条文没有另写一句整部生效日。本图从文本定义的独立日起列入马来亚联合邦，从文本定义的马来西亚日起改列入马来西亚。比较宪法项目年表在1957年之后没有再记一部新宪法。1948年2月1日地图上已是马来亚联合邦，这一天还不列入。",
+      "sources": [
+        {"label": "Constitute：马来西亚1957年宪法（2025年修订本）第4条与定义条款", "url": "https://www.constituteproject.org/constitution/Malaysia_2025?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [
+        {"qid": "Q1479726", "from": "1957-08-31", "until": "1963-09-16"},
+        {"qid": "Q833", "from": "1963-09-16", "until": null}
+      ]
+    },
+    {
+      "id": "ext_no_1814",
+      "title_zh": "挪威王国宪法",
+      "title_orig": "Kongeriket Norges Grunnlov",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "Constitute 页面标题是 Norway 1814（2016年修订）。已打开的英文本没有写5月17日，也没有另写生效日，所以日期栏留空。比较宪法项目年表在其样本里对挪威只记修正，没有记一部新宪法。1905年6月6日奥斯陆点到的是瑞典，这部宪法不挂到瑞典，也不挂到瑞典－挪威联盟。1905年10月25日奥斯陆点到的是挪威，从这一天起列入。10月25日是地图上的政权切换日，不是从文本里读出的制定日。",
+      "sources": [
+        {"label": "Constitute：挪威1814年宪法（2016年修订本）", "url": "https://www.constituteproject.org/constitution/Norway_2016?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [{"qid": "Q20", "from": "1905-10-25", "until": null}]
+    },
+    {
+      "id": "ext_dk_1915",
+      "title_zh": "1915年丹麦王国宪法",
+      "title_orig": "Danmarks Riges Grundlov",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1915-06-06",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "1953年宪法文本写明：上一届国会是依1915年6月6日的《丹麦王国宪法》选出的，该法于1920年9月10日修订。1920年是修订，不是另一部宪法。1953年6月5日的文本起，不再把1915年文本列为在行宪法。1866年另有一部宪法，本批没有打开，所以不把1915年往回写成从1849年一直在行。",
+      "sources": [
+        {"label": "Constitute：丹麦1953年宪法中对1915年6月6日宪法的指称", "url": "https://www.constituteproject.org/constitution/Denmark_1953?lang=en"}
+      ],
+      "spans": [{"qid": "Q35", "from": "1915-06-06", "until": "1953-06-05"}]
+    },
+    {
+      "id": "ext_dk_1953",
+      "title_zh": "1953年丹麦王国宪法",
+      "title_orig": "Danmarks Riges Grundlov",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1953-06-05",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "已打开的英文本在结尾把自己标为1953年6月5日的《丹麦王国宪法》。没有另找到一句更晚的生效日，本图从文本所标的这一天起列入。6月4日仍列1915年宪法。比较宪法项目年表把1953年记为新宪法的颁布年，其后没有再记新宪法。",
+      "sources": [
+        {"label": "Constitute：丹麦1953年宪法文本结尾", "url": "https://www.constituteproject.org/constitution/Denmark_1953?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [{"qid": "Q35", "from": "1953-06-05", "until": null}]
+    },
+    {
+      "id": "ext_fi_1919",
+      "title_zh": "1919年芬兰宪法",
+      "title_orig": "Suomen hallitusmuoto",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1919-07-17",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "2000年宪法第131条把所废止的文件写为1919年7月17日的《芬兰宪法》。这是后一部宪法给它的日期，1919年文本自己的生效条款本批没有另打开。2000年3月1日起由新宪法废止，不再列入。同条还废止1928年1月13日的议会法和1922年11月25日的两部宪法性法律，本批不把它们各算成一部新宪法。",
+      "sources": [
+        {"label": "Constitute：芬兰宪法第131条", "url": "https://www.constituteproject.org/constitution/Finland_2018?lang=en"}
+      ],
+      "spans": [{"qid": "Q33", "from": "1919-07-17", "until": "2000-03-01"}]
+    },
+    {
+      "id": "ext_fi_2000",
+      "title_zh": "芬兰宪法",
+      "title_orig": "Suomen perustuslaki",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "2000-03-01",
+      "repealed": null,
+      "summary_zh": "第130条写明：本宪法于2000年3月1日生效。2月29日仍列1919年宪法。比较宪法项目年表把颁布年记为1999年，生效日以第130条为准，不提前到1999年。",
+      "sources": [
+        {"label": "Constitute：芬兰宪法第130条", "url": "https://www.constituteproject.org/constitution/Finland_2018?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [{"qid": "Q33", "from": "2000-03-01", "until": null}]
+    },
+    {
+      "id": "ext_gr_1952",
+      "title_zh": "1952年希腊宪法",
+      "title_orig": "Σύνταγμα της Ελλάδος (1952)",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1952-01-01",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "1975年宪法在过渡条款里把它称为1952年1月1日的宪法。1952年文本自己的条款本批没有打开。比较宪法项目年表把1968年记为另一部新宪法的颁布年，没有写到日。本图从1968年1月1日起不再列入1952年文本，这一天不是从文本里读出的废止日。1968年到1975年6月11日之前不另编标题。",
+      "sources": [
+        {"label": "Constitute：希腊1975年宪法对1952年1月1日宪法的指称", "url": "https://www.constituteproject.org/constitution/Greece_2019?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [{"qid": "Q41", "from": "1952-01-01", "until": "1968-01-01"}]
+    },
+    {
+      "id": "ext_gr_1975",
+      "title_zh": "1975年希腊宪法",
+      "title_orig": "Σύνταγμα της Ελλάδος",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "1975-06-11",
+      "repealed": null,
+      "summary_zh": "第120条写明：本宪法由第五届修订议会通过，由议长签署，由共和国临时总统以命令在政府公报公布，并由内阁副署，于1975年6月11日生效。6月10日还不列入。比较宪法项目年表把1975年记为新宪法，其后没有再记新宪法。",
+      "sources": [
+        {"label": "Constitute：希腊1975年宪法第120条", "url": "https://www.constituteproject.org/constitution/Greece_2019?lang=en"}
+      ],
+      "spans": [{"qid": "Q41", "from": "1975-06-11", "until": null}]
+    },
+    {
+      "id": "ext_pt_1976",
+      "title_zh": "1976年葡萄牙共和国宪法",
+      "title_orig": "Constituição da República Portuguesa",
+      "kind": "formal",
+      "adopted": "1976-04-02",
+      "promulgated": null,
+      "effective": "1976-04-25",
+      "repealed": null,
+      "summary_zh": "序言写明制宪会议于1976年4月2日全体会议通过。第296条写明宪法日期为制宪会议通过日4月2日，并于1976年4月25日生效。4月24日还不列入。比较宪法项目年表把1974年记为中止、1976年记为新宪法。1933年文本本批没有打开到日。",
+      "sources": [
+        {"label": "Constitute：葡萄牙1976年宪法序言与第296条", "url": "https://www.constituteproject.org/constitution/Portugal_2005?lang=en"}
+      ],
+      "spans": [{"qid": "Q45", "from": "1976-04-25", "until": null}]
+    },
+    {
+      "id": "ext_hu_2012",
+      "title_zh": "匈牙利基本法",
+      "title_orig": "Magyarország Alaptörvénye",
+      "kind": "basic_law",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "2012-01-01",
+      "repealed": null,
+      "summary_zh": "结束条款写明《匈牙利基本法》于2012年1月1日生效，并由国民议会依据1949年第20号法律的相应条款通过。已打开的英文本没有写通过的日历日。同页写1949年第20号法律在2011年12月31日仍被引用为当时有效的宪法；1949年文本的生效条款本批没有打开，所以不单列，12月31日还不列入基本法。比较宪法项目年表把颁布年记为2011年，生效日以基本法文本为准。",
+      "sources": [
+        {"label": "Constitute：匈牙利基本法（2016年修订本）结束条款", "url": "https://www.constituteproject.org/constitution/Hungary_2016?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [{"qid": "Q28", "from": "2012-01-01", "until": null}]
+    },
+    {
+      "id": "ext_cz_1993",
+      "title_zh": "捷克共和国宪法",
+      "title_orig": "Ústava České republiky",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "1993-01-01",
+      "repealed": null,
+      "summary_zh": "第113条写明：本宪法于1993年1月1日生效。只挂在这一天地图上的捷克，不挂回捷克斯洛伐克。捷克斯洛伐克1920、1948、1960年宪法的生效日本批没有打开。",
+      "sources": [
+        {"label": "Constitute：捷克共和国宪法第113条", "url": "https://www.constituteproject.org/constitution/Czech_Republic_2013?lang=en"}
+      ],
+      "spans": [{"qid": "Q213", "from": "1993-01-01", "until": null}]
+    },
+    {
+      "id": "ext_ro_1965",
+      "title_zh": "1965年8月21日罗马尼亚宪法",
+      "title_orig": "Constituția României din 21 august 1965",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1965-08-21",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "1991年宪法（2003年修订本）写明：本宪法经全民公投通过之日起生效，同日1965年8月21日的宪法全部废止。公投的日历日没有写在已打开的文本里。比较宪法项目年表把1991年记为新宪法的颁布年。本图从1965年8月21日起列入，从1991年1月1日起不再列入。1月1日不是废止日，只是因为公投日没有写到某一天，所以不把1991年里的任何一天标成仍在行或已经换成新宪法。",
+      "sources": [
+        {"label": "Constitute：罗马尼亚1991年宪法（2003年修订本）对1965年8月21日宪法的废止表述", "url": "https://www.constituteproject.org/constitution/Romania_2003?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [
+        {"qid": "Q842794", "from": "1965-08-21", "until": "1989-12-22"},
+        {"qid": "Q218", "from": "1989-12-22", "until": "1991-01-01"}
+      ]
+    },
+    {
+      "id": "ext_ve_1999",
+      "title_zh": "1999年委内瑞拉玻利瓦尔共和国宪法",
+      "title_orig": "Constitución de la República Bolivariana de Venezuela",
+      "kind": "formal",
+      "adopted": "1999-12-15",
+      "promulgated": "1999-12-20",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "文本结尾写明：1999年12月15日经全民公投通过，1999年12月20日由全国制宪大会在加拉加斯公布。没有另写一个更晚的生效日。本图从公布日列入，公投当天还不列入。比较宪法项目年表把1999年记为新宪法，其后的修改不另立一部。",
+      "sources": [
+        {"label": "Constitute：委内瑞拉1999年宪法（2009年修订本）结尾", "url": "https://www.constituteproject.org/constitution/Venezuela_2009?lang=en"}
+      ],
+      "spans": [{"qid": "Q717", "from": "1999-12-20", "until": null}]
+    },
+    {
+      "id": "ext_cu_1976",
+      "title_zh": "1976年2月24日古巴宪法",
+      "title_orig": "Constitución de la República de Cuba de 24 de febrero de 1976",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1976-02-24",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "2019年宪法的最后条款把它称为1976年2月24日的古巴共和国宪法，并写明予以废止，包括1978、1992和2002年的修改。2019年文本写：经认证后，自在共和国官方公报公布之日起生效。公布的日历日没有写在已打开的文本里。页首写全民公投日为2019年2月24日。本图从1976年2月24日起列入，从2019年2月24日起不再列入。2月24日不是从公报读出的废止日。",
+      "sources": [
+        {"label": "Constitute：古巴2019年宪法最后条款及页首公投日", "url": "https://www.constituteproject.org/constitution/Cuba_2019?lang=en"}
+      ],
+      "spans": [{"qid": "Q241", "from": "1976-02-24", "until": "2019-02-24"}]
+    },
+    {
+      "id": "ext_za_1996",
+      "title_zh": "1996年南非共和国宪法",
+      "title_orig": "Constitution of the Republic of South Africa, 1996",
+      "kind": "formal",
+      "adopted": "1996-05-08",
+      "promulgated": "1996-12-18",
+      "effective": "1997-02-04",
+      "repealed": null,
+      "summary_zh": "司法部所刊英文本首页写明：制宪会议1996年5月8日通过，1996年10月11日修正；1996年12月10日批准；1996年12月18日公布；生效日是1997年2月4日，另有条文另定日期的除外。2月3日还不列入。Constitute 上的文本只写由总统以公告指定生效日、不得晚于1997年7月1日，没有写出2月4日。2月4日采用司法部文本首页。1961、1983、1993年文本的生效日本批没有打开。",
+      "sources": [
+        {"label": "南非司法部：1996年宪法英文本首页（批准、公布、生效）", "url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf"},
+        {"label": "Constitute：1996年宪法写明生效日由总统公告指定、不得晚于1997年7月1日", "url": "https://www.constituteproject.org/constitution/South_Africa_2012?lang=en"}
+      ],
+      "spans": [{"qid": "Q258", "from": "1997-02-04", "until": null}]
+    },
+    {
+      "id": "ext_et_1995",
+      "title_zh": "埃塞俄比亚联邦民主共和国宪法",
+      "title_orig": "Constitution of the Federal Democratic Republic of Ethiopia",
+      "kind": "formal",
+      "adopted": "1994-12-08",
+      "promulgated": "1995-08-21",
+      "effective": "1995-08-21",
+      "repealed": null,
+      "summary_zh": "《联邦公报》1995年第1号公告（Proclamation No. 1/1995）写明：各族经选出的代表于1994年12月8日批准这部宪法；宪法自1995年8月21日起完全生效；该公告亦于1995年8月21日生效，落款亚的斯亚贝巴同日。8月20日地图上仍是过渡政府，不列入。1931、1955、1987年文本的生效日本批没有打开。",
+      "sources": [
+        {"label": "埃塞俄比亚联邦公报1995年第1号：宪法生效公告（使馆所刊PDF）", "url": "https://ethiopianembassy.be/wp-content/uploads/Constitution-of-the-FDRE.pdf"},
+        {"label": "Constitute：序言写1994年12月8日通过", "url": "https://www.constituteproject.org/constitution/Ethiopia_1994?lang=en"}
+      ],
+      "spans": [{"qid": "Q115", "from": "1995-08-21", "until": null}]
+    },
+    {
+      "id": "ext_ot_1876",
+      "title_zh": "1876年奥斯曼基本法",
+      "title_orig": "Kanun-ı Esasi",
+      "kind": "imperial",
+      "adopted": "1876-12-23",
+      "promulgated": "1876-12-24",
+      "effective": "1876-12-24",
+      "repealed": null,
+      "summary_zh": "宪法法院所刊文本把这部法律标为7 zilhicce 1293（1876），括号里只有公历年。土耳其大国民议会宪法页写：1876年12月23日接受；1876年12月24日由苏丹以诏书公布。同一机构的英文沿革页写：1878年2月14日苏丹宣布议会不定期停会，基本法废止；1908年7月23日恢复。同一机构的相册把第二届议会的结束写为1878年2月14日，又在正文里写成1877年2月13日。本图采用沿革页和相册表格一致的2月14日，不用正文里的1877年。1877年6月28日是第一届议会解散，沿革页没有把那一天写成基本法废止。只挂在奥斯曼帝国。类型是帝国/钦定宪法。",
+      "sources": [
+        {"label": "土耳其大国民议会：1876年基本法，23日接受、24日诏书公布", "url": "https://www.tbmm.gov.tr/anayasa/yetmis-alti-kanuni-esasi"},
+        {"label": "土耳其宪法法院：文本日期7 zilhicce 1293（1876）", "url": "https://www.anayasa.gov.tr/tr/mevzuat/onceki-anayasalar/1876-kanun-i-esasi/"},
+        {"label": "土耳其大国民议会出版物：7 Zilhicce 1293与1876年12月23日并列，并写当日施行", "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/ed1d2982-f225-4467-a4ab-707f4cc471dc.pdf"},
+        {"label": "土耳其大国民议会英文沿革：1878年2月14日废止，1908年7月23日恢复", "url": "https://www.tbmm.gov.tr/history"},
+        {"label": "土耳其大国民议会相册：第二届议会止于1878年2月14日，正文另写1877年2月13日", "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/040cbeea-2ce4-4ea9-a251-fe594afbefff.pdf"}
+      ],
+      "spans": [
+        {"qid": "Q12560", "from": "1876-12-24", "until": "1878-02-14"},
+        {"qid": "Q12560", "from": "1908-07-23", "until": "1922-11-01"}
+      ],
+      "phases": [
+        {"from": "1876-12-24", "until": "1878-02-14", "force_zh": "从诏书公布日起列入", "force_note": "接受日是12月23日。概况页把公布写在12月24日。"},
+        {"from": "1878-02-14", "until": "1908-07-23", "force_zh": "沿革页写这一段基本法已经废止", "force_note": "2月13日仍列入。相册正文的1877年2月13日不采用。"},
+        {"from": "1908-07-23", "until": "1922-11-01", "force_zh": "从恢复日起再列入", "force_note": "7月22日仍是废止后的空档。"}
+      ]
+    },
+    {
+      "id": "ext_tr_1921",
+      "title_zh": "1921年土耳其组织法",
+      "title_orig": "Teşkilât-ı Esasiye Kanunu",
+      "kind": "provisional",
+      "adopted": "1921-01-20",
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "大国民议会英文沿革页写：1921年宪法由大国民议会于1921年1月20日通过。官方公报把该法刊在1337年2月7日（7 Şubat 1337），并写自公布之日起施行。已打开的公报页没有把这个鲁米历日期写成另一个公历日，所以不把2月7日编成公历。1月20日安卡拉点到的仍是奥斯曼帝国，不把这部法律套到帝国上。从地图上的大国民议会政府1922年11月1日起列入，共和国成立后继续列入，到1924年4月20日的宪法为止。",
+      "sources": [
+        {"label": "土耳其大国民议会英文沿革：1921年1月20日通过", "url": "https://www.tbmm.gov.tr/history"},
+        {"label": "土耳其官方公报第1号：1337年2月7日，自公布之日起施行", "url": "https://www.resmigazete.gov.tr/arsiv/1T.pdf"}
+      ],
+      "spans": [
+        {"qid": "Q2949827", "from": "1922-11-01", "until": "1923-10-29"},
+        {"qid": "Q43", "from": "1923-10-29", "until": "1924-04-20"}
+      ]
+    },
+    {
+      "id": "ext_tr_1924",
+      "title_zh": "1924年土耳其共和国宪法",
+      "title_orig": "Teşkilâtı Esasiye Kanunu",
+      "kind": "formal",
+      "adopted": "1924-04-20",
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "宪法法院所刊文本写明：法律第491号，接受日20/4/1340（1924）。第105条写明本法律自公布之日起生效。页面没有另写一个公历公布日。本图从页面所标接受日列入，不把公布日另编成下一天。1961年7月9日的宪法起不再列入。只挂在土耳其共和国，不挂到奥斯曼帝国。",
+      "sources": [
+        {"label": "土耳其宪法法院：1924年宪法，接受日与第105条", "url": "https://www.anayasa.gov.tr/tr/mevzuat/onceki-anayasalar/1924-anayasasi/"}
+      ],
+      "spans": [{"qid": "Q43", "from": "1924-04-20", "until": "1961-07-09"}]
+    },
+    {
+      "id": "ext_tr_1961",
+      "title_zh": "1961年土耳其共和国宪法",
+      "title_orig": "Türkiye Cumhuriyeti Anayasası",
+      "kind": "formal",
+      "adopted": "1961-07-09",
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "宪法法院所刊文本写明：法律第334号，接受日9/7/1961。第157条写明：经全民投票接受后成为土耳其共和国宪法，并与投票结果一并立即在官方公报公布；关于大国民议会组成、选举和开会的条款自该公布起生效，其余条款在大国民议会选出后按临时条款生效。页末有未加标题的“19 Temmuz 1961”，本批不把它写成生效日。1982年宪法的官方公报日期是1982年11月9日，从那一天起不再列1961年文本。",
+      "sources": [
+        {"label": "土耳其宪法法院：1961年宪法，接受日与第157条", "url": "https://www.anayasa.gov.tr/tr/mevzuat/onceki-anayasalar/1961-anayasasi/"}
+      ],
+      "spans": [{"qid": "Q43", "from": "1961-07-09", "until": "1982-11-09"}]
+    },
+    {
+      "id": "ext_tr_1982",
+      "title_zh": "1982年土耳其共和国宪法",
+      "title_orig": "Türkiye Cumhuriyeti Anayasası",
+      "kind": "formal",
+      "adopted": "1982-10-18",
+      "promulgated": "1982-11-09",
+      "effective": "1982-11-09",
+      "repealed": null,
+      "summary_zh": "宪法法院所刊现行文本写明：法律第2709号，接受日18/10/1982，刊于1982年11月9日《官方公报》第17863号（增刊）。Constitute 英文本写明：关于行政和司法的所列条款，自宪法经全民投票通过并在官方公报公布之日起生效。本图从公报日期列入。11月8日仍列1961年宪法。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "土耳其宪法法院：1982年宪法，接受日与公报日期", "url": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"},
+        {"label": "Constitute：1982年宪法临时条款中的公报生效表述", "url": "https://www.constituteproject.org/constitution/Turkey_2017?lang=en"}
+      ],
+      "spans": [{"qid": "Q43", "from": "1982-11-09", "until": null}]
+    },
+    {
+      "id": "ext_in_1950",
+      "title_zh": "印度宪法",
+      "title_orig": "Constitution of India",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "1950-01-26",
+      "repealed": null,
+      "summary_zh": "立法部所刊《印度宪法》第394条写明：本条和列出的若干条立即生效，其余条款于1950年1月26日生效，该日称为本宪法的 commencement。立即生效的那一天，已打开的页面没有写成公历日期，所以不写1949年11月26日。1月25日地图上仍是印度联邦，不列入。从1月26日起只挂在印度。",
+      "sources": [
+        {"label": "印度立法部：宪法第394条（政府文件库PDF）", "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf"}
+      ],
+      "spans": [{"qid": "Q668", "from": "1950-01-26", "until": null}]
+    },
+    {
+      "id": "ext_kr_1987",
+      "title_zh": "大韩民国宪法",
+      "title_orig": "대한민국헌법",
+      "kind": "formal",
+      "adopted": "1987-10-29",
+      "promulgated": null,
+      "effective": "1988-02-25",
+      "repealed": null,
+      "summary_zh": "国家法令信息中心写明：现行《大韩民国宪法》［施行 1988. 2. 25.］［宪法第10号，1987. 10. 29.，全部修订］。1987年10月29日是全部修订的日期，不是施行日。1988年2月24日还不列入。1948年宪法的施行日没有出现在已打开的这一页上，所以不写。",
+      "sources": [
+        {"label": "韩国国家法令信息中心：大韩民国宪法，施行日与全部修订日", "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=61603&efYd=19880225"}
+      ],
+      "spans": [{"qid": "Q884", "from": "1988-02-25", "until": null}]
+    },
+    {
+      "id": "ext_kr_1948",
+      "title_zh": "1948年大韩民国宪法",
+      "title_orig": "대한민국헌법",
+      "kind": "formal",
+      "adopted": "1948-07-17",
+      "promulgated": "1948-07-17",
+      "effective": "1948-07-17",
+      "repealed": null,
+      "summary_zh": "国家法令信息中心沿革页写：［施行 1948. 7. 17.］［宪法第1号，1948. 7. 17.，制定］。7月17日首尔点到的是驻朝鲜美国陆军军政厅，不在那里列入。地图上的大韩民国从1948年8月15日起，这一天起列入。1963年12月17日由下一部全部修订的宪法施行，不再列入。1952年7月7日、1954年11月29日、1960年6月15日和1960年11月29日是一部修订，不是新宪法。",
+      "sources": [
+        {"label": "韩国国家法令信息中心：宪法沿革，第1号1948年7月17日制定并施行", "url": "https://www.law.go.kr/LSW/lsRvsDocListP.do?lsiSeq=61603&lsId=001444"}
+      ],
+      "spans": [{"qid": "Q884", "from": "1948-08-15", "until": "1963-12-17"}]
+    },
+    {
+      "id": "ext_kr_1962",
+      "title_zh": "1962年大韩民国宪法",
+      "title_orig": "대한민국헌법",
+      "kind": "formal",
+      "adopted": "1962-12-26",
+      "promulgated": null,
+      "effective": "1963-12-17",
+      "repealed": null,
+      "summary_zh": "同一沿革页写：［施行 1963. 12. 17.］［宪法第6号，1962. 12. 26.，全部修订］。12月16日仍列1948年宪法。1969年10月21日是一部修订，不是新宪法。1972年12月27日起由下一部全部修订的宪法取代。",
+      "sources": [
+        {"label": "韩国国家法令信息中心：宪法沿革，第6号", "url": "https://www.law.go.kr/LSW/lsRvsDocListP.do?lsiSeq=61603&lsId=001444"}
+      ],
+      "spans": [{"qid": "Q884", "from": "1963-12-17", "until": "1972-12-27"}]
+    },
+    {
+      "id": "ext_kr_1972",
+      "title_zh": "1972年大韩民国宪法",
+      "title_orig": "대한민국헌법",
+      "kind": "formal",
+      "adopted": "1972-12-27",
+      "promulgated": "1972-12-27",
+      "effective": "1972-12-27",
+      "repealed": null,
+      "summary_zh": "同一沿革页写：［施行 1972. 12. 27.］［宪法第8号，1972. 12. 27.，全部修订］。12月26日仍列1962年文本。1980年10月27日起由下一部全部修订的宪法取代。",
+      "sources": [
+        {"label": "韩国国家法令信息中心：宪法沿革，第8号", "url": "https://www.law.go.kr/LSW/lsRvsDocListP.do?lsiSeq=61603&lsId=001444"}
+      ],
+      "spans": [{"qid": "Q884", "from": "1972-12-27", "until": "1980-10-27"}]
+    },
+    {
+      "id": "ext_kr_1980",
+      "title_zh": "1980年大韩民国宪法",
+      "title_orig": "대한민국헌법",
+      "kind": "formal",
+      "adopted": "1980-10-27",
+      "promulgated": "1980-10-27",
+      "effective": "1980-10-27",
+      "repealed": null,
+      "summary_zh": "同一沿革页写：［施行 1980. 10. 27.］［宪法第9号，1980. 10. 27.，全部修订］。10月26日仍列1972年文本。1988年2月25日由1987年10月29日全部修订的宪法施行，不再列入。",
+      "sources": [
+        {"label": "韩国国家法令信息中心：宪法沿革，第9号", "url": "https://www.law.go.kr/LSW/lsRvsDocListP.do?lsiSeq=61603&lsId=001444"}
+      ],
+      "spans": [{"qid": "Q884", "from": "1980-10-27", "until": "1988-02-25"}]
+    },
+    {
+      "id": "ext_br_1988",
+      "title_zh": "1988年巴西联邦共和国宪法",
+      "title_orig": "Constituição da República Federativa do Brasil",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1988-10-05",
+      "effective": "1988-10-05",
+      "repealed": null,
+      "summary_zh": "总统府法律库所刊文本在制宪会议主席乌利塞斯·吉马良斯等人署名处写明：Brasília, 5 de outubro de 1988。已打开的文本没有另写一个更晚的生效日，本图从署名日列入。10月4日还不列入。后来的宪法修正案不是新的一部宪法。",
+      "sources": [
+        {"label": "巴西总统府法律库：1988年宪法署名日", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"}
+      ],
+      "spans": [{"qid": "Q155", "from": "1988-10-05", "until": null}]
+    },
+    {
+      "id": "ext_mn_1992",
+      "title_zh": "1992年蒙古国宪法",
+      "title_orig": "Монгол Улсын Үндсэн Хууль",
+      "kind": "formal",
+      "adopted": "1992-01-13",
+      "promulgated": null,
+      "effective": "1992-02-12",
+      "repealed": null,
+      "summary_zh": "国家法律信息库所刊文本题为1992年1月13日于乌兰巴托。末条写明：自1992年2月12日12时起在全国施行。本图只有整日，从2月12日起列入，并写明法定时刻是当天12时。2月11日地图上仍是蒙古人民共和国，不列入。",
+      "sources": [
+        {"label": "蒙古国家法律信息库：1992年宪法题日与施行时刻", "url": "https://legalinfo.mn/mn/detail?lawId=367"}
+      ],
+      "spans": [{"qid": "Q711", "from": "1992-02-12", "until": null}]
+    },
+    {
+      "id": "ext_ph_1987",
+      "title_zh": "1987年菲律宾共和国宪法",
+      "title_orig": "Constitution of the Republic of the Philippines",
+      "kind": "formal",
+      "adopted": "1987-02-02",
+      "promulgated": null,
+      "effective": "1987-02-02",
+      "repealed": null,
+      "summary_zh": "官方公报所刊文本第18条第27款写明：本宪法经为此举行的全民投票以多数批准后立即生效，并取代以前的全部宪法。同一页写 Ratified: February 2, 1987。2月1日还不列入。1935年2月8日是制宪会议通过日，不是施行日，见1935年条目。",
+      "sources": [
+        {"label": "菲律宾官方公报存档：1987年宪法第18条第27款及批准日", "url": "https://web.archive.org/web/2020/https://www.officialgazette.gov.ph/constitutions/1987-constitution/"},
+        {"label": "菲律宾官方公报存档：1935年宪法证明制宪会议于1935年2月8日通过", "url": "https://web.archive.org/web/2020/https://www.officialgazette.gov.ph/constitutions/the-1935-constitution/"}
+      ],
+      "spans": [{"qid": "Q928", "from": "1987-02-02", "until": null}]
+    },
+    {
+      "id": "ext_mn_1924",
+      "title_zh": "1924年蒙古人民共和国宪法",
+      "title_orig": "Бүгд Найрамдах Монгол Ард Улсын Үндсэн хууль",
+      "kind": "formal",
+      "adopted": "1924-11-26",
+      "promulgated": null,
+      "effective": "1924-11-26",
+      "repealed": null,
+      "summary_zh": "国家法律信息库所刊文本末尾写明：于蒙古国第十四年、欧历十一月二十六日午后四时十七分，经国家第一届大呼拉尔第十四号决议第一条批准。页首也写1924年11月26日由第一届大呼拉尔批准。文本吩咐各机关宣示，没有另写一个更晚的施行日。本图从批准日列入。11月25日地图上仍是博克多汗国，不列入。1940年6月30日起由下一部宪法取代。",
+      "sources": [
+        {"label": "蒙古国家法律信息库：1924年宪法的批准时刻", "url": "https://legalinfo.mn/api/front/cons-detail-1924.html"}
+      ],
+      "spans": [{"qid": "Q212056", "from": "1924-11-26", "until": "1940-06-30"}]
+    },
+    {
+      "id": "ext_mn_1940",
+      "title_zh": "1940年蒙古人民共和国宪法",
+      "title_orig": "Бүгд Найрамдах Монгол Ард Улсын Үндсэн хууль",
+      "kind": "formal",
+      "adopted": "1940-06-30",
+      "promulgated": null,
+      "effective": "1940-06-30",
+      "repealed": null,
+      "summary_zh": "同一法律库所刊文本末尾写明：1940年6月30日经国家第八届大呼拉尔批准。没有另写一个更晚的施行日。6月29日仍列1924年宪法。1960年7月6日起由下一部宪法取代。",
+      "sources": [
+        {"label": "蒙古国家法律信息库：1940年宪法末尾的批准日", "url": "https://legalinfo.mn/api/front/cons-detail-1940.html"}
+      ],
+      "spans": [{"qid": "Q212056", "from": "1940-06-30", "until": "1960-07-06"}]
+    },
+    {
+      "id": "ext_mn_1960",
+      "title_zh": "1960年蒙古人民共和国宪法",
+      "title_orig": "Бүгд Найрамдах Монгол Ард Улсын Үндсэн хууль",
+      "kind": "formal",
+      "adopted": "1960-07-06",
+      "promulgated": null,
+      "effective": "1960-07-06",
+      "repealed": null,
+      "summary_zh": "国家法律信息库在文本前写明：第三部宪法于1960年7月6日批准。文本自己的落款只写1960年和乌兰巴托，没有另写施行日。本图采用同一页写出的7月6日。7月5日仍列1940年宪法。1992年2月12日12时起由蒙古国宪法施行，不再列入。",
+      "sources": [
+        {"label": "蒙古国家法律信息库：1960年宪法的批准日", "url": "https://legalinfo.mn/api/front/cons-detail-1960.html"}
+      ],
+      "spans": [{"qid": "Q212056", "from": "1960-07-06", "until": "1992-02-12"}]
+    },
+    {
+      "id": "ext_ph_1935",
+      "title_zh": "1935年菲律宾宪法",
+      "title_orig": "Constitution of the Philippines",
+      "kind": "formal",
+      "adopted": "1935-02-08",
+      "promulgated": null,
+      "effective": "1935-11-15",
+      "repealed": null,
+      "summary_zh": "官方公报存档所刊文本由制宪会议主席克拉罗·M·雷克托证明：本宪法于1935年2月8日由制宪会议通过。最高法院电子图书馆所刊文本写明，除过渡条款等所列者外，各条在菲律宾自治领就职以前不生效。美国第2148号公告写明：该公告于1935年11月15日在马尼拉公布时生效，公布之时原政府终止，自治领政府依照该宪法取得其权利、特权、权力和职责。2月8日还不列入。1973年1月17日起由下一部宪法取代。",
+      "sources": [
+        {"label": "菲律宾官方公报存档：1935年2月8日通过的证明", "url": "https://web.archive.org/web/2020/https://www.officialgazette.gov.ph/constitutions/the-1935-constitution/"},
+        {"label": "菲律宾最高法院电子图书馆：1935年宪法在自治领就职前不生效", "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/3/352"},
+        {"label": "法律数据库所刊美国第2148号公告：1935年11月15日在马尼拉公布", "url": "https://www.lawphil.net/executive/proc/proc1935/proc_2148_1935.html"}
+      ],
+      "spans": [{"qid": "Q928", "from": "1935-11-15", "until": "1973-01-17"}]
+    },
+    {
+      "id": "ext_ph_1973",
+      "title_zh": "1973年菲律宾共和国宪法",
+      "title_orig": "The 1973 Constitution of the Republic of the Philippines",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1973-01-17",
+      "effective": "1973-01-17",
+      "repealed": null,
+      "summary_zh": "最高法院电子图书馆所刊文本第17条第16款写明：本宪法经为此举行的全民投票以多数批准后立即生效，并取代1935年宪法及其全部修正案。同页接着写：人民于1973年1月10日至15日的公投中批准，结果由第1102号公告于1973年1月17日宣布，本宪法自1973年1月17日中午起完全生效。本图只有整日，从1月17日起列入，并写明法定时刻是当天中午。1月16日仍列1935年宪法。1987年2月2日起由下一部宪法取代。",
+      "sources": [
+        {"label": "菲律宾最高法院电子图书馆：1973年宪法自1月17日中午完全生效", "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/3/354"}
+      ],
+      "spans": [{"qid": "Q928", "from": "1973-01-17", "until": "1987-02-02"}],
+      "phases": [
+        {"from": "1973-01-17", "until": "1987-02-02", "force_zh": "从1月17日列入", "force_note": "文本把完全生效写在当天中午。本图没有小时，整日列入。"}
+      ]
+    },
+    {
+      "id": "ext_kp_1948",
+      "title_zh": "1948年朝鲜民主主义人民共和国宪法",
+      "title_orig": "조선민주주의인민공화국 헌법",
+      "kind": "formal",
+      "adopted": "1948-09-08",
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "国史编撰委员会所刊《朝鲜中央年鉴》1950年版摘录的说明写：这是1948年9月8日最高人民会议对宪法草案完成一至三读后全体一致通过的宪法。年鉴摘录本身没有另写施行日。9月8日平壤点到的是北朝鲜人民委员会，不把这部宪法套到那里。地图上的朝鲜民主主义人民共和国从9月9日起，这一天起列入，不把9月9日写成宪法文本里的施行日。1972年12月27日起由社会主义宪法取代。",
+      "sources": [
+        {"label": "国史编撰委员会：1948年9月8日通过的宪法", "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_152_0020"}
+      ],
+      "spans": [{"qid": "Q423", "from": "1948-09-09", "until": "1972-12-27"}]
+    },
+    {
+      "id": "ext_kp_1972",
+      "title_zh": "1972年朝鲜民主主义人民共和国社会主义宪法",
+      "title_orig": "조선민주주의인민공화국 사회주의헌법",
+      "kind": "formal",
+      "adopted": "1972-12-27",
+      "promulgated": "1972-12-27",
+      "effective": "1972-12-27",
+      "repealed": null,
+      "summary_zh": "同一机构所刊文本末尾写：1972年12月27日公布。说明写明这一天由最高人民会议第五届第一次会议全体赞成通过。没有另写一个更晚的施行日。12月26日仍列1948年宪法。后来的修改补充不是本页写成的另一部宪法，本图不另划一段。",
+      "sources": [
+        {"label": "国史编撰委员会：1972年12月27日公布的社会主义宪法", "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_152_0030"}
+      ],
+      "spans": [{"qid": "Q423", "from": "1972-12-27", "until": null}]
+    },
+    {
+      "id": "ext_ir_1979",
+      "title_zh": "1979年伊朗伊斯兰共和国宪法",
+      "title_orig": "Constitution of the Islamic Republic of Iran",
+      "kind": "formal",
+      "adopted": "1979-12-03",
+      "promulgated": null,
+      "effective": "1979-12-03",
+      "repealed": null,
+      "summary_zh": "宪法监护委员会英文页写明：这部宪法于1979年12月2日和3日经公投通过并生效，取代1906年宪法。同页写每年12月3日是宪法日，并写1989年7月28日修订过一次。修订不是新的一部宪法。公投占了两天，本图从12月3日起列入。12月2日还不列入。3月29日至30日的公投是伊斯兰共和国政体的公投，不是这部宪法的通过日。1906年文本的公历月日仍没有打开。",
+      "sources": [
+        {"label": "伊朗宪法监护委员会：1979年12月2日和3日公投通过并生效", "url": "https://www.shora-gc.ir/en/news/143/iran-commemorates-constitution-day"}
+      ],
+      "spans": [{"qid": "Q794", "from": "1979-12-03", "until": null}]
+    },
+    {
+      "id": "ext_vn_1946",
+      "title_zh": "1946年越南民主共和国宪法",
+      "title_orig": "Hiến pháp năm 1946",
+      "kind": "formal",
+      "adopted": "1946-11-09",
+      "promulgated": null,
+      "effective": "1946-11-09",
+      "repealed": null,
+      "summary_zh": "政府门户所附正式文本写明：越南民主共和国国会于1946年11月9日通过。文本没有另写一个更晚的施行日。这一天河内点到的是法兰西第四共和国，不把这部宪法套到法国。只挂在越南民主共和国。1959年12月31日起由下一部宪法取代。",
+      "sources": [
+        {"label": "越南政府门户：1946年宪法，1946年11月9日通过", "url": "https://vanban.chinhphu.vn/?classid=1&docid=5803&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附文本", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5826_hp1qh.rtf"}
+      ],
+      "spans": [{"qid": "Q172640", "from": "1946-11-09", "until": "1959-12-31"}]
+    },
+    {
+      "id": "ext_vn_1959",
+      "title_zh": "1959年越南民主共和国宪法",
+      "title_orig": "Hiến pháp năm 1959",
+      "kind": "formal",
+      "adopted": "1959-12-31",
+      "promulgated": null,
+      "effective": "1959-12-31",
+      "repealed": null,
+      "summary_zh": "政府门户把这部法律编为1960年宪法，颁布日栏写1960年1月1日。所附文本写明：国会第一届第十一次会议于1959年12月31日15时50分通过。1月1日没有写在文本里，本图不把它当成另一个施行日，从通过日列入。12月30日仍列1946年宪法。地图上的政权于1976年7月3日起换成今名，同一部宪法继续列入，直到1980年12月18日下一部宪法通过。",
+      "sources": [
+        {"label": "越南政府门户：1960年宪法条目，文本写1959年12月31日通过", "url": "https://vanban.chinhphu.vn/?classid=1&docid=2497&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附文本", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2497_hp1qh.rtf"}
+      ],
+      "spans": [
+        {"qid": "Q172640", "from": "1959-12-31", "until": "1976-07-03"},
+        {"qid": "Q881", "from": "1976-07-03", "until": "1980-12-18"}
+      ]
+    },
+    {
+      "id": "ext_vn_1980",
+      "title_zh": "1980年越南宪法",
+      "title_orig": "Hiến pháp năm 1980",
+      "kind": "formal",
+      "adopted": "1980-12-18",
+      "promulgated": null,
+      "effective": "1980-12-18",
+      "repealed": null,
+      "summary_zh": "政府门户颁布日栏写1980年12月19日。所附文本写明：国会第六届第七次会议于1980年12月18日15时25分通过。12月19日没有写在文本里，本图从通过日列入。12月17日仍列1959年宪法。1992年4月15日起由下一部宪法取代。",
+      "sources": [
+        {"label": "越南政府门户：1980年宪法，文本写12月18日通过", "url": "https://vanban.chinhphu.vn/?classid=1&docid=154&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附文本", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/154_hp248qh.rtf"}
+      ],
+      "spans": [{"qid": "Q881", "from": "1980-12-18", "until": "1992-04-15"}]
+    },
+    {
+      "id": "ext_vn_1992",
+      "title_zh": "1992年越南宪法",
+      "title_orig": "Hiến pháp năm 1992",
+      "kind": "formal",
+      "adopted": "1992-04-15",
+      "promulgated": null,
+      "effective": "1992-04-15",
+      "repealed": null,
+      "summary_zh": "政府门户颁布日栏写1992年4月18日。所附文本写明：国会第八届第十一次会议于1992年4月15日11时45分通过。4月18日没有写在文本里，本图从通过日列入。4月14日仍列1980年宪法。2013年11月28日起按政府门户的颁布日栏改列下一部；那部扫描件没有读出通过句，见2013年条目。",
+      "sources": [
+        {"label": "越南政府门户：1992年宪法，文本写4月15日通过", "url": "https://vanban.chinhphu.vn/?classid=1&docid=1671&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附文本", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/89146_hp68qh.doc"}
+      ],
+      "spans": [{"qid": "Q881", "from": "1992-04-15", "until": "2013-11-28"}]
+    },
+    {
+      "id": "ext_vn_2013",
+      "title_zh": "2013年越南宪法",
+      "title_orig": "Hiến pháp năm 2013",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "2013-11-28",
+      "effective": "2013-11-28",
+      "repealed": null,
+      "summary_zh": "政府门户颁布日栏写2013年11月28日。所附PDF是扫描件，文字层是空的，没有读出通过的日子和钟点。本图从门户写出的颁布日列入，不另编一个更早的通过日。11月27日仍列1992年宪法。",
+      "sources": [
+        {"label": "越南政府门户：2013年宪法颁布日栏", "url": "https://vanban.chinhphu.vn/?classid=1&docid=171264&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附扫描件", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/12/hp.pdf"}
+      ],
+      "spans": [{"qid": "Q881", "from": "2013-11-28", "until": null}]
+    },
+    {
+      "id": "ext_ar_1853",
+      "title_zh": "1853年阿根廷宪法",
+      "title_orig": "Constitución de la Nación Argentina",
+      "kind": "formal",
+      "adopted": "1853-05-01",
+      "promulgated": null,
+      "effective": "1853-05-01",
+      "repealed": null,
+      "summary_zh": "国家法律信息库所刊1853年文本落款：制宪大会会议厅，圣菲城，我主一千八百五十三年五月一日。1860、1866、1898、1957年改革的日子没有在已打开的页面里写到日，所以不另划。1994年改革写自公布次日起生效，见下一条。1853年5月1日布宜诺斯艾利斯点到的不是阿根廷这个政权，不在那一天的底图上列入。只挂在后来地图上的阿根廷。",
+      "sources": [
+        {"label": "阿根廷法律信息库：1853年宪法落款5月1日", "url": "https://www.infoleg.gob.ar/?page_id=3873"}
+      ],
+      "spans": [{"qid": "Q414", "from": "1853-05-01", "until": "1995-01-11"}]
+    },
+    {
+      "id": "ext_ar_1994",
+      "title_zh": "1994年改革后的阿根廷宪法",
+      "title_orig": "Constitución de la Nación Argentina",
+      "kind": "formal",
+      "adopted": "1994-08-22",
+      "promulgated": "1995-01-10",
+      "effective": "1995-01-11",
+      "repealed": null,
+      "summary_zh": "政府规范库所刊第24430号法律把官方文本的公布日写为1995年1月10日，公报第28057号。改革第十六条写：本改革自公布次日起生效。所以从1月11日起列入。1月10日仍列1853年文本。规范库页眉把该法的通过日写成1994年12月14日，法律正文落款是12月15日，两处不一致，都不拿来当宪法生效日。宣誓日1994年8月24日和法令公布日1995年1月3日也不是这条写的生效日。制宪会议文本落款是圣菲1994年8月22日。",
+      "sources": [
+        {"label": "阿根廷政府规范库：第24430号法律，公报1995年1月10日，改革自公布次日起生效", "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto"}
+      ],
+      "spans": [{"qid": "Q414", "from": "1995-01-11", "until": null}]
+    },
+    {
+      "id": "ext_eg_1971",
+      "title_zh": "1971年埃及永久宪法",
+      "title_orig": "دستور جمهورية مصر العربية",
+      "kind": "formal",
+      "adopted": "1971-09-11",
+      "promulgated": "1971-09-11",
+      "effective": "1971-09-11",
+      "repealed": null,
+      "summary_zh": "国家新闻署英文页写：埃及永久宪法在1971年9月11日的公投通过后生效。阿拉伯文议会沿革页写：1971年9月11日颁布，一直施行到2011年2月13日的宪法宣告，该宣告决定停止适用其规定。9月10日还不列入。2月13日起不再列入。1923年页只写1923年4月，没有写日。2014年公投的宣布日仍没有打开。",
+      "sources": [
+        {"label": "埃及国家新闻署英文页：1971年9月11日公投后生效", "url": "https://www.sis.gov.eg/section/10/2603?lang=en-us"},
+        {"label": "埃及国家新闻署阿拉伯文页：1971年9月11日至2011年2月13日", "url": "https://www.sis.gov.eg/section/92/8749?lang=ar"}
+      ],
+      "spans": [{"qid": "Q79", "from": "1971-09-11", "until": "2011-02-13"}]
+    },
+    {
+      "id": "ext_mx_1857",
+      "title_zh": "1857年墨西哥宪法",
+      "title_orig": "Constitución de 1857",
+      "kind": "formal",
+      "adopted": "1857-02-05",
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "1917年官方文本的标题写明：这部宪法改革1857年2月5日的宪法。1857年文本自己的施行句本批没有另开。1917年临时条款第1条把新宪法的整体施行写为1917年5月1日，这一天起不再列1857年文本。1857年2月5日墨西哥城点到的不是后来的墨西哥合众国，不套到那天的底图上。只挂在地图上的墨西哥。",
+      "sources": [
+        {"label": "墨西哥官方文本：标题写明改革1857年2月5日宪法", "url": "https://ordenjuridico.gob.mx/Constitucion/1917.pdf"}
+      ],
+      "spans": [{"qid": "Q96", "from": "1857-02-05", "until": "1917-05-01"}]
+    },
+    {
+      "id": "ext_mx_1917",
+      "title_zh": "1917年墨西哥合众国政治宪法",
+      "title_orig": "Constitución Política de los Estados Unidos Mexicanos",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1917-02-05",
+      "effective": "1917-05-01",
+      "repealed": null,
+      "summary_zh": "官方公报刊头是1917年2月5日星期一。临时条款第1条写明：本宪法立即公布；关于联邦和各州最高权力选举的规定立即生效；除此以外，到1917年5月1日才开始施行。本图从5月1日起把整部宪法列入。4月30日仍列1857年文本。选举条款从公布日起生效，不把2月5日写成整部宪法已经施行。",
+      "sources": [
+        {"label": "墨西哥官方公报文本：1917年2月5日公布，5月1日起施行", "url": "https://ordenjuridico.gob.mx/Constitucion/1917.pdf"}
+      ],
+      "spans": [{"qid": "Q96", "from": "1917-05-01", "until": null}]
+    },
+    {
+      "id": "ext_cl_1833",
+      "title_zh": "1833年智利政治宪法",
+      "title_orig": "Constitución Política de la República de Chile",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1833-05-25",
+      "effective": "1833-05-25",
+      "repealed": null,
+      "summary_zh": "智利国会图书馆页写：1833年5月25日宣誓并颁布，施行到1924年9月11日的政变。1833年5月25日圣地亚哥点到的不是智利共和国，不套到那一天的底图上。只挂在后来地图上的智利，到1924年9月11日为止。",
+      "sources": [
+        {"label": "智利国会图书馆：1833年5月25日颁布，施行至1924年9月11日", "url": "https://www.bcn.cl/formacioncivica/constituciones.html"}
+      ],
+      "spans": [{"qid": "Q298", "from": "1833-05-25", "until": "1924-09-11"}]
+    },
+    {
+      "id": "ext_cl_1925",
+      "title_zh": "1925年智利政治宪法",
+      "title_orig": "Constitución Política de la República de Chile",
+      "kind": "formal",
+      "adopted": "1925-08-30",
+      "promulgated": "1925-09-18",
+      "effective": "1925-09-18",
+      "repealed": null,
+      "summary_zh": "同一页写：1925年9月18日由总统阿图罗·亚历山德里颁布，同年8月30日交付全民投票。页面没有另写一个更晚的施行日，本图从颁布日列入。它写1973年9月11日起这部宪法处于军政权之下，没有把那一天写成废止日，所以不在那一天切断。1980年宪法自1981年3月11日起施行，从那一天起不再列入。",
+      "sources": [
+        {"label": "智利国会图书馆：1925年9月18日颁布，8月30日公投", "url": "https://www.bcn.cl/formacioncivica/constituciones.html"}
+      ],
+      "spans": [{"qid": "Q298", "from": "1925-09-18", "until": "1981-03-11"}]
+    },
+    {
+      "id": "ext_cl_1980",
+      "title_zh": "1980年智利政治宪法",
+      "title_orig": "Constitución Política de la República de Chile",
+      "kind": "formal",
+      "adopted": "1980-09-11",
+      "promulgated": null,
+      "effective": "1981-03-11",
+      "repealed": null,
+      "summary_zh": "国会图书馆页写：第3465号法令召集1980年9月11日的全民投票，宪法于1981年3月11日生效。宪法文本写明自公投批准后六个月生效。3月10日仍列1925年宪法。",
+      "sources": [
+        {"label": "智利国会图书馆：1980年9月11日公投，1981年3月11日生效", "url": "https://www.bcn.cl/formacioncivica/constituciones.html"}
+      ],
+      "spans": [{"qid": "Q298", "from": "1981-03-11", "until": null}]
+    },
+    {
+      "id": "ext_lb_1926",
+      "title_zh": "1926年黎巴嫩宪法",
+      "title_orig": "Constitution du Liban",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "Constitute 页面标题是 Lebanon 1926（2004年修订）。第101条写明：自1926年9月1日起，大黎巴嫩国称为黎巴嫩共和国。这是国名条款，不是整部文本的生效条款。已打开的英文本没有另写整部生效日，所以日期栏留空。比较宪法项目年表对黎巴嫩只记修正，没有记一部新宪法。1944年8月15日贝鲁特点到的是维希法国，这部宪法不挂到法国。1944年11月22日点到的是黎巴嫩，从这一天起列入。11月22日是地图上的政权日，不是从文本里读出的制定日。",
+      "sources": [
+        {"label": "Constitute：黎巴嫩1926年宪法第101条", "url": "https://www.constituteproject.org/constitution/Lebanon_2004?lang=en"},
+        {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
+      ],
+      "spans": [{"qid": "Q822", "from": "1944-11-22", "until": null}]
+    }
+  ],
+  "gaps": [
+    {
+      "qids": ["Q12560"],
+      "from": null,
+      "until": "1876-12-24",
+      "note": "已核对。土耳其大国民议会页写12月23日接受、12月24日以诏书公布。这一天还没到公布日。"
+    },
+    {
+      "qids": ["Q12560"],
+      "from": "1878-02-14",
+      "until": "1908-07-23",
+      "note": "已核对。大国民议会英文沿革页写1878年2月14日基本法废止，1908年7月23日恢复。这一段不列标题。相册正文另写1877年2月13日，不采用。"
+    },
+    {
+      "qids": ["Q43"],
+      "from": "1923-10-29",
+      "until": "1923-10-29",
+      "note": "已核对。1921年组织法从共和国这一段列入。1924年4月20日的接受日还没到时，仍列1921年文本。"
+    },
+    {
+      "qids": ["Q2949827"],
+      "from": null,
+      "until": null,
+      "note": "已核对。这一段是大国民议会政府。1921年组织法从沿革页的1921年1月20日起列入。官方公报的公布日是1337年2月7日，已打开的页面没有写成公历。"
+    },
+    {
+      "qids": ["Q155"],
+      "from": null,
+      "until": "1988-10-05",
+      "note": "已核对。总统府法律库文本的署名日是1988年10月5日，这一天还没到。更早各部宪法的生效日没有打开。"
+    },
+    {
+      "qids": ["Q414"],
+      "from": null,
+      "until": null,
+      "note": "已核对。1853年文本落款是5月1日，1994年改革自1995年1月10日公报的次日起生效。这一天若还没有点到阿根廷，不列入。"
+    },
+    {
+      "qids": ["Q63158027", "Q107258515", "Q794"],
+      "from": null,
+      "until": null,
+      "note": "已核对。宪法监护委员会页把1979年宪法的公投写成12月2日和3日，本图从3日起列入，这一天还没到。3月29日至30日是政体公投，不是宪法通过日。1906年文本的公历月日没有打开。"
+    },
+    {
+      "qids": ["Q124943", "Q3087763", "Q170468", "Q79"],
+      "from": null,
+      "until": null,
+      "note": "已核对。1923年宪法在国家新闻署页上只写1923年4月，没有写日，不列入。1971年宪法从9月11日列入，到2011年2月13日的停止适用为止。2014年公投写1月14日和15日，第247条把生效日系于宣布通过的那一天，宣布日没有打开。"
+    },
+    {
+      "qids": ["Q705044", "Q423"],
+      "from": null,
+      "until": null,
+      "note": "已核对。国史编撰委员会把1948年宪法的通过日写为9月8日。这一天还是北朝鲜人民委员会，不把那部宪法套到这里。9月9日起的共和国才列入。不把地图上的切换日写成宪法文本里的施行日。"
+    },
+    {
+      "qids": ["Q172640", "Q881"],
+      "from": null,
+      "until": null,
+      "note": "已核对。1946年11月9日的通过日已经写入越南民主共和国的条目。这一天若点到的是法国，不把越南宪法套到法国。"
+    },
+    {
+      "qids": ["Q1775277"],
+      "from": null,
+      "until": null,
+      "note": "已核对。第394条把宪法的 commencement 写为1950年1月26日，这一天地图上才是印度。立即生效的若干条没有写出公历日期，所以不把1949年11月26日编进去，也不把整部宪法列在印度联邦上。"
+    },
+    {
+      "qids": ["Q484104"],
+      "from": null,
+      "until": null,
+      "note": "已核对。这一段是驻朝鲜美国陆军军政厅。沿革页把第1号宪法的施行日写为1948年7月17日，但不把那部宪法套到军政厅上。"
+    },
+    {
+      "qids": ["Q928"],
+      "from": null,
+      "until": "1987-02-02",
+      "note": "已核对。1935年2月8日是制宪会议通过日。宪法写明在自治领就职以前不生效，第2148号公告把自治领依照该宪法就任的日子写为1935年11月15日在马尼拉公布。这一天还没到。"
+    },
+    {
+      "qids": ["Q212056"],
+      "from": null,
+      "until": null,
+      "note": "已核对。1992年宪法只挂在2月12日起的蒙古国。1924、1940、1960年宪法挂在蒙古人民共和国，不套到这一天以前的博克多汗国。"
+    },
+    {
+      "qids": ["Q193619"],
+      "from": null,
+      "until": null,
+      "note": "已核对南非联邦。1909年南非法（1909年9月20日御准）第4条把联合日留给枢密院公告指定，不得晚于该法通过后一年；第5、6条写明该法在所指定的那一天起生效。公告本批没有打开，所以不把1910年5月31日写成法定生效日，也不把1996年宪法套到联邦这一段。"
+    },
+    {
+      "qids": ["Q258"],
+      "from": "1961-05-31",
+      "until": "1997-02-04",
+      "note": "已核对。司法部文本把1996年宪法的生效日写为1997年2月4日，这一天还没到。1961、1983、1993年文本的生效日没有打开，所以不列出标题。"
+    },
+    {
+      "qids": ["Q207521", "Q328478", "Q828005", "Q940821", "Q332071"],
+      "from": null,
+      "until": null,
+      "note": "已核对埃塞俄比亚这一段。1995年8月21日的宪法只挂在当天起的埃塞俄比亚，不套到帝国、意属东非、德格、人民民主共和国或过渡政府。比较宪法项目年表把1931、1955、1974、1976、1987年记为新文本，把1991年记为临时文本。这些文本的生效日本批没有打开。"
+    },
+    {
+      "qids": ["Q5440850"],
+      "from": null,
+      "until": null,
+      "note": "已核对。这一天地图上是尼日利亚联邦，不是1999年5月29日以后的尼日利亚。1960年宪法的生效日本批没有打开，所以不列出标题。不套用英国不成文宪法。"
+    },
+    {
+      "qids": ["Q1033"],
+      "from": "1963-10-01",
+      "until": "1999-05-29",
+      "note": "已核对。1999年宪法第320节写明1999年5月29日生效，这一天还没到。1963年以后的文本和年表所记的中止，生效日没有打开。"
+    },
+    {
+      "qids": ["Q117"],
+      "from": null,
+      "until": null,
+      "note": "已核对加纳。Constitute 页面标题是1992年宪法。已打开的文本提到1960、1969、1979年宪法被中止或废除，并写有1966年2月24日、1972年1月13日、1979年6月4日、1981年12月31日，但没有写1992年文本的生效日，所以不列出标题。比较宪法项目年表把1957、1960、1969、1979、1992年记为新文本，把1982年记为临时文本。"
+    },
+    {
+      "qids": ["Q6392538", "Q114"],
+      "from": null,
+      "until": null,
+      "note": "已核对肯尼亚。第263条写明：于总统公布之日生效，或于公投结果在公报公布之日起十四日届满时生效，以较早者为准。两个日子都没有写在已打开的文本里。比较宪法项目年表把1963年和2010年记为新宪法。不列出标题。"
+    },
+    {
+      "qids": ["Q262"],
+      "from": null,
+      "until": null,
+      "note": "已核对阿尔及利亚。比较宪法项目年表把1963、1976、1989、2020年记为新宪法，把1965年记为中止，把1996年记为恢复。已打开的2020年文本没有写生效日，所以不列出标题。独立前点到法国时，不把阿尔及利亚宪法套到法国。"
+    },
+    {
+      "qids": ["Q1028", "Q12183875"],
+      "from": null,
+      "until": null,
+      "note": "已核对摩洛哥。2011年文本写明废止1996年10月7日敕令公布的修订宪法。2011年文本自己的生效日没有写在已打开的段落里。比较宪法项目年表把1962、1970、1972、2011年记为新宪法。不列出标题。"
+    },
+    {
+      "qids": ["Q948"],
+      "from": null,
+      "until": null,
+      "note": "已核对突尼斯。2022年文本写明自独立选举机关宣布公投最终结果、并由总统签署公布之日起生效，并把公投日写为2022年7月25日。宣布结果的日子没有写在已打开的文本里。比较宪法项目年表还把1959、2014年记为新宪法，把1956、1957、2011年记为临时文本。不列出标题。"
+    },
+    {
+      "qids": ["Q1041"],
+      "from": null,
+      "until": null,
+      "note": "已核对塞内加尔。Constitute 页面标题是2001年宪法（2016年修订）。已打开的文本没有写生效日。比较宪法项目年表把1960、1963、2001年记为新宪法。不列出标题。"
+    },
+    {
+      "qids": ["Q851"],
+      "from": null,
+      "until": null,
+      "note": "已核对沙特阿拉伯。Constitute 页面标题是1992年基本法。已打开的英文本没有写生效日。比较宪法项目年表把1992年记为新文本。不把它写成一部正式宪法，也不编一个生效日。"
+    },
+    {
+      "qids": ["Q146720", "Q149805", "Q796"],
+      "from": null,
+      "until": null,
+      "note": "已核对伊拉克。2005年文本写法律在官方公报公布之日起生效，除非另有规定，但没有把这部宪法自己的生效日写出来。比较宪法项目年表把2005年记为新宪法，并把1958、1964、1970、1990、2004年记为临时文本。这些日子本批没有打开。不列出标题。"
+    },
+    {
+      "qids": ["Q146885", "Q858", "Q131404661"],
+      "from": null,
+      "until": null,
+      "note": "已核对叙利亚。2012年文本第157条写明在官方公报公布，并自获通过之日起生效。获通过的日历日没有写在已打开的文本里。比较宪法项目年表把1950、1953、1973、2012年记为新宪法，把2025年记为中止和临时宪章。不列出标题。"
+    },
+    {
+      "qids": ["Q822"],
+      "from": null,
+      "until": "1944-11-22",
+      "note": "已核对。这一天还没有把1926年宪法列在黎巴嫩政权上。第101条只写1926年9月1日的国名，整部生效日没有打开。更早点到法国或维希时，不套用黎巴嫩宪法。"
+    },
+    {
+      "qids": ["Q801"],
+      "from": null,
+      "until": null,
+      "note": "已核对以色列。已打开的 Constitute 汇编从《议会基本法》（1958）起分列各部基本法，包括1992年《人的尊严与自由基本法》。这不是一部写明生效日的单一宪法。比较宪法项目年表把1949年记为临时安排、1958年记为新文本。不把某一部基本法的生效日编成某一天。"
+    },
+    {
+      "qids": ["Q810"],
+      "from": null,
+      "until": null,
+      "note": "已核对约旦。现行文本写明废止1946年12月7日颁布的约旦宪法及其修正。1952年文本自己的生效日没有写在已打开的条文里。比较宪法项目年表把1946年和1952年记为新宪法。不把1946年文本一直列到今天，也不编1952年的生效日。"
+    },
+    {
+      "qids": ["Q2006542"],
+      "from": null,
+      "until": null,
+      "note": "已核对。这一天地图上是巴基斯坦自治领。1956年宪法的生效日本批没有打开。1973年宪法从1973年8月14日起才列入，并且只挂在巴基斯坦，不挂在自治领这一段。"
+    },
+    {
+      "qids": ["Q843"],
+      "from": "1956-03-23",
+      "until": "1973-08-14",
+      "note": "已核对。1973年宪法写明1973年8月14日生效，这一天还没到。1956年和1962年文本的生效日没有打开。"
+    },
+    {
+      "qids": ["Q902"],
+      "from": "1971-03-26",
+      "until": "1972-12-16",
+      "note": "已核对。1972年宪法写明1972年12月16日生效，这一天还没到。独立宣言写在附表里，不把它当成宪法的生效日。"
+    },
+    {
+      "qids": ["Q2670092", "Q854", "Q918153"],
+      "from": null,
+      "until": null,
+      "note": "已核对斯里兰卡。Constitute 页面标题是1978年宪法。已打开的文本没有写生效日。比较宪法项目年表把1972年和1978年记为新宪法。英属锡兰不套用后来的宪法。"
+    },
+    {
+      "qids": ["Q252"],
+      "from": null,
+      "until": null,
+      "note": "已核对印度尼西亚。Constitute 页面标题是1945年宪法，并标为1959年恢复、2002年修订。已打开的文本没有写1945年8月18日或1959年7月5日。比较宪法项目年表把1945、1949年记为新文本，把1950年记为临时文本，把1959年记为恢复。不列出标题。"
+    },
+    {
+      "qids": ["Q928"],
+      "from": null,
+      "until": "1935-11-15",
+      "note": "已核对。1935年11月15日以前不把1935年宪法列为在行。2月8日只是制宪会议通过日。"
+    },
+    {
+      "qids": ["Q836"],
+      "from": null,
+      "until": null,
+      "note": "已核对缅甸。Constitute 页面标题是2008年宪法。已打开的文本没有写生效日。比较宪法项目年表把1962、1974、2008年记为新文本，把1988年记为中止。英属缅甸不套用后来的宪法。"
+    },
+    {
+      "qids": ["Q1479726"],
+      "from": "1948-02-01",
+      "until": "1957-08-31",
+      "note": "已核对。定义条款里的独立日是1957年8月31日，这一天还没到。1957年以前的安排本批没有另开文本。"
+    },
+    {
+      "qids": ["Q298"],
+      "from": null,
+      "until": null,
+      "note": "已核对。1833年宪法施行到1924年9月11日。1925年9月18日的颁布还没到。不把1833年以前的文本套到总督辖区上。"
+    },
+    {
+      "qids": ["Q739"],
+      "from": null,
+      "until": null,
+      "note": "已核对哥伦比亚。已打开的1991年文本把1991年7月4日写为特别委员会开会的日子，不是宪法生效日。比较宪法项目年表把1886年和1991年记为新宪法。不列出标题。"
+    },
+    {
+      "qids": ["Q419"],
+      "from": null,
+      "until": null,
+      "note": "已核对秘鲁。过渡条款写明：一经民主制宪国会通过，即按宪法性法律规定的公投结果生效；一经公布，即取代1979年宪法。公投和公布的日历日没有写在已打开的文本里。比较宪法项目年表把1933、1979、1993年记为新宪法。不列出标题。"
+    },
+    {
+      "qids": ["Q5848651"],
+      "from": null,
+      "until": null,
+      "note": "已核对。这一天地图上是委内瑞拉合众国。1999年宪法从1999年12月20日公布日起才列入，并且只挂在委内瑞拉。更早各部的生效日没有打开。"
+    },
+    {
+      "qids": ["Q717"],
+      "from": null,
+      "until": "1999-12-20",
+      "note": "已核对。1999年宪法文本写12月15日公投、12月20日公布。这一天还没到公布日。1961年文本的生效日没有打开。"
+    },
+    {
+      "qids": ["Q14905932"],
+      "from": null,
+      "until": null,
+      "note": "已核对。这一天地图上是古巴共和国。1940年宪法和1959年的安排，生效日本批没有打开。1976年2月24日的宪法只挂在后来的古巴政权上。"
+    },
+    {
+      "qids": ["Q241"],
+      "from": null,
+      "until": "1976-02-24",
+      "note": "已核对。1976年宪法由2019年文本标为1976年2月24日。这一天还没到。1959年到这一天之前的根本法，生效日没有打开。"
+    },
+    {
+      "qids": ["Q241"],
+      "from": "2019-02-24",
+      "until": null,
+      "note": "已核对。2019年文本写经认证后自官方公报公布之日起生效。公布日没有写在已打开的文本里。页首写公投日为2019年2月24日。本图从这一天起不再列1976年文本，也不把公投日写成2019年文本的生效日。"
+    },
+    {
+      "qids": ["Q600018", "Q940741", "Q16410"],
+      "from": null,
+      "until": null,
+      "note": "已核对匈牙利这一段。基本法写1949年第20号法律在2011年12月31日仍被引用，但1949年文本的生效条款没有打开，所以不把1949年8月20日写成生效日，也不在这些政权上列出标题。比较宪法项目年表把1919、1920、1946、1949年记为新文本。"
+    },
+    {
+      "qids": ["Q28"],
+      "from": "1989-10-23",
+      "until": "2012-01-01",
+      "note": "已核对。基本法写明2012年1月1日生效，这一天还没到。它同时写1949年第20号法律在2011年12月31日仍被引用。1949年文本没有打开，所以这一天不列出标题。"
+    },
+    {
+      "qids": ["Q33946"],
+      "from": null,
+      "until": null,
+      "note": "已核对捷克斯洛伐克。比较宪法项目年表把1918年记为临时文本，把1920、1948、1960年记为新宪法。生效日本批没有打开。1993年1月1日的捷克宪法只挂在捷克，不套回这一政权。"
+    },
+    {
+      "qids": ["Q203493", "Q2685298"],
+      "from": null,
+      "until": null,
+      "note": "已核对罗马尼亚这一段。1991年文本点名废止的是1965年8月21日宪法。1923、1938、1948、1952年文本的生效日本批没有打开。"
+    },
+    {
+      "qids": ["Q842794"],
+      "from": "1965-08-21",
+      "until": "1989-12-22",
+      "note": "已核对。1965年8月21日宪法从文本所标的这一天起列入。若这一天没有列出，只说明日期还没到。"
+    },
+    {
+      "qids": ["Q218"],
+      "from": "1991-01-01",
+      "until": null,
+      "note": "已核对。1991年文本写明经全民公投通过之日起生效，同日废止1965年8月21日宪法。公投日没有写在已打开的文本里。比较宪法项目年表把颁布年记为1991年。1991年1月1日起不把任何一天标成旧宪法仍在行，也不编一个新宪法的生效日。"
+    },
+    {
+      "qids": ["Q815731", "Q147909", "Q121932", "Q219"],
+      "from": null,
+      "until": null,
+      "note": "已核对保加利亚。1991年文本的过渡条款提到1971年5月18日通过的宪法。1991年文本自己的生效日没有写在已打开的段落里。比较宪法项目年表把1879、1947、1971、1991年记为新宪法。不列出标题。"
+    },
+    {
+      "qids": ["Q15102440", "Q191077", "Q83286", "Q838261", "Q37024"],
+      "from": null,
+      "until": null,
+      "note": "已核对南斯拉夫及其后的联盟。比较宪法项目年表把1921、1931、1946、1953、1963、1974、1992年记为新宪法，把1929年记为中止。生效日本批没有打开。不把后来的塞尔维亚宪法套到这些政权上。"
+    },
+    {
+      "qids": ["Q265824"],
+      "from": null,
+      "until": null,
+      "note": "已核对。这一天地图上是希腊第二共和国。1975年6月11日的宪法还没有，也不往回套用。1925、1926、1927年文本的生效日本批没有打开。"
+    },
+    {
+      "qids": ["Q41"],
+      "from": null,
+      "until": "1952-01-01",
+      "note": "已核对。1975年文本所称的1952年1月1日宪法从那一天起才列入。更早的1844、1864年文本本批没有打开。"
+    },
+    {
+      "qids": ["Q41"],
+      "from": "1968-01-01",
+      "until": "1975-06-11",
+      "note": "已核对。1952年文本从1968年1月1日起不再列入，因为年表把1968年记为新宪法的颁布年，日子没有打开。1975年宪法第120条写明1975年6月11日生效，这一天还没到。1968年和1974年的文本本批没有打开。"
+    },
+    {
+      "qids": ["Q45670", "Q167360", "Q824489"],
+      "from": null,
+      "until": null,
+      "note": "已核对葡萄牙这一段。1976年宪法写明1976年4月2日通过、4月25日生效，只挂在那一天以后的葡萄牙。1822、1826、1838、1911、1933年文本的生效日本批没有打开。年表把1926、1974年记为中止。"
+    },
+    {
+      "qids": ["Q45"],
+      "from": "1974-04-25",
+      "until": "1976-04-25",
+      "note": "已核对。1976年宪法第296条写明1976年4月25日生效，这一天还没到。1974年4月25日以后、生效日以前的安排，本批没有打开另一部根本法。"
+    },
+    {
+      "qids": ["Q35"],
+      "from": null,
+      "until": "1915-06-06",
+      "note": "已核对丹麦。1953年文本提到1849年6月5日以前已经存在的规则，并写明1915年6月6日的宪法。1849年和1866年文本本批没有打开，所以这一天不列出标题。1915年6月6日起才列1915年宪法。"
+    },
+    {
+      "qids": ["Q20"],
+      "from": null,
+      "until": "1905-10-25",
+      "note": "已核对。挪威王国宪法从地图点到挪威的1905年10月25日起列入。更早奥斯陆若点到瑞典或瑞典－挪威联盟，不套用这部宪法。文本没有写5月17日。"
+    },
+    {
+      "qids": ["Q33"],
+      "from": "1917-12-06",
+      "until": "1919-07-17",
+      "note": "已核对。2000年宪法把1919年7月17日的宪法列为后来废止的文件。这一天还没到7月17日，所以不列入。"
+    }
+  ]
+}
