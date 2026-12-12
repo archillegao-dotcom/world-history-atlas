@@ -2943,6 +2943,207 @@
           "sources": ["https://en.wikipedia.org/wiki/Ceuta"]
         }
       ]
+    },
+    {
+      "id": "essequibo",
+      "name_zh": "埃塞奎博",
+      "geom": null,
+      "precision_zh": "没有埃塞奎博河以西的历史范围。今天的圭亚那区界不能代替那条河。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1966-02-17",
+          "until": "1966-05-26",
+          "party": {"qid": "Q145", "zh": "英国"},
+          "text": "1966-02-17《日内瓦协定》签署时，河西仍由英国管治。河线没有收进几何，不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Geneva_Agreement_(1966)"]
+        },
+        {
+          "role": "control",
+          "from": "1966-05-26",
+          "party": {"qid": "Q734", "zh": "圭亚那"},
+          "text": "1966-05-26 圭亚那独立，河西的日常管治转到圭亚那。范围仍不画。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Guyana",
+            "https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1966-02-17",
+          "party": {"qid": "Q717", "zh": "委内瑞拉"},
+          "text": "委内瑞拉主张 1899-10-03 巴黎仲裁无效，声索埃塞奎博河以西。1962 年提出异议的日子待考，本层从《日内瓦协定》写起。不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"]
+        },
+        {
+          "role": "claim",
+          "from": "1966-05-26",
+          "party": {"qid": "Q734", "zh": "圭亚那"},
+          "text": "圭亚那依据 1899 年仲裁主张河西。委内瑞拉的声索不改写管治。",
+          "sources": ["https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"]
+        },
+        {
+          "role": "recognition",
+          "from": "1966-02-17",
+          "until": "2023-12-03",
+          "text": "《日内瓦协定》是谈判框架，不是把河西判给委内瑞拉，也没有取消 1899 年仲裁。",
+          "sources": ["https://en.wikipedia.org/wiki/Geneva_Agreement_(1966)"]
+        },
+        {
+          "role": "recognition",
+          "from": "2023-12-03",
+          "text": "2023-12-03 委内瑞拉国内公投不是国际边界条约，不改变河西的管治。各国承认不逐一开列，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/2023_Venezuelan_referendum"]
+        }
+      ]
+    },
+    {
+      "id": "bajo_nuevo",
+      "name_zh": "巴霍努埃沃礁",
+      "geom": "bajo_nuevo",
+      "precision_zh": "轮廓是 Natural Earth 的巴霍努埃沃礁点，大致，不是判决书里的测图。基塔苏埃尼奥等其他岛礁不在这块里。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2012-11-19",
+          "party": {"qid": "Q739", "zh": "哥伦比亚"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "判决书写哥伦比亚在 1969 年争议结晶以前已经长期以主权者行事。那个开始日没有收到日，不回贴。本层从 2012-11-19 判决日起把这块礁标为哥伦比亚实际控制。范围是礁点，大致。",
+          "sources": [
+            "https://www.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2012-11-19",
+          "party": {"qid": "Q739", "zh": "哥伦比亚"},
+          "text": "法院认定主权属于哥伦比亚。这是判决，不是尼加拉瓜的声索。",
+          "sources": ["https://www.icj-cij.org/case/124"]
+        },
+        {
+          "role": "claim",
+          "from": "1969-01-01",
+          "until": "2012-11-19",
+          "party": {"qid": "Q811", "zh": "尼加拉瓜"},
+          "text": "尼加拉瓜在本案里主张这些岛礁。1969 年是判决书所说的争议结晶年份，1 月 1 日不是文书日。判决日以前不画虚线代替测图。",
+          "sources": [
+            "https://www.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2012-11-19",
+          "text": "2012-11-19 判决第 103 段写哥伦比亚而不是尼加拉瓜拥有巴霍努埃沃等岛。主文第 251 段第 (1) 项一致裁定，终局且有拘束力。美国依鸟粪法的旧主张是否还在，标待考，不写成另一条主权。",
+          "sources": [
+            "https://www.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf",
+            "https://news.un.org/en/story/2012/11/426062"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serranilla",
+      "name_zh": "塞拉尼亚礁",
+      "geom": "serranilla",
+      "precision_zh": "轮廓是 Natural Earth 的塞拉尼亚礁点，大致，不是判决书里的测图。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2012-11-19",
+          "party": {"qid": "Q739", "zh": "哥伦比亚"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "与巴霍努埃沃同一份判决。开始日没有收到日，不回贴。本层从 2012-11-19 起把这块礁标为哥伦比亚实际控制，大致。",
+          "sources": [
+            "https://www.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2012-11-19",
+          "party": {"qid": "Q739", "zh": "哥伦比亚"},
+          "text": "法院认定主权属于哥伦比亚。",
+          "sources": ["https://www.icj-cij.org/case/124"]
+        },
+        {
+          "role": "recognition",
+          "from": "2012-11-19",
+          "text": "主文第 251 段第 (1) 项把塞拉尼亚和巴霍努埃沃一并判给哥伦比亚。这不是海域划界的那一部分。尼加拉瓜后来是否在政治上不接受，不写成另一条同等主权，标待考。",
+          "sources": [
+            "https://www.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf",
+            "https://news.un.org/en/story/2012/11/426062"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belize",
+      "name_zh": "伯利兹",
+      "geom": "belize",
+      "precision_zh": "虚线是 Natural Earth 今天的伯利兹国界，只作危地马拉声索的参照。不是 1859 年条约附图，也不是法院已经划定的线。底图已经画出伯利兹，这里不另铺实控填色。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1981-09-21",
+          "party": {"qid": "Q242", "zh": "伯利兹"},
+          "text": "1981-09-21 伯利兹独立，日常管治在伯利兹。不另铺填色。更早的英属洪都拉斯不把今天的国界回贴。",
+          "sources": ["https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"]
+        },
+        {
+          "role": "claim",
+          "from": "1981-09-21",
+          "party": {"qid": "Q774", "zh": "危地马拉"},
+          "draw": "dash",
+          "label": "危地马拉声索，不是 1859 年的边界",
+          "text": "危地马拉维持领土、岛屿和海域主张。虚线用今天的国界作参照，不是 1859 年的线，也不是实控已经易手。",
+          "sources": [
+            "https://oas.org/sap/peacefund/belizeandguatemala/timeline.html",
+            "https://www.icj-cij.org/case/177"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1981-09-21",
+          "party": {"qid": "Q242", "zh": "伯利兹"},
+          "text": "伯利兹主张今天的领土。危地马拉的声索不改写管治。",
+          "sources": ["https://www.icj-cij.org/case/177"]
+        },
+        {
+          "role": "recognition",
+          "from": "1981-09-21",
+          "until": "1991-09-11",
+          "text": "独立以后危地马拉还没有承认伯利兹。边界争议比独立更早，开始日不另编。",
+          "sources": ["https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"]
+        },
+        {
+          "role": "recognition",
+          "from": "1991-09-11",
+          "until": "2008-12-08",
+          "text": "1991-09-11 两国建交，危地马拉承认伯利兹独立。这不是接受今天的边界。",
+          "sources": ["https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"]
+        },
+        {
+          "role": "recognition",
+          "from": "2008-12-08",
+          "until": "2019-06-07",
+          "text": "2008-12-08 在美洲国家组织签署特别协定，把危地马拉的主张提交国际法院，还要经两国公投。危地马拉公投是 2018-04-15，伯利兹公投是 2019-05-08。法院还没受理完。",
+          "sources": [
+            "https://www.oas.org/en/media_center/press_release.asp?sCodigo=E-463/08",
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/177/177-20081208-SPE-01-00-EN.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2019-06-07",
+          "text": "2019-06-07 伯利兹把特别协定通知法院，案件受理。到 2026-09-17，危地马拉外交部说实质问题的口头审理定在 2027-02-22 至 02-26。还没有判决。口头审理不是划界。",
+          "sources": [
+            "https://www.icj-cij.org/case/177",
+            "https://prensa.gob.gt/comunicado/comunicado-de-prensa-del-ministerio-de-relaciones-exteriores",
+            "https://www.un.org/depts/los/general_assembly/contributions81/13ICJeng.pdf"
+          ]
+        }
+      ]
     }
   ]
 }

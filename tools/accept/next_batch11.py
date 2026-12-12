@@ -78,6 +78,19 @@ check("2000 休达实控西班牙、摩洛哥声索不是实控", "西班牙" in
 h = hit("2000-06-01", 35.292, -2.938)
 check("2000 梅利利亚同一层", any(x["id"] == "ceuta_melilla" for x in h), [x["id"] for x in h])
 
+es = area("2000-06-01", "essequibo")
+check("2000 埃塞奎博不画、圭亚那管治、委内瑞拉声索", es["probe"] is None and "圭亚那" in text(es["rows"]) and "委内瑞拉" in text(es["rows"]) and "不画" in text(es["rows"]) and not any(i["area"] == "essequibo" for i in feats("2000-06-01")), text(es["rows"])[:180])
+check("2023-12-03 公投不是边界条约", "不是国际边界条约" in text(area("2023-12-03", "essequibo")["rows"]), text(area("2023-12-03", "essequibo")["rows"])[:180])
+check("2012-11-18 巴霍努埃沃还没有哥伦比亚实控", "哥伦比亚" not in text([r for r in area("2012-11-18", "bajo_nuevo")["rows"] if r["role"]=="control"]), text(area("2012-11-18", "bajo_nuevo")["rows"])[:120])
+check("判决日巴霍努埃沃写第103段和哥伦比亚", "第 103 段" in text(area("2012-11-19", "bajo_nuevo")["rows"]) and "哥伦比亚" in text(area("2012-11-19", "bajo_nuevo")["rows"]), text(area("2012-11-19", "bajo_nuevo")["rows"])[:180])
+check("判决日塞拉尼亚写第251段", "第 251 段" in text(area("2012-11-19", "serranilla")["rows"]), text(area("2012-11-19", "serranilla")["rows"])[:160])
+h = hit("2000-06-01", 17.25, -88.77)
+check("2000 贝尔莫潘不另铺实控、危地马拉声索不是1859年线", any(x["id"] == "belize" for x in h) and "不另铺" in text(rows(h, "belize", "control")) and "不是 1859 年的线" in text(rows(h, "belize", "claim")) and "belize-control" not in ids("2000-06-01", "belize"), text(rows(h, "belize", "claim"))[:160])
+check("1991-09-10 危地马拉还没建交", "还没有承认" in text(area("1991-09-10", "belize")["rows"]), text(area("1991-09-10", "belize")["rows"])[:120])
+check("1991-09-11 承认独立不是接受边界", "不是接受今天的边界" in text(area("1991-09-11", "belize")["rows"]), text(area("1991-09-11", "belize")["rows"])[:160])
+check("2019-06-07 伯利兹案还没有判决", "还没有判决" in text(area("2019-06-07", "belize")["rows"]), text(area("2019-06-07", "belize")["rows"])[:180])
+check("危地马拉城不落入伯利兹", not any(x["id"] == "belize" for x in hit("2000-06-01", 14.63, -90.51)), "guatemala city")
+
 print(f"FAILS {len(fails)}")
 for f in fails:
     print(" -", f)

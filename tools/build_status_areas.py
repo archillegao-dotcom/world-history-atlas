@@ -48,6 +48,9 @@ SPECS = {
     "chagos": ("admin0", ["IOT"]),
     "patagonian_ice": ("admin0", ["SPI"]),
     "ceuta_melilla": ("admin1", ["ES-CE", "ES-ML"]),
+    "bajo_nuevo": ("admin0", ["BJN"]),
+    "serranilla": ("admin0", ["SER"]),
+    "belize": ("admin0", ["BLZ"]),
     "paracel": ("admin1", ["CN-X01~"]),
     "spratly": ("admin0", ["PGA"]),
     # 今下莱茵、上莱茵、摩泽尔。贝尔福不在上莱茵省。孚日省被割的两个县不在这里。
