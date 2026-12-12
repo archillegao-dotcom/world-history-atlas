@@ -4398,7 +4398,6 @@
    "until": "1938-03-28",
    "geometry": {
     "roc_counties": [
-     "mcgd:s1074",
      "mcgd:s1102",
      "mcgd:s1104",
      "mcgd:s1116",
@@ -13241,6 +13240,58 @@
    "dates_note": "济宁 1938-01-10 起，收到 1938-06-06。已核對印页二七〇。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s934_1937-10-01_代县",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（代县）",
+   "name_en": "日军占领区（代县）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1937-10-01",
+   "until": "1937-10-28",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s934"
+    ]
+   },
+   "approx": true,
+   "note": "代县县域。已核對《中華民國史事紀要》民國26年7–12月，印页四九〇（PDF 第498页），页眉十月二日，二日这一条追述昨（一）日代县失守。平型关是关，忻口不是县，不画。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "代县 1937-10-01 起，收到 1937-10-28。已核對印页四九〇。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1074_1937-11-19_嘉兴",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（嘉兴）",
+   "name_en": "日军占领区（嘉兴）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1937-11-19",
+   "until": "1938-03-28",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1074"
+    ]
+   },
+   "approx": true,
+   "note": "嘉兴县域。已核對《中華民國史事紀要》民國26年7–12月，印页六六九（PDF 第677页），页眉十一月二十日，十九日这一条续到本页，写同日右翼日军越嘉善沿沪杭铁路攻占嘉兴。同日在二十日标题之前，是十九日。嘉善只写越过，不画。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "嘉兴 1937-11-19 起，收到 1938-03-28。已核對印页六六九。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   },
