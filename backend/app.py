@@ -95,7 +95,7 @@ SOURCES = [
     {"name": "NLGis（Onno Boonstra）", "url": "https://doi.org/10.17026/DANS-XB9-T677",
      "license": "CC0", "use": "荷兰省界快照：1830、1860、1890、1920、1940、1950、1980 各年。只画快照当年，不延伸到两个年份之间。圩田公团不画成省。"},
     {"name": "OpenHistoricalMap", "url": "https://www.openhistoricalmap.org/",
-     "license": "CC0", "use": "带起止日期的欧洲一级区划。关系上另标了非 CC0 许可的不收。含德意志各邦、比利时省、丹麦县、奥地利部分州、1918–1938 年捷克斯洛伐克的地、南斯拉夫四个共和国、荷兰若干省的各段，以及格劳宾登、提契诺和纳沙泰尔 1814–1848。"},
+     "license": "CC0", "use": "带起止日期的欧洲一级区划。关系上另标了非 CC0 许可的不收。含 1871–1918 和 1918–1952 年前后的德意志各邦、巴登-符腾堡至 1967、莱茵兰-普法尔茨至 2003、比利时省、丹麦县、奥地利部分州、1918–1938 年捷克斯洛伐克的地、1969–1992 年的斯洛伐克、南斯拉夫四个共和国、荷兰若干省的各段，以及格劳宾登、提契诺和纳沙泰尔 1814–1848。"},
     {"name": "QLever (Univ. Freiburg) Wikidata SPARQL", "url": "https://qlever.dev/wikidata", "license": "—",
      "use": "构建数据时查询 Wikidata 的端点"},
     {"name": "ISW/CTP Russian Assessed Control of Terrain", "url": "https://www.arcgis.com/home/item.html?id=963c5626435e49b98ae1db399859d04e",
