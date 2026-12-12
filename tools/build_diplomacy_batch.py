@@ -705,6 +705,161 @@ def early_orgs() -> list[tuple[dict, str]]:
     return [(ccnr, "concert"), (bipm, "upu"), (ilo, "pca")]
 
 
+def apply_pca_admin(members: list[dict]) -> dict:
+    """表上名称对上两个政权时，只在能指出这一天的行政权时才挂。其余写明不挂的理由。"""
+    fixes = {
+        "Georgia（表上名称）": (
+            "Q230",
+            "表上的 Georgia 在2015-03-22对上格鲁吉亚和美国的佐治亚州。缔约方是国家，挂格鲁吉亚。",
+        ),
+        "Mexico（表上名称）": (
+            "Q96",
+            "表上的 Mexico 同时对上国家和墨西哥州。缔约方是国家，挂墨西哥。",
+        ),
+        "Spain（表上名称）": (
+            "Q1044536",
+            "西班牙政权链在1900-09-04只有复辟这一行，1874-12-29至1931-04-14。",
+        ),
+        "Netherlands, the Kingdom of the（表上名称）": (
+            "Q29999",
+            "表上写的是王国。荷兰王国从1815-03-16起盖住1900-09-04。长时段的荷兰条目也叫荷兰，不挂那一条。",
+        ),
+        "Bulgaria（表上名称）": (
+            "Q815731",
+            "1900-09-04保加利亚公国还在，1878-03-03至1908-09-22。王国从1908-09-22才起。表上只写 Bulgaria。",
+        ),
+        "São Tomé e Principe（表上名称）": (
+            "Q1039",
+            "表上写法是 e Principe，图上是 and Príncipe。2014-11-04只有圣多美和普林西比盖住这一天。",
+        ),
+        "Cuba（表上名称）": (
+            "Q14905932",
+            "1907-06-15古巴共和国（1902-05-20至1959-01-01）和长时段的古巴都叫 Cuba。挂有起止的共和国。",
+        ),
+        "Mauritius（表上名称）": (
+            "Q14759030",
+            "1970-08-03毛里求斯还是英联邦王国，1968-03-12至1992-03-12。长时段条目也叫毛里求斯，挂这一天的王国。",
+        ),
+        "Venezuela（表上名称）": (
+            "Q5848651",
+            "1907年委内瑞拉合众国还在。图上的起止只写到年，1864至1953。长时段的委内瑞拉也叫这个名字，挂合众国。",
+        ),
+        "Democratic Republic of the Congo（表上名称）": (
+            "Q618399",
+            "表上用现在的国名。1961-03-25盖住这一天的具体政权是刚果共和国（利奥波德维尔），结束只写到1971年。",
+        ),
+        "Hungary（表上名称）": (
+            "Q171150",
+            "1918-11-16图上的匈牙利王国还在，写到1946-02-01。长时段的匈牙利也叫这个名字，挂王国。1918年11月的政权变化这套图没有另开一行。",
+        ),
+    }
+    refuses = {
+        "Denmark（表上名称）": "丹麦和丹麦王国都盖住1900-09-04，而且都没有结束日，不择一。",
+        "Serbia（表上名称）": "塞尔维亚这一条的起始只写到2006年，按年起始盖不住2006-06-05，不挂。",
+        "Sri Lanka（表上名称）": "1955-02-09的政权是锡兰自治领。表上写的是后来的国名 Sri Lanka，不回填。",
+        "Türkiye（表上名称）": "1907-06-12的政权是奥斯曼帝国。表上写 Türkiye，不把现称挂到帝国上。",
+        "Ukraine（表上名称）": "1962-04-04乌克兰苏维埃社会主义共和国的名称不是 Ukraine，不挂。",
+        "China（表上名称）": "1904年的清朝没有以表上的 China 作为唯一名称，不挂。",
+    }
+    linked = 0
+    for member in members:
+        name = member.get("name") or ""
+        if member.get("qid"):
+            continue
+        if name in fixes:
+            qid, why = fixes[name]
+            member["qid"] = qid
+            member["match"] = [qid]
+            note = member.get("note") or ""
+            if "编号：" not in note:
+                member["note"] = note + "编号：" + why
+            linked += 1
+        elif name in refuses and refuses[name] not in (member.get("note") or ""):
+            member["note"] = (member.get("note") or "") + refuses[name]
+    return {"linked": linked}
+
+
+def nato_org() -> dict:
+    page = "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+    founders = (
+        "Belgium", "Canada", "Denmark", "France", "Iceland", "Italy",
+        "Luxembourg", "Netherlands", "Norway", "Portugal", "United Kingdom", "United States",
+    )
+    later = (
+        ("Greece", "1952-02-18", "页面写希腊1952年2月18日加入。"),
+        ("Türkiye", "1952-02-18", "页面写土耳其1952年2月18日加入。"),
+        ("Germany", "1955-05-06", "页面写德意志联邦共和国1955年5月6日成为第15个会员。同一页写1990年10月3日德国统一后，原民主德国各州加入联邦德国的这一会籍，不另开民主德国一行。"),
+        ("Spain", "1982-05-30", "页面写西班牙1982年5月30日加入。"),
+        ("Czechia", "1999-03-12", "页面写捷克1999年3月12日加入。"),
+        ("Hungary", "1999-03-12", "页面写匈牙利1999年3月12日加入。"),
+        ("Poland", "1999-03-12", "页面写波兰1999年3月12日加入。"),
+        ("Bulgaria", "2004-03-29", "页面写保加利亚2004年3月29日加入。"),
+        ("Estonia", "2004-03-29", "页面写爱沙尼亚2004年3月29日加入。"),
+        ("Latvia", "2004-03-29", "页面写拉脱维亚2004年3月29日加入。"),
+        ("Lithuania", "2004-03-29", "页面写立陶宛2004年3月29日加入。"),
+        ("Romania", "2004-03-29", "页面写罗马尼亚2004年3月29日加入。"),
+        ("Slovakia", "2004-03-29", "页面写斯洛伐克2004年3月29日加入。"),
+        ("Slovenia", "2004-03-29", "页面写斯洛文尼亚2004年3月29日加入。"),
+        ("Albania", "2009-04-01", "页面写阿尔巴尼亚2009年4月1日加入。"),
+        ("Croatia", "2009-04-01", "页面写克罗地亚2009年4月1日加入。"),
+        ("Montenegro", "2017-06-05", "页面写黑山2017年6月5日加入。"),
+        ("North Macedonia", "2020-03-27", "页面写北马其顿2020年3月27日加入。"),
+        ("Finland", "2023-04-04", "页面写芬兰2023年4月4日交存加入书，成为第31个会员。"),
+        ("Sweden", "2024-03-07", "页面写瑞典2024年3月7日交存加入书，成为第32个会员。"),
+    )
+    members = []
+    for name in founders:
+        note = f"北约会员国页写1949年4月4日十二国在华盛顿签署北大西洋条约，组织在这一天成立。批准书在随后五个月内交存，逐国批准日这一页没有写。 {page}"
+        if name == "France":
+            note += "1966年退出统一军事结构，这一页没有写到日，不是退出组织。2009年4月斯特拉斯堡和凯尔峰会宣布全面参加，没有写到日。"
+        members.append({
+            "name": name,
+            "from": "1949-04-04",
+            "track": "dated",
+            "hide_before": True,
+            "role": "成员国",
+            "note": note,
+        })
+    for name, day, why in later:
+        members.append({
+            "name": name,
+            "from": day,
+            "track": "dated",
+            "hide_before": True,
+            "role": "成员国",
+            "note": why + " " + page,
+        })
+    linked = link_polities(members, lambda m: True)
+    return {
+        "id": "nato",
+        "zh": "北大西洋公约组织",
+        "en": "North Atlantic Treaty Organization",
+        "type": "organization",
+        "type_zh": "正式国际组织",
+        "from": "1949-04-04",
+        "until": None,
+        "signed": "1949-04-04",
+        "effective": None,
+        "headquarters": [{
+            "from": "1949-04-04",
+            "text": "1949年4月4日在华盛顿签署。政治总部后来在巴黎，1966年后迁到比利时。迁址的日子这一页没有写到日。",
+        }],
+        "summary": (
+            "北约会员国页写：1949年4月4日十二国签署北大西洋条约，组织在这一天成立。"
+            "十二国的批准日没有逐国写出。后来的二十国按该页写明的加入日列入。"
+            "法国1966年退出的是统一军事结构，不是会籍。退出日没有写到日。"
+        ),
+        "incomplete": False,
+        "list_note": (
+            "32个会员都在北约会员国页上。"
+            "十二个创始国用签署日1949-04-04，逐国批准日这一页没有，不另编。"
+            f"加入日当天能唯一对上政权编号的有{linked['linked']}行，对不上的{linked['unlinked']}行不挂。"
+        ),
+        "sources": [{"label": "北约会员国页", "url": page}],
+        "members": members,
+    }
+
+
 def main():
     dip_path = CUR / "diplomacy.json"
     data = json.loads(dip_path.read_text(encoding="utf-8"))
@@ -712,6 +867,9 @@ def main():
 
     members, stats = build_pca()
     pca_link = link_polities(members, lambda m: True)
+    admin = apply_pca_admin(members)
+    pca_link["linked"] += admin["linked"]
+    pca_link["unlinked"] -= admin["linked"]
     (CUR / "pca_members.json").write_text(
         json.dumps({"members": members}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
@@ -726,7 +884,7 @@ def main():
         "缔约方按保存机关表的生效日写入。只有签署、生效栏空白的，不写成缔约方。"
         "法院网页和保存机关的生效日不一致时标加入日待考，不择一。"
         "读到的退出栏和终止栏都是空的，不编退出。表上没有暂停栏，标无。"
-        "名称用表上的写法，不改成当时的国名，也不配政权编号。"
+        "名称用表上的写法，不改成当时的国名。只有这一天能对上唯一行政权时才挂编号。"
     )
     pca["list_note"] = (
         f"这一批写入{stats['members']}行，仍标名单不完整。"
@@ -811,7 +969,7 @@ def main():
             "note": "1994年活动报告第2.1节（报告第1页）：塔吉克斯坦共和国于1994年4月28日交存《内罗毕公约》加入书后成为会员。退出、暂停无记录。",
         },
         {"name": "Azerbaijani Republic", "from": "1992-04-10", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：阿塞拜疆共和国1992年4月10日交存《内罗毕公约》加入书后成为会员。"},
-        {"name": "Republic of Estonia", "from": "1992-04-22", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：爱沙尼亚共和国1992年4月22日成为会员。会员名册脚注另写1922年5月19日入会，并从1940年到这一天不能行使会籍。1940年没有写到日，不另开早先那一行。"},
+        {"name": "Republic of Estonia", "from": "1992-04-22", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：爱沙尼亚共和国1992年4月22日成为会员。会员名册脚注另写1922年5月19日入会，并从1940年到这一天不能行使会籍，1940年没有写到日。1948年活动报告第13页脚注写：爱沙尼亚苏维埃社会主义共和国称自1947年1月1日恢复会籍（通知第527号）。两说不择一，不把1947-01-01写成恢复日，也不编1940年的停止日。"},
         {"name": "Republic of Croatia", "from": "1992-06-03", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：克罗地亚共和国1992年6月3日成为会员。"},
         {"name": "Republic of Slovenia", "from": "1992-06-16", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：斯洛文尼亚共和国1992年6月16日成为会员。"},
         {"name": "Republic of Armenia", "from": "1992-06-30", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：亚美尼亚共和国1992年6月30日成为会员。"},
@@ -840,7 +998,7 @@ def main():
         {"name": "Grenada", "from": "1981-11-17", "track": "dated", "hide_before": True, "role": "成员国", "note": "1983年活动报告第1页：格林纳达1981年11月17日成为会员。"},
         {"name": "Belize", "from": "1981-12-16", "track": "dated", "hide_before": True, "role": "成员国", "note": "1983年活动报告第1页：伯利兹1981年12月16日成为会员。"},
         {"name": "Saint Vincent and the Grenadines", "from": "1983-03-25", "track": "dated", "hide_before": True, "role": "成员国", "note": "1983年活动报告第1页：圣文森特和格林纳丁斯1983年3月25日成为会员。"},
-        {"name": "Namibia, represented by the United Nations Council for Namibia", "from": "1984-01-25", "track": "dated", "hide_before": True, "role": "成员国", "note": "1984年活动报告第2.1节（报告第1页）：纳米比亚由联合国纳米比亚理事会代表，1984年1月25日成为会员。这不是后来的纳米比亚共和国，不改名，不挂政权编号。报告没有写这一席何时改由独立后的国家持有。"},
+        {"name": "Namibia, represented by the United Nations Council for Namibia", "from": "1984-01-25", "track": "dated", "hide_before": True, "role": "成员国", "note": "1984年活动报告第2.1节（报告第1页）：纳米比亚由联合国纳米比亚理事会代表，1984年1月25日成为会员。同报告第8.2.18节写，从这一天起免缴会费，直到独立。没有写独立后席位哪一天移交。会员名册 Member Since 仍是1984-01-25。转交日待考。不改名，不挂后来的共和国。"},
         {"name": "Brunei Darussalam", "from": "1984-11-19", "track": "dated", "hide_before": True, "role": "成员国", "note": "1984年活动报告第2.1节（报告第1页）：文莱达鲁萨兰国1984年11月19日成为会员。"},
         {"name": "Republic of Kiribati", "from": "1986-11-03", "track": "dated", "hide_before": True, "role": "成员国", "note": "1986年活动报告第2.1节（报告第1页）：基里巴斯共和国1986年11月3日交存《内罗毕公约》加入书，当天成为会员。1984年报告只写申请还在征询，不是加入日。"},
         {"name": "Antigua and Barbuda", "from": "1987-02-04", "track": "dated", "hide_before": True, "role": "成员国", "note": "1987年活动报告第2.1节（报告第1页）：安提瓜和巴布达1987年2月4日成为会员。"},
@@ -848,10 +1006,10 @@ def main():
         {"name": "Republic of Vanuatu", "from": "1988-03-30", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：瓦努阿图共和国1988年3月30日成为会员。"},
         {"name": "Kingdom of Bhutan", "from": "1988-09-15", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：不丹王国1988年9月15日成为会员。"},
         {"name": "Independent State of Western Samoa", "from": "1988-10-07", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：西萨摩亚独立国1988年10月7日成为会员。不改成后来的萨摩亚。"},
-        {"name": "Republic of Lithuania", "from": "1991-10-12", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：立陶宛共和国1991年10月12日交存《内罗毕公约》加入书后成为会员。会员名册脚注另写1923年7月1日入会，并从1940年到这一天不能行使会籍。1940年没有写到日，不另开早先那一行。"},
-        {"name": "Republic of Latvia", "from": "1991-11-11", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：拉脱维亚共和国1991年11月11日成为会员。会员名册脚注另写1921年12月11日入会，并从1940年到这一天不能行使会籍。1940年没有写到日，不另开早先那一行。"},
+        {"name": "Republic of Lithuania", "from": "1991-10-12", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：立陶宛共和国1991年10月12日交存《内罗毕公约》加入书后成为会员。会员名册脚注另写1923年7月1日入会，并从1940年到这一天不能行使会籍，1940年没有写到日。1948年活动报告第13页脚注写：立陶宛苏维埃社会主义共和国称自1947年1月1日恢复会籍（通知第527号）。两说不择一，不把1947-01-01写成恢复日，也不编1940年的停止日。"},
+        {"name": "Republic of Latvia", "from": "1991-11-11", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：拉脱维亚共和国1991年11月11日成为会员。会员名册脚注另写1921年12月11日入会，并从1940年到这一天不能行使会籍，1940年没有写到日。1948年活动报告第13页脚注写：拉脱维亚苏维埃社会主义共和国称自1947年1月1日恢复会籍（通知第527号）。两说不择一，不把1947-01-01写成恢复日，也不编1940年的停止日。"},
         {"name": "Russian Federation", "from": "1991-12-24", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.2节（报告第1页）：1991年12月24日，前苏维埃社会主义共和国联盟作为会员的权利和义务由俄罗斯联邦承接。这不是新加入。1865年俄罗斯帝国签署方一行不因此结束。报告没有写苏联自己的加入日，不另开苏联一行。"},
-        {"name": "Czech Republic", "from": "1993-01-01", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：捷克共和国1993年1月1日成为会员。报告没有写捷克斯洛伐克会籍在这一天结束，不编结束日。会员名册脚注只说捷克斯洛伐克1920年加入，没有写到日，不另开一行。"},
+        {"name": "Czech Republic", "from": "1993-01-01", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：捷克共和国1993年1月1日成为会员。会员名册脚注只说捷克斯洛伐克1920年加入，没有写到日，不另开一行。1993年6月21日秘书长在理事会开幕式说，捷克和斯洛伐克联邦解体后这届理事会只到了42个代表团，不是43个。没有写会籍终止日，不编结束日。"},
         {"name": "Slovak Republic", "from": "1993-02-23", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：斯洛伐克共和国1993年2月23日成为会员。"},
         {"name": "Federated States of Micronesia", "from": "1993-03-18", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：密克罗尼西亚联邦1993年3月18日成为会员。"},
         {"name": "Eritrea", "from": "1993-08-06", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：厄立特里亚1993年8月6日成为会员。"},
@@ -896,7 +1054,10 @@ def main():
         "1984、1986、1987、1988、1991至1994、1996、1997年报告第1页写了当年的新会员。"
         "1991年报告第2.2节写俄罗斯联邦在1991年12月24日承接苏联的权利义务，不是新加入。乌克兰、白俄罗斯这两年的成为会员段落里没有，不编。"
         "1985、1989、1995、1998年报告写没有新入会。2000年、2001年报告第1页会员数仍是189，没有新会员。"
-        "1990年报告只说年内也门两国合并、民主德国加入联邦德国，会员从166减到164，没有写到日，不入库。"
+        "1973年活动报告写民主德国1973-04-03、也门民主人民共和国1968-08-15成为会员。"
+        "1990年报告第1页只说年内也门两国合并、民主德国加入联邦德国，会员从166减到164，没有写到日。"
+        "停止日待考，不把这两行画成现在还在，所以不入库。"
+        "纳米比亚席位转交日待考。"
         "1999年活动报告第1页只说塞舌尔成为新会员，没有写到日。会员名册 Member Since 写1999-09-17，用这一天。日内瓦宪法交存日是1999-09-16，不写成另一个会籍日。"
         f"会员名册另补了{len(itu_dir['added'])}个活动报告没有逐条写日的会员，名称是名册现称。"
         "名册把奥地利、比利时、丹麦、法国、德国、希腊、匈牙利、意大利、荷兰、挪威、葡萄牙、俄罗斯联邦、西班牙、瑞典、瑞士、土耳其写成1866-01-01，这不是1865年5月17日的签署日，不另开。"
@@ -927,6 +1088,9 @@ def main():
         ("1991年活动报告：立陶宛、拉脱维亚与俄罗斯联邦承接", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.142.62.en.100.pdf"),
         ("1996年活动报告：马绍尔群岛、图瓦卢、多米尼克", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.147.62.en.100.pdf"),
         ("1997年活动报告：圣卢西亚", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.148.62.en.100.pdf"),
+        ("1948年活动报告：波罗的海三国苏维埃共和国称1947年1月1日恢复会籍", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.99.62.en.100.pdf"),
+        ("1993年6月21日秘书长开幕式讲话", "https://www.itu.int/itudoc/osg/ptspeech/chron/1993/c93op.txt"),
+        ("1973年活动报告：民主德国与也门民主人民共和国的加入日", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.124.62.en.100.pdf"),
         ("国际电信联盟会员名册 Member Since", "https://www.itu.int/hub/membership/our-members/directory/?myitu-members-states=true&request=countries"),
     ):
         if url not in {s["url"] for s in itu_sources}:
@@ -947,6 +1111,8 @@ def main():
         "加入只多了法国这一条。退出、暂停、继承：无记录。"
         "不把1822年维罗纳会议之后英国不再参加对别国内部的干涉写成退出。"
     )
+
+    _upsert(data, nato_org(), "un")
 
     dip_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
