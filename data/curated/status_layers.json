@@ -4299,7 +4299,7 @@
       "id": "qatar_bahrain_land",
       "name_zh": "祖巴拉、哈瓦尔和贾南",
       "geom": null,
-      "precision_zh": "三处都没有轮廓。不用卡塔尔或巴林全国代替。海域界线不画。",
+      "precision_zh": "祖巴拉和贾南没有轮廓。哈瓦尔另有一层。不用卡塔尔或巴林全国代替。海域界线不画。",
       "statements": [
         {
           "role": "control",
@@ -4323,30 +4323,6 @@
           "party": {
             "qid": "Q846",
             "zh": "卡塔尔"
-          }
-        },
-        {
-          "role": "control",
-          "from": "2001-03-16",
-          "text": "2001-03-16 判决确认巴林对哈瓦尔群岛的主权。1939 年英国决定的日子待考，不回贴。群岛不画。",
-          "sources": [
-            "https://www.icj-cij.org/case/87"
-          ],
-          "party": {
-            "qid": "Q398",
-            "zh": "巴林"
-          }
-        },
-        {
-          "role": "claim",
-          "from": "2001-03-16",
-          "text": "巴林对哈瓦尔群岛的主权以判决为准。这不包含贾南岛。",
-          "sources": [
-            "https://www.icj-cij.org/case/87"
-          ],
-          "party": {
-            "qid": "Q398",
-            "zh": "巴林"
           }
         },
         {
@@ -4462,20 +4438,25 @@
     {
       "id": "palmas",
       "name_zh": "帕尔马斯岛",
-      "geom": null,
-      "precision_zh": "小岛没有轮廓。不用印度尼西亚或菲律宾的国界代替。不画。",
+      "geom": "palmas",
+      "precision_zh": "印度尼西亚多边形里代表点在北纬 5.55、东经 126.60 的那一块。不是苏拉威西，也不是菲律宾。现代岸线。",
       "statements": [
         {
           "role": "control",
           "from": "1928-04-04",
-          "text": "1928-04-04 仲裁把帕尔马斯岛判给荷兰。岛不画。后来由印度尼西亚继承的日子待考，不回贴。",
+          "text": "1928-04-04 仲裁把帕尔马斯岛判给荷兰。填色是这一小岛。美国国务院把承认印度尼西亚独立记在 1949-12-28，从这一天起不再填荷兰。这不是岛上的交接仪式，标大致。",
           "sources": [
-            "https://legal.un.org/riaa/cases/vol_II/829-871.pdf"
+            "https://legal.un.org/riaa/cases/vol_II/829-871.pdf",
+            "https://history.state.gov/countries/indonesia"
           ],
           "party": {
             "qid": "Q55",
             "zh": "荷兰"
-          }
+          },
+          "until": "1949-12-28",
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "label": "荷兰实控，到承认印度尼西亚为止"
         },
         {
           "role": "claim",
@@ -4487,7 +4468,8 @@
           "party": {
             "qid": "Q55",
             "zh": "荷兰"
-          }
+          },
+          "until": "1949-12-28"
         },
         {
           "role": "recognition",
@@ -4502,20 +4484,23 @@
     {
       "id": "clipperton",
       "name_zh": "克利珀顿岛",
-      "geom": null,
-      "precision_zh": "岛没有单独轮廓。不用法国或墨西哥的国界代替。不画。",
+      "geom": "clipperton",
+      "precision_zh": "Natural Earth 单独的克利珀顿多边形。不是法国本土，也不是墨西哥。现代岸线。",
       "statements": [
         {
           "role": "control",
           "from": "1931-01-28",
-          "text": "1931-01-28 仲裁把克利珀顿岛判给法国。岛不画。",
+          "text": "1931-01-28 仲裁把克利珀顿岛判给法国。填色是这岛的现代岸线。更早的驻守日待考，不回贴。",
           "sources": [
             "https://legal.un.org/riaa/cases/vol_II/1105-1111.pdf"
           ],
           "party": {
             "qid": "Q142",
             "zh": "法国"
-          }
+          },
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "label": "法国实控"
         },
         {
           "role": "claim",
@@ -4604,6 +4589,615 @@
           "text": "1993-05-27 安理会第 833 号决议确认，划界委员会标定的是 1963-10-04 巴格达议定书里已有的边界，不是把领土从一方重新分给另一方。",
           "sources": [
             "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/93-95/Chapter%208/MIDDLE%20EAST/93-95_8-23-IRAQ%20AND%20KUWAIT.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hawar",
+      "name_zh": "哈瓦尔群岛",
+      "geom": "hawar",
+      "precision_zh": "巴林多边形里这一簇小岛。不含巴林主岛，也不含判给卡塔尔的贾南。现代岸线，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2001-03-16",
+          "text": "2001-03-16 判决确认巴林对哈瓦尔群岛的主权。1939 年英国决定的日子待考，不回贴。填色是这一簇岸线。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ],
+          "party": {
+            "qid": "Q398",
+            "zh": "巴林"
+          },
+          "draw": "fill",
+          "label": "巴林实控",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "1991-07-08",
+          "text": "卡塔尔在诉讼里主张哈瓦尔。更早的主张日待考，不回贴。判决还没有作出。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ],
+          "until": "2001-03-16",
+          "party": {
+            "qid": "Q846",
+            "zh": "卡塔尔"
+          },
+          "draw": "dash",
+          "label": "卡塔尔声索，不是实控"
+        },
+        {
+          "role": "claim",
+          "from": "2001-03-16",
+          "text": "巴林对哈瓦尔群岛的主权以判决为准。这不包含贾南岛。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ],
+          "party": {
+            "qid": "Q398",
+            "zh": "巴林"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "2001-03-16",
+          "text": "判决终局且有拘束力。贾南岛包括哈德贾南判给卡塔尔，不在这层轮廓里。海域界线不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beagle_islands",
+      "name_zh": "皮克顿、努埃瓦和伦诺克斯",
+      "geom": "beagle_islands",
+      "precision_zh": "智利多边形里这三块。不含纳瓦里诺，也不画 1984 年条约的海域界。现代岸线。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1985-05-02",
+          "text": "1984-11-29 条约于 1985-05-02 生效。三岛用智利岸线填色。1977-02-18 裁决已经把三岛判给智利，阿根廷曾拒绝该裁决。更早的驻守日待考，不回贴。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-English.pdf",
+            "https://legal.un.org/riaa/cases/vol_XXI/53-264.pdf"
+          ],
+          "party": {
+            "qid": "Q298",
+            "zh": "智利"
+          },
+          "draw": "fill",
+          "label": "智利实控",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "1971-07-22",
+          "text": "1971-07-22 仲裁协定里阿根廷请求把三岛判给自己。裁决还没有作出。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXI/53-264.pdf"
+          ],
+          "until": "1977-02-18",
+          "party": {
+            "qid": "Q414",
+            "zh": "阿根廷"
+          },
+          "draw": "dash",
+          "label": "阿根廷声索，不是实控"
+        },
+        {
+          "role": "claim",
+          "from": "1977-02-18",
+          "until": "1978-01-25",
+          "party": {
+            "qid": "Q414",
+            "zh": "阿根廷"
+          },
+          "draw": "dash",
+          "label": "阿根廷声索，不是实控",
+          "text": "1977-02-18 裁决把三岛判给智利。阿根廷还没有宣布裁决无效。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXI/53-264.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1978-01-25",
+          "until": "1985-05-02",
+          "party": {
+            "qid": "Q414",
+            "zh": "阿根廷"
+          },
+          "draw": "dash",
+          "label": "阿根廷声索，不是实控",
+          "text": "1978-01-25 和 01-26 的照会里阿根廷宣布 1977 年裁决无效，智利不接受这种宣布。条约还没生效。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXI/53-264.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1985-05-02",
+          "text": "智利的主权以 1977-02-18 裁决和 1985-05-02 生效的条约为准。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-English.pdf",
+            "https://legal.un.org/riaa/cases/vol_XXI/53-264.pdf"
+          ],
+          "party": {
+            "qid": "Q298",
+            "zh": "智利"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1985-05-02",
+          "text": "条约第 7 条从贝格尔水道已有界线的东端画海域界，第 14 条写明界线是最终的。海域线不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-English.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hanish",
+      "name_zh": "祖盖尔-哈尼什",
+      "geom": "hanish",
+      "precision_zh": "也门多边形里位置对上大哈尼什和祖盖尔的两块。小哈尼什及裁决点名的小岛没有逐一分开，大致。厄立特里亚的岛不在这里。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1998-10-09",
+          "text": "1998-10-09 裁决把祖盖尔-哈尼什群判给也门。填色是这两块岸线。1995 年冲突里谁驻哪一座，待考，不回贴。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"
+          ],
+          "party": {
+            "qid": "Q805",
+            "zh": "也门"
+          },
+          "draw": "fill",
+          "label": "也门实控",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "1996-10-03",
+          "text": "1996-10-03 仲裁协定把岛屿主权提交裁决。厄立特里亚主张这一群。裁决还没有作出。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"
+          ],
+          "until": "1998-10-09",
+          "party": {
+            "qid": "Q986",
+            "zh": "厄立特里亚"
+          },
+          "draw": "dash",
+          "label": "厄立特里亚声索，不是实控"
+        },
+        {
+          "role": "claim",
+          "from": "1998-10-09",
+          "text": "也门对祖盖尔-哈尼什群的主权以裁决主文第 4 项为准。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"
+          ],
+          "party": {
+            "qid": "Q805",
+            "zh": "也门"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1998-10-09",
+          "text": "同一裁决把穆哈巴卡群岛、海科克群岛和西南岩礁判给厄立特里亚，把杰贝勒泰尔和祖拜尔群判给也门。那些岛不在这层轮廓里。传统捕鱼不改写成主权。海域界不画。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abu_musa",
+      "name_zh": "阿布穆萨",
+      "geom": "abu_musa",
+      "precision_zh": "整岛岸线。1971 年备忘录只约定伊朗进驻其中一块，分界图没有收进几何。不把整岛填成一方。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1971-11-30",
+          "text": "1971-11-30 伊朗军队进驻约定区域，沙迦保留其余部分。双方都没有放弃主权主张。分界不在图上，不填色。后来是否改成整岛由一方管，日子待考，不回贴。",
+          "sources": [
+            "https://api.parliament.uk/historic-hansard/commons/1971/dec/06/the-gulf",
+            "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028035885f"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1971-11-18",
+          "text": "备忘录写明伊朗不放弃对阿布穆萨的主张，也不承认对方的主张。虚线是整岛，不是约定的驻军区。",
+          "sources": [
+            "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028035885f",
+            "https://api.parliament.uk/historic-hansard/commons/1971/dec/06/the-gulf"
+          ],
+          "party": {
+            "qid": "Q794",
+            "zh": "伊朗"
+          },
+          "draw": "dash",
+          "label": "双方声索，不是整岛实控"
+        },
+        {
+          "role": "claim",
+          "from": "1971-12-02",
+          "text": "1971-12-02 起由阿拉伯联合酋长国接过沙迦一侧的主张。备忘录写明这一侧也不放弃主张。",
+          "sources": [
+            "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028035885f"
+          ],
+          "party": {
+            "qid": "Q878",
+            "zh": "阿拉伯联合酋长国"
+          },
+          "draw": "dash",
+          "label": "阿联酋声索，不是整岛实控"
+        },
+        {
+          "role": "recognition",
+          "from": "1971-12-02",
+          "text": "联合国条约登记写交换信件于 1971-12-02 因国家继承生效。这不是把主权判给一方。大通布、小通布不在这岛上。",
+          "sources": [
+            "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028035885f",
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/69-71/Chapter%208/69-71_08-14-Question%20concerning%20the%20islands%20of%20Abu%20Musa%2C%20the%20Greater%20Tunb%20and%20the%20Lesser%20Tunbpdf.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greater_tunb",
+      "name_zh": "大通布",
+      "geom": "greater_tunb",
+      "precision_zh": "微型岛里这一块。不含阿布穆萨。小通布没有轮廓，不在这里。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1971-11-30",
+          "text": "1971-11-30 伊朗军队登陆大通布。英国外交大臣次日在下院说明，通布没有谈成协议。填色是这岛。",
+          "sources": [
+            "https://api.parliament.uk/historic-hansard/commons/1971/dec/06/the-gulf",
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/69-71/Chapter%208/69-71_08-14-Question%20concerning%20the%20islands%20of%20Abu%20Musa%2C%20the%20Greater%20Tunb%20and%20the%20Lesser%20Tunbpdf.pdf"
+          ],
+          "party": {
+            "qid": "Q794",
+            "zh": "伊朗"
+          },
+          "draw": "fill",
+          "label": "伊朗实控",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "1971-12-02",
+          "text": "阿拉伯联合酋长国继续主张大通布。1971-12-02 以前是拉斯海马，不把那几天写成阿联酋。虚线不是实控。",
+          "sources": [
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/69-71/Chapter%208/69-71_08-14-Question%20concerning%20the%20islands%20of%20Abu%20Musa%2C%20the%20Greater%20Tunb%20and%20the%20Lesser%20Tunbpdf.pdf",
+            "https://api.parliament.uk/historic-hansard/commons/1971/dec/06/the-gulf"
+          ],
+          "party": {
+            "qid": "Q878",
+            "zh": "阿拉伯联合酋长国"
+          },
+          "draw": "dash",
+          "label": "阿联酋声索，不是实控"
+        },
+        {
+          "role": "recognition",
+          "from": "1971-12-03",
+          "text": "安理会讨论了 11 月 30 日的登陆。没有把主权判给一方的决议收进本层。",
+          "sources": [
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/69-71/Chapter%208/69-71_08-14-Question%20concerning%20the%20islands%20of%20Abu%20Musa%2C%20the%20Greater%20Tunb%20and%20the%20Lesser%20Tunbpdf.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesser_tunb",
+      "name_zh": "小通布",
+      "geom": null,
+      "precision_zh": "没有对应的小岛轮廓。不用大通布或阿布穆萨代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1971-11-30",
+          "text": "1971-11-30 伊朗军队也登陆了小通布。岛不画。",
+          "sources": [
+            "https://api.parliament.uk/historic-hansard/commons/1971/dec/06/the-gulf",
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/69-71/Chapter%208/69-71_08-14-Question%20concerning%20the%20islands%20of%20Abu%20Musa%2C%20the%20Greater%20Tunb%20and%20the%20Lesser%20Tunbpdf.pdf"
+          ],
+          "party": {
+            "qid": "Q794",
+            "zh": "伊朗"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1971-12-02",
+          "text": "阿拉伯联合酋长国继续主张小通布。这不是实控。不画。",
+          "sources": [
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/69-71/Chapter%208/69-71_08-14-Question%20concerning%20the%20islands%20of%20Abu%20Musa%2C%20the%20Greater%20Tunb%20and%20the%20Lesser%20Tunbpdf.pdf"
+          ],
+          "party": {
+            "qid": "Q878",
+            "zh": "阿拉伯联合酋长国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1971-12-03",
+          "text": "与大通布同一天进入安理会讨论。没有裁决。",
+          "sources": [
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/69-71/Chapter%208/69-71_08-14-Question%20concerning%20the%20islands%20of%20Abu%20Musa%2C%20the%20Greater%20Tunb%20and%20the%20Lesser%20Tunbpdf.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heixiazi",
+      "name_zh": "黑瞎子岛",
+      "geom": null,
+      "precision_zh": "补充协定把界线画过岛上，不是整岛。示意图没有收进几何。不用黑龙江或哈巴罗夫斯克代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2005-06-02",
+          "text": "2004-10-14 补充协定于 2005-06-02 生效。界线从第 10/2 界点起到第 10/6 界点画在黑瞎子岛上，所以不是整岛划给一方。这一天还不是界桩揭幕。不画。占领开始日待考，不回贴。",
+          "sources": [
+            "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhgjty/ldbjty/202303/P020230320538049906247.pdf"
+          ],
+          "until": "2008-10-14"
+        },
+        {
+          "role": "control",
+          "from": "2008-10-14",
+          "text": "2008-10-14 界桩揭幕，两国外交换文确认东段补充叙述议定书生效，边防按勘定的线执勤。中国一侧没有单独轮廓，不把整岛填成中国或俄罗斯。",
+          "sources": [
+            "https://web.archive.org/web/20200218181258/http:/www.gov.cn/jrzg/2008-10/14/content_1120513.htm",
+            "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhgjty/ldbjty/202303/P020230320538049906247.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2005-06-02",
+          "text": "中国一侧以补充协定的岛上界线为准。整岛不是声索范围。不画。",
+          "sources": [
+            "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhgjty/ldbjty/202303/P020230320538049906247.pdf"
+          ],
+          "party": {
+            "qid": "Q148",
+            "zh": "中华人民共和国"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "2005-06-02",
+          "text": "俄罗斯一侧以同一条岛上界线为准。不画。",
+          "sources": [
+            "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhgjty/ldbjty/202303/P020230320538049906247.pdf"
+          ],
+          "party": {
+            "qid": "Q159",
+            "zh": "俄罗斯"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "2005-06-02",
+          "text": "协定附图里黑瞎子岛地区示意图标约 335 平方公里，阿巴该图洲渚示意图标约 62 平方公里。图略，两处都不画。这不是把示意图上的全部面积划给一方。",
+          "sources": [
+            "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhgjty/ldbjty/202303/P020230320538049906247.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_kz_border",
+      "name_zh": "中哈国界",
+      "geom": null,
+      "precision_zh": "协定写的是界线走向。没有收进几何。不用新疆或哈萨克斯坦全国代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1995-09-11",
+          "text": "1994-04-26 协定于 1995-09-11 生效。第 15 至 16、第 48 至 49 界点两段还没定。线不画。",
+          "sources": [
+            "https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhgjty/ldbjty/202303/P020230320537155761992.pdf"
+          ],
+          "until": "1997-09-24"
+        },
+        {
+          "role": "control",
+          "from": "1997-09-24",
+          "text": "1997-09-24 第一份补充协定。另一段还没签。线不画。",
+          "sources": [
+            "https://www.mfa.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/200904/t20090409_9867602.shtml",
+            "https://newyork.china-consulate.gov.cn/xw/200508/t20050831_4229589.htm"
+          ],
+          "until": "1998-07-04"
+        },
+        {
+          "role": "control",
+          "from": "1998-07-04",
+          "text": "1998-07-04 第二份补充协定。线仍然不画。哪一段换了实际管辖，待考。",
+          "sources": [
+            "https://www.mfa.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/200904/t20090409_9867602.shtml",
+            "https://newyork.china-consulate.gov.cn/xw/200508/t20050831_4229589.htm"
+          ],
+          "until": "2003-07-29"
+        },
+        {
+          "role": "control",
+          "from": "2003-07-29",
+          "text": "2002 年 5 月的勘界议定书于 2003-07-29 生效。地块轮廓不在本层，不画。",
+          "sources": [
+            "https://www.chinanews.com.cn/n/2003-09-26/26/351251.html",
+            "https://newyork.china-consulate.gov.cn/xw/200508/t20050831_4229589.htm"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2003-07-29",
+          "text": "议定书生效不等于把新疆或哈萨克斯坦全国重画一遍。",
+          "sources": [
+            "https://www.chinanews.com.cn/n/2003-09-26/26/351251.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_kg_border",
+      "name_zh": "中吉国界",
+      "geom": null,
+      "precision_zh": "协定写的是界线走向。没有收进几何。不用新疆或吉尔吉斯斯坦全国代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1996-07-04",
+          "text": "1996-07-04 国界协定。补充协定还没签。线不画。批准生效的日子待考。",
+          "sources": [
+            "https://www.mfa.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/200904/t20090409_9867602.shtml",
+            "https://newyork.china-consulate.gov.cn/xw/200508/t20050831_4229589.htm"
+          ],
+          "until": "1999-08-26"
+        },
+        {
+          "role": "control",
+          "from": "1999-08-26",
+          "text": "1999-08-26 补充协定。线不画。移交地块的轮廓待考。批准生效的日子仍待考。",
+          "sources": [
+            "https://www.mfa.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/200904/t20090409_9867602.shtml",
+            "https://newyork.china-consulate.gov.cn/xw/200508/t20050831_4229589.htm"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1999-08-26",
+          "text": "补充协定不是把一国全境划给另一方。",
+          "sources": [
+            "https://www.mfa.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/200904/t20090409_9867602.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cn_tj_border",
+      "name_zh": "中塔国界",
+      "geom": null,
+      "precision_zh": "协定写的是界线走向。没有收进几何。不用新疆或塔吉克斯坦全国代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1999-08-13",
+          "text": "1999-08-13 国界协定。补充协定还没签。线不画。",
+          "sources": [
+            "https://www.mfa.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/200904/t20090409_9867602.shtml",
+            "https://newyork.china-consulate.gov.cn/xw/200508/t20050831_4229589.htm"
+          ],
+          "until": "2002-05-17"
+        },
+        {
+          "role": "control",
+          "from": "2002-05-17",
+          "text": "2002-05-17 补充协定。线不画。哪一块换了实际管辖，待考。不写未经协定正文核对的面积。",
+          "sources": [
+            "https://www.mfa.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/200904/t20090409_9867602.shtml",
+            "https://newyork.china-consulate.gov.cn/xw/200508/t20050831_4229589.htm"
+          ],
+          "until": "2010-04-27"
+        },
+        {
+          "role": "recognition",
+          "from": "2010-04-27",
+          "text": "2010-04-27 签署勘界议定书。表上没有另写生效日的，标待考。线仍然不画。",
+          "sources": [
+            "https://www.mfa.gov.cn/ziliao_674904/tytj_674911/tyfg_674913/201104/t20110402_9867640.shtml"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bolivia_sea",
+      "name_zh": "玻利维亚出海口",
+      "geom": null,
+      "precision_zh": "判决没有划出一条出海走廊。不用智利海岸或玻利维亚全国代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2018-10-01",
+          "text": "2018-10-01 判决没有把任何海岸交给玻利维亚。不把智利的海岸写成玻利维亚实际控制。不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/153",
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/153/153-20181001-JUD-01-00-EN.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2018-10-01",
+          "text": "玻利维亚主张一条主权出海口。判决没有支持必须谈判出让这条出海口的法律义务。不画。",
+          "sources": [
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/153/153-20181001-JUD-01-00-EN.pdf"
+          ],
+          "party": {
+            "qid": "Q750",
+            "zh": "玻利维亚"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "2018-10-01",
+          "text": "主文第 177 段第 (1) 项：智利没有承担谈判给予玻利维亚主权出海口的法律义务。法院同时写明，这不妨碍双方以后继续商量。1904 年和约不在这里重画。",
+          "sources": [
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/153/153-20181001-JUD-01-00-EN.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tiwinza",
+      "name_zh": "蒂温萨",
+      "geom": null,
+      "precision_zh": "一平方公里的私有地。没有轮廓。不用秘鲁或厄瓜多尔全国代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1998-10-26",
+          "text": "1998-10-26《巴西利亚总统纪要》记边界分歧已经解决。蒂温萨的主权仍是秘鲁。中心一平方公里给厄瓜多尔做私有产权，不是主权。不画。产权文书的日子待考。",
+          "sources": [
+            "https://planbinacional.org.ec/wp-content/uploads/2016/03/1-acuerdo-de-paz.pdf"
+          ],
+          "party": {
+            "qid": "Q419",
+            "zh": "秘鲁"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1998-10-26",
+          "text": "厄瓜多尔得到的是私有产权，不能转让，也不能驻军警。这不是主权声索已经胜出。",
+          "sources": [
+            "https://planbinacional.org.ec/wp-content/uploads/2016/03/1-acuerdo-de-paz.pdf"
+          ],
+          "party": {
+            "qid": "Q736",
+            "zh": "厄瓜多尔"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1998-10-26",
+          "text": "纪要写保证国 1998-10-23 的意见是最终的，双方要按它完成地面标定。界线不在本层。这不是把一段国界划给厄瓜多尔。",
+          "sources": [
+            "https://planbinacional.org.ec/wp-content/uploads/2016/03/1-acuerdo-de-paz.pdf"
           ]
         }
       ]

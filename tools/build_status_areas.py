@@ -52,6 +52,8 @@ SPECS = {
     "bajo_nuevo": ("admin0", ["BJN"]),
     "serranilla": ("admin0", ["SER"]),
     "belize": ("admin0", ["BLZ"]),
+    # 克利珀顿是单独的国家多边形，不是法国本土。
+    "clipperton": ("admin0", ["CLP"]),
     "paracel": ("admin1", ["CN-X01~"]),
     "spratly": ("admin0", ["PGA"]),
     # 今下莱茵、上莱茵、摩泽尔。贝尔福不在上莱茵省。孚日省被割的两个县不在这里。
@@ -151,6 +153,49 @@ def dokdo():
     return minor_in(box(131.80, 37.20, 131.95, 37.30), 1)
 
 
+def country_parts(code, bb, min_parts):
+    """某国多边形里，代表点落在框内、面积小于 0.2 的碎块。不用该国本土。"""
+    fs = [f for f in features("ne_10m_admin_0_countries.geojson") if f["properties"].get("ADM0_A3") == code]
+    parts = []
+    for f in fs:
+        for p in _parts(shape(f["geometry"])):
+            if p.area < 0.2 and bb.contains(p.representative_point()):
+                parts.append(p)
+    if len(parts) < min_parts:
+        raise SystemExit(f"{code} parts in {bb.bounds}: {len(parts)}")
+    return make_valid(unary_union(parts))
+
+
+def palmas():
+    """帕尔马斯岛（米昂阿斯）。印度尼西亚多边形里这一块，不是苏拉威西或棉兰老。"""
+    return country_parts("IDN", box(126.50, 5.50, 126.70, 5.62), 1)
+
+
+def hawar():
+    """哈瓦尔群岛。巴林多边形里这一簇，不含巴林主岛，也不含贾南。"""
+    return country_parts("BHR", box(50.55, 25.45, 51.05, 25.95), 4)
+
+
+def beagle_islands():
+    """皮克顿、努埃瓦、伦诺克斯。智利多边形里这三块，不含纳瓦里诺。"""
+    return country_parts("CHL", box(-67.15, -55.40, -66.40, -54.95), 3)
+
+
+def hanish():
+    """大哈尼什和祖盖尔。也门多边形里这两块。小哈尼什没有单独分开。"""
+    return country_parts("YEM", box(42.50, 13.50, 43.00, 14.20), 2)
+
+
+def abu_musa():
+    """阿布穆萨。整岛岸线。1971 年备忘录只让伊朗进驻其中一块，分界不在这图上。"""
+    return minor_in(box(55.00, 25.84, 55.07, 25.91), 1)
+
+
+def greater_tunb():
+    """大通布。微型岛里这一块，不含阿布穆萨。小通布没有轮廓。"""
+    return minor_in(box(55.27, 26.23, 55.34, 26.30), 1)
+
+
 def _wedge(lon0, lon1):
     """南纬 60 度到南极点的经度扇区。lon0 < lon1，不跨日期变更线。"""
     n = max(4, int(abs(lon1 - lon0)))
@@ -240,6 +285,12 @@ def main():
         ("habomai_shikotan", habomai_shikotan(), "Natural Earth 1:10m Kuril fragments south of 43.95N"),
         ("senkaku", senkaku(), "Natural Earth 1:10m minor islands, Senkaku/Diaoyu cluster"),
         ("dokdo", dokdo(), "Natural Earth 1:10m minor island, Liancourt Rocks"),
+        ("palmas", palmas(), "Natural Earth 1:10m Indonesia fragment at Miangas"),
+        ("hawar", hawar(), "Natural Earth 1:10m Bahrain fragments of the Hawar group"),
+        ("beagle_islands", beagle_islands(), "Natural Earth 1:10m Chile fragments, Picton Nueva Lennox"),
+        ("hanish", hanish(), "Natural Earth 1:10m Yemen fragments, Greater Hanish and Zuqar"),
+        ("abu_musa", abu_musa(), "Natural Earth 1:10m minor island, Abu Musa"),
+        ("greater_tunb", greater_tunb(), "Natural Earth 1:10m minor island, Greater Tunb"),
         ("ant_uk", antarctic_sector([(-80, -20)]), "NE Antarctica land inside 20W-80W"),
         ("ant_ar", antarctic_sector([(-74, -25)]), "NE Antarctica land inside 25W-74W"),
         ("ant_cl", antarctic_sector([(-90, -53)]), "NE Antarctica land inside 53W-90W"),
