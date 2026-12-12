@@ -779,6 +779,151 @@ def apply_pca_admin(members: list[dict]) -> dict:
     return {"linked": linked}
 
 
+def _dated_members(path: Path, note_fn, role_col: bool = False) -> list[dict]:
+    members = []
+    for rec in read_tsv(path):
+        role = rec.get("role") or "成员国"
+        members.append({
+            "name": rec["name"] + "（表上名称）",
+            "from": rec["member_since"],
+            "track": "dated",
+            "hide_before": True,
+            "role": role,
+            "note": note_fn(rec),
+        })
+    return members
+
+
+def _drop_wrong_qid(members: list[dict], name: str, qid: str, why: str) -> None:
+    for member in members:
+        if member.get("name") == name and member.get("qid") == qid:
+            member.pop("qid", None)
+            member.pop("match", None)
+            note = member.get("note") or ""
+            if "编号：" in note:
+                note = note.split("编号：", 1)[0]
+            member["note"] = note + why
+
+
+def who_org() -> dict:
+    url = "https://apps.who.int/gb/bd/PDF/Members_WHO_updates_as_at_31May2018.pdf"
+    members = _dated_members(
+        SRC / "who_members.tsv",
+        lambda rec: (
+            f"世界卫生组织基本文件会员表（截至2018年5月31日）写 {rec['name']} 于 {rec['member_since']} 成为《组织法》缔约方"
+            + ("，身份是准会员。" if rec.get("role") == "准会员" else "。")
+            + "退出、暂停这一表没有写。"
+            f" {url}"
+        ),
+        role_col=True,
+    )
+    linked = link_polities(members, lambda m: True)
+    _drop_wrong_qid(
+        members,
+        "China（表上名称）",
+        "Q148",
+        "1946年成为缔约方的名称是 China，不是后来的中华人民共和国，不挂。",
+    )
+    if any(m.get("name") == "China（表上名称）" and not m.get("qid") for m in members):
+        linked["linked"] = sum(1 for m in members if m.get("qid"))
+        linked["unlinked"] = sum(1 for m in members if not m.get("qid"))
+    return {
+        "id": "who",
+        "zh": "世界卫生组织",
+        "en": "World Health Organization",
+        "type": "organization",
+        "type_zh": "正式国际组织",
+        "from": "1948-04-07",
+        "until": None,
+        "signed": None,
+        "effective": None,
+        "headquarters": [{
+            "from": "1948-04-07",
+            "text": "基本文件这一份没有写总部启用日。",
+        }],
+        "summary": (
+            "会员按基本文件里成为《组织法》缔约方的日子写入，表截至2018年5月31日。"
+            "1948年4月7日已有会员在这一天成为缔约方，名册从这一天起显示。"
+            "更早成为缔约方的国家不把组织提前到1946年。"
+            "这一表没有写退出和暂停。"
+        ),
+        "incomplete": True,
+        "list_note": (
+            f"写入{len(members)}行，其中准会员2行。2018年5月31日以后的新会员这一份没有，不补。"
+            f"加入日当天能唯一对上政权编号的有{linked['linked']}行，对不上的{linked['unlinked']}行不挂。"
+        ),
+        "sources": [{"label": "世界卫生组织基本文件会员表（2018-05-31）", "url": url}],
+        "members": members,
+    }
+
+
+def wto_org() -> dict:
+    url = "https://www.wto.org/english/res_e/booksp_e/sli_e/4WTOMembers.pdf"
+    members = _dated_members(
+        SRC / "wto_members.tsv",
+        lambda rec: (
+            f"《WTO法律文件状况》2021年版会员表写 {rec['name']} 的会籍日是 {rec['member_since']}。"
+            "关贸总协定1947年的加入日这一表没有，不另编。"
+            "脚注写2009年12月1日欧洲联盟接替欧洲共同体，会籍日仍是1995年1月1日，不另开一行。"
+            f" {url}"
+        ),
+    )
+    linked = link_polities(members, lambda m: True)
+    for name, why in (
+        ("Hong Kong, China（表上名称）", "香港是单独关税区，不挂到中国的政权编号上。"),
+        ("Macao, China（表上名称）", "澳门是单独关税区，不挂到中国的政权编号上。"),
+        ("Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu（表上名称）", "表上是单独关税区，不挂到中国或中华民国的政权编号上。"),
+        ("China, People's Republic of（表上名称）", ""),
+    ):
+        if name.startswith("China, People's Republic of"):
+            for member in members:
+                if member.get("name") == name and not member.get("qid"):
+                    member["qid"] = "Q148"
+                    member["match"] = ["Q148"]
+                    member["note"] += "表上写明 People's Republic of China，2001-12-11挂中华人民共和国。"
+            continue
+        if why:
+            for member in members:
+                if member.get("name") == name and member.get("qid"):
+                    member.pop("qid", None)
+                    member.pop("match", None)
+                    note = member.get("note") or ""
+                    if "编号：" in note:
+                        note = note.split("编号：", 1)[0]
+                    member["note"] = note + why
+    linked = {"linked": sum(1 for m in members if m.get("qid")), "unlinked": sum(1 for m in members if not m.get("qid"))}
+    return {
+        "id": "wto",
+        "zh": "世界贸易组织",
+        "en": "World Trade Organization",
+        "type": "organization",
+        "type_zh": "正式国际组织",
+        "from": "1995-01-01",
+        "until": None,
+        "signed": "1994-04-15",
+        "effective": "1995-01-01",
+        "headquarters": [{
+            "from": "1995-01-01",
+            "text": "这一份会员表没有写总部启用日。",
+        }],
+        "summary": (
+            "《WTO法律文件状况》写《建立世界贸易组织协定》1995年1月1日生效。"
+            "166个会员按该表的会籍日写入。"
+            "关贸总协定1947年缔约方的加入日这一表没有，不编。"
+            "退出和暂停这一表没有写。"
+        ),
+        "incomplete": True,
+        "list_note": (
+            "166行与该表的会员数一致。单独关税区不挂国家编号。"
+            "欧洲联盟一行的会籍日是1995年1月1日，脚注写2009年12月1日接替欧洲共同体。"
+            f"加入日当天能唯一对上政权编号的有{linked['linked']}行，对不上的{linked['unlinked']}行不挂。"
+            "关贸总协定的逐日名单仍缺。"
+        ),
+        "sources": [{"label": "WTO法律文件状况（2021）会员表", "url": url}],
+        "members": members,
+    }
+
+
 def nato_org() -> dict:
     page = "https://www.nato.int/cps/en/natohq/topics_52044.htm"
     founders = (
@@ -1113,6 +1258,8 @@ def main():
     )
 
     _upsert(data, nato_org(), "un")
+    _upsert(data, who_org(), "nato")
+    _upsert(data, wto_org(), "who")
 
     dip_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
