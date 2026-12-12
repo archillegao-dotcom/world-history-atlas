@@ -501,12 +501,220 @@
       "promulgated": null,
       "effective": "1987-02-02",
       "repealed": null,
-      "summary_zh": "官方公报所刊文本第18条第27款写明：本宪法经为此举行的全民投票以多数批准后立即生效，并取代以前的全部宪法。同一页写 Ratified: February 2, 1987。2月1日还不列入。1935年文本只证明制宪会议于1935年2月8日通过，没有写后来的施行日，所以不把2月8日写成已经生效。",
+      "summary_zh": "官方公报所刊文本第18条第27款写明：本宪法经为此举行的全民投票以多数批准后立即生效，并取代以前的全部宪法。同一页写 Ratified: February 2, 1987。2月1日还不列入。1935年2月8日是制宪会议通过日，不是施行日，见1935年条目。",
       "sources": [
         {"label": "菲律宾官方公报存档：1987年宪法第18条第27款及批准日", "url": "https://web.archive.org/web/2020/https://www.officialgazette.gov.ph/constitutions/1987-constitution/"},
         {"label": "菲律宾官方公报存档：1935年宪法证明制宪会议于1935年2月8日通过", "url": "https://web.archive.org/web/2020/https://www.officialgazette.gov.ph/constitutions/the-1935-constitution/"}
       ],
       "spans": [{"qid": "Q928", "from": "1987-02-02", "until": null}]
+    },
+    {
+      "id": "ext_mn_1924",
+      "title_zh": "1924年蒙古人民共和国宪法",
+      "title_orig": "Бүгд Найрамдах Монгол Ард Улсын Үндсэн хууль",
+      "kind": "formal",
+      "adopted": "1924-11-26",
+      "promulgated": null,
+      "effective": "1924-11-26",
+      "repealed": null,
+      "summary_zh": "国家法律信息库所刊文本末尾写明：于蒙古国第十四年、欧历十一月二十六日午后四时十七分，经国家第一届大呼拉尔第十四号决议第一条批准。页首也写1924年11月26日由第一届大呼拉尔批准。文本吩咐各机关宣示，没有另写一个更晚的施行日。本图从批准日列入。11月25日地图上仍是博克多汗国，不列入。1940年6月30日起由下一部宪法取代。",
+      "sources": [
+        {"label": "蒙古国家法律信息库：1924年宪法的批准时刻", "url": "https://legalinfo.mn/api/front/cons-detail-1924.html"}
+      ],
+      "spans": [{"qid": "Q212056", "from": "1924-11-26", "until": "1940-06-30"}]
+    },
+    {
+      "id": "ext_mn_1940",
+      "title_zh": "1940年蒙古人民共和国宪法",
+      "title_orig": "Бүгд Найрамдах Монгол Ард Улсын Үндсэн хууль",
+      "kind": "formal",
+      "adopted": "1940-06-30",
+      "promulgated": null,
+      "effective": "1940-06-30",
+      "repealed": null,
+      "summary_zh": "同一法律库所刊文本末尾写明：1940年6月30日经国家第八届大呼拉尔批准。没有另写一个更晚的施行日。6月29日仍列1924年宪法。1960年7月6日起由下一部宪法取代。",
+      "sources": [
+        {"label": "蒙古国家法律信息库：1940年宪法末尾的批准日", "url": "https://legalinfo.mn/api/front/cons-detail-1940.html"}
+      ],
+      "spans": [{"qid": "Q212056", "from": "1940-06-30", "until": "1960-07-06"}]
+    },
+    {
+      "id": "ext_mn_1960",
+      "title_zh": "1960年蒙古人民共和国宪法",
+      "title_orig": "Бүгд Найрамдах Монгол Ард Улсын Үндсэн хууль",
+      "kind": "formal",
+      "adopted": "1960-07-06",
+      "promulgated": null,
+      "effective": "1960-07-06",
+      "repealed": null,
+      "summary_zh": "国家法律信息库在文本前写明：第三部宪法于1960年7月6日批准。文本自己的落款只写1960年和乌兰巴托，没有另写施行日。本图采用同一页写出的7月6日。7月5日仍列1940年宪法。1992年2月12日12时起由蒙古国宪法施行，不再列入。",
+      "sources": [
+        {"label": "蒙古国家法律信息库：1960年宪法的批准日", "url": "https://legalinfo.mn/api/front/cons-detail-1960.html"}
+      ],
+      "spans": [{"qid": "Q212056", "from": "1960-07-06", "until": "1992-02-12"}]
+    },
+    {
+      "id": "ext_ph_1935",
+      "title_zh": "1935年菲律宾宪法",
+      "title_orig": "Constitution of the Philippines",
+      "kind": "formal",
+      "adopted": "1935-02-08",
+      "promulgated": null,
+      "effective": "1935-11-15",
+      "repealed": null,
+      "summary_zh": "官方公报存档所刊文本由制宪会议主席克拉罗·M·雷克托证明：本宪法于1935年2月8日由制宪会议通过。最高法院电子图书馆所刊文本写明，除过渡条款等所列者外，各条在菲律宾自治领就职以前不生效。美国第2148号公告写明：该公告于1935年11月15日在马尼拉公布时生效，公布之时原政府终止，自治领政府依照该宪法取得其权利、特权、权力和职责。2月8日还不列入。1973年1月17日起由下一部宪法取代。",
+      "sources": [
+        {"label": "菲律宾官方公报存档：1935年2月8日通过的证明", "url": "https://web.archive.org/web/2020/https://www.officialgazette.gov.ph/constitutions/the-1935-constitution/"},
+        {"label": "菲律宾最高法院电子图书馆：1935年宪法在自治领就职前不生效", "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/3/352"},
+        {"label": "法律数据库所刊美国第2148号公告：1935年11月15日在马尼拉公布", "url": "https://www.lawphil.net/executive/proc/proc1935/proc_2148_1935.html"}
+      ],
+      "spans": [{"qid": "Q928", "from": "1935-11-15", "until": "1973-01-17"}]
+    },
+    {
+      "id": "ext_ph_1973",
+      "title_zh": "1973年菲律宾共和国宪法",
+      "title_orig": "The 1973 Constitution of the Republic of the Philippines",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1973-01-17",
+      "effective": "1973-01-17",
+      "repealed": null,
+      "summary_zh": "最高法院电子图书馆所刊文本第17条第16款写明：本宪法经为此举行的全民投票以多数批准后立即生效，并取代1935年宪法及其全部修正案。同页接着写：人民于1973年1月10日至15日的公投中批准，结果由第1102号公告于1973年1月17日宣布，本宪法自1973年1月17日中午起完全生效。本图只有整日，从1月17日起列入，并写明法定时刻是当天中午。1月16日仍列1935年宪法。1987年2月2日起由下一部宪法取代。",
+      "sources": [
+        {"label": "菲律宾最高法院电子图书馆：1973年宪法自1月17日中午完全生效", "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/3/354"}
+      ],
+      "spans": [{"qid": "Q928", "from": "1973-01-17", "until": "1987-02-02"}],
+      "phases": [
+        {"from": "1973-01-17", "until": "1987-02-02", "force_zh": "从1月17日列入", "force_note": "文本把完全生效写在当天中午。本图没有小时，整日列入。"}
+      ]
+    },
+    {
+      "id": "ext_kp_1948",
+      "title_zh": "1948年朝鲜民主主义人民共和国宪法",
+      "title_orig": "조선민주주의인민공화국 헌법",
+      "kind": "formal",
+      "adopted": "1948-09-08",
+      "promulgated": null,
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "国史编撰委员会所刊《朝鲜中央年鉴》1950年版摘录的说明写：这是1948年9月8日最高人民会议对宪法草案完成一至三读后全体一致通过的宪法。年鉴摘录本身没有另写施行日。9月8日平壤点到的是北朝鲜人民委员会，不把这部宪法套到那里。地图上的朝鲜民主主义人民共和国从9月9日起，这一天起列入，不把9月9日写成宪法文本里的施行日。1972年12月27日起由社会主义宪法取代。",
+      "sources": [
+        {"label": "国史编撰委员会：1948年9月8日通过的宪法", "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_152_0020"}
+      ],
+      "spans": [{"qid": "Q423", "from": "1948-09-09", "until": "1972-12-27"}]
+    },
+    {
+      "id": "ext_kp_1972",
+      "title_zh": "1972年朝鲜民主主义人民共和国社会主义宪法",
+      "title_orig": "조선민주주의인민공화국 사회주의헌법",
+      "kind": "formal",
+      "adopted": "1972-12-27",
+      "promulgated": "1972-12-27",
+      "effective": "1972-12-27",
+      "repealed": null,
+      "summary_zh": "同一机构所刊文本末尾写：1972年12月27日公布。说明写明这一天由最高人民会议第五届第一次会议全体赞成通过。没有另写一个更晚的施行日。12月26日仍列1948年宪法。后来的修改补充不是本页写成的另一部宪法，本图不另划一段。",
+      "sources": [
+        {"label": "国史编撰委员会：1972年12月27日公布的社会主义宪法", "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_152_0030"}
+      ],
+      "spans": [{"qid": "Q423", "from": "1972-12-27", "until": null}]
+    },
+    {
+      "id": "ext_ir_1979",
+      "title_zh": "1979年伊朗伊斯兰共和国宪法",
+      "title_orig": "Constitution of the Islamic Republic of Iran",
+      "kind": "formal",
+      "adopted": "1979-12-03",
+      "promulgated": null,
+      "effective": "1979-12-03",
+      "repealed": null,
+      "summary_zh": "宪法监护委员会英文页写明：这部宪法于1979年12月2日和3日经公投通过并生效，取代1906年宪法。同页写每年12月3日是宪法日，并写1989年7月28日修订过一次。修订不是新的一部宪法。公投占了两天，本图从12月3日起列入。12月2日还不列入。3月29日至30日的公投是伊斯兰共和国政体的公投，不是这部宪法的通过日。1906年文本的公历月日仍没有打开。",
+      "sources": [
+        {"label": "伊朗宪法监护委员会：1979年12月2日和3日公投通过并生效", "url": "https://www.shora-gc.ir/en/news/143/iran-commemorates-constitution-day"}
+      ],
+      "spans": [{"qid": "Q794", "from": "1979-12-03", "until": null}]
+    },
+    {
+      "id": "ext_vn_1946",
+      "title_zh": "1946年越南民主共和国宪法",
+      "title_orig": "Hiến pháp năm 1946",
+      "kind": "formal",
+      "adopted": "1946-11-09",
+      "promulgated": null,
+      "effective": "1946-11-09",
+      "repealed": null,
+      "summary_zh": "政府门户所附正式文本写明：越南民主共和国国会于1946年11月9日通过。文本没有另写一个更晚的施行日。这一天河内点到的是法兰西第四共和国，不把这部宪法套到法国。只挂在越南民主共和国。1959年12月31日起由下一部宪法取代。",
+      "sources": [
+        {"label": "越南政府门户：1946年宪法，1946年11月9日通过", "url": "https://vanban.chinhphu.vn/?classid=1&docid=5803&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附文本", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/5826_hp1qh.rtf"}
+      ],
+      "spans": [{"qid": "Q172640", "from": "1946-11-09", "until": "1959-12-31"}]
+    },
+    {
+      "id": "ext_vn_1959",
+      "title_zh": "1959年越南民主共和国宪法",
+      "title_orig": "Hiến pháp năm 1959",
+      "kind": "formal",
+      "adopted": "1959-12-31",
+      "promulgated": null,
+      "effective": "1959-12-31",
+      "repealed": null,
+      "summary_zh": "政府门户把这部法律编为1960年宪法，颁布日栏写1960年1月1日。所附文本写明：国会第一届第十一次会议于1959年12月31日15时50分通过。1月1日没有写在文本里，本图不把它当成另一个施行日，从通过日列入。12月30日仍列1946年宪法。地图上的政权于1976年7月3日起换成今名，同一部宪法继续列入，直到1980年12月18日下一部宪法通过。",
+      "sources": [
+        {"label": "越南政府门户：1960年宪法条目，文本写1959年12月31日通过", "url": "https://vanban.chinhphu.vn/?classid=1&docid=2497&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附文本", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/2497_hp1qh.rtf"}
+      ],
+      "spans": [
+        {"qid": "Q172640", "from": "1959-12-31", "until": "1976-07-03"},
+        {"qid": "Q881", "from": "1976-07-03", "until": "1980-12-18"}
+      ]
+    },
+    {
+      "id": "ext_vn_1980",
+      "title_zh": "1980年越南宪法",
+      "title_orig": "Hiến pháp năm 1980",
+      "kind": "formal",
+      "adopted": "1980-12-18",
+      "promulgated": null,
+      "effective": "1980-12-18",
+      "repealed": null,
+      "summary_zh": "政府门户颁布日栏写1980年12月19日。所附文本写明：国会第六届第七次会议于1980年12月18日15时25分通过。12月19日没有写在文本里，本图从通过日列入。12月17日仍列1959年宪法。1992年4月15日起由下一部宪法取代。",
+      "sources": [
+        {"label": "越南政府门户：1980年宪法，文本写12月18日通过", "url": "https://vanban.chinhphu.vn/?classid=1&docid=154&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附文本", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/154_hp248qh.rtf"}
+      ],
+      "spans": [{"qid": "Q881", "from": "1980-12-18", "until": "1992-04-15"}]
+    },
+    {
+      "id": "ext_vn_1992",
+      "title_zh": "1992年越南宪法",
+      "title_orig": "Hiến pháp năm 1992",
+      "kind": "formal",
+      "adopted": "1992-04-15",
+      "promulgated": null,
+      "effective": "1992-04-15",
+      "repealed": null,
+      "summary_zh": "政府门户颁布日栏写1992年4月18日。所附文本写明：国会第八届第十一次会议于1992年4月15日11时45分通过。4月18日没有写在文本里，本图从通过日列入。4月14日仍列1980年宪法。2013年11月28日起按政府门户的颁布日栏改列下一部；那部扫描件没有读出通过句，见2013年条目。",
+      "sources": [
+        {"label": "越南政府门户：1992年宪法，文本写4月15日通过", "url": "https://vanban.chinhphu.vn/?classid=1&docid=1671&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附文本", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2006/07/89146_hp68qh.doc"}
+      ],
+      "spans": [{"qid": "Q881", "from": "1992-04-15", "until": "2013-11-28"}]
+    },
+    {
+      "id": "ext_vn_2013",
+      "title_zh": "2013年越南宪法",
+      "title_orig": "Hiến pháp năm 2013",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "2013-11-28",
+      "effective": "2013-11-28",
+      "repealed": null,
+      "summary_zh": "政府门户颁布日栏写2013年11月28日。所附PDF是扫描件，文字层是空的，没有读出通过的日子和钟点。本图从门户写出的颁布日列入，不另编一个更早的通过日。11月27日仍列1992年宪法。",
+      "sources": [
+        {"label": "越南政府门户：2013年宪法颁布日栏", "url": "https://vanban.chinhphu.vn/?classid=1&docid=171264&pageid=27160&typegroupid=1"},
+        {"label": "政府门户所附扫描件", "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/12/hp.pdf"}
+      ],
+      "spans": [{"qid": "Q881", "from": "2013-11-28", "until": null}]
     },
     {
       "id": "ext_lb_1926",
@@ -560,25 +768,25 @@
       "qids": ["Q63158027", "Q107258515", "Q794"],
       "from": null,
       "until": null,
-      "note": "已核对伊朗。1979年宪法英文本写的公投是1979年3月29日和30日，那是伊斯兰共和国政体的公投，不是宪法文本自己的通过日。宪法通过日和1906年文本的生效日，本批没有在已打开的页面里见到公历日期。"
+      "note": "已核对。宪法监护委员会页把1979年宪法的公投写成12月2日和3日，本图从3日起列入，这一天还没到。3月29日至30日是政体公投，不是宪法通过日。1906年文本的公历月日没有打开。"
     },
     {
       "qids": ["Q124943", "Q3087763", "Q170468", "Q79"],
       "from": null,
       "until": null,
-      "note": "已核对埃及。Constitute 有2012年文本和2014年文本（2019年修订）。已打开的英文本没有写1923年、1971年或2014年的生效日。不编这些日子。"
+      "note": "已核对埃及。国家新闻署阿拉伯文沿革页没有写1923年的颁布日；它写1930年废止1923年宪法但没有写日子，又写1935年12月12日第118号敕令恢复1923年宪法。1971年一节没有写颁布日。2014年一节写公投是2014年1月14日和15日，并写赞成比例。2014年文本第247条把生效日写成宣布公投通过的那一天，这一页没有写出宣布日，所以不把1月14日或15日编成生效日。"
     },
     {
       "qids": ["Q705044", "Q423"],
       "from": null,
       "until": null,
-      "note": "已核对朝鲜。1948年和1972年宪法的生效日没有在已打开的官方或 Constitute 文本里见到。地图上的政权切换日不写成宪法生效日。"
+      "note": "已核对。国史编撰委员会把1948年宪法的通过日写为9月8日。这一天还是北朝鲜人民委员会，不把那部宪法套到这里。9月9日起的共和国才列入。不把地图上的切换日写成宪法文本里的施行日。"
     },
     {
       "qids": ["Q172640", "Q881"],
       "from": null,
       "until": null,
-      "note": "已核对越南。1946、1959、1980、1992年宪法的生效日没有在已打开的文本里见到。1946年11月9日河内点到的是法兰西第四共和国，不把越南宪法套到法国。"
+      "note": "已核对。1946年11月9日的通过日已经写入越南民主共和国的条目。这一天若点到的是法国，不把越南宪法套到法国。"
     },
     {
       "qids": ["Q1775277"],
@@ -596,13 +804,13 @@
       "qids": ["Q928"],
       "from": null,
       "until": "1987-02-02",
-      "note": "已核对。1987年宪法写明经全民投票批准后立即生效，官方公报页写批准日为1987年2月2日，这一天还没到。1935年文本只证明制宪会议于1935年2月8日通过，没有写施行日，所以不把那一天标成已经生效。"
+      "note": "已核对。1935年2月8日是制宪会议通过日。宪法写明在自治领就职以前不生效，第2148号公告把自治领依照该宪法就任的日子写为1935年11月15日在马尼拉公布。这一天还没到。"
     },
     {
       "qids": ["Q212056"],
       "from": null,
       "until": null,
-      "note": "已核对。1992年宪法写明自1992年2月12日12时起施行，只挂在当天起的蒙古国，不套到蒙古人民共和国。更早文本的生效日没有打开。"
+      "note": "已核对。1992年宪法只挂在2月12日起的蒙古国。1924、1940、1960年宪法挂在蒙古人民共和国，不套到这一天以前的博克多汗国。"
     },
     {
       "qids": ["Q193619"],
@@ -739,8 +947,8 @@
     {
       "qids": ["Q928"],
       "from": null,
-      "until": "1987-02-02",
-      "note": "已核对。1987年2月2日以前不把1987年宪法列为在行。官方公报页写批准日为这一天，第18条第27款写批准后立即生效。"
+      "until": "1935-11-15",
+      "note": "已核对。1935年11月15日以前不把1935年宪法列为在行。2月8日只是制宪会议通过日。"
     },
     {
       "qids": ["Q836"],
