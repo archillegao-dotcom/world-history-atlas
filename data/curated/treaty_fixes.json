@@ -4671,10 +4671,229 @@
     "sources": []
   },
   "Q1568837": {
-    "batch": "2026-11-29",
+    "batch": "2026-12-12",
     "desc": "1794年11月19日签署的美英条约。",
-    "summary_zh": "1794年11月19日签署的美英友好、商业和航海条约。",
-    "note": "杰伊条约。摘要和短注里与本条签署日不符的年份已拿掉。生效日未核。",
-    "sources": []
+    "effective": {"y": 1796, "m": 2, "d": 29, "p": 11},
+    "summary_zh": "1794年11月19日在伦敦签署，1796年2月29日经美国总统宣告生效。",
+    "status": "signed_then_effective",
+    "note": "杰伊条约。生效日是美国总统的宣告日。签署日沿用条目。",
+    "sources": [
+      "https://avalon.law.yale.edu/18th_century/jay.asp",
+      "https://founders.archives.gov/documents/Jay/01-06-02-0124"
+    ]
+  },
+  "Q16848044": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1989, "m": 4, "d": 28, "p": 11},
+    "effective": {"y": 1996, "m": 7, "d": 14, "p": 11},
+    "summary_zh": "1989年4月28日在伦敦通过，1996年7月14日生效。",
+    "status": "signed_then_effective",
+    "note": "1989年国际救助公约。登记号33479。名单不补。",
+    "sources": [
+      "https://www.imo.org/en/about/conventions/pages/international-convention-on-salvage.aspx",
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800a58b3"
+    ]
+  },
+  "Q17041749": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 2012, "m": 11, "d": 12, "p": 11},
+    "signed": {"y": 2013, "m": 1, "d": 10, "p": 11},
+    "effective": {"y": 2018, "m": 9, "d": 25, "p": 11},
+    "summary_zh": "2012年11月12日在首尔通过，2013年1月10日起开放签署，2018年9月25日生效。",
+    "status": "signed_then_effective",
+    "note": "消除烟草制品非法贸易议定书。登记号55487。后来的缔约方计数不写入。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280343ff2",
+      "https://www.who.int/news/item/12-11-2012-new-international-protocol-adopted-to-combat-illicit-trade-in-tobacco-products"
+    ]
+  },
+  "Q16208077": {
+    "batch": "2026-12-12",
+    "signed": {"y": 1910, "m": 9, "d": 23, "p": 11},
+    "effective": {"y": 1913, "m": 3, "d": 1, "p": 11},
+    "summary_zh": "1910年9月23日在布鲁塞尔签署，1913年3月1日生效。",
+    "status": "signed_then_effective",
+    "note": "统一船舶碰撞某些法律规定的国际公约。存缴方是比利时政府。名单不补。",
+    "sources": [
+      "https://www.gov.cy/media/sites/287/2026/03/INDEX-OF-MULTILATERAL-TREATIES-1960-SEPTEMBER-2026.pdf",
+      "https://api.parliament.uk/uk-treaties/parties/19/treaties"
+    ]
+  },
+  "Q16257403": {
+    "batch": "2026-12-12",
+    "signed": {"y": 1952, "m": 11, "d": 7, "p": 11},
+    "effective": {"y": 1955, "m": 11, "d": 20, "p": 11},
+    "summary_zh": "1952年11月7日在日内瓦签署，1955年11月20日生效。",
+    "status": "signed_then_effective",
+    "note": "便利商业样品和广告材料进口国际公约。联合国条约集第221卷第255页。名单不补。",
+    "sources": [
+      "https://www.gov.cy/media/sites/287/2026/03/INDEX-OF-MULTILATERAL-TREATIES-1960-SEPTEMBER-2026.pdf"
+    ]
+  },
+  "Q11540645": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1961, "m": 12, "d": 2, "p": 11},
+    "effective": {"y": 1968, "m": 8, "d": 10, "p": 11},
+    "summary_zh": "1961年12月2日在巴黎通过，1968年8月10日生效。后来的修订文本不写入这一条。",
+    "status": "signed_then_effective",
+    "note": "国际植物新品种保护公约的1961年文本。后来的修订文本不写入。名单不改。",
+    "sources": [
+      "https://www.uspto.gov/ip-policy/patent-policy/international-convention-protection-new-varieties-plants"
+    ]
+  },
+  "Q4689942": {
+    "batch": "2026-12-12",
+    "signed": {"y": 2009, "m": 10, "d": 23, "p": 11},
+    "effective": {"y": 2012, "m": 12, "d": 6, "p": 11},
+    "summary_zh": "2009年10月23日在坎帕拉订立，2012年12月6日生效。",
+    "status": "signed_then_effective",
+    "note": "坎帕拉公约。登记号52375。后来的批准计数不写入。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002803f0260"
+    ]
+  },
+  "Q5166298": {
+    "batch": "2026-12-12",
+    "signed": {"y": 1960, "m": 12, "d": 14, "p": 11},
+    "effective": {"y": 1961, "m": 9, "d": 30, "p": 11},
+    "summary_zh": "1960年12月14日在巴黎签署，1961年9月30日生效。",
+    "status": "signed_then_effective",
+    "note": "经济合作与发展组织公约。登记号12736，第888卷第179页。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=0800000280110c0a"
+    ]
+  },
+  "Q5166286": {
+    "batch": "2026-12-12",
+    "signed": {"y": 1952, "m": 10, "d": 7, "p": 11},
+    "effective": {"y": 1958, "m": 2, "d": 4, "p": 11},
+    "summary_zh": "1952年10月7日在罗马签署，1958年2月4日生效。",
+    "status": "signed_then_effective",
+    "note": "外国航空器对地面第三者造成损害的公约。后来的退出不写入。名单不补。",
+    "sources": [
+      "https://www.icao.int/sites/default/files/secretariat/legal/CurrentListofParties/Rome1952_EN.pdf"
+    ]
+  },
+  "Q5166250": {
+    "batch": "2026-12-12",
+    "signed": {"y": 1931, "m": 7, "d": 13, "p": 11},
+    "effective": {"y": 1933, "m": 7, "d": 9, "p": 11},
+    "summary_zh": "1931年7月13日在日内瓦订立，1933年7月9日生效。",
+    "status": "signed_then_effective",
+    "note": "限制麻醉品制造和调节其分配的公约。国际联盟条约集第139卷第301页，登记号3219。名单不改。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=080000028004733d"
+    ]
+  },
+  "Q39058243": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 2016, "m": 11, "d": 24, "p": 11},
+    "signed": {"y": 2017, "m": 6, "d": 7, "p": 11},
+    "effective": {"y": 2018, "m": 7, "d": 1, "p": 11},
+    "summary_zh": "2016年11月24日通过，2017年6月7日开放签署，2018年7月1日生效。",
+    "status": "signed_then_effective",
+    "note": "实施税收协定相关措施以防止税基侵蚀和利润转移的多边公约。名单不补。",
+    "sources": [
+      "https://www.oecd.org/en/topics/beps-multilateral-instrument.html"
+    ]
+  },
+  "Q15991246": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1988, "m": 3, "d": 10, "p": 11},
+    "effective": {"y": 1992, "m": 3, "d": 1, "p": 11},
+    "summary_zh": "1988年3月10日在罗马通过，1992年3月1日生效。后来的议定书不写入这一条。",
+    "status": "signed_then_effective",
+    "note": "制止危及大陆架固定平台安全非法行为的议定书。后来的议定书不写入。名单不改。",
+    "sources": [
+      "https://www.imo.org/en/about/conventions/pages/sua-treaties.aspx"
+    ]
+  },
+  "Q16257299": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1954, "m": 6, "d": 4, "p": 11},
+    "effective": {"y": 1957, "m": 9, "d": 11, "p": 11},
+    "summary_zh": "1954年6月4日在纽约通过，1957年9月11日生效。",
+    "status": "signed_then_effective",
+    "note": "关于便利旅游的海关公约。登记号3992，第276卷第191页。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800317df"
+    ]
+  },
+  "Q21030287": {
+    "batch": "2026-12-12",
+    "signed": {"y": 1925, "m": 6, "d": 17, "p": 11},
+    "effective": {"y": 1928, "m": 2, "d": 8, "p": 11},
+    "summary_zh": "1925年6月17日在日内瓦签署，1928年2月8日生效。",
+    "status": "signed_then_effective",
+    "note": "禁止在战争中使用窒息性、毒性或其他气体和细菌作战方法的议定书。约文作本年六月十七日。名单不补。",
+    "sources": [
+      "https://treaties.unoda.org/t/1925"
+    ]
+  },
+  "Q4173074": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1994, "m": 9, "d": 9, "p": 11},
+    "effective": {"y": 1995, "m": 8, "d": 12, "p": 11},
+    "summary_zh": "1994年9月9日在莫斯科订立，1995年8月12日生效。",
+    "status": "signed_then_effective",
+    "note": "欧亚专利公约。登记号57560。名单不改。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002805ff797"
+    ]
+  },
+  "Q6044538": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1996, "m": 3, "d": 29, "p": 11},
+    "effective": {"y": 1997, "m": 3, "d": 6, "p": 11},
+    "summary_zh": "1996年3月29日在加拉加斯通过，1997年3月6日生效。",
+    "status": "signed_then_effective",
+    "note": "美洲国家反腐败公约。第25条：第二份批准书交存后第三十日生效。名单不补。",
+    "sources": [
+      "https://www.oas.org/en/sla/dil/inter_american_treaties_B-58_against_Corruption_signatories.asp"
+    ]
+  },
+  "Q7083334": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1933, "m": 6, "d": 29, "p": 11},
+    "effective": {"y": 1937, "m": 7, "d": 18, "p": 11},
+    "summary_zh": "1933年6月29日在日内瓦通过，1937年7月18日生效。",
+    "status": "signed_then_effective",
+    "note": "1933年老年保险（农业）公约，第36号。联合国条约集第39卷第190页。名单不补。",
+    "sources": [
+      "https://treaties.mfat.govt.nz/search/details/t/2622/",
+      "https://www.ilo.org/ja/resource/1933%E5%B9%B4%E3%81%AE%E8%80%81%E4%BB%A4%E4%BF%9D%E9%99%BA%EF%BC%88%E8%BE%B2%E6%A5%AD%EF%BC%89%E6%9D%A1%E7%B4%84%EF%BC%88%E7%AC%AC36%E5%8F%B7%EF%BC%89"
+    ]
+  },
+  "Q6059456": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1933, "m": 6, "d": 29, "p": 11},
+    "effective": {"y": 1937, "m": 7, "d": 18, "p": 11},
+    "summary_zh": "1933年6月29日在日内瓦通过，1937年7月18日生效。",
+    "status": "signed_then_effective",
+    "note": "1933年残疾保险（农业）公约，第38号。联合国条约集第39卷第620号写明首次生效日。名单不补。",
+    "sources": [
+      "https://treaties.un.org/doc/Publication/UNTS/Volume%2039/volume-39-I-620-English.pdf"
+    ]
+  },
+  "Q7647324": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 1933, "m": 6, "d": 29, "p": 11},
+    "effective": {"y": 1949, "m": 9, "d": 29, "p": 11},
+    "summary_zh": "1933年6月29日在日内瓦通过，1949年9月29日生效。",
+    "status": "signed_then_effective",
+    "note": "1933年遗属保险（农业）公约，第40号。联合国条约集第39卷第622号的核证说明写明生效日。名单不补。",
+    "sources": [
+      "https://treaties.un.org/doc/Publication/UNTS/Volume%2039/volume-39-I-622-English.pdf"
+    ]
+  },
+  "Q7370663": {
+    "batch": "2026-12-12",
+    "adopted": {"y": 2008, "m": 12, "d": 11, "p": 11},
+    "signed": {"y": 2009, "m": 9, "d": 23, "p": 11},
+    "summary_zh": "2008年12月11日通过，2009年9月23日在鹿特丹开放签署。一般生效条件尚未满足，不写生效日。",
+    "note": "鹿特丹规则。第94条要求二十份批准书。现有五份，尚未生效。名单不补。",
+    "sources": [
+      "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=11&mtdsg_no=XI-D-8&src=TREATY"
+    ]
   }
 }
