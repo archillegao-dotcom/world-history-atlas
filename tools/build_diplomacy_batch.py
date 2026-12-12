@@ -292,7 +292,11 @@ def link_polities(members: list[dict], pred) -> dict:
         if not pred(member):
             continue
         official = member.get("name") or ""
-        official = official.replace("（页上现称）", "").replace("（表上名称）", "")
+        official = (
+            official.replace("（页上现称）", "")
+            .replace("（表上名称）", "")
+            .replace("（名册现称）", "")
+        )
         key = norm(official)
         day = member.get("from") or ""
         if not key or not day:
@@ -373,7 +377,93 @@ def build_upu(founding: list[dict]) -> tuple[list[dict], dict]:
     # 不覆盖 1874 年缔约方。
     names = {m.get("name") for m in founding}
     extra = [m for m in extra if m["name"] not in names]
+    manual = (
+        "万国邮政联盟《组织法与总规则》手册总名单，2017年3月31日的状况，印刷页 XLIII。"
+        "法律地位页没有 member since。退出、暂停、继承仍无记录。"
+        " https://www.upu.int/UPU/media/upu/files/UPU/aboutUpu/acts/manualsInThreeVolumes/actInThreeVolumesConstitutionAndGeneralRegulationsEn.pdf"
+    )
+    for name, day in (("Kazakstan", "1992-08-27"), ("Kiribati", "1984-08-14")):
+        extra.append({
+            "name": name + "（页上现称）",
+            "from": day,
+            "track": "dated",
+            "hide_before": True,
+            "role": "成员国",
+            "note": f"{manual} 加入日 {day}。",
+        })
+    blank = [b for b in blank if "KAZAKHSTAN" not in b.upper() and "KIRIBATI" not in b.upper()]
     return founding + extra, {"added": len(extra), "blank": blank, "kept_founding": len(founding)}
+
+
+def _loose_itu(name: str) -> str:
+    name = (name or "").split(",")[0]
+    key = norm(name)
+    for prefix in (
+        "republic of the ",
+        "republic of ",
+        "independent state of ",
+        "principality of ",
+        "commonwealth of the ",
+        "commonwealth of ",
+        "kingdom of the ",
+        "kingdom of ",
+        "state of ",
+        "people s republic of ",
+        "democratic people s republic of ",
+        "the former yugoslav republic of ",
+        "federal and islamic republic of the ",
+        "federated states of ",
+        "plurinational state of ",
+    ):
+        if key.startswith(prefix):
+            key = key[len(prefix):]
+    return key.strip()
+
+
+def _tokens(name: str) -> set[str]:
+    return {w for w in _loose_itu(name).split() if len(w) >= 4 or "\u4e00" <= w[:1] <= "\u9fff"}
+
+
+def add_itu_directory(members: list[dict]) -> dict:
+    """会员名册 Member Since。1866-01-01 那一组是名册给创始国的写法，不另开。已有同日同行的不重复。"""
+    rows = read_tsv(SRC / "itu_directory_member_since.tsv")
+    by_date: dict[str, list[dict]] = {}
+    for member in members:
+        if member.get("from"):
+            by_date.setdefault(member["from"], []).append(member)
+    dir_by_date: dict[str, list[dict]] = {}
+    for rec in rows:
+        dir_by_date.setdefault(rec["member_since"], []).append(rec)
+    added = []
+    skipped_1866 = []
+    for rec in rows:
+        day = rec["member_since"]
+        if day == "1866-01-01":
+            skipped_1866.append(rec["name"])
+            continue
+        same = by_date.get(day) or []
+        tokens = _tokens(rec["name"])
+        overlap = any(tokens & _tokens(m.get("name") or "") for m in same)
+        same_translation = len(same) == 1 and len(dir_by_date.get(day) or []) == 1
+        if overlap or same_translation:
+            continue
+        row = {
+            "name": rec["name"] + "（名册现称）",
+            "from": day,
+            "track": "dated",
+            "hide_before": True,
+            "role": "成员国",
+            "note": (
+                f"国际电信联盟会员名册 Member Since 栏写 {day}。"
+                "名册用现在的国名，不改写成当时政权。"
+                "1992年日内瓦宪法的交存日不是这一栏，不拿来改会籍起算。"
+                "退出、暂停无逐条记录。"
+            ),
+        }
+        members.append(row)
+        by_date.setdefault(day, []).append(row)
+        added.append(rec["name"])
+    return {"added": added, "skipped_1866": skipped_1866}
 
 
 def _mem(name, start, note, role="成员国", **extra):
@@ -676,8 +766,9 @@ def main():
         "1874年条约标题上的缔约方仍在。奥匈帝国不拆。"
         f"另按法律地位页写入{ustats['added']}行，member since 都晚于1875年7月1日。"
         "法国页上写1876年1月1日，与缔约日不同，不另开一行，也不改缔约方原行。"
-        "没有 member since、因而不写入的有："
-        + "、".join(ustats["blank"])
+        "法律地位页没有 member since 的哈萨克斯坦、基里巴斯，改用手册总名单印刷页 XLIII：1992-08-27、1984-08-14。"
+        "其余没有写入的："
+        + ("、".join(ustats["blank"]) if ustats["blank"] else "无")
         + "。退出、暂停、继承：这些页没有写，标无。名单仍不完整。"
         f"加入日当天能唯一对上政权编号的有{upu_link['linked']}行，对不上的{upu_link['unlinked']}行不挂。"
     )
@@ -685,6 +776,7 @@ def main():
     extra_src = [
         {"label": "万国邮政联盟会员法律地位页（按国家）", "url": "https://www.upu.int/UPU/media/upu/files/aboutUpu/acts/10-memberCountriesLegalSituation/ssdEn.pdf"},
         {"label": "南苏丹于2011年10月4日成为会员", "url": "https://www.upu.int/en/news/2011/10/south-sudan-becomes-192nd-member-country"},
+        {"label": "万国邮政联盟组织法与总规则手册总名单（2017-03-31）", "url": "https://www.upu.int/UPU/media/upu/files/UPU/aboutUpu/acts/manualsInThreeVolumes/actInThreeVolumesConstitutionAndGeneralRegulationsEn.pdf"},
     ]
     have = {s["url"] for s in sources}
     for src in extra_src:
@@ -719,7 +811,7 @@ def main():
             "note": "1994年活动报告第2.1节（报告第1页）：塔吉克斯坦共和国于1994年4月28日交存《内罗毕公约》加入书后成为会员。退出、暂停无记录。",
         },
         {"name": "Azerbaijani Republic", "from": "1992-04-10", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：阿塞拜疆共和国1992年4月10日交存《内罗毕公约》加入书后成为会员。"},
-        {"name": "Republic of Estonia", "from": "1992-04-22", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：爱沙尼亚共和国1992年4月22日成为会员。"},
+        {"name": "Republic of Estonia", "from": "1992-04-22", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：爱沙尼亚共和国1992年4月22日成为会员。会员名册脚注另写1922年5月19日入会，并从1940年到这一天不能行使会籍。1940年没有写到日，不另开早先那一行。"},
         {"name": "Republic of Croatia", "from": "1992-06-03", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：克罗地亚共和国1992年6月3日成为会员。"},
         {"name": "Republic of Slovenia", "from": "1992-06-16", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：斯洛文尼亚共和国1992年6月16日成为会员。"},
         {"name": "Republic of Armenia", "from": "1992-06-30", "track": "dated", "hide_before": True, "role": "成员国", "note": "1992年活动报告第2.1节（报告第1页）：亚美尼亚共和国1992年6月30日成为会员。"},
@@ -756,10 +848,10 @@ def main():
         {"name": "Republic of Vanuatu", "from": "1988-03-30", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：瓦努阿图共和国1988年3月30日成为会员。"},
         {"name": "Kingdom of Bhutan", "from": "1988-09-15", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：不丹王国1988年9月15日成为会员。"},
         {"name": "Independent State of Western Samoa", "from": "1988-10-07", "track": "dated", "hide_before": True, "role": "成员国", "note": "1988年活动报告第2.1节（报告第1页）：西萨摩亚独立国1988年10月7日成为会员。不改成后来的萨摩亚。"},
-        {"name": "Republic of Lithuania", "from": "1991-10-12", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：立陶宛共和国1991年10月12日交存《内罗毕公约》加入书后成为会员。"},
-        {"name": "Republic of Latvia", "from": "1991-11-11", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：拉脱维亚共和国1991年11月11日成为会员。"},
+        {"name": "Republic of Lithuania", "from": "1991-10-12", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：立陶宛共和国1991年10月12日交存《内罗毕公约》加入书后成为会员。会员名册脚注另写1923年7月1日入会，并从1940年到这一天不能行使会籍。1940年没有写到日，不另开早先那一行。"},
+        {"name": "Republic of Latvia", "from": "1991-11-11", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.1节（报告第1页）：拉脱维亚共和国1991年11月11日成为会员。会员名册脚注另写1921年12月11日入会，并从1940年到这一天不能行使会籍。1940年没有写到日，不另开早先那一行。"},
         {"name": "Russian Federation", "from": "1991-12-24", "track": "dated", "hide_before": True, "role": "成员国", "note": "1991年活动报告第2.2节（报告第1页）：1991年12月24日，前苏维埃社会主义共和国联盟作为会员的权利和义务由俄罗斯联邦承接。这不是新加入。1865年俄罗斯帝国签署方一行不因此结束。报告没有写苏联自己的加入日，不另开苏联一行。"},
-        {"name": "Czech Republic", "from": "1993-01-01", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：捷克共和国1993年1月1日成为会员。报告没有写捷克斯洛伐克会籍在这一天结束，不编结束日。"},
+        {"name": "Czech Republic", "from": "1993-01-01", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：捷克共和国1993年1月1日成为会员。报告没有写捷克斯洛伐克会籍在这一天结束，不编结束日。会员名册脚注只说捷克斯洛伐克1920年加入，没有写到日，不另开一行。"},
         {"name": "Slovak Republic", "from": "1993-02-23", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：斯洛伐克共和国1993年2月23日成为会员。"},
         {"name": "Federated States of Micronesia", "from": "1993-03-18", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：密克罗尼西亚联邦1993年3月18日成为会员。"},
         {"name": "Eritrea", "from": "1993-08-06", "track": "dated", "hide_before": True, "role": "成员国", "note": "1993年活动报告第2.1节（报告第1页）：厄立特里亚1993年8月6日成为会员。"},
@@ -779,6 +871,7 @@ def main():
             by_key[key]["note"] = row["note"]
             by_key[key]["hide_before"] = True
             by_key[key]["track"] = "dated"
+    itu_dir = add_itu_directory(itu.setdefault("members", []))
     itu["incomplete"] = True
     itu_link = link_polities(
         itu.get("members") or [],
@@ -804,7 +897,10 @@ def main():
         "1991年报告第2.2节写俄罗斯联邦在1991年12月24日承接苏联的权利义务，不是新加入。乌克兰、白俄罗斯这两年的成为会员段落里没有，不编。"
         "1985、1989、1995、1998年报告写没有新入会。2000年、2001年报告第1页会员数仍是189，没有新会员。"
         "1990年报告只说年内也门两国合并、民主德国加入联邦德国，会员从166减到164，没有写到日，不入库。"
-        "1999年报告只说塞舌尔成为新会员，没有写到日，不入库。"
+        "1999年活动报告第1页只说塞舌尔成为新会员，没有写到日。会员名册 Member Since 写1999-09-17，用这一天。日内瓦宪法交存日是1999-09-16，不写成另一个会籍日。"
+        f"会员名册另补了{len(itu_dir['added'])}个活动报告没有逐条写日的会员，名称是名册现称。"
+        "名册把奥地利、比利时、丹麦、法国、德国、希腊、匈牙利、意大利、荷兰、挪威、葡萄牙、俄罗斯联邦、西班牙、瑞典、瑞士、土耳其写成1866-01-01，这不是1865年5月17日的签署日，不另开。"
+        "爱沙尼亚、拉脱维亚、立陶宛的名册脚注有更早的入会日，又写从1940年起不能行使会籍，1940年没有写到日，不另开早先那一行。"
         "1993年报告新列9国、年末182个会员，没有写捷克斯洛伐克会籍何时结束，不编结束日。"
         "纳米比亚1984年这一行是联合国纳米比亚理事会代表的席位，不挂后来的共和国。"
         "退出、暂停仍无逐条日期。1932年改名生效日没有写到日。"
@@ -831,6 +927,7 @@ def main():
         ("1991年活动报告：立陶宛、拉脱维亚与俄罗斯联邦承接", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.142.62.en.100.pdf"),
         ("1996年活动报告：马绍尔群岛、图瓦卢、多米尼克", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.147.62.en.100.pdf"),
         ("1997年活动报告：圣卢西亚", "https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/2.148.62.en.100.pdf"),
+        ("国际电信联盟会员名册 Member Since", "https://www.itu.int/hub/membership/our-members/directory/?myitu-members-states=true&request=countries"),
     ):
         if url not in {s["url"] for s in itu_sources}:
             itu_sources.append({"label": label, "url": url})
