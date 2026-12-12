@@ -1232,7 +1232,7 @@
     },
     {
       "id": "falklands",
-      "name_zh": "福克兰群岛",
+      "name_zh": "福克兰群岛／马尔维纳斯群岛",
       "geom": "falklands",
       "precision_zh": "轮廓是 Natural Earth 的福克兰群岛现代岸线，不含南乔治亚。大致，不是 1833 年的测绘。",
       "statements": [
@@ -2201,21 +2201,34 @@
         {
           "role": "control",
           "from": "1949-10-01",
-          "party": {"qid": "Q865", "zh": "中华民国"},
+          "party": {
+            "qid": "Q865",
+            "zh": "中华民国"
+          },
           "text": "国共内战后由中华民国控制连江县这些岛屿。不把 1945-10-25 的台北受降写成马祖易手。不另铺填色。",
-          "sources": ["https://en.wikipedia.org/wiki/Matsu_Islands"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Matsu_Islands"
+          ]
         },
         {
           "role": "claim",
           "from": "1949-10-01",
-          "party": {"qid": "Q865", "zh": "中华民国"},
+          "party": {
+            "qid": "Q865",
+            "zh": "中华民国"
+          },
           "text": "中华民国管治这些岛屿。",
-          "sources": ["https://en.wikipedia.org/wiki/Matsu_Islands"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Matsu_Islands"
+          ]
         },
         {
           "role": "claim",
           "from": "1949-10-01",
-          "party": {"qid": "Q148", "zh": "中华人民共和国"},
+          "party": {
+            "qid": "Q148",
+            "zh": "中华人民共和国"
+          },
           "draw": "dash",
           "label": "中华人民共和国声索，不是实控",
           "text": "中华人民共和国声索马祖。虚线是这些小岛的现代岸线，不是实控。",
@@ -2229,7 +2242,9 @@
           "from": "1949-10-01",
           "until": "1971-10-25",
           "text": "与台湾这一层相同：1971-10-25 以前不把第 2758 号决议提前写上。各国对马祖的单独表态不逐一开列，标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2758"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2758"
+          ]
         },
         {
           "role": "recognition",
@@ -2252,7 +2267,10 @@
           "role": "control",
           "from": "1908-09-01",
           "until": "1982-04-03",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1775 年库克登陆声称归属，不把现代岸线回贴到那一天。1908-07-21 敕令写明自福克兰群岛政府公报公布后，南乔治亚成为福克兰群岛属地。公报日期是 1908-09-01。本层从公布日起填色。",
@@ -2265,62 +2283,91 @@
           "role": "control",
           "from": "1982-04-03",
           "until": "1982-04-25",
-          "party": {"qid": "Q414", "zh": "阿根廷"},
+          "party": {
+            "qid": "Q414",
+            "zh": "阿根廷"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1982-04-03 阿根廷占领南乔治亚。1982-04-25 守军投降，这一天起不再标阿根廷。南桑威奇不在这块里。",
-          "sources": ["https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"
+          ]
         },
         {
           "role": "control",
           "from": "1982-04-25",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1982-04-25 起再标英国实控。",
-          "sources": ["https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"
+          ]
         },
         {
           "role": "claim",
           "from": "1908-09-01",
           "until": "1982-04-03",
-          "party": {"qid": "Q414", "zh": "阿根廷"},
+          "party": {
+            "qid": "Q414",
+            "zh": "阿根廷"
+          },
           "draw": "dash",
           "label": "阿根廷声索，不是实控",
           "text": "阿根廷声索南乔治亚。虚线不是实控，也不含南桑威奇。",
-          "sources": ["https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"
+          ]
         },
         {
           "role": "claim",
           "from": "1982-04-03",
           "until": "1982-04-25",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "draw": "dash",
           "label": "英国声索，不是这几周的实控",
           "text": "占领期间英国的主权主张还在。登陆不是国际承认。",
-          "sources": ["https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"
+          ]
         },
         {
           "role": "claim",
           "from": "1982-04-25",
-          "party": {"qid": "Q414", "zh": "阿根廷"},
+          "party": {
+            "qid": "Q414",
+            "zh": "阿根廷"
+          },
           "draw": "dash",
           "label": "阿根廷声索，不是实控",
           "text": "投降以后阿根廷的声索还在。实控改回英国。",
-          "sources": ["https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Invasion_of_South_Georgia"
+          ]
         },
         {
           "role": "recognition",
           "from": "1908-09-01",
           "until": "1965-12-16",
           "text": "主权有争议。各国表态不逐一开列，标待考。",
-          "sources": ["https://laws.gov.gs/wp-content/uploads/2024/03/LETTERS-PATENT-21-July-1908.pdf"]
+          "sources": [
+            "https://laws.gov.gs/wp-content/uploads/2024/03/LETTERS-PATENT-21-July-1908.pdf"
+          ]
         },
         {
           "role": "recognition",
           "from": "1965-12-16",
           "text": "大会第 2065 号决议要求英国和阿根廷谈判，没有把南乔治亚的主权判给阿根廷。",
-          "sources": ["https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2065"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2065"
+          ]
         }
       ]
     },
@@ -2334,46 +2381,70 @@
           "role": "control",
           "from": "1945-09-05",
           "until": "1991-12-26",
-          "party": {"qid": "Q15180", "zh": "苏联"},
+          "party": {
+            "qid": "Q15180",
+            "zh": "苏联"
+          },
           "text": "实控与北方四岛同一条：1945-09-05 起苏联。填色在北方四岛那一层，这里不另铺。",
-          "sources": ["https://en.wikipedia.org/wiki/Kuril_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kuril_Islands_dispute"
+          ]
         },
         {
           "role": "control",
           "from": "1991-12-26",
-          "party": {"qid": "Q159", "zh": "俄罗斯"},
+          "party": {
+            "qid": "Q159",
+            "zh": "俄罗斯"
+          },
           "text": "1991-12-26 起俄罗斯实际控制。不另铺填色。",
-          "sources": ["https://en.wikipedia.org/wiki/Kuril_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kuril_Islands_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1945-09-05",
           "until": "1956-10-19",
-          "party": {"qid": "Q17", "zh": "日本"},
+          "party": {
+            "qid": "Q17",
+            "zh": "日本"
+          },
           "text": "日本声索齿舞、色丹，也声索国后、择捉。1956-10-19 以前不把宣言还没写的交还提前画出来。",
-          "sources": ["https://en.wikipedia.org/wiki/Kuril_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kuril_Islands_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1956-10-19",
-          "party": {"qid": "Q17", "zh": "日本"},
+          "party": {
+            "qid": "Q17",
+            "zh": "日本"
+          },
           "draw": "dash",
           "label": "1956年点名的齿舞、色丹，没有交还",
           "text": "1956-10-19 日苏联合宣言写和平条约后再把齿舞、色丹交还日本。没有交还。虚线只盖这些碎块，不是国后、择捉，也不是已经交还。",
-          "sources": ["https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_Joint_Declaration_of_1956"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_Joint_Declaration_of_1956"
+          ]
         },
         {
           "role": "recognition",
           "from": "1945-09-05",
           "until": "1956-10-19",
           "text": "没有把齿舞、色丹判给一方的联合国决议收进本层。标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Kuril_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kuril_Islands_dispute"
+          ]
         },
         {
           "role": "recognition",
           "from": "1956-10-19",
           "text": "联合宣言不是已经交还，也没有包括国后和择捉。其余国家的表态仍标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_Joint_Declaration_of_1956"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_Joint_Declaration_of_1956"
+          ]
         }
       ]
     },
@@ -2387,14 +2458,22 @@
           "role": "control",
           "from": "1704-08-04",
           "until": "1713-07-13",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "text": "1704-08-04 英荷军队攻占。乌得勒支条约还没签。不把现代轮廓里的地峡写成这一天已经划定，不填色。",
-          "sources": ["https://en.wikipedia.org/wiki/Capture_of_Gibraltar"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Capture_of_Gibraltar"
+          ]
         },
         {
           "role": "control",
           "from": "1713-07-13",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1713-07-13《乌得勒支条约》把直布罗陀的城镇、城堡、港口和炮台让给英国。填色用现代轮廓，含地峡，大致，不是条约附图。",
@@ -2406,31 +2485,45 @@
         {
           "role": "claim",
           "from": "1713-07-13",
-          "party": {"qid": "Q29", "zh": "西班牙"},
+          "party": {
+            "qid": "Q29",
+            "zh": "西班牙"
+          },
           "draw": "dash",
           "label": "西班牙声索，不是实控",
           "text": "西班牙继续声索。虚线是现代轮廓，不是 1713 年的城镇线，也不是实控。",
-          "sources": ["https://en.wikipedia.org/wiki/Status_of_Gibraltar"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Status_of_Gibraltar"
+          ]
         },
         {
           "role": "claim",
           "from": "1713-07-13",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "text": "英国依据乌得勒支条约主张主权。地峡不在该约的让与文句里，不把地峡写成条约已经写明的范围。",
-          "sources": ["https://en.wikipedia.org/wiki/Treaty_of_Utrecht"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Treaty_of_Utrecht"
+          ]
         },
         {
           "role": "recognition",
           "from": "1713-07-13",
           "until": "1967-12-19",
           "text": "条约是英国所说的法理依据。西班牙不接受这已消灭自己的声索。各国表态不逐一开列，标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Treaty_of_Utrecht"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Treaty_of_Utrecht"
+          ]
         },
         {
           "role": "recognition",
           "from": "1967-12-19",
           "text": "大会第 2353（XXII）号决议于 1967-12-19 通过，认为当年 9 月 10 日的公民投票不符合此前决议，并请英国和西班牙谈判。决议没有把主权判给西班牙，也没有取消英国的管治。",
-          "sources": ["https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2353"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2353"
+          ]
         }
       ]
     },
@@ -2444,17 +2537,25 @@
           "role": "control",
           "from": "1895-01-14",
           "until": "1945-09-02",
-          "party": {"qid": "Q17", "zh": "日本"},
+          "party": {
+            "qid": "Q17",
+            "zh": "日本"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1895-01-14 日本内阁决定把这些无人岛编入冲绳县。填色是现代岛形，不是海域。",
-          "sources": ["https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"
+          ]
         },
         {
           "role": "control",
           "from": "1945-09-02",
           "until": "1972-05-15",
-          "party": {"qid": "Q30", "zh": "美国"},
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1945-09-02 起不记成日本的日常管治。旧金山和约第三条把北纬 29 度以南的南西诸岛置于美国管理，1952-04-28 生效。这不是把主权判给美国。",
@@ -2466,7 +2567,10 @@
         {
           "role": "control",
           "from": "1972-05-15",
-          "party": {"qid": "Q17", "zh": "日本"},
+          "party": {
+            "qid": "Q17",
+            "zh": "日本"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1972-05-15《冲绳返还协定》生效，施政权回到日本。美国表示不对最终主权采取立场。实控是日本，不是主权判决。",
@@ -2478,44 +2582,66 @@
         {
           "role": "claim",
           "from": "1895-01-14",
-          "party": {"qid": "Q17", "zh": "日本"},
+          "party": {
+            "qid": "Q17",
+            "zh": "日本"
+          },
           "text": "日本主张这些岛屿属于冲绳。美国管理的那一段不改写这一主张。",
-          "sources": ["https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1971-06-11",
           "until": "1971-12-30",
-          "party": {"qid": "Q865", "zh": "中华民国"},
+          "party": {
+            "qid": "Q865",
+            "zh": "中华民国"
+          },
           "draw": "dash",
           "label": "中华民国声索，不是实控",
           "text": "英文维基把中华民国公开主张钓鱼台记在 1971-06-11。本层用这一天。中华人民共和国的声明还没出。虚线不是实控。",
-          "sources": ["https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1971-12-30",
-          "party": {"qid": "Q865", "zh": "中华民国"},
+          "party": {
+            "qid": "Q865",
+            "zh": "中华民国"
+          },
           "draw": "dash",
           "label": "两岸声索，不是实控",
           "text": "中华民国的声索继续。虚线不是实控，也不是海域。",
-          "sources": ["https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1971-12-30",
-          "party": {"qid": "Q148", "zh": "中华人民共和国"},
+          "party": {
+            "qid": "Q148",
+            "zh": "中华人民共和国"
+          },
           "draw": "dash",
           "label": "两岸声索，不是实控",
           "text": "1971-12-30 中华人民共和国外交部声明主张钓鱼岛。这是声索。1972-05-15 的施政权返还不改写这一行。",
-          "sources": ["https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"
+          ]
         },
         {
           "role": "recognition",
           "from": "1895-01-14",
           "until": "1972-05-15",
           "text": "没有把这些岛屿判给一方的联合国决议收进本层。美国的管理不是主权承认。各国表态标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Senkaku_Islands_dispute"
+          ]
         },
         {
           "role": "recognition",
@@ -2538,11 +2664,16 @@
           "role": "control",
           "from": "1905-02-22",
           "until": "1945-09-02",
-          "party": {"qid": "Q17", "zh": "日本"},
+          "party": {
+            "qid": "Q17",
+            "zh": "日本"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1905-02-22 日本以内阁决定和岛根县告示把竹岛编入。填色是现代岛形。更早的捕鱼不画成疆界。",
-          "sources": ["https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"
+          ]
         },
         {
           "role": "control",
@@ -2557,35 +2688,55 @@
         {
           "role": "control",
           "from": "1952-01-18",
-          "party": {"qid": "Q884", "zh": "大韩民国"},
+          "party": {
+            "qid": "Q884",
+            "zh": "大韩民国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1952-01-18 李承晚线把独岛划在韩国一侧。此后由大韩民国实际控制。驻守日子各说不完全相同，不另择一天，标大致。",
-          "sources": ["https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1905-02-22",
           "until": "1952-01-18",
-          "party": {"qid": "Q17", "zh": "日本"},
+          "party": {
+            "qid": "Q17",
+            "zh": "日本"
+          },
           "text": "日本主张竹岛。1945-09-02 至 1952-01-18 不填实控，这条主张也不画虚线。",
-          "sources": ["https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1952-01-18",
-          "party": {"qid": "Q17", "zh": "日本"},
+          "party": {
+            "qid": "Q17",
+            "zh": "日本"
+          },
           "draw": "dash",
           "label": "日本声索，不是实控",
           "text": "日本继续主张竹岛。虚线不是 1952-01-18 以后的实控。",
-          "sources": ["https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1948-08-15",
-          "party": {"qid": "Q884", "zh": "大韩民国"},
+          "party": {
+            "qid": "Q884",
+            "zh": "大韩民国"
+          },
           "text": "大韩民国主张独岛。1948-08-15 国家成立，不把这一天写成已经进驻。",
-          "sources": ["https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"
+          ]
         },
         {
           "role": "recognition",
@@ -2601,7 +2752,9 @@
           "role": "recognition",
           "from": "1952-04-28",
           "text": "和约已经生效，仍然没有点名这些岛礁。没有联合国把它们判给一方的决议收进本层。各国表态不固化，标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liancourt_Rocks_dispute"
+          ]
         }
       ]
     },
@@ -2624,7 +2777,10 @@
         {
           "role": "control",
           "from": "2012-06-16",
-          "party": {"qid": "Q148", "zh": "中华人民共和国"},
+          "party": {
+            "qid": "Q148",
+            "zh": "中华人民共和国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "2012-06-15 夜菲律宾船只奉命离开。中国船只留下。本层从 2012-06-16 起记中华人民共和国实际控制。这不是主权。",
@@ -2636,31 +2792,45 @@
         {
           "role": "claim",
           "from": "2012-04-08",
-          "party": {"qid": "Q928", "zh": "菲律宾"},
+          "party": {
+            "qid": "Q928",
+            "zh": "菲律宾"
+          },
           "draw": "dash",
           "label": "菲律宾声索，不是实控",
           "text": "菲律宾继续声索。本层从对峙日记起，更早的主张不另编一个开始日。虚线不是实控。中华民国也有主张，开始日待考，不单列。",
-          "sources": ["https://en.wikipedia.org/wiki/Scarborough_Shoal_standoff"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Scarborough_Shoal_standoff"
+          ]
         },
         {
           "role": "claim",
           "from": "2012-04-08",
-          "party": {"qid": "Q148", "zh": "中华人民共和国"},
+          "party": {
+            "qid": "Q148",
+            "zh": "中华人民共和国"
+          },
           "text": "中华人民共和国主张黄岩岛。2012-06-16 以后的实际控制不改写菲律宾的声索。",
-          "sources": ["https://en.wikipedia.org/wiki/Scarborough_Shoal_standoff"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Scarborough_Shoal_standoff"
+          ]
         },
         {
           "role": "recognition",
           "from": "2012-04-08",
           "until": "2016-07-12",
           "text": "常设仲裁法院还没有作出裁决。对峙不是主权判决。",
-          "sources": ["https://en.wikipedia.org/wiki/South_China_Sea_Arbitration"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/South_China_Sea_Arbitration"
+          ]
         },
         {
           "role": "recognition",
           "from": "2016-07-12",
           "text": "2016-07-12 南海仲裁庭裁决不决定黄岩岛的主权。它写传统捕鱼权，并否定中国对海域的历史性权利。这不是把礁石判给菲律宾，也不是承认中国的实控为主权。",
-          "sources": ["https://en.wikipedia.org/wiki/South_China_Sea_Arbitration"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/South_China_Sea_Arbitration"
+          ]
         }
       ]
     },
@@ -2682,24 +2852,36 @@
         {
           "role": "claim",
           "from": "1991-05-18",
-          "party": {"qid": "Q34754", "zh": "索马里兰"},
+          "party": {
+            "qid": "Q34754",
+            "zh": "索马里兰"
+          },
           "draw": "dash",
           "label": "索马里兰声索，不是整片实控",
           "text": "索马里兰声索原英属索马里兰的范围。虚线大于已经稳定管治的部分，不是实控线。",
-          "sources": ["https://en.wikipedia.org/wiki/Somaliland"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Somaliland"
+          ]
         },
         {
           "role": "claim",
           "from": "1991-05-18",
-          "party": {"qid": "Q1045", "zh": "索马里"},
+          "party": {
+            "qid": "Q1045",
+            "zh": "索马里"
+          },
           "text": "索马里主张这仍是本国领土。事实管治不改写这一行。",
-          "sources": ["https://en.wikipedia.org/wiki/Somaliland"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Somaliland"
+          ]
         },
         {
           "role": "recognition",
           "from": "1991-05-18",
           "text": "不是联合国会员。没有联合国会员国承认。个别往来不固化，标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Foreign_relations_of_Somaliland"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Foreign_relations_of_Somaliland"
+          ]
         }
       ]
     },
@@ -2712,7 +2894,10 @@
         {
           "role": "control",
           "from": "1903-02-23",
-          "party": {"qid": "Q30", "zh": "美国"},
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "租约有 1903-02-16 和 1903-02-23 两种签署记载。本层从 1903-02-23 起记美国实际控制，不把 2 月 16 日写成已经生效。1934-05-29 的条约确认租借继续，直到双方同意终止。这是租借，不是割让。",
@@ -2724,31 +2909,45 @@
         {
           "role": "claim",
           "from": "1903-02-23",
-          "party": {"qid": "Q241", "zh": "古巴"},
+          "party": {
+            "qid": "Q241",
+            "zh": "古巴"
+          },
           "draw": "dash",
           "label": "古巴主权，不是美国主权",
           "text": "租约写明最终主权仍属古巴。1959-01-01 以后古巴要求归还，实控仍是美国。虚线不是美国已经取得主权。",
-          "sources": ["https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
+          ]
         },
         {
           "role": "claim",
           "from": "1903-02-23",
-          "party": {"qid": "Q30", "zh": "美国"},
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          },
           "text": "美国主张的是租借下的使用，不是把这块写成美国领土。",
-          "sources": ["https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1934)"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1934)"
+          ]
         },
         {
           "role": "recognition",
           "from": "1903-02-23",
           "until": "1934-05-29",
           "text": "1903 年的租约是当时的依据。1934 年条约还没签。",
-          "sources": ["https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1903)"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1903)"
+          ]
         },
         {
           "role": "recognition",
           "from": "1934-05-29",
           "text": "1934-05-29 条约确认租借继续。这不是国际社会把主权判给美国。古巴的主权文句仍在。",
-          "sources": ["https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1934)"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cuban%E2%80%93American_Treaty_of_Relations_(1934)"
+          ]
         }
       ]
     },
@@ -2762,29 +2961,43 @@
           "role": "control",
           "from": "1902-01-01",
           "text": "1899 年和 1902 年两条边界线对调了这块和哈拉伊卜。埃及和苏丹都不声索比尔泰维勒。没有日常管治可填，不填色。1902-01-01 不是一份法令日，只表示不把后来的线回贴到 1 月 1 日以前。",
-          "sources": ["https://en.wikipedia.org/wiki/Bir_Tawil"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bir_Tawil"
+          ]
         },
         {
           "role": "claim",
           "from": "1902-01-01",
-          "party": {"qid": "Q79", "zh": "埃及"},
+          "party": {
+            "qid": "Q79",
+            "zh": "埃及"
+          },
           "draw": "dash",
           "label": "两边都不声索这块",
           "text": "埃及主张 1899 年线，从而声索哈拉伊卜，不声索比尔泰维勒。虚线用来标出这块没有人声索，不是埃及的主权线。",
-          "sources": ["https://en.wikipedia.org/wiki/Bir_Tawil"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bir_Tawil"
+          ]
         },
         {
           "role": "claim",
           "from": "1902-01-01",
-          "party": {"qid": "Q1049", "zh": "苏丹"},
+          "party": {
+            "qid": "Q1049",
+            "zh": "苏丹"
+          },
           "text": "苏丹主张 1902 年行政线，从而声索哈拉伊卜，不声索比尔泰维勒。",
-          "sources": ["https://en.wikipedia.org/wiki/Halaib_Triangle"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Halaib_Triangle"
+          ]
         },
         {
           "role": "recognition",
           "from": "1902-01-01",
           "text": "没有把这块判给任何一方的条约收进本层。哈拉伊卜由埃及管治，那是另一块，标待考其分界，不画在这里。",
-          "sources": ["https://en.wikipedia.org/wiki/Halaib_Triangle"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Halaib_Triangle"
+          ]
         }
       ]
     },
@@ -2798,7 +3011,10 @@
           "role": "control",
           "from": "1965-11-08",
           "until": "2025-05-22",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1965-11-08 英国设立英属印度洋领地，把查戈斯从毛里求斯划出。实际管治仍是英国。迪戈加西亚的美军基地不是美国主权。",
@@ -2810,7 +3026,10 @@
         {
           "role": "control",
           "from": "2025-05-22",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "2025-05-22 协定已经签署。英国刊印文本写明尚未生效。实控仍记英国，不把签署写成已经移交。",
@@ -2821,39 +3040,55 @@
         {
           "role": "claim",
           "from": "1968-03-12",
-          "party": {"qid": "Q1027", "zh": "毛里求斯"},
+          "party": {
+            "qid": "Q1027",
+            "zh": "毛里求斯"
+          },
           "draw": "dash",
           "label": "毛里求斯声索，不是实控",
           "text": "毛里求斯于 1968-03-12 独立后主张查戈斯。1965 年脱离时的同意后来被指无效。虚线不是实控。",
-          "sources": ["https://en.wikipedia.org/wiki/Chagos_Archipelago"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chagos_Archipelago"
+          ]
         },
         {
           "role": "claim",
           "from": "1965-11-08",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "text": "英国把这里作为海外领地管治。这是实控一方的主张。",
-          "sources": ["https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
+          ]
         },
         {
           "role": "recognition",
           "from": "1965-11-08",
           "until": "2019-02-25",
           "text": "国际法院的咨询意见还没有作出。脱离和独立不写成已经解决主权。",
-          "sources": ["https://en.wikipedia.org/wiki/Chagos_Archipelago"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chagos_Archipelago"
+          ]
         },
         {
           "role": "recognition",
           "from": "2019-02-25",
           "until": "2019-05-22",
           "text": "国际法院 2019-02-25 的咨询意见认为英国应尽快结束管治。咨询意见没有拘束力，不是主权移交。",
-          "sources": ["https://www.icj-cij.org/case/169"]
+          "sources": [
+            "https://www.icj-cij.org/case/169"
+          ]
         },
         {
           "role": "recognition",
           "from": "2019-05-22",
           "until": "2025-05-22",
           "text": "大会第 73/295 号决议于 2019-05-22 通过，要求英国在六个月内结束管治。英国没有照办。决议不是已经移交。",
-          "sources": ["https://press.un.org/en/2019/ga12146.doc.htm"]
+          "sources": [
+            "https://press.un.org/en/2019/ga12146.doc.htm"
+          ]
         },
         {
           "role": "recognition",
@@ -2876,29 +3111,43 @@
           "role": "control",
           "from": "1998-12-16",
           "text": "1998-12-16 阿根廷和智利同意确定菲茨罗伊山到道代山这一段的走向。实地没有划完。不把整片填成一方，不填色。",
-          "sources": ["https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"
+          ]
         },
         {
           "role": "claim",
           "from": "1998-12-16",
-          "party": {"qid": "Q414", "zh": "阿根廷"},
+          "party": {
+            "qid": "Q414",
+            "zh": "阿根廷"
+          },
           "draw": "dash",
           "label": "两国声索，不是实控分界",
           "text": "阿根廷声索这一段里的部分。虚线是未定段的参照，不是已经划定的边界。",
-          "sources": ["https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"
+          ]
         },
         {
           "role": "claim",
           "from": "1998-12-16",
-          "party": {"qid": "Q298", "zh": "智利"},
+          "party": {
+            "qid": "Q298",
+            "zh": "智利"
+          },
           "text": "智利声索这一段里的部分。1998 年的协议不是已经完成的划界。",
-          "sources": ["https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"
+          ]
         },
         {
           "role": "recognition",
           "from": "1998-12-16",
           "text": "没有把这一段判给一方的国际判决收进本层。更早的 1881 年条约线不回贴到这块现代冰原上，标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field"
+          ]
         }
       ]
     },
@@ -2911,7 +3160,10 @@
         {
           "role": "control",
           "from": "1956-03-02",
-          "party": {"qid": "Q29", "zh": "西班牙"},
+          "party": {
+            "qid": "Q29",
+            "zh": "西班牙"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "1956-03-02 摩洛哥独立时，这两处仍由西班牙管治。更早的葡萄牙、西班牙占领不把今天的市界回贴。",
@@ -2923,24 +3175,36 @@
         {
           "role": "claim",
           "from": "1956-03-02",
-          "party": {"qid": "Q1028", "zh": "摩洛哥"},
+          "party": {
+            "qid": "Q1028",
+            "zh": "摩洛哥"
+          },
           "draw": "dash",
           "label": "摩洛哥声索，不是实控",
           "text": "摩洛哥声索休达和梅利利亚。虚线不是实控。",
-          "sources": ["https://en.wikipedia.org/wiki/Ceuta"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ceuta"
+          ]
         },
         {
           "role": "claim",
           "from": "1956-03-02",
-          "party": {"qid": "Q29", "zh": "西班牙"},
+          "party": {
+            "qid": "Q29",
+            "zh": "西班牙"
+          },
           "text": "西班牙主张这两处是本国城市。实控不改写成摩洛哥已经取得。",
-          "sources": ["https://en.wikipedia.org/wiki/Melilla"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Melilla"
+          ]
         },
         {
           "role": "recognition",
           "from": "1956-03-02",
           "text": "没有把这两处判给摩洛哥的联合国决议收进本层。各国表态不逐一开列，标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Ceuta"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ceuta"
+          ]
         }
       ]
     },
@@ -2954,14 +3218,22 @@
           "role": "control",
           "from": "1966-02-17",
           "until": "1966-05-26",
-          "party": {"qid": "Q145", "zh": "英国"},
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
           "text": "1966-02-17《日内瓦协定》签署时，河西仍由英国管治。河线没有收进几何，不画。",
-          "sources": ["https://en.wikipedia.org/wiki/Geneva_Agreement_(1966)"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Geneva_Agreement_(1966)"
+          ]
         },
         {
           "role": "control",
           "from": "1966-05-26",
-          "party": {"qid": "Q734", "zh": "圭亚那"},
+          "party": {
+            "qid": "Q734",
+            "zh": "圭亚那"
+          },
           "text": "1966-05-26 圭亚那独立，河西的日常管治转到圭亚那。范围仍不画。",
           "sources": [
             "https://en.wikipedia.org/wiki/Guyana",
@@ -2971,29 +3243,43 @@
         {
           "role": "claim",
           "from": "1966-02-17",
-          "party": {"qid": "Q717", "zh": "委内瑞拉"},
+          "party": {
+            "qid": "Q717",
+            "zh": "委内瑞拉"
+          },
           "text": "委内瑞拉主张 1899-10-03 巴黎仲裁无效，声索埃塞奎博河以西。1962 年提出异议的日子待考，本层从《日内瓦协定》写起。不画。",
-          "sources": ["https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"
+          ]
         },
         {
           "role": "claim",
           "from": "1966-05-26",
-          "party": {"qid": "Q734", "zh": "圭亚那"},
+          "party": {
+            "qid": "Q734",
+            "zh": "圭亚那"
+          },
           "text": "圭亚那依据 1899 年仲裁主张河西。委内瑞拉的声索不改写管治。",
-          "sources": ["https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"
+          ]
         },
         {
           "role": "recognition",
           "from": "1966-02-17",
           "until": "2023-12-03",
           "text": "《日内瓦协定》是谈判框架，不是把河西判给委内瑞拉，也没有取消 1899 年仲裁。",
-          "sources": ["https://en.wikipedia.org/wiki/Geneva_Agreement_(1966)"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/Geneva_Agreement_(1966)"
+          ]
         },
         {
           "role": "recognition",
           "from": "2023-12-03",
           "text": "2023-12-03 委内瑞拉国内公投不是国际边界条约，不改变河西的管治。各国承认不逐一开列，标待考。",
-          "sources": ["https://en.wikipedia.org/wiki/2023_Venezuelan_referendum"]
+          "sources": [
+            "https://en.wikipedia.org/wiki/2023_Venezuelan_referendum"
+          ]
         }
       ]
     },
@@ -3006,7 +3292,10 @@
         {
           "role": "control",
           "from": "2012-11-19",
-          "party": {"qid": "Q739", "zh": "哥伦比亚"},
+          "party": {
+            "qid": "Q739",
+            "zh": "哥伦比亚"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "判决书写哥伦比亚在 1969 年争议结晶以前已经长期以主权者行事。那个开始日没有收到日，不回贴。本层从 2012-11-19 判决日起把这块礁标为哥伦比亚实际控制。范围是礁点，大致。",
@@ -3017,15 +3306,23 @@
         {
           "role": "claim",
           "from": "2012-11-19",
-          "party": {"qid": "Q739", "zh": "哥伦比亚"},
+          "party": {
+            "qid": "Q739",
+            "zh": "哥伦比亚"
+          },
           "text": "法院认定主权属于哥伦比亚。这是判决，不是尼加拉瓜的声索。",
-          "sources": ["https://www.icj-cij.org/case/124"]
+          "sources": [
+            "https://www.icj-cij.org/case/124"
+          ]
         },
         {
           "role": "claim",
           "from": "1969-01-01",
           "until": "2012-11-19",
-          "party": {"qid": "Q811", "zh": "尼加拉瓜"},
+          "party": {
+            "qid": "Q811",
+            "zh": "尼加拉瓜"
+          },
           "text": "尼加拉瓜在本案里主张这些岛礁。1969 年是判决书所说的争议结晶年份，1 月 1 日不是文书日。判决日以前不画虚线代替测图。",
           "sources": [
             "https://www.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf"
@@ -3051,7 +3348,10 @@
         {
           "role": "control",
           "from": "2012-11-19",
-          "party": {"qid": "Q739", "zh": "哥伦比亚"},
+          "party": {
+            "qid": "Q739",
+            "zh": "哥伦比亚"
+          },
           "draw": "fill",
           "color_kind": "de_facto",
           "text": "与巴霍努埃沃同一份判决。开始日没有收到日，不回贴。本层从 2012-11-19 起把这块礁标为哥伦比亚实际控制，大致。",
@@ -3062,9 +3362,14 @@
         {
           "role": "claim",
           "from": "2012-11-19",
-          "party": {"qid": "Q739", "zh": "哥伦比亚"},
+          "party": {
+            "qid": "Q739",
+            "zh": "哥伦比亚"
+          },
           "text": "法院认定主权属于哥伦比亚。",
-          "sources": ["https://www.icj-cij.org/case/124"]
+          "sources": [
+            "https://www.icj-cij.org/case/124"
+          ]
         },
         {
           "role": "recognition",
@@ -3086,14 +3391,22 @@
         {
           "role": "control",
           "from": "1981-09-21",
-          "party": {"qid": "Q242", "zh": "伯利兹"},
+          "party": {
+            "qid": "Q242",
+            "zh": "伯利兹"
+          },
           "text": "1981-09-21 伯利兹独立，日常管治在伯利兹。不另铺填色。更早的英属洪都拉斯不把今天的国界回贴。",
-          "sources": ["https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"]
+          "sources": [
+            "https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"
+          ]
         },
         {
           "role": "claim",
           "from": "1981-09-21",
-          "party": {"qid": "Q774", "zh": "危地马拉"},
+          "party": {
+            "qid": "Q774",
+            "zh": "危地马拉"
+          },
           "draw": "dash",
           "label": "危地马拉声索，不是 1859 年的边界",
           "text": "危地马拉维持领土、岛屿和海域主张。虚线用今天的国界作参照，不是 1859 年的线，也不是实控已经易手。",
@@ -3105,23 +3418,32 @@
         {
           "role": "claim",
           "from": "1981-09-21",
-          "party": {"qid": "Q242", "zh": "伯利兹"},
+          "party": {
+            "qid": "Q242",
+            "zh": "伯利兹"
+          },
           "text": "伯利兹主张今天的领土。危地马拉的声索不改写管治。",
-          "sources": ["https://www.icj-cij.org/case/177"]
+          "sources": [
+            "https://www.icj-cij.org/case/177"
+          ]
         },
         {
           "role": "recognition",
           "from": "1981-09-21",
           "until": "1991-09-11",
           "text": "独立以后危地马拉还没有承认伯利兹。边界争议比独立更早，开始日不另编。",
-          "sources": ["https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"]
+          "sources": [
+            "https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"
+          ]
         },
         {
           "role": "recognition",
           "from": "1991-09-11",
           "until": "2008-12-08",
           "text": "1991-09-11 两国建交，危地马拉承认伯利兹独立。这不是接受今天的边界。",
-          "sources": ["https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"]
+          "sources": [
+            "https://oas.org/sap/peacefund/belizeandguatemala/timeline.html"
+          ]
         },
         {
           "role": "recognition",
@@ -3141,6 +3463,1147 @@
             "https://www.icj-cij.org/case/177",
             "https://prensa.gob.gt/comunicado/comunicado-de-prensa-del-ministerio-de-relaciones-exteriores",
             "https://www.un.org/depts/los/general_assembly/contributions81/13ICJeng.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedra_branca",
+      "name_zh": "白礁、中岩礁与南礁",
+      "geom": null,
+      "precision_zh": "三处礁石没有收进 Natural Earth。不画。南礁的归属还要看它落在谁的领海，更不能画成一条界。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2008-05-23",
+          "text": "2008-05-23 判决把白礁判给新加坡，中岩礁判给马来西亚。南礁属于它所在领海的国家，本层不择一。三处都不画。白礁上的霍士堡灯塔更早由英国、后来由新加坡管理，移交的日子待考，不回贴。",
+          "sources": [
+            "https://www.icj-cij.org/case/130"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2008-05-23",
+          "party": {
+            "qid": "Q334",
+            "zh": "新加坡"
+          },
+          "text": "新加坡对白礁的主权以判决为准。这不包含中岩礁。",
+          "sources": [
+            "https://www.icj-cij.org/case/130"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2008-05-23",
+          "party": {
+            "qid": "Q833",
+            "zh": "马来西亚"
+          },
+          "text": "马来西亚对中岩礁的主权以判决为准。这不包含白礁。",
+          "sources": [
+            "https://www.icj-cij.org/case/130"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2008-05-23",
+          "text": "判决终局且有拘束力。南礁没有被单独判给一方。",
+          "sources": [
+            "https://www.icj-cij.org/case/130"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ligitan_sipadan",
+      "name_zh": "利吉丹与西巴丹",
+      "geom": null,
+      "precision_zh": "两座岛没有收进 Natural Earth。不把加里曼丹或沙巴的界拿来代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2002-12-17",
+          "party": {
+            "qid": "Q833",
+            "zh": "马来西亚"
+          },
+          "text": "2002-12-17 判决认定主权属于马来西亚，依据是有效统治，不是条约把岛写进了某一条界。岛不画。判决以前谁在岛上驻守，开始日待考，不回贴。",
+          "sources": [
+            "https://www.icj-cij.org/case/102"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2002-12-17",
+          "party": {
+            "qid": "Q833",
+            "zh": "马来西亚"
+          },
+          "text": "马来西亚的主权以判决为准。",
+          "sources": [
+            "https://www.icj-cij.org/case/102"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2002-12-17",
+          "text": "判决终局且有拘束力。印度尼西亚的主张没有被接受。这不是周围海域的划界。",
+          "sources": [
+            "https://www.icj-cij.org/case/102"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bakassi",
+      "name_zh": "贝巴西半岛",
+      "geom": null,
+      "precision_zh": "半岛没有单独轮廓。不用喀麦隆或尼日利亚的省界代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2002-10-10",
+          "until": "2008-08-14",
+          "party": {
+            "qid": "Q1033",
+            "zh": "尼日利亚"
+          },
+          "text": "2002-10-10 判决把半岛判给喀麦隆。判决以后、移交以前，实际控制仍在尼日利亚。半岛不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/94",
+            "https://news.un.org/zh/story/2008/08/99712"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2008-08-14",
+          "party": {
+            "qid": "Q1009",
+            "zh": "喀麦隆"
+          },
+          "text": "2006-06-12《格林特里协定》安排移交。2008-08-14 举行交接。从这一天起记喀麦隆实际控制。范围仍不画。",
+          "sources": [
+            "https://news.un.org/zh/story/2008/08/99712"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2002-10-10",
+          "party": {
+            "qid": "Q1009",
+            "zh": "喀麦隆"
+          },
+          "text": "喀麦隆的主权以 2002-10-10 的判决为准。移交日以前这还不是实控。",
+          "sources": [
+            "https://www.icj-cij.org/case/94"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2002-10-10",
+          "text": "判决终局且有拘束力。它判的是半岛主权，不是把两国整段陆界都画进本层。",
+          "sources": [
+            "https://www.icj-cij.org/case/94"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taba",
+      "name_zh": "塔巴",
+      "geom": null,
+      "precision_zh": "塔巴是西奈边界上的一小块。没有单独轮廓。不把西奈半岛拿来代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1982-04-25",
+          "until": "1989-03-15",
+          "party": {
+            "qid": "Q801",
+            "zh": "以色列"
+          },
+          "text": "1982-04-25 西奈其余部分交还埃及，塔巴仍由以色列控制。这块不画。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Taba,_Egypt"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1989-03-15",
+          "party": {
+            "qid": "Q79",
+            "zh": "埃及"
+          },
+          "text": "1988-09-29 仲裁裁决塔巴属于埃及。1989-03-15 以色列撤出，埃及接收。从这一天起记埃及实际控制。不画。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Taba,_Egypt"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1988-09-29",
+          "party": {
+            "qid": "Q79",
+            "zh": "埃及"
+          },
+          "text": "埃及的主张以 1988-09-29 的仲裁裁决为准。裁决日还不是移交日。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Taba,_Egypt"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1988-09-29",
+          "text": "仲裁裁决对双方有拘束力。它只解决塔巴这一小块，不重画西奈。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Taba,_Egypt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preah_vihear",
+      "name_zh": "柏威夏寺",
+      "geom": null,
+      "precision_zh": "寺庙和 2013 年解释判决所说的海角都没有轮廓。不用柬埔寨或泰国的省界代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1962-06-15",
+          "text": "1962-06-15 判决写寺庙位于柬埔寨主权之下，泰国应撤出人员并归还从遗址取走的物品。撤出完成的日子待考。2013-11-11 的解释判决写整个海角属于柬埔寨。海角不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/45",
+            "https://www.icj-cij.org/case/151"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1962-06-15",
+          "party": {
+            "qid": "Q424",
+            "zh": "柬埔寨"
+          },
+          "text": "柬埔寨对寺庙的主权以 1962 年判决为准，对海角的范围以 2013 年解释判决为准。都不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/151"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1962-06-15",
+          "until": "2013-11-11",
+          "text": "1962 年判决有拘束力。它写的是寺庙所在，不是后来解释里的整个海角。",
+          "sources": [
+            "https://www.icj-cij.org/case/45"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2013-11-11",
+          "text": "2013-11-11 解释判决确认柬埔寨对柏威夏寺整个海角的主权，泰国应从该范围撤出。范围不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/151"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aouzou",
+      "name_zh": "奥祖地带",
+      "geom": null,
+      "precision_zh": "这条地带没有单独轮廓。不用乍得或利比亚的国界代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1994-02-03",
+          "until": "1994-05-30",
+          "party": {
+            "qid": "Q1016",
+            "zh": "利比亚"
+          },
+          "text": "1994-02-03 判决把边界定在 1955 年条约线上，奥祖地带属于乍得。撤出完成以前，实际控制仍记利比亚。地带不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/83"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1994-05-30",
+          "party": {
+            "qid": "Q657",
+            "zh": "乍得"
+          },
+          "text": "1994-04-04 两国同意执行判决。1994-05-30 在联合国观察下完成撤出。从这一天起记乍得实际控制。范围仍不画。",
+          "sources": [
+            "https://peacekeeping.un.org/mission/past/unasog.htm"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1994-02-03",
+          "party": {
+            "qid": "Q657",
+            "zh": "乍得"
+          },
+          "text": "乍得的主权以判决为准。2 月 3 日还不是移交日。",
+          "sources": [
+            "https://www.icj-cij.org/case/83"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1994-02-03",
+          "text": "判决终局且有拘束力。它确定的是条约边界，不是把两国全境重画一遍。",
+          "sources": [
+            "https://www.icj-cij.org/case/83"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kasikili",
+      "name_zh": "卡西基利岛",
+      "geom": null,
+      "precision_zh": "河中小岛没有轮廓。不用乔贝河两岸的国界代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1999-12-13",
+          "party": {
+            "qid": "Q963",
+            "zh": "博茨瓦纳"
+          },
+          "text": "1999-12-13 判决把岛判给博茨瓦纳。岛上没有用来画界的常住范围。不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/98"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1999-12-13",
+          "party": {
+            "qid": "Q963",
+            "zh": "博茨瓦纳"
+          },
+          "text": "博茨瓦纳的主权以判决为准。",
+          "sources": [
+            "https://www.icj-cij.org/case/98"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1999-12-13",
+          "text": "判决终局且有拘束力。纳米比亚的主张没有被接受。这不是乔贝河整段的重新划界。",
+          "sources": [
+            "https://www.icj-cij.org/case/98"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ant_uk",
+      "name_zh": "英国南极属地",
+      "geom": "ant_uk",
+      "precision_zh": "扇区按法令里的经度，切在 Natural Earth 的南极陆地和冰架上。海域不画。不是实地勘界，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1917-03-28",
+          "until": "1961-06-23",
+          "text": "这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效以后，这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1962-02-26",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
+          "draw": "dash",
+          "label": "英国南极主张，不是实控",
+          "text": "1962-02-26 枢密院令把南纬 60 度以南的这一扇区定为英属南极领地。范围仍是西经 20 度至 80 度。不另填色。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1917-03-28",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          },
+          "draw": "dash",
+          "label": "英国南极主张，不是实控",
+          "text": "1917-03-28 敕令把扇区改到西经 20 度至 80 度，并写到南极点。1908-07-21 的敕令是前一稿。图上只切南极陆地，海域不画，大致。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1917-03-28",
+          "until": "1961-06-23",
+          "text": "南极条约还没生效。主张国之间的相互承认不逐一开列，标待考。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效。第四条不要求放弃已有主张，也不把主张变成被承认的主权，条约有效期间不得提出新的主张或扩大已有主张。美国和苏联不承认任何扇区，并保留自己提出主张的权利，不另画。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html",
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ant_nz",
+      "name_zh": "罗斯属地",
+      "geom": "ant_nz",
+      "precision_zh": "扇区按法令里的经度，切在 Natural Earth 的南极陆地和冰架上。海域不画。不是实地勘界，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1923-07-30",
+          "until": "1961-06-23",
+          "text": "这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效以后，这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1923-07-30",
+          "party": {
+            "qid": "Q664",
+            "zh": "新西兰"
+          },
+          "draw": "dash",
+          "label": "新西兰南极主张，不是实控",
+          "text": "1923-07-30 枢密院令：东经 160 度至西经 150 度、南纬 60 度以南。图上只切南极陆地，大致。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1923-07-30",
+          "until": "1961-06-23",
+          "text": "南极条约还没生效。主张国之间的相互承认不逐一开列，标待考。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效。第四条不要求放弃已有主张，也不把主张变成被承认的主权，条约有效期间不得提出新的主张或扩大已有主张。美国和苏联不承认任何扇区，并保留自己提出主张的权利，不另画。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html",
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ant_au",
+      "name_zh": "澳大利亚南极领地",
+      "geom": "ant_au",
+      "precision_zh": "扇区按法令里的经度，切在 Natural Earth 的南极陆地和冰架上。海域不画。不是实地勘界，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1933-02-07",
+          "until": "1961-06-23",
+          "text": "这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效以后，这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1933-02-07",
+          "party": {
+            "qid": "Q408",
+            "zh": "澳大利亚"
+          },
+          "draw": "dash",
+          "label": "澳大利亚南极主张，不是实控",
+          "text": "1933-02-07 枢密院令把南纬 60 度以南、东经 45 度至 160 度转给澳大利亚。图上东经 136 度至 142 度没有画进这一层，那一段见阿黛利地，标大致。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1933-02-07",
+          "until": "1961-06-23",
+          "text": "南极条约还没生效。主张国之间的相互承认不逐一开列，标待考。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效。第四条不要求放弃已有主张，也不把主张变成被承认的主权，条约有效期间不得提出新的主张或扩大已有主张。美国和苏联不承认任何扇区，并保留自己提出主张的权利，不另画。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html",
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ant_fr",
+      "name_zh": "阿黛利地",
+      "geom": "ant_fr",
+      "precision_zh": "扇区按法令里的经度，切在 Natural Earth 的南极陆地和冰架上。海域不画。不是实地勘界，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1938-04-01",
+          "until": "1961-06-23",
+          "text": "这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效以后，这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1938-04-01",
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          },
+          "draw": "dash",
+          "label": "法国南极主张，不是实控",
+          "text": "1938-04-01 总统令：南纬 60 度以南、东经 136 度至 142 度。1924-03-27 只保留权利，没有这组经度，不提前画。图上只切南极陆地，大致。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1938-04-01",
+          "until": "1961-06-23",
+          "text": "南极条约还没生效。主张国之间的相互承认不逐一开列，标待考。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效。第四条不要求放弃已有主张，也不把主张变成被承认的主权，条约有效期间不得提出新的主张或扩大已有主张。美国和苏联不承认任何扇区，并保留自己提出主张的权利，不另画。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html",
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ant_no",
+      "name_zh": "毛德皇后地",
+      "geom": "ant_no",
+      "precision_zh": "扇区按法令里的经度，切在 Natural Earth 的南极陆地和冰架上。海域不画。不是实地勘界，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1939-01-14",
+          "until": "1961-06-23",
+          "text": "这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效以后，这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1939-01-14",
+          "party": {
+            "qid": "Q20",
+            "zh": "挪威"
+          },
+          "draw": "dash",
+          "label": "挪威南极主张，不是实控",
+          "text": "1939-01-14 国王宣告兼并西接福克兰属地、东接澳大利亚主张的陆地。图上用西经 20 度至东经 45 度来对这句描述，写明这组数字的日子待考，大致。彼得一世岛不在这块里。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1939-01-14",
+          "until": "1961-06-23",
+          "text": "南极条约还没生效。主张国之间的相互承认不逐一开列，标待考。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效。第四条不要求放弃已有主张，也不把主张变成被承认的主权，条约有效期间不得提出新的主张或扩大已有主张。美国和苏联不承认任何扇区，并保留自己提出主张的权利，不另画。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html",
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ant_cl",
+      "name_zh": "智利南极领地",
+      "geom": "ant_cl",
+      "precision_zh": "扇区按法令里的经度，切在 Natural Earth 的南极陆地和冰架上。海域不画。不是实地勘界，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1940-11-06",
+          "until": "1961-06-23",
+          "text": "这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效以后，这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1940-11-06",
+          "party": {
+            "qid": "Q298",
+            "zh": "智利"
+          },
+          "draw": "dash",
+          "label": "智利南极主张，不是实控",
+          "text": "1940-11-06 第 1747 号令：西经 53 度至 90 度。图上只切南极陆地，大致。与英国、阿根廷的扇区重叠，重叠不是已经划开。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf",
+            "https://en.wikipedia.org/wiki/Territorial_claims_in_Antarctica"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1940-11-06",
+          "until": "1961-06-23",
+          "text": "南极条约还没生效。主张国之间的相互承认不逐一开列，标待考。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效。第四条不要求放弃已有主张，也不把主张变成被承认的主权，条约有效期间不得提出新的主张或扩大已有主张。美国和苏联不承认任何扇区，并保留自己提出主张的权利，不另画。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html",
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ant_ar",
+      "name_zh": "阿根廷南极属地",
+      "geom": "ant_ar",
+      "precision_zh": "扇区按法令里的经度，切在 Natural Earth 的南极陆地和冰架上。海域不画。不是实地勘界，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1946-09-02",
+          "until": "1961-06-23",
+          "text": "这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效以后，这里没有写成某一方的排他实控。扇区是主张，不是占领线。不填色。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1946-09-02",
+          "party": {
+            "qid": "Q414",
+            "zh": "阿根廷"
+          },
+          "draw": "dash",
+          "label": "阿根廷南极主张，不是实控",
+          "text": "1946-09-02 第 8944 号令把扇区定为西经 25 度至 74 度、南纬 60 度以南。1942 年的宣告是西经 25 度至 68 度 34 分，那一条不另画。图上只切南极陆地，大致。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Territorial_claims_in_Antarctica"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1946-09-02",
+          "until": "1961-06-23",
+          "text": "南极条约还没生效。主张国之间的相互承认不逐一开列，标待考。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1961-06-23",
+          "text": "1961-06-23《南极条约》生效。第四条不要求放弃已有主张，也不把主张变成被承认的主权，条约有效期间不得提出新的主张或扩大已有主张。美国和苏联不承认任何扇区，并保留自己提出主张的权利，不另画。",
+          "sources": [
+            "https://www.ats.aq/e/antarctictreaty.html",
+            "https://www.spri.cam.ac.uk/resources/infosheets/antarcticterritories.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minquiers_ecrehos",
+      "name_zh": "曼基埃和埃克勒奥",
+      "geom": null,
+      "precision_zh": "两组礁石没有轮廓。不用泽西岛或法国海岸代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1953-11-17",
+          "text": "1953-11-17 判决把曼基埃和埃克勒奥都判给英国。两组都不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/17"
+          ],
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1953-11-17",
+          "text": "英国的主权以判决为准。",
+          "sources": [
+            "https://www.icj-cij.org/case/17"
+          ],
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1953-11-17",
+          "text": "判决终局且有拘束力。法国的主张没有被接受。法院写明依据是实际行使主权的证据，不是中世纪条约里没有点名的岛屿。",
+          "sources": [
+            "https://www.icj-cij.org/case/17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baarle_plots",
+      "name_zh": "巴勒两块争议地",
+      "geom": null,
+      "precision_zh": "只指 1959 年判决里的两块地。巴勒公地其余飞地不在本层。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1959-06-20",
+          "text": "1959-06-20 判决把两块争议地判给比利时。不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/38"
+          ],
+          "party": {
+            "qid": "Q31",
+            "zh": "比利时"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1959-06-20",
+          "text": "比利时的主权以判决为准。",
+          "sources": [
+            "https://www.icj-cij.org/case/38"
+          ],
+          "party": {
+            "qid": "Q31",
+            "zh": "比利时"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1959-06-20",
+          "text": "判决终局且有拘束力。荷兰依据 1843 年以后管治行为的主张没有被接受。这不是把巴勒公地全部飞地重划一遍。",
+          "sources": [
+            "https://www.icj-cij.org/case/38"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qatar_bahrain_land",
+      "name_zh": "祖巴拉、哈瓦尔和贾南",
+      "geom": null,
+      "precision_zh": "三处都没有轮廓。不用卡塔尔或巴林全国代替。海域界线不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2001-03-16",
+          "text": "2001-03-16 判决写卡塔尔对祖巴拉的主权。1937 年已经确立的说法不回贴成一条界。祖巴拉不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ],
+          "party": {
+            "qid": "Q846",
+            "zh": "卡塔尔"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "2001-03-16",
+          "text": "卡塔尔对祖巴拉，以及对贾南岛包括哈德贾南的主权，以判决为准。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ],
+          "party": {
+            "qid": "Q846",
+            "zh": "卡塔尔"
+          }
+        },
+        {
+          "role": "control",
+          "from": "2001-03-16",
+          "text": "2001-03-16 判决确认巴林对哈瓦尔群岛的主权。1939 年英国决定的日子待考，不回贴。群岛不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ],
+          "party": {
+            "qid": "Q398",
+            "zh": "巴林"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "2001-03-16",
+          "text": "巴林对哈瓦尔群岛的主权以判决为准。这不包含贾南岛。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ],
+          "party": {
+            "qid": "Q398",
+            "zh": "巴林"
+          }
+        },
+        {
+          "role": "control",
+          "from": "2001-03-16",
+          "text": "贾南岛包括哈德贾南判给卡塔尔。1947 年英国信件的日子待考，不回贴。不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ],
+          "party": {
+            "qid": "Q846",
+            "zh": "卡塔尔"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "2001-03-16",
+          "text": "判决终局且有拘束力。同一判决还画了两国海域界线，那一条不在本层。低潮高地和北部海域也不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/87"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fonseca_islands",
+      "name_zh": "丰塞卡湾争议岛",
+      "geom": null,
+      "precision_zh": "只写判决点名的三座岛。六段陆界和湾内水域都不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1992-09-11",
+          "text": "1992-09-11 分庭认定老虎岛属于洪都拉斯。分庭写洪都拉斯自 1849 年起占领，那一年里的日子待考，不回贴。岛不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/75"
+          ],
+          "party": {
+            "qid": "Q783",
+            "zh": "洪都拉斯"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1992-09-11",
+          "text": "洪都拉斯对老虎岛的主权以判决为准。",
+          "sources": [
+            "https://www.icj-cij.org/case/75"
+          ],
+          "party": {
+            "qid": "Q783",
+            "zh": "洪都拉斯"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1992-09-11",
+          "text": "1992-09-11 分庭认定梅安格拉岛和梅安格里塔岛属于萨尔瓦多。更早的管治日待考，不回贴。两岛不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/75"
+          ],
+          "party": {
+            "qid": "Q792",
+            "zh": "萨尔瓦多"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1992-09-11",
+          "text": "萨尔瓦多对梅安格拉岛和梅安格里塔岛的主权以判决为准。",
+          "sources": [
+            "https://www.icj-cij.org/case/75"
+          ],
+          "party": {
+            "qid": "Q792",
+            "zh": "萨尔瓦多"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1992-09-11",
+          "text": "分庭还划了六段陆界。线没有收进几何，不把两国全境拿来代替。湾内水域除三海里带以外写成三国共有，那一片也不画。判决对参加诉讼的尼加拉瓜不是既判力。",
+          "sources": [
+            "https://www.icj-cij.org/case/75"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burkina_mali_frontier",
+      "name_zh": "布基纳法索与马里争议陆界",
+      "geom": null,
+      "precision_zh": "判决写了争议地段的走向。线不在几何里。不用两国国界代替。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1986-12-22",
+          "text": "1986-12-22 分庭划定争议地段的陆界。线不画。村庄在哪一天换了实际管辖，待考。不把两国全境写成已经易手。",
+          "sources": [
+            "https://www.icj-cij.org/case/69"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1986-12-22",
+          "text": "判决依据殖民边界不可变更和保持占有。这不是海域划界。终点落在尼日尔边界上，不判定尼日尔的权利。",
+          "sources": [
+            "https://www.icj-cij.org/case/69"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palmas",
+      "name_zh": "帕尔马斯岛",
+      "geom": null,
+      "precision_zh": "小岛没有轮廓。不用印度尼西亚或菲律宾的国界代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1928-04-04",
+          "text": "1928-04-04 仲裁把帕尔马斯岛判给荷兰。岛不画。后来由印度尼西亚继承的日子待考，不回贴。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_II/829-871.pdf"
+          ],
+          "party": {
+            "qid": "Q55",
+            "zh": "荷兰"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1928-04-04",
+          "text": "荷兰的主权以裁决为准。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_II/829-871.pdf"
+          ],
+          "party": {
+            "qid": "Q55",
+            "zh": "荷兰"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1928-04-04",
+          "text": "裁决对美国和荷兰有拘束力。美国依据西班牙割让的主张没有被接受。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_II/829-871.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clipperton",
+      "name_zh": "克利珀顿岛",
+      "geom": null,
+      "precision_zh": "岛没有单独轮廓。不用法国或墨西哥的国界代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1931-01-28",
+          "text": "1931-01-28 仲裁把克利珀顿岛判给法国。岛不画。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_II/1105-1111.pdf"
+          ],
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1931-01-28",
+          "text": "法国的主权以裁决为准。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_II/1105-1111.pdf"
+          ],
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1931-01-28",
+          "text": "裁决有拘束力。墨西哥的主张没有被接受。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_II/1105-1111.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eastern_greenland",
+      "name_zh": "东格陵兰",
+      "geom": null,
+      "precision_zh": "不画格陵兰全岛，也不画挪威主张过的那一段。底图上的格陵兰不另铺一层。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1933-04-05",
+          "text": "1933-04-05 常设国际法院判决丹麦对整个格陵兰拥有主权。底图已经是丹麦，这里不另填色。",
+          "sources": [
+            "https://www.icj-cij.org/pcij"
+          ],
+          "party": {
+            "qid": "Q35",
+            "zh": "丹麦"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1933-04-05",
+          "text": "丹麦的主权以判决为准。",
+          "sources": [
+            "https://www.icj-cij.org/pcij"
+          ],
+          "party": {
+            "qid": "Q35",
+            "zh": "丹麦"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1933-04-05",
+          "text": "挪威 1931 年对东格陵兰一部分的占领宣告被认定无效。宣告的日子待考，不回贴。不画。",
+          "sources": [
+            "https://www.icj-cij.org/pcij"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umm_qasr",
+      "name_zh": "乌卡沙港",
+      "geom": null,
+      "precision_zh": "商港仍在伊拉克。港口南侧被标进科威特的海军基地没有轮廓。不用两国国界代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1993-05-27",
+          "text": "乌卡沙商港仍由伊拉克控制，没有返还科威特。安理会记录写 1993-01-10 有人进入港口南边、位于科威特一侧的原海军基地弹药库。那一块不画。",
+          "sources": [
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/93-95/Chapter%208/MIDDLE%20EAST/93-95_8-23-IRAQ%20AND%20KUWAIT.pdf",
+            "https://www.durham.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Boundary--Security-Bulletin-(Vol.-2-no.-3).pdf"
+          ],
+          "party": {
+            "qid": "Q796",
+            "zh": "伊拉克"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1993-05-27",
+          "text": "1993-05-27 安理会第 833 号决议确认，划界委员会标定的是 1963-10-04 巴格达议定书里已有的边界，不是把领土从一方重新分给另一方。",
+          "sources": [
+            "https://main.un.org/securitycouncil/sites/default/files/en/sc/repertoire/93-95/Chapter%208/MIDDLE%20EAST/93-95_8-23-IRAQ%20AND%20KUWAIT.pdf"
           ]
         }
       ]

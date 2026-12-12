@@ -11,6 +11,7 @@ import sys
 from pathlib import Path
 
 from shapely.geometry import box, mapping, shape
+from shapely.geometry import Polygon
 from shapely.ops import unary_union
 from shapely.validation import make_valid
 
@@ -150,6 +151,36 @@ def dokdo():
     return minor_in(box(131.80, 37.20, 131.95, 37.30), 1)
 
 
+def _wedge(lon0, lon1):
+    """南纬 60 度到南极点的经度扇区。lon0 < lon1，不跨日期变更线。"""
+    n = max(4, int(abs(lon1 - lon0)))
+    arc = []
+    for i in range(n + 1):
+        lon = lon0 + (lon1 - lon0) * i / n
+        arc.append((lon, -60.0))
+    coords = [(lon0, -90.0), *arc, (lon1, -90.0), (lon0, -90.0)]
+    return make_valid(Polygon(coords))
+
+
+def _antarctic_land():
+    fs = [f for f in features("ne_10m_admin_0_countries.geojson") if f["properties"].get("ADM0_A3") == "ATA"]
+    if len(fs) != 1:
+        raise SystemExit(f"ATA count {len(fs)}")
+    return make_valid(shape(fs[0]["geometry"]))
+
+
+def antarctic_sector(spans):
+    """把主张的经度扇区切在 Natural Earth 的南极陆地（含冰架）上。海域不留。"""
+    land = _antarctic_land()
+    parts = []
+    for lon0, lon1 in spans:
+        parts.append(make_valid(_wedge(lon0, lon1).intersection(land)))
+    g = make_valid(unary_union(parts))
+    if g.is_empty:
+        raise SystemExit(f"antarctic sector empty {spans}")
+    return g.simplify(0.08, preserve_topology=True)
+
+
 def features(name):
     return json.loads((RAW / name).read_text(encoding="utf-8"))["features"]
 
@@ -209,6 +240,13 @@ def main():
         ("habomai_shikotan", habomai_shikotan(), "Natural Earth 1:10m Kuril fragments south of 43.95N"),
         ("senkaku", senkaku(), "Natural Earth 1:10m minor islands, Senkaku/Diaoyu cluster"),
         ("dokdo", dokdo(), "Natural Earth 1:10m minor island, Liancourt Rocks"),
+        ("ant_uk", antarctic_sector([(-80, -20)]), "NE Antarctica land inside 20W-80W"),
+        ("ant_ar", antarctic_sector([(-74, -25)]), "NE Antarctica land inside 25W-74W"),
+        ("ant_cl", antarctic_sector([(-90, -53)]), "NE Antarctica land inside 53W-90W"),
+        ("ant_au", antarctic_sector([(45, 136), (142, 160)]), "NE Antarctica land inside the Australian sectors"),
+        ("ant_fr", antarctic_sector([(136, 142)]), "NE Antarctica land inside 136E-142E"),
+        ("ant_nz", antarctic_sector([(160, 180), (-180, -150)]), "NE Antarctica land inside 160E-150W"),
+        ("ant_no", antarctic_sector([(-20, 45)]), "NE Antarctica land inside 20W-45E"),
     ):
         rp = geom.representative_point()
         out.append({
