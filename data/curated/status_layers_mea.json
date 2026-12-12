@@ -2071,8 +2071,11 @@
           "role": "control",
           "from": "1956-01-01",
           "party": {"zh": "苏丹"},
-          "text": "苏丹实际行政这块与中非共和国交界的地方。1960 年有把它从加扎勒河改划到达尔富尔的记载，法令日没有核到，不写成 1 月 1 日。2011-07-09 南苏丹独立没有改变这里的实际行政。虚线不是实控，不画成已经划定的省界。",
-          "sources": ["https://en.wikipedia.org/wiki/Kafia_Kingi"]
+          "text": "苏丹实际行政这块与中非共和国交界的地方。裂谷研究所引苏丹政府公报第 947 号、1960-06-15，第 473 页，题为加扎勒河省与达尔富尔省修订边界的说明。公报原件未核對，不把 6 月 15 日写成签署日，只写成刊登日。2011-07-09 南苏丹独立没有改变这里的实际行政。虚线不是实控，不画成已经划定的省界。",
+          "sources": [
+            "https://docs.southsudanngoforum.org/sites/default/files/2021-01/RVI%20Contested%20Borderlands%20-%20The%20Kafia%20Kingi%20Enclave.pdf",
+            "https://en.wikipedia.org/wiki/Kafia_Kingi"
+          ]
         },
         {
           "role": "claim",
@@ -2116,8 +2119,12 @@
           "role": "control",
           "from": "1963-12-12",
           "party": {"zh": "肯尼亚"},
-          "text": "1963-12-12 肯尼亚独立后继续在三角区一侧实际行政。殖民时期的巡逻线更早，具体走到哪一条没有收进几何。不画。",
-          "sources": ["https://en.wikipedia.org/wiki/Ilemi_Triangle"]
+          "text": "1963-12-12 肯尼亚独立后继续在三角区一侧实际行政。英国地形说明写 1914 年线的南缘大约从北纬 4 度 37 分、东经 34 度 24 分到东经 35 度 47 分，这只是两个端点，不是整块多边形，不画。1938 年红线有 21 个界桩，坐标没有收进本层。1947 年蓝线与 1950 年苏丹巡逻线是不是同一条，记载并用两个名字，不择一，标待考，不画。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ilemi_Triangle",
+            "https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf",
+            "https://www.durham.ac.uk/media/durham-university/research-/research-centres/middle-eastern-and-islamic-studies/pdfs/A-Border-Too-Far---The-Ilemi-Triangle-Yesterday-and-Today.pdf"
+          ]
         },
         {
           "role": "claim",
