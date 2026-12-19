@@ -6161,6 +6161,549 @@
           ]
         }
       ]
+    },
+    {
+      "id": "south_west_africa",
+      "name_zh": "西南非洲／纳米比亚",
+      "geom": null,
+      "precision_zh": "委任统治的范围是旧德属西南非洲。今天的纳米比亚国界，包括后来才并入的鲸湾，不能回贴。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1920-12-17",
+          "text": "国际联盟秘书长 1921-02-17 的信写：西南非洲委任统治由行政院 1920-12-17 确定，交由南非联邦代表英国行使。不画。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1921v01/d111"
+          ],
+          "until": "1966-10-27",
+          "party": {
+            "qid": "Q193619",
+            "zh": "南非联邦"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1966-10-27",
+          "text": "大会第 2145 号决议写：委任统治终止，南非没有其他权利管理这一领土，此后由联合国直接负责。南非是否已经撤出，决议没有写成已经撤出。实际管治的结束日这份决议没有写，标待考。不画。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1966/en/10139"
+          ],
+          "until": "1990-03-21"
+        },
+        {
+          "role": "control",
+          "from": "1990-03-21",
+          "text": "联合国纳米比亚机构的说明写：1990-03-21 纳米比亚独立。鲸湾不在这一层里另画。",
+          "sources": [
+            "https://namibia.un.org/en/175155-uns-role-namibian-independence"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1920-12-17",
+          "text": "委任统治 1920-12-17 确定。这一天的法律状态只按委任统治文本写，不把后来的咨询意见写进来。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1921v01/d111"
+          ],
+          "until": "1966-10-27"
+        },
+        {
+          "role": "recognition",
+          "from": "1966-10-27",
+          "text": "第 2145（XXI）号决议 1966-10-27 通过。领土保持国际地位，直到独立。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1966/en/10139"
+          ],
+          "until": "1990-03-21"
+        },
+        {
+          "role": "recognition",
+          "from": "1990-03-21",
+          "text": "独立日按联合国纳米比亚机构的说明。加入联合国是后来的事，这份说明没有把独立日写成加入日。",
+          "sources": [
+            "https://namibia.un.org/en/175155-uns-role-namibian-independence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palestine_mandate",
+      "name_zh": "巴勒斯坦委任统治",
+      "geom": null,
+      "precision_zh": "委任统治文本写边界由主要协约国确定。今天的以色列、约旦河西岸或加沙轮廓都不能代替当时的范围。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1923-09-29",
+          "text": "行政院 1923-09-29 会议记录写：法国和意大利就叙利亚委任统治达成协议后，巴勒斯坦和叙利亚委任统治同时生效。1922-07-24 是条款通过日，不是生效日。不画。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-204395/"
+          ],
+          "until": "1948-05-15",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1922-07-24",
+          "text": "委任统治文本写于伦敦 1922-07-24。行政院决定这两份委任统治在叙利亚问题解决后才生效。生效以前不写成已经施行。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-201057/",
+            "https://www.un.org/unispal/document/auto-insert-204395/"
+          ],
+          "until": "1923-09-29"
+        },
+        {
+          "role": "recognition",
+          "from": "1923-09-29",
+          "text": "1923-09-29 起生效。外约旦按第 25 条另有安排，这一层不把外约旦画进巴勒斯坦。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-204395/"
+          ],
+          "until": "1947-11-29"
+        },
+        {
+          "role": "recognition",
+          "from": "1947-11-29",
+          "text": "大会第 181 号决议写：委任统治应尽快终止，最迟不超过 1948-08-01。决议没有把终止日定在通过当天。",
+          "sources": [
+            "https://www.un.org/unispal/en/document/auto-insert-185393"
+          ],
+          "until": "1948-05-15"
+        },
+        {
+          "role": "recognition",
+          "from": "1948-05-15",
+          "text": "英国代表团 1948-05-11 通知联合国巴勒斯坦委员会：委任统治在 5 月 14 日至 15 日午夜在法律上终止。本层从 1948-05-15 起不再记委任统治。分治界线不画。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-212055/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacific_trust",
+      "name_zh": "太平洋群岛托管领土",
+      "geom": null,
+      "precision_zh": "托管协定的范围是原日本委任统治的赤道以北岛屿。今天的马绍尔、密克罗尼西亚、北马里亚纳和帕劳轮廓不能合成一块回贴。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1947-07-18",
+          "text": "托管协定写：经安全理事会和美国依宪法程序批准后生效。美国法令集写明理事会 1947-04-02 批准，美国 1947-07-18 批准，当天生效。美国是管理当局。不画。",
+          "sources": [
+            "https://www.govinfo.gov/content/pkg/STATUTE-61/pdf/STATUTE-61-Pg3301.pdf"
+          ],
+          "until": "1986-10-21",
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1986-10-21",
+          "text": "美国总统公告写：托管协定对马绍尔群岛自 1986-10-21 起不再有效。密克罗尼西亚联邦和北马里亚纳仍按公告到 1986-11-03。帕劳不在这一天结束。不画。",
+          "sources": [
+            "https://www.archives.gov/federal-register/codification/proclamations/05564.html"
+          ],
+          "until": "1986-11-03"
+        },
+        {
+          "role": "control",
+          "from": "1986-11-03",
+          "text": "同一公告写：密克罗尼西亚联邦和北马里亚纳自 1986-11-03 起不再受托管。帕劳仍在托管下。不画。",
+          "sources": [
+            "https://www.archives.gov/federal-register/codification/proclamations/05564.html"
+          ],
+          "until": "1994-10-01",
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1994-10-01",
+          "text": "安全理事会第 956 号决议写：帕劳新地位协定 1994-10-01 生效，托管协定对帕劳的适用终止。决议通过日是 1994-11-10，不是生效日。不画。",
+          "sources": [
+            "https://digitallibrary.un.org/record/163867"
+          ],
+          "party": {
+            "qid": "Q695",
+            "zh": "帕劳"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1947-07-18",
+          "text": "协定序言写：1920-12-17 国际联盟把赤道以北的旧德属岛屿委任给日本。日本因战争已不再行使权力。",
+          "sources": [
+            "https://www.govinfo.gov/content/pkg/STATUTE-61/pdf/STATUTE-61-Pg3301.pdf"
+          ],
+          "until": "1990-12-22"
+        },
+        {
+          "role": "recognition",
+          "from": "1990-12-22",
+          "text": "安全理事会第 683 号决议 1990-12-22 决定：鉴于新地位协定已经生效，托管协定对密克罗尼西亚联邦、马绍尔群岛和北马里亚纳的适用已经终止。决议没有把终止日改写成通过日。帕劳当时仍待自决。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unsc/1990/en/88167"
+          ],
+          "until": "1994-10-01"
+        },
+        {
+          "role": "recognition",
+          "from": "1994-10-01",
+          "text": "第 956 号决议确认帕劳托管终止。自由联系不是把帕劳写成美国的一部分。",
+          "sources": [
+            "https://digitallibrary.un.org/record/163867"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauru",
+      "name_zh": "瑙鲁",
+      "geom": "nauru",
+      "precision_zh": "委任统治第 1 条写的是瑙鲁岛。轮廓是今天的岛岸。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1920-12-17",
+          "text": "委任统治 1920-12-17 在日内瓦确定，交给英国。填色是这座岛。三国行政协定这时还没有签订。",
+          "sources": [
+            "https://austlii.edu.au/au/other/dfat/treaties/1923/11.html"
+          ],
+          "until": "1947-11-01",
+          "party": {
+            "qid": "Q408",
+            "zh": "澳大利亚"
+          },
+          "draw": "fill",
+          "label": "委任统治下的行政",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "control",
+          "from": "1947-11-01",
+          "text": "联合国图书馆的托管文件目录写：大会 1947-11-01 以第 140 号决议核准瑙鲁托管协定。另一份文件标题写 1946-12-13，与目录不一致，本层用目录所写的核准日。填色仍是这座岛。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/nauru"
+          ],
+          "until": "1968-01-31",
+          "party": {
+            "qid": "Q408",
+            "zh": "澳大利亚"
+          },
+          "draw": "fill",
+          "label": "托管下的行政",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "control",
+          "from": "1968-01-31",
+          "text": "第 2347 号决议写：托管协定在瑙鲁 1968-01-31 独立时停止生效。填色改记瑙鲁。",
+          "sources": [
+            "https://digitallibrary.un.org/record/202987"
+          ],
+          "party": {
+            "qid": "Q697",
+            "zh": "瑙鲁"
+          },
+          "draw": "fill",
+          "label": "瑙鲁",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "recognition",
+          "from": "1920-12-17",
+          "text": "委任统治把瑙鲁交给英国。1923-05-30 的三国协定这时还没有签订。",
+          "sources": [
+            "https://austlii.edu.au/au/other/dfat/treaties/1923/11.html"
+          ],
+          "until": "1947-11-01"
+        },
+        {
+          "role": "recognition",
+          "from": "1947-11-01",
+          "text": "托管协定由澳大利亚、新西兰和英国作为管理当局。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/nauru"
+          ],
+          "until": "1967-12-19"
+        },
+        {
+          "role": "recognition",
+          "from": "1967-12-19",
+          "text": "第 2347（XXII）号决议 1967-12-19 通过，写明托管在 1968-01-31 独立时终止。通过日不是独立日。",
+          "sources": [
+            "https://digitallibrary.un.org/record/202987"
+          ],
+          "until": "1968-01-31"
+        },
+        {
+          "role": "recognition",
+          "from": "1968-01-31",
+          "text": "独立日起托管协定停止生效。",
+          "sources": [
+            "https://digitallibrary.un.org/record/202987"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1923-05-30",
+          "until": "1947-11-01",
+          "text": "1923-05-30 协定写明瑙鲁行政由澳大利亚、新西兰和英国安排。",
+          "sources": [
+            "https://austlii.edu.au/au/other/dfat/treaties/1923/11.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "togoland_british",
+      "name_zh": "英管多哥兰",
+      "geom": null,
+      "precision_zh": "英管部分不是今天的加纳或今天的多哥。分界没有收进几何。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1922-07-20",
+          "text": "国际联盟 1945 年的说明写：喀麦隆、多哥兰等乙类委任统治 1922-07-20 由行政院确认，并立即生效。不画。",
+          "sources": [
+            "https://deriv.nls.uk/dcn23/1943/8912/194389125.23.pdf"
+          ],
+          "until": "1946-12-13",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1946-12-13",
+          "text": "联合国图书馆目录写：托管协定由大会 1946-12-13 第 63 号决议核准。不画。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/territories"
+          ],
+          "until": "1957-03-06",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1957-03-06",
+          "text": "第 1044 号决议写：黄金海岸独立并与英管多哥兰合并之日，托管协定停止生效。决议记载管理当局通知独立日是 1957-03-06。不画。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1956/en/10067"
+          ],
+          "party": {
+            "qid": "Q117",
+            "zh": "加纳"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1956-12-13",
+          "text": "第 1044（XI）号决议 1956-12-13 通过，同意合并，并规定托管在独立和合并之日终止。通过日不是终止日。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1956/en/10067"
+          ],
+          "until": "1957-03-06"
+        },
+        {
+          "role": "recognition",
+          "from": "1957-03-06",
+          "text": "合并日起英管多哥兰的托管结束。这一层不把今天的沃尔特区分界回贴。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1956/en/10067"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "togoland_french",
+      "name_zh": "法管多哥兰",
+      "geom": null,
+      "precision_zh": "法管部分不是今天的多哥国界。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1922-07-20",
+          "text": "国际联盟 1945 年的说明写：法管多哥兰委任统治 1922-07-20 确认并生效。不画。",
+          "sources": [
+            "https://deriv.nls.uk/dcn23/1943/8912/194389125.23.pdf"
+          ],
+          "until": "1946-12-13",
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1946-12-13",
+          "text": "托管协定由大会 1946-12-13 核准。不画。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/territories"
+          ],
+          "until": "1960-04-27",
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1960-04-27",
+          "text": "第 1416 号决议写：独立日定为 1960-04-27，托管协定在独立日停止生效。联合国法律汇编写法管多哥兰在这一天独立。不画。",
+          "sources": [
+            "https://digitallibrary.un.org/record/206571",
+            "https://legal.un.org/repertory/art86/english/rep_supp3_vol3_art86.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1959-12-05",
+          "text": "第 1416（XIV）号决议写：独立日定为 1960-04-27，托管协定在独立日停止生效。通过日不是独立日。",
+          "sources": [
+            "https://digitallibrary.un.org/record/206571"
+          ],
+          "until": "1960-04-27"
+        },
+        {
+          "role": "recognition",
+          "from": "1960-04-27",
+          "text": "独立日起托管结束。不画。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/frenchtogoland"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cameroons_french",
+      "name_zh": "法管喀麦隆",
+      "geom": null,
+      "precision_zh": "法管部分不是今天的喀麦隆国界，也不包括后来并入的英管南部。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1922-07-20",
+          "text": "国际联盟 1945 年的说明写：法管喀麦隆委任统治 1922-07-20 确认并生效。不画。",
+          "sources": [
+            "https://deriv.nls.uk/dcn23/1943/8912/194389125.23.pdf"
+          ],
+          "until": "1946-12-13",
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1946-12-13",
+          "text": "托管协定由大会 1946-12-13 核准。不画。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/territories"
+          ],
+          "until": "1960-01-01",
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1960-01-01",
+          "text": "第 1349 号决议写独立日是 1960-01-01。联合国法律汇编写法管喀麦隆在这一天独立。不画。",
+          "sources": [
+            "https://digitallibrary.un.org/record/207053",
+            "https://legal.un.org/repertory/art86/english/rep_supp3_vol3_art86.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1960-01-01",
+          "text": "独立日起法管喀麦隆的托管结束。英管部分这时还没有并入。",
+          "sources": [
+            "https://legal.un.org/repertory/art86/english/rep_supp3_vol3_art86.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cameroons_british",
+      "name_zh": "英管喀麦隆",
+      "geom": null,
+      "precision_zh": "英管喀麦隆分成南北两块，不是今天的某一省。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1922-07-20",
+          "text": "国际联盟 1945 年的说明写：英管喀麦隆委任统治 1922-07-20 确认并生效。不画。",
+          "sources": [
+            "https://deriv.nls.uk/dcn23/1943/8912/194389125.23.pdf"
+          ],
+          "until": "1946-12-13",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1946-12-13",
+          "text": "托管协定由大会 1946-12-13 核准。不画。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/territories"
+          ],
+          "until": "1961-06-01",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1961-06-01",
+          "text": "联合国法律汇编写：北喀麦隆 1961-06-01 作为单独一省加入尼日利亚联邦。南喀麦隆这时还没有结束托管。不画。",
+          "sources": [
+            "https://legal.un.org/repertory/art86/english/rep_supp3_vol3_art86.pdf"
+          ],
+          "until": "1961-10-01"
+        },
+        {
+          "role": "control",
+          "from": "1961-10-01",
+          "text": "同一汇编写：南喀麦隆 1961-10-01 成为喀麦隆共和国的组成部分。不画。",
+          "sources": [
+            "https://legal.un.org/repertory/art86/english/rep_supp3_vol3_art86.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1961-06-01",
+          "text": "联合国法律汇编写：北喀麦隆 1961-06-01 加入尼日利亚联邦，南喀麦隆 1961-10-01 并入喀麦隆共和国。公民投票的决议编号这一段汇编没有展开，标待考。通过日若另有决议，也不把通过日写成终止日。",
+          "sources": [
+            "https://legal.un.org/repertory/art86/english/rep_supp3_vol3_art86.pdf"
+          ],
+          "until": "1961-10-01"
+        },
+        {
+          "role": "recognition",
+          "from": "1961-10-01",
+          "text": "南北两部分的托管都已结束。不画。",
+          "sources": [
+            "https://legal.un.org/repertory/art86/english/rep_supp3_vol3_art86.pdf"
+          ]
+        }
+      ]
     }
   ]
 }
