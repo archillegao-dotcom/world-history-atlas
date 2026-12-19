@@ -124,7 +124,7 @@ ids = [i["id"] for i in feats("2010-06-01")]
 check("2010 阿布哈兹既有填色也有虚线", "abkhazia-control" in ids and "abkhazia-claim" in ids, ids)
 
 so = area("2010-06-01", "south_ossetia")
-check("南奥塞梯不画并标待考", so["probe"] is None and "待考" in text(so["rows"]) and not any(i["area"] == "south_ossetia" for i in feats("2010-06-01")), text(so["rows"])[:160])
+check("南奥塞梯有大致声索虚线、不填实控，并标待考", so["probe"] is not None and "待考" in text(so["rows"]) and "south_ossetia-claim" in [i["id"] for i in feats("2010-06-01")] and "south_ossetia-control" not in [i["id"] for i in feats("2010-06-01")], text(so["rows"])[:160])
 
 h = hit("1980-07-01", 35.34, 33.32)
 c, cl, rec = text(rows(h, "northern_cyprus", "control")), text(rows(h, "northern_cyprus", "claim")), text(rows(h, "northern_cyprus", "recognition"))
@@ -133,7 +133,7 @@ check("1980 声索有塞浦路斯", "塞浦路斯" in cl, cl)
 check("1980 541 还没通过", "待考" in rec and "541" not in rec, rec)
 h = hit("2020-06-01", 35.34, 33.32)
 c, rec = text(rows(h, "northern_cyprus", "control")), text(rows(h, "northern_cyprus", "recognition"))
-check("2020 北部实控是北塞浦路斯、承认写 541", "北塞浦路斯" in c and "541" in rec and "土耳其" in rec, c + " || " + rec)
+check("2020 北部实控是北塞浦路斯、承认写 541", "北塞浦路斯" in c and "541" in rec and "法律上无效" in rec, c + " || " + rec)
 
 g = area("2000-06-01", "golan")
 check("2000 戈兰不画，有叙利亚声索和 497，还没有美国 2019 承认", g["probe"] is None and "叙利亚" in text(g["rows"]) and "497" in text(g["rows"]) and "2019-03-25" not in text(g["rows"]) and "待考" in text(g["rows"]), text(g["rows"])[:200])

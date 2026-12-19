@@ -1,0 +1,153 @@
+{
+  "note": "这些派系核对过公开记载，但是没有可再分发的历史边界，所以不画。不用今天的州界、省界或行政区代替。名义上的国家仍是底图上的政权。",
+  "items": [
+    {
+      "id": "mx-carranza",
+      "name": "卡兰萨（宪政主义）",
+      "nominal": "墨西哥合众国",
+      "actual": "待考",
+      "why": "韦拉克鲁斯标1914年11月23日至26日阿吉拉尔部。领事电报只预告卡兰萨当天下午到达，不写成他本人已经入城。11月27日起待考，不顺延到1915年首都期。不画州界。",
+      "sources": ["https://en.wikipedia.org/wiki/Mexican_Revolution"]
+    },
+    {
+      "id": "mx-obregon",
+      "name": "奥夫雷贡",
+      "nominal": "墨西哥合众国",
+      "actual": "待考",
+      "why": "塞拉亚战役标1915年4月6日至15日的活动点，不是辖境。1920年以后站在全国政府一侧。州界待考，不画。",
+      "sources": ["https://en.wikipedia.org/wiki/Mexican_Revolution"]
+    },
+    {
+      "id": "mx-zapata",
+      "name": "萨帕塔",
+      "nominal": "墨西哥合众国",
+      "actual": "待考",
+      "why": "阿亚拉只标1911年11月28日。奇纳梅卡只标1919年4月10日遇害点，时刻有早晨和下午两说，不择一。不是辖境易手。县界待考，不画。",
+      "sources": ["https://en.wikipedia.org/wiki/Mexican_Revolution"]
+    },
+    {
+      "id": "mx-villa-extent",
+      "name": "比利亚（奇瓦瓦以外的范围）",
+      "nominal": "墨西哥合众国",
+      "actual": "待考",
+      "why": "华雷斯另标1915年12月22日卡兰萨部第一夜，中间是否连续占领待考，不连线。奇瓦瓦城另标12月19日比利亚离城。交给卡兰萨军有12月22日和12月23日两说，不择一，不画。不画州界。",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Battle_of_Ciudad_Ju%C3%A1rez_(1913)",
+        "https://loc.gov/exhibits/mexican-revolution-and-the-united-states/war-against-huerta.html"
+      ]
+    },
+    {
+      "id": "ru-denikin",
+      "name": "邓尼金",
+      "nominal": "俄国",
+      "actual": "待考",
+      "why": "新罗西斯克只标1920年3月26日撤离当晚。南俄进退没有当日界线，待考，不画，也不用今天的州界。",
+      "sources": ["https://en.wikipedia.org/wiki/Russian_Civil_War"]
+    },
+    {
+      "id": "ru-wrangel",
+      "name": "弗兰格尔",
+      "nominal": "俄国",
+      "actual": "待考",
+      "why": "塞瓦斯托波尔标1920年4月4日接任到11月14日撤离该港。其他港口撤到11月16日，不另标。半岛界线待考，不用今天的行政区，不画。",
+      "sources": ["https://en.wikipedia.org/wiki/Russian_Civil_War"]
+    },
+    {
+      "id": "ru-green",
+      "name": "绿军（马赫诺等）",
+      "nominal": "不把乌克兰人民共和国或苏维埃俄国写成他们的实控",
+      "actual": "待考",
+      "why": "古利亚伊波列只标1918年11月27日收回当天。叶卡捷琳诺斯拉夫占城日有1919年10月28日和11月11日两种记载，待考，不画。自由区范围不画。",
+      "sources": ["https://en.wikipedia.org/wiki/Russian_Civil_War"]
+    },
+    {
+      "id": "ru-fer",
+      "name": "远东共和国",
+      "nominal": "缓冲政权，不是苏维埃俄国的省",
+      "actual": "待考",
+      "why": "上乌金斯克和赤塔仍是驻地。符拉迪沃斯托克只标1922年10月25日红军入城当天，此前是否由远东共和国连续控制待考。宣告名单里的各州不画，也不用今天的州界。",
+      "sources": ["https://en.wikipedia.org/wiki/Far_Eastern_Republic"]
+    },
+    {
+      "id": "ru-ethnic",
+      "name": "俄国内战中的民族政权",
+      "nominal": "各自的国名，不回填成后来的加盟共和国",
+      "actual": "待考",
+      "why": "爱沙尼亚、拉脱维亚、立陶宛、芬兰、波兰、格鲁吉亚等若底图已有政权多边形，不另画。内部战线待考。",
+      "sources": ["https://en.wikipedia.org/wiki/Russian_Civil_War"]
+    },
+    {
+      "id": "jp-sengoku",
+      "name": "日本战国",
+      "nominal": "不新造",
+      "actual": "未画",
+      "why": "桶狭间标1560年6月12日，关原标1600年10月21日，都是会战点。长篠的英文维基信息框写6月28日、正文写6月29日清晨，待考，不画。大名领国不新造，不用今天的县界。",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Battle_of_Okehazama",
+        "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+        "https://en.wikipedia.org/wiki/Battle_of_Nagashino"
+      ]
+    },
+    {
+      "id": "mm-civil",
+      "name": "缅甸内战",
+      "nominal": "缅甸",
+      "actual": "待考",
+      "why": "这一批没有打开写明某一城在某一天易手的原文。不画，也不用今天的省界或邦界。",
+      "sources": []
+    },
+    {
+      "id": "ye-om-civil",
+      "name": "也门内战、阿曼佐法尔",
+      "nominal": "也门、阿曼",
+      "actual": "待考",
+      "why": "没有打开写明萨那、亚丁或萨拉拉在某一天易手的原文。不画。",
+      "sources": []
+    },
+    {
+      "id": "cd-katanga-end",
+      "name": "加丹加结束日",
+      "nominal": "刚果共和国",
+      "actual": "待考",
+      "why": "结束日有1963年1月15日、1月17日签字和1月21日三说，不择一，不画伊丽莎白维尔或科卢韦齐。南开赛8月8日是宣告，不是一座城的易手日，不画。",
+      "sources": [
+        "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/news/chronology-of-the-democratic-republic-of-congo-zaire-1960-1997/",
+        "https://en.wikipedia.org/wiki/Operation_Grandslam"
+      ]
+    },
+    {
+      "id": "py-1947",
+      "name": "巴拉圭1947年内战",
+      "nominal": "巴拉圭",
+      "actual": "待考",
+      "why": "叛军进入亚松森后被击败的日子，文化部写8月15日，英文维基把战争结束写到8月20日。入城日没有锁到一天。不画。",
+      "sources": [
+        "https://cultura.gov.py/2011/05/la-guerra-civil-de-1947/",
+        "https://en.wikipedia.org/wiki/Paraguayan_Civil_War_(1947)"
+      ]
+    },
+    {
+      "id": "vn-hue-1975",
+      "name": "顺化1975年陷落日",
+      "nominal": "越南共和国",
+      "actual": "待考",
+      "why": "《今日历史》写顺化3月24日陷落。英文维基「1975 in the Vietnam War」和公共电视战场年表写3月25日。两说并存，不择一，不画。",
+      "sources": [
+        "https://www.historytoday.com/archive/feature/fall-saigon",
+        "https://en.wikipedia.org/wiki/1975_in_the_Vietnam_War",
+        "https://www.pbs.org/battlefieldvietnam/timeline/index4.html"
+      ]
+    },
+    {
+      "id": "so-mogadishu-1991",
+      "name": "摩加迪沙1991年易手日",
+      "nominal": "索马里",
+      "actual": "待考",
+      "why": "合众国际社1月27日电讯写西亚德·巴雷星期六夜里约8时15分离开总统府，随后统一索马里大会接管。联合国人道主义事务协调厅年表写1月27日巴雷逃离、统一索马里大会占领该城。1月26日和1月27日两说并存，不择一，不画。",
+      "sources": [
+        "https://www.upi.com/Archives/1991/01/27/Somali-president-flees-rebels-control-capital/1808664952400/",
+        "https://www.thenewhumanitarian.org/report/2164/somalia-irin-chronology"
+      ]
+    }
+  ]
+}
