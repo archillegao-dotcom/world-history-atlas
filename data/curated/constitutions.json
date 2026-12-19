@@ -1630,6 +1630,167 @@
         {"label": "保加利亚国民议会历史页：1991年7月12日通过", "url": "https://www.parliament.bg/bg/15"}
       ],
       "spans": [{"qid": "Q219", "from": "1991-07-13", "until": null}]
+    },
+    {
+      "id": "sk_1992",
+      "title_zh": "1992年斯洛伐克宪法",
+      "title_orig": "Ústava Slovenskej republiky",
+      "kind": "formal",
+      "adopted": "1992-09-01",
+      "promulgated": "1992-10-01",
+      "effective": "1992-10-01",
+      "repealed": null,
+      "summary_zh": "斯洛伐克法律汇编公布本写第460/1992号，1992年9月1日的宪法，1992年10月1日公布。第156条写这部宪法自公布之日起生效，另有几条推迟到联邦宪法关系改变时再生效。公布日布拉迪斯拉发点到的仍是捷克斯洛伐克，不把这部宪法挂上去。地图从1993年1月1日起才是斯洛伐克编号，本条从这一天列。",
+      "sources": [
+        {"label": "斯洛伐克法律汇编公布本：第460/1992号，1992年10月1日公布，第156条", "url": "https://static.slov-lex.sk/pdf/SK/ZZ/1992/460/ZZ_1992_460.pdf"}
+      ],
+      "spans": [{"qid": "Q214", "from": "1993-01-01", "until": null}]
+    },
+    {
+      "id": "hr_1990",
+      "title_zh": "1990年克罗地亚宪法",
+      "title_orig": "Ustav Republike Hrvatske",
+      "kind": "formal",
+      "adopted": "1990-12-21",
+      "promulgated": "1990-12-22",
+      "effective": "1990-12-22",
+      "repealed": null,
+      "summary_zh": "克罗地亚官方公报1990年第56期第1091号：公布决定写议会1990年12月22日通过，宪法公布并生效；决定又写这部宪法是议会1990年12月21日通过的。宪法末条写自议会公布之日起适用。议会纪念页把1990年12月22日写成通过日，公报决定写通过日是12月21日。两个日子都记下，通过日空着。生效按公报决定的12月22日。这一天到1991年10月7日，萨格勒布点到的是南斯拉夫，不挂上去。地图从1991年10月8日起才是克罗地亚编号，本条从这一天列。",
+      "sources": [
+        {"label": "克罗地亚官方公报：1990年第56期第1091号，1990年12月22日公布并生效", "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_12_56_1091.html"},
+        {"label": "克罗地亚官方公报：1990年宪法，自议会公布之日起适用", "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_12_56_1092.html"},
+        {"label": "克罗地亚议会纪念页：1990年12月22日", "url": "https://sabor.hr/hr/22-prosinca-1990-donesen-prvi-ustav-neovisne-hrvatske-bozicni-ustav"}
+      ],
+      "spans": [{"qid": "Q224", "from": "1991-10-08", "until": null}]
+    },
+    {
+      "id": "si_1991",
+      "title_zh": "1991年斯洛文尼亚宪法",
+      "title_orig": "Ustava Republike Slovenije",
+      "kind": "formal",
+      "adopted": "1991-12-23",
+      "promulgated": "1991-12-23",
+      "effective": "1991-12-23",
+      "repealed": null,
+      "summary_zh": "斯洛文尼亚宪法法院所载宪法：官方公报第33/91-I号，1991年12月23日宣布。第172条写「这部宪法自宣布之日起生效」。第173条写条文自宣布之日起适用，实施宪法另有规定的除外。从1991年12月23日起列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "斯洛文尼亚宪法法院：宪法第172条，1991年12月23日宣布", "url": "https://www.us-rs.si/sl/pravna-podlaga/ustava-republike-slovenije"}
+      ],
+      "spans": [{"qid": "Q215", "from": "1991-12-23", "until": null}]
+    },
+    {
+      "id": "ee_1992",
+      "title_zh": "1992年爱沙尼亚宪法",
+      "title_orig": "Eesti Vabariigi põhiseadus",
+      "kind": "formal",
+      "adopted": "1992-06-28",
+      "promulgated": null,
+      "effective": "1992-07-03",
+      "repealed": null,
+      "summary_zh": "爱沙尼亚国家公报写1992年宪法于1992年6月28日通过，公报1992年第26期第349号，生效日1992年7月3日。选举委员会1992年7月2日的决定写：宪法和施行法在公民投票中通过，并宣布自1992年7月3日起生效。从7月3日起列。",
+      "sources": [
+        {"label": "爱沙尼亚国家公报：1992年宪法，1992年7月3日生效", "url": "https://www.riigiteataja.ee/akt/ps"},
+        {"label": "爱沙尼亚国家公报：选举委员会1992年7月2日决定，自1992年7月3日起生效", "url": "https://www.riigiteataja.ee/akt/13079640"}
+      ],
+      "spans": [{"qid": "Q191", "from": "1992-07-03", "until": null}]
+    },
+    {
+      "id": "lt_1992",
+      "title_zh": "1992年立陶宛宪法",
+      "title_orig": "Lietuvos Respublikos Konstitucija",
+      "kind": "formal",
+      "adopted": "1992-10-25",
+      "promulgated": "1992-11-06",
+      "effective": "1992-11-02",
+      "repealed": null,
+      "summary_zh": "立陶宛议会宪法页写：1992年10月25日公民投票通过，1992年11月2日生效。第151条写宪法在公民投票结果正式公布的次日生效，条件是有选举权的公民过半数赞成。同一页写1992年11月6日在维尔纽斯签署，并刊于1992年11月10日的《立陶宛晨报》和1992年11月30日的《国家公报》。生效日早于签署日和这两次刊载日，页上就是这样印的，不改成另一个日子。从1992年11月2日起列。",
+      "sources": [
+        {"label": "立陶宛议会：1992年宪法，1992年11月2日生效", "url": "https://www.lrs.lt/home/Konstitucija/Konstitucija.htm"}
+      ],
+      "spans": [{"qid": "Q37", "from": "1992-11-02", "until": null}]
+    },
+    {
+      "id": "ua_1996",
+      "title_zh": "1996年乌克兰宪法",
+      "title_orig": "Конституція України",
+      "kind": "formal",
+      "adopted": "1996-06-28",
+      "promulgated": null,
+      "effective": "1996-06-28",
+      "repealed": null,
+      "summary_zh": "乌克兰最高拉达法律库写宪法于1996年6月28日通过。第160条写「乌克兰宪法自通过之日起生效」。宪法法院1997年10月3日第4-зп号决定把第160条解释为1996年6月28日生效，并写第94条关于法律公布后生效的规则不适用于宪法本身。从1996年6月28日起列。",
+      "sources": [
+        {"label": "乌克兰最高拉达：1996年宪法第160条", "url": "https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80/print"},
+        {"label": "乌克兰宪法法院1997年10月3日第4-зп号决定", "url": "https://zakon.rada.gov.ua/laws/show/v004p710-97"}
+      ],
+      "spans": [{"qid": "Q212", "from": "1996-06-28", "until": null}]
+    },
+    {
+      "id": "pl_1921",
+      "title_zh": "1921年波兰宪法",
+      "title_orig": "Konstytucja Rzeczypospolitej Polskiej",
+      "kind": "formal",
+      "adopted": "1921-03-17",
+      "promulgated": "1921-06-01",
+      "effective": "1921-06-01",
+      "repealed": "1935-04-24",
+      "summary_zh": "波兰法律公报1921年第44期封面印1921年6月1日，第267项是1921年3月17日的宪法。第126条写这部宪法自公布之日起有拘束力。公报目录页把公布日写成空缺，本条用的是这一期封面印出的日期。1935年宪法性法律第81条写自公布之日起生效，并废止1921年3月17日的法律，第99、109至118和120条除外。本条列到1935年4月24日。",
+      "sources": [
+        {"label": "波兰法律公报1921年第44期，封面1921年6月1日，第267项", "url": "https://dziennikustaw.gov.pl/D1921044000001.pdf"},
+        {"label": "波兰法律公报1935年第30期第227项第81条", "url": "https://www.dziennikustaw.gov.pl/D1935030022701.pdf"}
+      ],
+      "spans": [{"qid": "Q207272", "from": "1921-06-01", "until": "1935-04-24"}]
+    },
+    {
+      "id": "pl_1935",
+      "title_zh": "1935年波兰宪法性法律",
+      "title_orig": "Ustawa Konstytucyjna z dnia 23 kwietnia 1935 r.",
+      "kind": "formal",
+      "adopted": "1935-04-23",
+      "promulgated": "1935-04-24",
+      "effective": "1935-04-24",
+      "repealed": null,
+      "summary_zh": "波兰法律公报1935年第30期封面印1935年4月24日，第227项是1935年4月23日的宪法性法律。第81条写「本法自公布之日起生效」，并废止1921年宪法，列出的几条除外。公报目录页把公布日写成空缺，本条用的是这一期封面印出的日期。从1935年4月24日起列。1939年9月28日华沙点到的已是德军波兰军事管理区，不挂上去。打开的公报没有印出后来的废止日，本条列到地图上第二共和国这一行结束。",
+      "sources": [
+        {"label": "波兰法律公报1935年第30期，封面1935年4月24日，第227项第81条", "url": "https://www.dziennikustaw.gov.pl/D1935030022701.pdf"}
+      ],
+      "spans": [{"qid": "Q207272", "from": "1935-04-24", "until": "1939-09-28"}]
+    },
+    {
+      "id": "pl_1952",
+      "title_zh": "1952年波兰人民共和国宪法",
+      "title_orig": "Konstytucja Polskiej Rzeczypospolitej Ludowej",
+      "kind": "formal",
+      "adopted": "1952-07-22",
+      "promulgated": "1952-07-23",
+      "effective": "1952-07-22",
+      "repealed": null,
+      "summary_zh": "波兰法律公报1952年第33期封面印1952年7月23日。第232项是1952年7月22日通过的宪法。同期刊出的施行宪法性法律第1条写「波兰人民共和国宪法自1952年7月22日起生效」。第8条写施行法自公布之日起生效，效力溯及1952年7月22日。从7月22日起列。地图上波兰人民共和国这一行到1989年12月31日结束。这一天以后沿用的文本和1992年小宪法没有打开，不把1952年宪法续列到第三共和国上。",
+      "sources": [
+        {"label": "波兰法律公报1952年第33期，封面1952年7月23日，施行法第1条", "url": "https://dziennikustaw.gov.pl/D1952033000001.pdf"}
+      ],
+      "spans": [{"qid": "Q211274", "from": "1952-07-22", "until": "1989-12-31"}]
+    },
+    {
+      "id": "lv_1922",
+      "title_zh": "1922年拉脱维亚宪法",
+      "title_orig": "Latvijas Republikas Satversme",
+      "kind": "formal",
+      "adopted": "1922-02-15",
+      "promulgated": null,
+      "effective": "1922-11-07",
+      "repealed": null,
+      "summary_zh": "拉脱维亚法规库写宪法由制宪会议1922年2月15日通过，1922年11月7日生效。战间期从11月7日起列。1940年8月5日里加点到的是苏联，不挂上去。打开的法规页没有印出战间期的废止日，这一段列到地图上拉脱维亚这一行结束。1990年5月4日的决定写恢复1922年宪法的效力，同时除列明的条文外暂停施行。1991年8月21日的宪法性法律写国家地位由1922年宪法确定。这两天里加点到的仍是苏联，不挂上去。1993年7月6日议会公告写宪法全文生效。地图从1991年9月6日起已是拉脱维亚，全文生效以前不列整部宪法。从1993年7月6日起再列。",
+      "sources": [
+        {"label": "拉脱维亚法规库：1922年宪法，1922年2月15日通过，1922年11月7日生效", "url": "https://likumi.lv/ta/id/57980-latvijas-republikas-satversme"},
+        {"label": "拉脱维亚法规库：1990年5月4日决定，恢复宪法效力并暂停大部分条文", "url": "https://likumi.lv/ta/id/75539"},
+        {"label": "拉脱维亚法规库：1991年8月21日宪法性法律", "url": "https://likumi.lv/ta/id/69512-par-latvijas-republikas-valstisko-statusu"},
+        {"label": "拉脱维亚法规库：1993年7月6日议会公告，宪法全文生效", "url": "https://likumi.lv/ta/id/286979-saeimas-pazinojums"}
+      ],
+      "spans": [
+        {"qid": "Q211", "from": "1922-11-07", "until": "1940-08-05"},
+        {"qid": "Q211", "from": "1993-07-06", "until": null}
+      ]
     }
   ],
   "gaps": [
@@ -1794,6 +1955,12 @@
       "from": "1989-12-31",
       "until": "1997-10-17",
       "note": "已核对：1997年宪法的生效日是10月17日。这一天以前第三共和国沿用的1952年宪法和1992年小宪法本批没有打开。"
+    },
+    {
+      "qids": ["Q211"],
+      "from": "1991-09-06",
+      "until": "1993-07-06",
+      "note": "已核对：1990年5月4日的决定恢复1922年宪法的效力，同时除列明条文外暂停施行。1993年7月6日议会公告写宪法全文生效。这一段不列整部宪法。"
     }
   ]
 }
