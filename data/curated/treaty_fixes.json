@@ -7052,5 +7052,865 @@
     "sources": [
       "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2063.html"
     ]
+  },
+  "Q4659929": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1969,
+      "m": 2,
+      "d": 4,
+      "p": 11
+    },
+    "summary_zh": "1961年10月5日订立，1969年2月4日生效。",
+    "status": "signed_then_effective",
+    "note": "保护未成年人公约。海牙国际私法会议状态表第10号。",
+    "sources": [
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=39"
+    ],
+    "signed": {
+      "y": 1961,
+      "m": 10,
+      "d": 5,
+      "p": 11
+    }
+  },
+  "Q5638832": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1992,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1985年7月1日订立，1992年1月1日生效。",
+    "status": "signed_then_effective",
+    "note": "海牙信托公约。海牙国际私法会议状态表第30号。",
+    "sources": [
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=59"
+    ],
+    "signed": {
+      "y": 1985,
+      "m": 7,
+      "d": 1,
+      "p": 11
+    }
+  },
+  "Q331560": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2009,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "2000年1月13日订立，2009年1月1日生效。",
+    "status": "signed_then_effective",
+    "note": "保护成年人公约。海牙国际私法会议状态表第35号。",
+    "sources": [
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=71"
+    ],
+    "signed": {
+      "y": 2000,
+      "m": 1,
+      "d": 13,
+      "p": 11
+    }
+  },
+  "Q15991232": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2015,
+      "m": 10,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "2005年6月30日订立，2015年10月1日生效。",
+    "status": "signed_then_effective",
+    "note": "法院选择协议公约。海牙国际私法会议状态表第37号。",
+    "sources": [
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=98"
+    ],
+    "signed": {
+      "y": 2005,
+      "m": 6,
+      "d": 30,
+      "p": 11
+    }
+  },
+  "Q469076": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1978,
+      "m": 7,
+      "d": 18,
+      "p": 11
+    },
+    "summary_zh": "1969年11月22日在圣何塞通过，1978年7月18日生效。",
+    "status": "signed_then_effective",
+    "note": "美洲人权公约。美洲国家组织写明按第74条第2款生效。",
+    "sources": [
+      "https://cidh.oas.org/Basicos/English/Basic4.Amer.Conv.Ratif.htm"
+    ],
+    "adopted": {
+      "y": 1969,
+      "m": 11,
+      "d": 22,
+      "p": 11
+    }
+  },
+  "Q15991226": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1996,
+      "m": 3,
+      "d": 28,
+      "p": 11
+    },
+    "summary_zh": "1994年6月9日在贝伦通过，1996年3月28日生效。",
+    "status": "signed_then_effective",
+    "note": "美洲强迫失踪公约。美洲国家组织页作06/09/94与03/28/96，按月/日读。墨西哥批准书写明1994年6月9日。第20条。",
+    "sources": [
+      "https://www.oas.org/juridico/english/sigs/a-60.html"
+    ],
+    "adopted": {
+      "y": 1994,
+      "m": 6,
+      "d": 9,
+      "p": 11
+    }
+  },
+  "Q6044542": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2003,
+      "m": 7,
+      "d": 10,
+      "p": 11
+    },
+    "summary_zh": "2002年6月3日在布里奇敦通过，2003年7月10日生效。",
+    "status": "signed_then_effective",
+    "note": "美洲反恐公约。美洲国家组织页作06/03/2002与07/10/2003，按月/日读。厄瓜多尔声明写明2002年6月3日。",
+    "sources": [
+      "https://www.oas.org/juridico/english/sigs/a-66.html"
+    ],
+    "adopted": {
+      "y": 2002,
+      "m": 6,
+      "d": 3,
+      "p": 11
+    }
+  },
+  "Q16926897": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2009,
+      "m": 2,
+      "d": 20,
+      "p": 11
+    },
+    "summary_zh": "2006年6月15日通过，2009年2月20日生效。",
+    "status": "signed_then_effective",
+    "note": "第187号职业安全与卫生促进框架公约。国际劳工组织意大利文页写明15 giugno 2006，页首作15/06/2006与20/02/2009。",
+    "sources": [
+      "https://www.ilo.org/it/resource/altro/c187-convenzione-sul-quadro-promozionale-la-salute-e-la-sicurezza-sul"
+    ],
+    "adopted": {
+      "y": 2006,
+      "m": 6,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q16987282": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1937,
+      "m": 7,
+      "d": 18,
+      "p": 11
+    },
+    "summary_zh": "1933年通过，1937年7月18日生效。通过日未在名册里写明。",
+    "status": "signed_then_effective",
+    "note": "残疾保险（工业等）公约。美国外交文件所载劳工组织名册第37号。",
+    "sources": [
+      "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch22subsubch2"
+    ],
+    "adopted": {
+      "y": 1933,
+      "m": 0,
+      "d": 0,
+      "p": 9
+    }
+  },
+  "Q120187147": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1969,
+      "m": 3,
+      "d": 21,
+      "p": 11
+    },
+    "summary_zh": "1966年5月14日在里约热内卢订立，1969年3月21日生效。",
+    "status": "signed_then_effective",
+    "note": "大西洋金枪鱼养护公约。联合国条约集编年索引，登记号9587。",
+    "sources": [
+      "联合国条约集第1901至1950卷编年索引，登记号I-9587"
+    ],
+    "signed": {
+      "y": 1966,
+      "m": 5,
+      "d": 14,
+      "p": 11
+    }
+  },
+  "Q30323983": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2012,
+      "m": 12,
+      "d": 6,
+      "p": 11
+    },
+    "summary_zh": "2009年10月23日在坎帕拉订立，2012年12月6日生效。",
+    "status": "signed_then_effective",
+    "note": "与另一条坎帕拉公约是同一文书，非洲联盟保护和援助境内流离失所者公约。登记号52375。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002803f0260"
+    ],
+    "signed": {
+      "y": 2009,
+      "m": 10,
+      "d": 23,
+      "p": 11
+    }
+  },
+  "Q4925260": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1911,
+      "m": 8,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1910年8月11日在布宜诺斯艾利斯通过，1911年8月1日生效。",
+    "status": "signed_then_effective",
+    "note": "布宜诺斯艾利斯文学和艺术版权公约。世界知识产权组织法律数据库。",
+    "sources": [
+      "https://www.wipo.int/wipolex/en/treaties/details/398"
+    ],
+    "adopted": {
+      "y": 1910,
+      "m": 8,
+      "d": 11,
+      "p": 11
+    }
+  },
+  "Q2689245": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1975,
+      "m": 7,
+      "d": 15,
+      "p": 11
+    },
+    "summary_zh": "1971年12月17日在布鲁塞尔订立，1975年7月15日生效。",
+    "status": "signed_then_effective",
+    "note": "海上核材料运输民事责任公约。国际海事组织状态汇编写明订于布鲁塞尔；名册写明生效日。",
+    "sources": [
+      "https://www.imo.org/en/About/Conventions/Pages/StatusOfConventions.aspx"
+    ],
+    "signed": {
+      "y": 1971,
+      "m": 12,
+      "d": 17,
+      "p": 11
+    }
+  },
+  "Q98738951": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1988,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1987年5月20日在因特拉肯订立，1988年1月1日生效。",
+    "status": "signed_then_effective",
+    "note": "共同过境程序公约。联合国条约集编年索引，登记号31367。",
+    "sources": [
+      "联合国条约集第1901至1950卷编年索引，登记号I-31367"
+    ],
+    "signed": {
+      "y": 1987,
+      "m": 5,
+      "d": 20,
+      "p": 11
+    }
+  },
+  "Q2996268": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1996,
+      "m": 5,
+      "d": 30,
+      "p": 11
+    },
+    "summary_zh": "1985年6月21日在内罗毕订立，1996年5月30日生效。",
+    "status": "signed_then_effective",
+    "note": "保护东非区域海洋和沿海环境公约，记录题为内罗毕公约。加拿大政府术语库所引正式题名与生效日。不是2007年残骸清除公约。",
+    "sources": [
+      "https://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-eng.html?lang=eng&i=&index=frr&srchtxt=PROTECTION+MILIEU+MARIN"
+    ],
+    "signed": {
+      "y": 1985,
+      "m": 6,
+      "d": 21,
+      "p": 11
+    }
+  },
+  "Q5166304": {
+    "batch": "2026-12-12-d",
+    "adopted": {
+      "y": 1988,
+      "m": 6,
+      "d": 2,
+      "p": 11
+    },
+    "summary_zh": "1988年6月2日在惠灵顿通过。新西兰外交贸易部写明没有批准，不预期生效。",
+    "status": "signed_never_effective",
+    "note": "南极矿物资源活动管制公约。通过地惠灵顿。没有批准书，生效不预期发生。",
+    "sources": [
+      "https://www.mfat.govt.nz/en/about-us/who-we-are/treaties/convention-on-the-regulation-of-antarctic-mineral-resource-activities"
+    ]
+  },
+  "Q331553": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1996,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1996年1月1日生效。",
+    "status": "signed_then_effective",
+    "note": "政府采购协定是诸边协定，不与多边附件同日生效。世界贸易组织分析索引与联合国条约集编年索引均作1996年1月1日。",
+    "sources": [
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf",
+      "联合国条约集第1901至1950卷编年索引，登记号A-31874"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q331541": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2004,
+      "m": 2,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "2001年6月19日在堪培拉订立，2004年2月1日生效。",
+    "status": "signed_then_effective",
+    "note": "信天翁和海燕养护协定。联合国条约集登记号40228，第2258卷第257页，第16条。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800763f7"
+    ],
+    "signed": {
+      "y": 2001,
+      "m": 6,
+      "d": 19,
+      "p": 11
+    }
+  },
+  "Q204386": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2008,
+      "m": 6,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "2007年10月26日在巴黎订定，2008年6月1日生效。",
+    "status": "signed_then_effective",
+    "note": "大猩猩及其栖息地养护协定。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ],
+    "adopted": {
+      "y": 2007,
+      "m": 10,
+      "d": 26,
+      "p": 11
+    }
+  },
+  "Q12617608": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 12,
+      "d": 8,
+      "p": 11
+    },
+    "summary_zh": "1994年6月16日在华盛顿订立，1995年12月8日生效。",
+    "status": "signed_then_effective",
+    "note": "中白令海狭鳕养护与管理公约。美国国务院条约事务司。第16条。",
+    "sources": [
+      "https://2021-2025.state.gov/donut-hole-agreement/"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 6,
+      "d": 16,
+      "p": 11
+    }
+  },
+  "Q321938": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1991,
+      "m": 10,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1990年10月16日签署，1991年10月1日生效。",
+    "status": "signed_then_effective",
+    "note": "瓦登海海豹养护协定。三国同日签署。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ],
+    "signed": {
+      "y": 1990,
+      "m": 10,
+      "d": 16,
+      "p": 11
+    }
+  },
+  "Q370381": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1994,
+      "m": 3,
+      "d": 29,
+      "p": 11
+    },
+    "summary_zh": "1991年9月13日签署最后文件，1994年3月29日生效。",
+    "status": "signed_then_effective",
+    "note": "小鲸目动物养护协定。生效日是原名文本的生效日。后来扩大区域的修正不写入这一条。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ],
+    "signed": {
+      "y": 1991,
+      "m": 9,
+      "d": 13,
+      "p": 11
+    }
+  },
+  "Q288118": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2001,
+      "m": 6,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1996年11月24日开放签署，2001年6月1日生效。",
+    "status": "signed_then_effective",
+    "note": "黑海、地中海和毗连大西洋区域鲸目动物养护协定。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ],
+    "signed": {
+      "y": 1996,
+      "m": 11,
+      "d": 24,
+      "p": 11
+    }
+  },
+  "Q5598916": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2001,
+      "m": 6,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "2001年6月1日生效。订立日这页没有写成单独一天。",
+    "note": "中欧大鸨种群养护与管理谅解备忘录。第五个分布国签署后生效。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ]
+  },
+  "Q4986845": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2002,
+      "m": 5,
+      "d": 16,
+      "p": 11
+    },
+    "summary_zh": "2002年5月16日生效。订立日这页没有写成单独一天。",
+    "note": "布哈拉鹿养护与恢复谅解备忘录。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ]
+  },
+  "Q7984256": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2005,
+      "m": 11,
+      "d": 23,
+      "p": 11
+    },
+    "summary_zh": "2005年11月23日生效。订立日这页没有写成单独一天。",
+    "note": "西非非洲象种群养护措施谅解备忘录。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ]
+  },
+  "Q6815315": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2001,
+      "m": 9,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "2001年9月1日生效。订立日这页没有写成单独一天。",
+    "note": "印度洋和东南亚海龟及其栖息地养护与管理谅解备忘录。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ]
+  },
+  "Q6815314": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1999,
+      "m": 7,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1999年5月29日开始签署，1999年7月1日生效。",
+    "status": "signed_then_effective",
+    "note": "非洲大西洋沿岸海龟养护措施谅解备忘录。5月29日是首批签署日。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ],
+    "signed": {
+      "y": 1999,
+      "m": 5,
+      "d": 29,
+      "p": 11
+    }
+  },
+  "Q7400052": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2006,
+      "m": 9,
+      "d": 24,
+      "p": 11
+    },
+    "summary_zh": "2006年9月24日生效。订立日这页没有写成单独一天。",
+    "note": "赛加羚羊养护、恢复和可持续利用谅解备忘录。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ]
+  },
+  "Q7122514": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2006,
+      "m": 9,
+      "d": 15,
+      "p": 11
+    },
+    "summary_zh": "2006年9月15日生效。订立日这页没有写成单独一天。",
+    "note": "太平洋岛屿区域鲸目动物及其栖息地养护谅解备忘录。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ]
+  },
+  "Q15991225": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2008,
+      "m": 12,
+      "d": 4,
+      "p": 11
+    },
+    "summary_zh": "2008年12月4日签署并生效。",
+    "status": "signed_then_effective",
+    "note": "高安第斯火烈鸟及其栖息地养护谅解备忘录。三个分布国当日签署。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ],
+    "signed": {
+      "y": 2008,
+      "m": 12,
+      "d": 4,
+      "p": 11
+    }
+  },
+  "Q6815316": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 2010,
+      "m": 3,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "2010年3月1日生效。订立日这页没有写成单独一天。",
+    "note": "迁徙鲨鱼养护谅解备忘录。指南写明该日开始生效。日期见移栖物种公约秘书处所刊协定与谅解备忘录指南。后来的会议不写入。",
+    "sources": [
+      "https://gorilla.cms.int/sites/default/files/publication/Agreements%20%26%20MOUs_en_1.pdf"
+    ]
+  },
+  "Q623066": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "服务贸易总协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q1319941": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "技术性贸易壁垒协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q2822829": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "农业协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q3307167": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "与贸易有关的投资措施协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q23930945": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "补贴与反补贴措施协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q23930951": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "装运前检验协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q23930964": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "纺织品与服装协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q24875423": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "保障措施协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q23930948": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "进口许可程序协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q23930927": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "原产地规则协定。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q65278246": {
+    "batch": "2026-12-12-d",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "争端解决谅解。马拉喀什建立世界贸易组织协定的多边附件。协定与附件1994年4月15日订于马拉喀什，1995年1月1日一起生效。登记号31874。诸边协定另计。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
   }
 }
