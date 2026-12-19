@@ -1511,6 +1511,86 @@
    ],
    "news": true,
    "events": true
+  },
+  {
+   "id": "1918-11-12-armistice",
+   "date": "1918-11-12",
+   "title": "北京政府电贺欧战结束",
+   "text": "页眉十一月十二日。写德国于昨日十一日与协约国订休战条约。本日徐世昌电协约国元首表示贺意。",
+   "cat": "外交",
+   "volume": "中華民國史事紀要民國七年7至12月",
+   "printed_page": "四九七",
+   "pdf_page": 505,
+   "catalog": "https://www.drnh.gov.tw/p/405-1003-13461,c169.php?Lang=zh-tw",
+   "places": [
+    [
+     116.391,
+     39.907,
+     "北京"
+    ]
+   ],
+   "news": true,
+   "events": true
+  },
+  {
+   "id": "1923-10-05-cao",
+   "date": "1923-10-05",
+   "title": "曹锟当选总统",
+   "text": "页眉十月五日。标题写曹锟以重贿当选总统。同页另有地方军务和派任，不并成一件。",
+   "cat": "政治",
+   "volume": "中華民國史事紀要民國十二年7至12月",
+   "printed_page": "四八八",
+   "pdf_page": 498,
+   "catalog": "https://www.drnh.gov.tw/p/405-1003-13276,c169.php?Lang=zh-tw",
+   "places": [
+    [
+     116.391,
+     39.907,
+     "北京"
+    ]
+   ],
+   "news": true,
+   "events": true
+  },
+  {
+   "id": "1927-04-18-nanjing",
+   "date": "1927-04-18",
+   "title": "国民政府定都南京",
+   "text": "页眉四月十八日。附录国民政府定都南京宣言。下一页写国民政府接受中央政治会议决议，定都南京。",
+   "cat": "政治",
+   "volume": "中華民國史事紀要民國十六年1至6月",
+   "printed_page": "七四〇",
+   "pdf_page": 750,
+   "catalog": "https://www.drnh.gov.tw/p/405-1003-13286,c169.php?Lang=zh-tw",
+   "places": [
+    [
+     118.78,
+     32.06,
+     "南京"
+    ]
+   ],
+   "news": true,
+   "events": true
+  },
+  {
+   "id": "1935-12-09-beiping",
+   "date": "1935-12-09",
+   "title": "北平大中学校学生游行请愿",
+   "text": "页眉十二月九日。写北平大中学校学生六七千人游行请愿。",
+   "cat": "政治",
+   "volume": "中華民國史事紀要民國二十四年11至12月",
+   "printed_page": "五〇五",
+   "pdf_page": 513,
+   "catalog": "https://www.drnh.gov.tw/p/405-1003-13305,c169.php?Lang=zh-tw",
+   "places": [
+    [
+     116.391,
+     39.907,
+     "北平"
+    ]
+   ],
+   "news": true,
+   "events": true
   }
  ]
 }
