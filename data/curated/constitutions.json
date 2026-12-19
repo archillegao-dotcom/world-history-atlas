@@ -1441,6 +1441,38 @@
       ]
     },
     {
+      "id": "pt_1911",
+      "title_zh": "1911年葡萄牙宪法",
+      "title_orig": "Constituição de 21 de agosto de 1911",
+      "kind": "formal",
+      "adopted": "1911-08-21",
+      "promulgated": "1911-08-21",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "葡萄牙议会出版物《议会如何运作》把这部宪法称作「1911年8月21日的宪法」，并引第82条。这一页没有另写施行日，从题名日期起列。地图上第一共和国这一行到1926年5月28日为止，这一天起不再列。议会的新国家体制页写，1926年军事政变之后，1911年宪法只在理论上继续有效，并被政府法令改动。这一页没有印出废止日。",
+      "sources": [
+        {"label": "葡萄牙议会：《议会如何运作》，称作1911年8月21日的宪法", "url": "https://www.parlamento.pt/ArquivoDocumentacao/Documents/Como-funciona-o-Parlamento.pdf"},
+        {"label": "葡萄牙议会：新国家体制页，写1926年政变后1911年宪法只在理论上有效", "url": "https://www.parlamento.pt/Parlamento/Paginas/EstadoNovo.aspx"}
+      ],
+      "spans": [{"qid": "Q167360", "from": "1911-08-21", "until": "1926-05-28"}]
+    },
+    {
+      "id": "pt_1933",
+      "title_zh": "1933年葡萄牙宪法",
+      "title_orig": "Constituição de 11 de abril de 1933",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1933-04-11",
+      "effective": "1933-04-11",
+      "repealed": null,
+      "summary_zh": "葡萄牙议会出版物《议会如何运作》把这部宪法称作「1933年4月11日的宪法」，并引第137条。从这一天起列。地图上新国家体制这一行到1974年4月25日为止，这一天起不再列。议会的新国家体制页写，1974年4月25日武装部队运动结束了这个体制。本批没有打开废止这部宪法的法令。",
+      "sources": [
+        {"label": "葡萄牙议会：《议会如何运作》，称作1933年4月11日的宪法", "url": "https://www.parlamento.pt/ArquivoDocumentacao/Documents/Como-funciona-o-Parlamento.pdf"},
+        {"label": "葡萄牙议会：新国家体制页，1974年4月25日结束", "url": "https://www.parlamento.pt/Parlamento/Paginas/EstadoNovo.aspx"}
+      ],
+      "spans": [{"qid": "Q824489", "from": "1933-04-11", "until": "1974-04-25"}]
+    },
+    {
       "id": "pt_1976",
       "title_zh": "1976年葡萄牙共和国宪法",
       "title_orig": "Constituição da República Portuguesa",
