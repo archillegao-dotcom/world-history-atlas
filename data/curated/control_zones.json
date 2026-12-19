@@ -17101,6 +17101,190 @@
     "https://www.historytoday.com/archive/feature/fall-saigon",
     "https://en.wikipedia.org/wiki/Phnom_Penh"
    ]
+  },
+  {
+   "id": "shiji2936_ningxia_1929",
+   "group": "roc_warlord",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "马仲英部（宁夏）",
+   "name_en": "Ma Zhongying (Ningxia)",
+   "controller": {
+    "qid": "Q2661303",
+    "zh": "马仲英部"
+   },
+   "from": "1929-04-14",
+   "until": "1929-05-05",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1718"
+    ]
+   },
+   "approx": true,
+   "note": "宁夏县域，1931年治所名宁夏，不是全省。已核對《中華民國史事紀要》民國十八年一月至四月，印页一一〇八（PDF 第1114页），页眉民国十八年四月十四日，写回、蒙回教徒联合叛变，本日攻陷宁夏省首府宁夏市，省主席门致中退守城外。收复已核對民國十八年五月至八月，印页五一（PDF 第59页），页眉五月七日，写四月十一日西北民军司令马仲英占据宁朔，十四日攻陷宁夏，国民政府接冯玉祥报告门致中于五日收复宁夏。五日写在十四日之后、页眉是五月七日，是五月五日。收到五月五日，不含当天。宁朔没有收复日，不另画。大致。县域为治所泰森多边形近似。",
+   "dates_note": "宁夏 1929-04-14 起，收到 1929-05-05。陷城已核對印页一一〇八，收复已核對印页五一。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13292,c169.php?Lang=zh-tw",
+    "https://www.drnh.gov.tw/p/405-1003-13293,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_longyan_1929",
+   "group": "ccp_base",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "共军控制区（龙岩）",
+   "name_en": "CCP-held Longyan",
+   "controller": {
+    "qid": "Q17427",
+    "zh": "中国共产党"
+   },
+   "from": "1929-06-04",
+   "until": "1929-06-05",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1305"
+    ]
+   },
+   "approx": true,
+   "note": "龙岩县域。1931年治所写作龙严。已核對《中華民國史事紀要》民國十八年五月至八月，印页三三五（PDF 第343页），页眉六月八日，标题共军朱德、毛泽东股在闽赣间复起。本月四日窜陷龙岩，大掠后五日弃城向上杭窜扰。收到六月五日，不含当天。上杭这一页没有写成已经入城。大致。县域为治所泰森多边形近似。",
+   "dates_note": "龙岩 1929-06-04 起，收到 1929-06-05。已核對印页三三五。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13293,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_wanzai_1929",
+   "group": "ccp_base",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "共军控制区（万载）",
+   "name_en": "CCP-held Wanzai",
+   "controller": {
+    "qid": "Q17427",
+    "zh": "中国共产党"
+   },
+   "from": "1929-08-21",
+   "until": "1929-09-08",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s513"
+    ]
+   },
+   "approx": true,
+   "note": "万载县域。已核對《中華民國史事紀要》民國十八年五月至八月，印页八〇六（PDF 第814页），页眉八月二十一日，标题共军彭德怀股攻陷万载县城，写本日攻陷万载。收复已核對民國十八年九月至十二月，印页四七（PDF 第57页），页眉九月八日，写本日由湘军危宿钟旅克复。同页又写八月二十九日攻陷万载。史事纪要内记载不一。地图用较早且写本日的八月二十一日。收到九月八日，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "万载 1929-08-21 起，收到 1929-09-08。陷城已核對印页八〇六，收复已核對印页四七。史事纪要内记载不一。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13293,c169.php?Lang=zh-tw",
+    "https://www.drnh.gov.tw/p/405-1003-13294,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_tongjiang_1929",
+   "group": "cer_1929",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "俄军占领区（同江）",
+   "name_en": "Soviet-held Tongjiang",
+   "controller": {
+    "qid": "Q15180",
+    "zh": "苏联"
+   },
+   "from": "1929-10-12",
+   "until": "1929-10-19",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1884"
+    ]
+   },
+   "approx": true,
+   "note": "同江县域。已核對《中華民國史事紀要》民國十八年九月至十二月，印页三〇九（PDF 第319页），页眉十月二十日，标题东北江防司令沈鸿烈电告收复同江。写本月十二日同江遭俄军侵占，十九日上午收复同江。本日是这封电报，不把二十日写成收复日。收到十月十九日，不含当天。满洲 1931 年以后的层不改。大致。县域为治所泰森多边形近似。",
+   "dates_note": "同江 1929-10-12 起，收到 1929-10-19。已核對印页三〇九。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13294,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_changli_1933",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（昌黎）",
+   "name_en": "Japanese-occupied 昌黎",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1933-04-16",
+   "until": "1935-11-25",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s569"
+    ]
+   },
+   "approx": true,
+   "note": "昌黎县域。已核對《中華民國史事紀要》民國二十二年一月至六月，印页七九六（PDF 第802页），页眉五月九日，标题日军再陷卢龙、抚宁、迁安。写上月十五日日军陷秦皇岛，十六日陷昌黎，本日沿平榆大道向卢龙城进犯，并陷抚宁、迁安。十六日在上月十五日之后，是四月十六日。正文写向卢龙城进犯，不把卢龙写成已经入城。秦皇岛不改记临榆。后来各册没有收复这三县。1935-11-25 起并入冀东二十二县。收到这一天，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "昌黎 1933-04-16 起，收到 1935-11-25。十六日陷昌黎，已核對印页七九六。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13300,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_funing_1933",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（抚宁）",
+   "name_en": "Japanese-occupied 抚宁",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1933-05-09",
+   "until": "1935-11-25",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s532"
+    ]
+   },
+   "approx": true,
+   "note": "抚宁县域。已核對《中華民國史事紀要》民國二十二年一月至六月，印页七九六（PDF 第802页），页眉五月九日，标题日军再陷卢龙、抚宁、迁安。写上月十五日日军陷秦皇岛，十六日陷昌黎，本日沿平榆大道向卢龙城进犯，并陷抚宁、迁安。十六日在上月十五日之后，是四月十六日。正文写向卢龙城进犯，不把卢龙写成已经入城。秦皇岛不改记临榆。后来各册没有收复这三县。1935-11-25 起并入冀东二十二县。收到这一天，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "抚宁 1933-05-09 起，收到 1935-11-25。本日陷抚宁，已核對印页七九六。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13300,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_qianan_1933",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（迁安）",
+   "name_en": "Japanese-occupied 迁安",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1933-05-09",
+   "until": "1935-11-25",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s297"
+    ]
+   },
+   "approx": true,
+   "note": "迁安县域。已核對《中華民國史事紀要》民國二十二年一月至六月，印页七九六（PDF 第802页），页眉五月九日，标题日军再陷卢龙、抚宁、迁安。写上月十五日日军陷秦皇岛，十六日陷昌黎，本日沿平榆大道向卢龙城进犯，并陷抚宁、迁安。十六日在上月十五日之后，是四月十六日。正文写向卢龙城进犯，不把卢龙写成已经入城。秦皇岛不改记临榆。后来各册没有收复这三县。1935-11-25 起并入冀东二十二县。收到这一天，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "迁安 1933-05-09 起，收到 1935-11-25。本日陷迁安，已核對印页七九六。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13300,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
   }
  ]
 }
