@@ -1,0 +1,3157 @@
+{
+  "_doc": [
+    "中东、非洲、南亚这一批。与 status_layers.json 分开，避免和另一路争议区抢同一个文件。",
+    "实际控制、主权声索、国际承认分开。from 当日起有效，until 当日起不再有效。",
+    "draw=fill 才填色；draw=dash 才画虚线。没有 draw 的只在点选或按区域查询里出现，不在地图上铺颜色。",
+    "几何在 data/curated/geom/status_areas_mea.geojson，是 Natural Earth 1:10m 公有领域的现代行政界。标了大致的不是当日控制线。没有几何的不画。",
+    "西撒哈拉自 1976-02-27、北塞浦路斯自 1974-08-16 已在 status_layers.json。这里只补更早的空档，不改那个文件。不收录克什米尔、阿克赛钦、科索沃、巴勒斯坦、戈兰、千岛、福克兰、阿布哈兹、南奥塞梯、德涅斯特、纳卡、台澎金马、南海、萨尔、但泽、阿尔萨斯-洛林。"
+  ],
+  "areas": [
+    {
+      "id": "somaliland",
+      "name_zh": "索马里兰",
+      "geom": "somaliland",
+      "precision_zh": "轮廓是 Natural Earth 的索马里兰，注记为有争议。它大致沿前英属索马里兰的范围，不是 1991 年以后与邦特兰在苏尔、萨纳格的逐月控制线。东部不另切，标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1960-06-26",
+          "until": "1960-07-01",
+          "party": {"zh": "索马里兰国"},
+          "text": "1960-06-26 英国结束保护，索马里兰独立。1960-07-01 与前意属索马里合并。这五天不另铺填色。",
+          "sources": [
+            "https://recognition.somalilandgov.com/history/",
+            "https://en.wikipedia.org/wiki/International_recognition_of_Somaliland"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1960-06-26",
+          "until": "1960-07-01",
+          "party": {"zh": "索马里兰国"},
+          "text": "这五天的主权是刚独立的索马里兰国，不是 1991 年以后的事实共和国，也还不是索马里共和国。",
+          "sources": ["https://recognition.somalilandgov.com/history/"]
+        },
+        {
+          "role": "recognition",
+          "from": "1960-06-26",
+          "until": "1960-07-01",
+          "text": "索马里兰政府写这五天有 35 国致贺。没有一份可核对的原始名单，承认国数标待考。不把后来的说法回填成已经核实。",
+          "sources": [
+            "https://recognition.somalilandgov.com/history/",
+            "https://en.wikipedia.org/wiki/International_recognition_of_Somaliland"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1960-07-01",
+          "until": "1991-05-18",
+          "party": {"zh": "索马里共和国"},
+          "text": "1960-07-01 起并入索马里共和国。1988 年以后的战事没有逐月界线，不把这片提前画成 1991 年的事实共和国。",
+          "sources": ["https://en.wikipedia.org/wiki/Somaliland"]
+        },
+        {
+          "role": "claim",
+          "from": "1960-07-01",
+          "until": "1991-05-18",
+          "party": {"zh": "索马里共和国"},
+          "text": "这一阶段的主权声索是索马里共和国。",
+          "sources": ["https://en.wikipedia.org/wiki/Somaliland"]
+        },
+        {
+          "role": "recognition",
+          "from": "1960-07-01",
+          "until": "1991-05-18",
+          "text": "国际承认的是索马里共和国。这里不是另一个会员。",
+          "sources": ["https://en.wikipedia.org/wiki/Somaliland"]
+        },
+        {
+          "role": "control",
+          "from": "1991-05-18",
+          "party": {"zh": "索马里兰"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "1991-05-18 布尔奥大会撤销与索马里的联合，实际管治沿前保护地。东部与邦特兰的分界不在这片填色里切开，标大致。",
+          "sources": [
+            "https://recognition.somalilandgov.com/history/",
+            "https://en.wikipedia.org/wiki/Somaliland"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1991-05-18",
+          "party": {"zh": "索马里"},
+          "draw": "dash",
+          "label": "索马里声索，不是实控分界",
+          "text": "索马里继续主张这片土地属于索马里。虚线不是与邦特兰的控制线。",
+          "sources": ["https://en.wikipedia.org/wiki/International_recognition_of_Somaliland"]
+        },
+        {
+          "role": "claim",
+          "from": "1991-05-18",
+          "party": {"zh": "索马里兰"},
+          "text": "索马里兰主张恢复 1960 年那五天的主权。这是声索。",
+          "sources": ["https://recognition.somalilandgov.com/history/"]
+        },
+        {
+          "role": "recognition",
+          "from": "1991-05-18",
+          "until": "2020-07",
+          "text": "这一阶段没有联合国会员国正式承认。不是联合国会员。7 月 1 日不是后来代表处的揭牌日。",
+          "sources": ["https://en.wikipedia.org/wiki/International_recognition_of_Somaliland"]
+        },
+        {
+          "role": "recognition",
+          "from": "2020-07",
+          "until": "2025-12-26",
+          "text": "2020 年 7 月索马里兰与台湾互设代表处。7 月 1 日不是揭牌日。这不等于联合国会员式的承认，标待考。此日之前没有联合国会员国正式承认。",
+          "sources": ["https://en.wikipedia.org/wiki/International_recognition_of_Somaliland"]
+        },
+        {
+          "role": "recognition",
+          "from": "2025-12-26",
+          "text": "以色列于 2025-12-26 承认索马里兰。这是单个会员国的承认，不是联合国会籍，也不是非盟的承认。其他国家的反对不逐一开列。美国在 2026 年初仍写一个索马里政策；更晚的口头说法不写成承认。",
+          "sources": ["https://en.wikipedia.org/wiki/International_recognition_of_Somaliland"]
+        }
+      ]
+    },
+    {
+      "id": "eritrea_pre1993",
+      "name_zh": "厄立特里亚（1993 年前）",
+      "geom": "eritrea",
+      "precision_zh": "轮廓是 Natural Earth 的今厄立特里亚，用来大致表示前意大利殖民地的范围，不是 1952 年的测绘。1998 年以后巴德梅一带的争议线不写回 1952–1991，这一段标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1952-09-15",
+          "until": "1962-11-14",
+          "party": {"zh": "厄立特里亚联邦政府"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "1952-09-15 联邦生效。厄立特里亚有自己的议会和政府，主权在埃塞俄比亚皇帝。填色是这块范围的自治，不是埃塞俄比亚的普通一省。11 月 14 日与 15 日哪一天取消自治，记载不一致，这一行只到 11 月 13 日。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Eritrea_(1952%E2%80%931962)",
+            "https://www.africa.upenn.edu/Country_Specific/erit_outline.html"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1962-11-14",
+          "until": "1962-11-16",
+          "text": "取消自治有 11 月 14 日和 15 日两种记载，不择一。这两天不填色。",
+          "sources": ["https://en.wikipedia.org/wiki/Eritrea_(1952%E2%80%931962)"]
+        },
+        {
+          "role": "control",
+          "from": "1962-11-16",
+          "until": "1991-05-24",
+          "party": {"zh": "埃塞俄比亚"},
+          "text": "联邦取消后，埃塞俄比亚把这里当作一省。人民解放阵线后来控制乡村和若干城镇，没有逐月界线，不把今国境填成任何一方已经全部占有。不填色。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Eritrea_(1952%E2%80%931962)",
+            "https://www.africa.upenn.edu/Country_Specific/erit_outline.html"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1991-05-24",
+          "until": "1993-05-24",
+          "party": {"zh": "厄立特里亚人民解放阵线"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "1991-05-24 解放阵线进入阿斯马拉。到 1993-05-24 正式独立以前，这是事实管治，不是已经加入联合国。",
+          "sources": ["https://www.africa.upenn.edu/Country_Specific/erit_outline.html"]
+        },
+        {
+          "role": "claim",
+          "from": "1952-09-15",
+          "until": "1962-11-14",
+          "party": {"zh": "埃塞俄比亚"},
+          "text": "联合国大会 1950-12-02 第 390 A(V) 号决议规定的联邦：对外主权在埃塞俄比亚皇帝，内部自治在厄立特里亚。这不是并成普通省。",
+          "sources": ["https://en.wikipedia.org/wiki/Eritrea_(1952%E2%80%931962)"]
+        },
+        {
+          "role": "claim",
+          "from": "1962-11-16",
+          "until": "1991-05-24",
+          "party": {"zh": "埃塞俄比亚"},
+          "draw": "dash",
+          "label": "埃塞俄比亚声索的范围，不是游击区",
+          "text": "埃塞俄比亚主张这里是它的一省。虚线是今轮廓的大致范围，不是战场线，也不包含一份 1962 年的界约。",
+          "sources": ["https://en.wikipedia.org/wiki/Eritrea_(1952%E2%80%931962)"]
+        },
+        {
+          "role": "claim",
+          "from": "1991-05-24",
+          "until": "1993-05-24",
+          "party": {"zh": "厄立特里亚人民解放阵线"},
+          "text": "解放阵线主张由公投决定独立。埃塞俄比亚过渡政府同意举行公投。这还不等于 5 月 24 日以前已经是会员国。",
+          "sources": ["https://www.africa.upenn.edu/Country_Specific/erit_outline.html"]
+        },
+        {
+          "role": "recognition",
+          "from": "1952-09-15",
+          "until": "1962-11-14",
+          "text": "地位来自 1950-12-02 大会第 390 A(V) 号决议，1952-09-15 生效。不是单独的联合国会员。",
+          "sources": ["https://en.wikipedia.org/wiki/Eritrea_(1952%E2%80%931962)"]
+        },
+        {
+          "role": "recognition",
+          "from": "1962-11-16",
+          "until": "1993-05-24",
+          "text": "联合国没有另通过一项决议承认取消联邦。各国是否逐一抗议，不编名单，标待考。不是联合国会员。",
+          "sources": ["https://www.africa.upenn.edu/Country_Specific/erit_outline.html"]
+        },
+        {
+          "role": "recognition",
+          "from": "1993-05-24",
+          "until": "1993-05-28",
+          "text": "公投于 1993-04-23 至 04-25 举行。1993-05-24 宣布独立。大会接纳是 05-28，这几天还不是会员。本层不再填色。",
+          "sources": [
+            "https://www.africa.upenn.edu/Country_Specific/erit_outline.html",
+            "https://digitallibrary.un.org/record/197307"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1993-05-28",
+          "text": "联合国大会第 47/230 号决议于 1993-05-28 未经表决通过，接纳厄立特里亚为会员。独立日是 1993-05-24。本层不再把这里画成 1993 年前的争议填色。",
+          "sources": ["https://digitallibrary.un.org/record/197307"]
+        }
+      ]
+    },
+    {
+      "id": "biafra",
+      "name_zh": "比夫拉",
+      "geom": null,
+      "precision_zh": "没有 1967 年东区的轮廓。不用今天的尼日利亚各州拼一块。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1967-05-30",
+          "until": "1970-01-15",
+          "party": {"zh": "比夫拉"},
+          "text": "1967-05-30 东区宣布独立。战争从 1967-07-06 打到 1970-01-15 投降。控制区不断缩小，没有逐月界线，不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Republic_of_Biafra"]
+        },
+        {
+          "role": "claim",
+          "from": "1967-05-30",
+          "until": "1970-01-15",
+          "party": {"zh": "比夫拉"},
+          "text": "比夫拉声索的是当时的东区。今阿比亚、阿南布拉等州不是 1967 年的东区，不拿来代替。",
+          "sources": ["https://en.wikipedia.org/wiki/Republic_of_Biafra"]
+        },
+        {
+          "role": "claim",
+          "from": "1967-05-30",
+          "until": "1970-01-15",
+          "party": {"zh": "尼日利亚"},
+          "text": "尼日利亚主张领土完整。非洲统一组织站在这一边。",
+          "sources": ["https://en.wikipedia.org/wiki/Republic_of_Biafra"]
+        },
+        {
+          "role": "recognition",
+          "from": "1967-05-30",
+          "until": "1970-01-15",
+          "text": "正式承认且记载一致的是坦桑尼亚、赞比亚、科特迪瓦、加蓬。海地常被写进名单，本层没有打开海地政府文件，不把它算成已核实。不是联合国会员。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Republic_of_Biafra",
+            "https://www.tandfonline.com/doi/full/10.1080/23311886.2026.2738258"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1970-01-15",
+          "party": {"zh": "尼日利亚"},
+          "text": "1970-01-15 比夫拉投降，分离结束。不画东区。",
+          "sources": ["https://en.wikipedia.org/wiki/Republic_of_Biafra"]
+        },
+        {
+          "role": "recognition",
+          "from": "1970-01-15",
+          "text": "分离实体结束。国际承认的仍是尼日利亚。",
+          "sources": ["https://en.wikipedia.org/wiki/Republic_of_Biafra"]
+        }
+      ]
+    },
+    {
+      "id": "katanga",
+      "name_zh": "加丹加",
+      "geom": "katanga",
+      "precision_zh": "轮廓是 Natural Earth 里拆省前的加丹加省，大致对应 1960 年的省，不是 2015 年以后的上加丹加，也不是脱离派逐月控制线。北部反对脱离的地区不另画，标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1960-07-11",
+          "until": "1963-01-21",
+          "party": {"zh": "加丹加分离当局"},
+          "text": "1960-07-11 宣布脱离。北部巴卢巴人地区反对，分离当局没有稳住全省。1963-01-14 有结束脱离的宣布，01-15 冲伯致信，01-21 联合国进入科卢韦齐。不把其中一天写成全省已经换手，也不填色。",
+          "sources": [
+            "https://www.crisp.be/en/catalogue/1664-katanga-secession.html",
+            "https://archive.nytimes.com/www.nytimes.com/library/world/africa/630116tshombe.html",
+            "https://en.wikipedia.org/wiki/State_of_Katanga"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1960-07-11",
+          "until": "1963-01-21",
+          "party": {"zh": "加丹加"},
+          "draw": "dash",
+          "label": "加丹加声索的省，不是实控",
+          "text": "分离当局声索当时的加丹加省。虚线大于它稳定控制的地区。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/State_of_Katanga",
+            "https://www.crisp.be/en/catalogue/1664-katanga-secession.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1960-07-11",
+          "until": "1963-01-21",
+          "party": {"zh": "刚果（利奥波德维尔）"},
+          "text": "中央政府主张加丹加仍是刚果的一省。",
+          "sources": ["https://en.wikipedia.org/wiki/State_of_Katanga"]
+        },
+        {
+          "role": "recognition",
+          "from": "1960-07-11",
+          "until": "1963-01-21",
+          "text": "没有国家正式承认加丹加独立。比利时等的实际支持不写成承认。不是联合国会员。",
+          "sources": ["https://www.crisp.be/en/catalogue/1664-katanga-secession.html"]
+        },
+        {
+          "role": "control",
+          "from": "1963-01-21",
+          "party": {"zh": "刚果（利奥波德维尔）"},
+          "text": "1963-01-21 联合国进入最后据点科卢韦齐。分离当局的省界虚线从这一天起不再画。",
+          "sources": ["https://en.wikipedia.org/wiki/State_of_Katanga"]
+        }
+      ]
+    },
+    {
+      "id": "south_sudan_pre2011",
+      "name_zh": "南苏丹（2011 年前）",
+      "geom": "south_sudan",
+      "precision_zh": "轮廓是 Natural Earth 的南苏丹，大致对应 1956 年南方各省和 2005 年全面和平协议里的南方，不是 2011 年新测的界。阿卜耶伊不在这片里。卡菲亚金吉等争议段标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1956-01-01",
+          "until": "1972-02-27",
+          "party": {"zh": "苏丹"},
+          "text": "苏丹独立时南方是苏丹的一部分。第一次内战的控制线没有收进几何，不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Addis_Ababa_Agreement_(1972)"]
+        },
+        {
+          "role": "control",
+          "from": "1972-02-27",
+          "until": "1983-06-05",
+          "party": {"zh": "苏丹南方自治区"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "1972-02-27 亚的斯亚贝巴协定建立南方自治。1983-06-05 是自治被拆成三个区的常用日期，本层没有核对法令原文。填色是自治区的大致范围，不是独立国家。",
+          "sources": ["https://en.wikipedia.org/wiki/Addis_Ababa_Agreement_(1972)"]
+        },
+        {
+          "role": "control",
+          "from": "1983-06-05",
+          "until": "2005-07-09",
+          "text": "自治结束后第二次内战。苏丹人民解放运动的控制区没有逐月界线，不填色。",
+          "sources": ["https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement"]
+        },
+        {
+          "role": "control",
+          "from": "2005-07-09",
+          "until": "2011-07-09",
+          "party": {"zh": "苏丹南方政府"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "全面和平协议 2005-01-09 签署，南方政府从 2005-07-09 的过渡期起管治南方。仍是苏丹的一部分。阿卜耶伊不在这片填色里。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement",
+            "https://www.un.org/en/about-us/member-states/south-sudan"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1972-02-27",
+          "until": "1983-06-05",
+          "party": {"zh": "苏丹"},
+          "draw": "dash",
+          "label": "仍属苏丹，不是独立国界",
+          "text": "南方自治没有取消苏丹的主权。虚线只标出自治区的大致范围。",
+          "sources": ["https://en.wikipedia.org/wiki/Addis_Ababa_Agreement_(1972)"]
+        },
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "until": "2011-07-09",
+          "party": {"zh": "苏丹"},
+          "draw": "dash",
+          "label": "仍属苏丹，自决尚未完成",
+          "text": "协议给南方的是自决，不是签署当天独立。阿卜耶伊另有安排，不写进南方公投。",
+          "sources": ["https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-07-09",
+          "until": "2011-07-09",
+          "text": "南方政府不是联合国会员。国际承认的国家仍是苏丹。",
+          "sources": ["https://www.un.org/en/about-us/member-states/south-sudan"]
+        },
+        {
+          "role": "recognition",
+          "from": "2011-07-09",
+          "until": "2011-07-14",
+          "text": "2011-07-09 正式脱离。大会接纳是 07-14。这几天已经独立，还不是会员。本层不再填色。",
+          "sources": ["https://www.un.org/en/about-us/member-states/south-sudan"]
+        },
+        {
+          "role": "recognition",
+          "from": "2011-07-14",
+          "text": "联合国大会于 2011-07-14 接纳南苏丹为会员。独立日是 2011-07-09。本层不再把这里画成 2011 年前的自治区。",
+          "sources": ["https://www.un.org/en/about-us/member-states/south-sudan"]
+        }
+      ]
+    },
+    {
+      "id": "abyei",
+      "name_zh": "阿卜耶伊",
+      "geom": "abyei_north",
+      "precision_zh": "虚线只转写 2009-07-22 裁决主文里的北界：北纬 10°10′00″，从东经 27°50′00″ 到东经 29°00′00″。东界、西界要接到 1956-01-01 的省界，交点没有收进本层，不闭合成面。不是地图社的附图。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "until": "2011-05-21",
+          "text": "2005 年协议把阿卜耶伊列为特殊安排，公投没有举行。2011-05-20 苏丹武装部队开始进攻，21 日进入城镇。20 日不写成已经占领城镇。这以前的驻军分界不画。",
+          "sources": [
+            "https://news.un.org/en/story/2011/05/375942",
+            "https://www.smallarmssurvey.org/sites/default/files/HSBA-Crisis-in-Abyei-2-June-2011.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2011-05-21",
+          "until": "2011-06-27",
+          "party": {"zh": "苏丹武装部队"},
+          "text": "2011-05-21 起苏丹军队占据阿卜耶伊镇。安理会关于安全部队的决议还没有通过。民事管辖不画，标待考。",
+          "sources": [
+            "https://news.un.org/en/story/2011/05/375942",
+            "https://www.smallarmssurvey.org/sites/default/files/HSBA-Crisis-in-Abyei-2-June-2011.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2011-06-27",
+          "party": {"zh": "苏丹武装部队"},
+          "text": "2011-06-27 安理会第 1990 号决议部署联阿安全部队。苏丹军队 5 月 21 日已经进入城镇。民事管辖和后来的进退不画，标待考。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1990",
+            "https://news.un.org/en/story/2011/05/375942"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "party": {"zh": "苏丹"},
+          "text": "苏丹主张阿卜耶伊。2009-07-22 常设仲裁法院的终局裁决缩小了范围，并把黑格里格等油田划在外面。裁决是界线，不是把主权判给南方。",
+          "sources": ["https://unmis.unmissions.org/en/unmis-0/22-july-abyei-arbitration-final-award-rendered"]
+        },
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "party": {"zh": "苏丹人民解放运动"},
+          "text": "苏丹人民解放运动主张阿卜耶伊的居民另行决定归属。2011-07-09 南方独立没有把阿卜耶伊带进南苏丹。",
+          "sources": [
+            "https://unmis.unmissions.org/en/unmis-0/22-july-abyei-arbitration-final-award-rendered",
+            "https://news.un.org/en/story/2011/05/375942"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2009-07-22",
+          "draw": "dash",
+          "label": "裁决北界，不是整块",
+          "text": "2009-07-22 终局裁决把北界写成北纬 10°10′00″，从东经 27°50′00″ 到东经 29°00′00″。东界沿东经 29°00′00″ 向南、西界沿东经 27°50′00″ 向南，都接到 1956-01-01 的省界，南界也是那一天的省界。交点没有收进本层，不闭合成面。虚线只是北界这一段。",
+          "sources": ["https://pcacases.com/web/sendAttach/18820"]
+        },
+        {
+          "role": "recognition",
+          "from": "2009-07-22",
+          "text": "2009-07-22 的裁决约束协议双方如何划界。它没有成为联合国把阿卜耶伊判给某一方的决议。单独公投没有举行。",
+          "sources": [
+            "https://pcacases.com/web/sendAttach/18820",
+            "https://unmis.unmissions.org/en/unmis-0/22-july-abyei-arbitration-final-award-rendered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halaib",
+      "name_zh": "哈拉伊卜三角",
+      "geom": "halaib",
+      "precision_zh": "虚线来自 OpenStreetMap 关系 4081614（ODbL），是今天标出的三角区，大致对应 1899 年北纬 22 度线以北、1902 年行政安排交给苏丹一侧的那一块。不是 1902 年的测绘，也不是 1992 年 12 月的进军线。比尔泰维勒不在里面。不填实控。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "1899-01-19",
+          "party": {"zh": "埃及"},
+          "text": "1899-01-19 英埃共管协定把边界放在北纬 22 度。埃及据此主张三角区在埃及一侧。这是声索。",
+          "sources": ["https://www.meforum.org/middle-east-quarterly/hot-spot-egypt-and-sudan-wrangle-over-halayib"]
+        },
+        {
+          "role": "claim",
+          "from": "1902-11-04",
+          "until": "1956-01-01",
+          "party": {"zh": "英埃共管苏丹"},
+          "draw": "dash",
+          "label": "三角区声索范围，大致，不是进军线",
+          "text": "1902-11-04 的行政安排把三角区交给共管苏丹管理。这不是埃及在条文里放弃主权。1956 年以前不写成苏丹共和国。虚线是这块争议范围，不是当天的控制线。",
+          "sources": [
+            "https://www.meforum.org/middle-east-quarterly/hot-spot-egypt-and-sudan-wrangle-over-halayib",
+            "https://www.openstreetmap.org/relation/4081614",
+            "https://www.openstreetmap.org/copyright"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1956-01-01",
+          "party": {"zh": "苏丹"},
+          "draw": "dash",
+          "label": "三角区声索范围，大致，不是进军线",
+          "text": "苏丹独立后沿 1902 年行政界主张三角区。与埃及的 1899 年线不是同一条。虚线不是实控。",
+          "sources": [
+            "https://www.openstreetmap.org/relation/4081614",
+            "https://www.openstreetmap.org/copyright",
+            "https://www.meforum.org/middle-east-quarterly/hot-spot-egypt-and-sudan-wrangle-over-halayib",
+            "https://en.wikipedia.org/wiki/Halaib_Triangle"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1902-11-04",
+          "until": "1992-12-09",
+          "text": "1902 年以后长期由苏丹一侧行政。中间的驻军进退不逐次重写。1992-12-09 以前不写成埃及已经占领。虚线只是声索范围，不填实控。",
+          "sources": ["https://www.meforum.org/middle-east-quarterly/hot-spot-egypt-and-sudan-wrangle-over-halayib"]
+        },
+        {
+          "role": "control",
+          "from": "1992-12-09",
+          "party": {"zh": "埃及"},
+          "text": "苏丹于 1992 年底向安理会申诉，称埃及军队在 12 月 9 日前后切断哈拉伊卜通往苏丹港的路。本层没有埃及进驻公报，不把这一天写成整个三角区已经占领完成。此后行政在埃及一侧，苏丹仍声索，标大致。不填实控。",
+          "sources": [
+            "https://www.meforum.org/middle-east-quarterly/hot-spot-egypt-and-sudan-wrangle-over-halayib",
+            "https://en.wikipedia.org/wiki/Halaib_Triangle"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1899-01-19",
+          "text": "没有一项联合国决议把三角区判给埃及或苏丹。两国的声索不互相取消。比尔泰维勒在 1899 年线与 1902 年行政线对调的另一侧，两边都不声索。这块虚线不包括它。",
+          "sources": ["https://en.wikipedia.org/wiki/Halaib_Triangle"]
+        }
+      ]
+    },
+    {
+      "id": "krg_core",
+      "name_zh": "伊拉克库尔德地区（杜胡克、埃尔比勒、苏莱曼尼亚）",
+      "geom": "krg_core",
+      "precision_zh": "轮廓是 Natural Earth 的杜胡克、埃尔比勒、苏莱曼尼亚三省，大致是长期由地区政府管治的核心。不含基尔库克，也不含宪法第 140 条的争议领土。不是逐月控制线。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1991-04-05",
+          "until": "1992-05-19",
+          "text": "安理会第 688 号决议是 1991-04-05，要求停止镇压并开放人道援助。它没有建立国家。禁飞区里的行政还没有经选举产生，不填色。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_688",
+            "https://www.parliament.krd/english/about-parliament/history-of-parliament"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1992-05-19",
+          "until": "1992-07-15",
+          "text": "1992-05-19 举行议会选举。议会在 1992-07-15 前召开。选举日当天不填成已经有一套政府。",
+          "sources": ["https://www.parliament.krd/english/about-parliament/history-of-parliament"]
+        },
+        {
+          "role": "control",
+          "from": "1992-07-15",
+          "until": "1994-05-01",
+          "party": {"zh": "库尔德斯坦地区政府"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "1992-07-15 起国民议会开会，三省由这一套行政管治。1994 年 5 月两党开战，5 月 1 日不是第一枪。填色只到 4 月 30 日。",
+          "sources": ["https://www.parliament.krd/english/about-parliament/history-of-parliament"]
+        },
+        {
+          "role": "control",
+          "from": "1994-05-01",
+          "until": "2006-05-01",
+          "text": "库尔德民主党与爱国联盟分区管治。1996-08-31 民主党在伊拉克军队协助下进入埃尔比勒。内部分界不把三省界画成一条控制线，不填色。2006 年 5 月统一内阁，5 月 1 日不是就职日。",
+          "sources": [
+            "https://www.parliament.krd/english/about-parliament/history-of-parliament",
+            "https://en.wikipedia.org/wiki/Iraqi_Kurdistan"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2006-05-01",
+          "party": {"zh": "库尔德斯坦地区政府"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "2006 年 5 月统一内阁以后，三省再次作为同一个地区政府的大致范围。5 月 1 日不是就职日，标大致。基尔库克不在这片里。2014 年至 2017-10-16 地区政府曾管治基尔库克，不把基尔库克省画进来。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Iraqi_Kurdistan",
+            "https://en.wikipedia.org/wiki/2017_Kurdistan_Region_independence_referendum"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1992-07-15",
+          "party": {"zh": "伊拉克"},
+          "text": "伊拉克主张对全境的主权。地区政府管治这三省，不是另一个主权国家。第 140 条争议领土不在这片轮廓里，范围待考。",
+          "sources": ["https://www.constituteproject.org/constitution/Iraq_2005"]
+        },
+        {
+          "role": "claim",
+          "from": "2017-09-25",
+          "party": {"zh": "库尔德斯坦地区政府"},
+          "text": "2017-09-25 地区政府举行独立公投。伊拉克联邦政府拒绝。公投没有变成独立，也不改写这三省仍在伊拉克之内。",
+          "sources": ["https://en.wikipedia.org/wiki/2017_Kurdistan_Region_independence_referendum"]
+        },
+        {
+          "role": "recognition",
+          "from": "1991-04-05",
+          "until": "2005-10-15",
+          "text": "第 688 号决议不是承认独立。这一阶段没有联合国会员式的承认。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_688"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-10-15",
+          "text": "2005-10-15 公投通过的伊拉克宪法第 117 条承认库尔德斯坦地区及其既有权力是联邦的一个地区。这是联邦组成部分，不是独立国家。2017 年公投没有获得联合国承认。",
+          "sources": [
+            "https://www.constituteproject.org/constitution/Iraq_2005",
+            "https://en.wikipedia.org/wiki/2017_Kurdistan_Region_independence_referendum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yemen_south",
+      "name_zh": "也门南部（原民主也门一侧）",
+      "geom": "yemen_south",
+      "precision_zh": "轮廓是今天的阿登、拉赫季、阿比扬、舍卜沃、哈德拉毛、马赫拉。大致落在 1967–1990 年民主也门一侧。1998 年才设、横跨旧界的达利阿省不在里面。不是 1967 年的测绘，标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1967-11-30",
+          "until": "1990-05-22",
+          "party": {"zh": "南也门"},
+          "text": "1967-11-30 南也门独立。1970-11-30 改称也门民主人民共和国。到 1990-05-22 统一以前，这是该国的大致范围，不是后来内战的控制线。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/South_Yemen",
+            "https://en.wikipedia.org/wiki/Yemeni_unification"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1967-11-30",
+          "until": "1990-05-22",
+          "party": {"zh": "南也门"},
+          "draw": "dash",
+          "label": "原民主也门范围，大致",
+          "text": "虚线是六个今省拼出的大致范围，不含达利阿。不是 1994 年的战线。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/South_Yemen",
+            "https://worldstatesmen.org/Yemen.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1967-11-30",
+          "until": "1990-05-22",
+          "text": "南也门是单独的联合国会员。1990-05-22 与北也门合并成一个也门，南也门的席位不再单独存在。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Yemeni_unification",
+            "https://worldstatesmen.org/Yemen.html"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1994-05-21",
+          "until": "1994-07-08",
+          "party": {"zh": "也门民主共和国"},
+          "text": "1994-05-21 南部宣布也门民主共和国。1994-07-07 亚丁被占，脱离结束。7 月 7 日仍记在脱离期内，7 月 8 日起不再记。这几周没有守住 1967 年的全部范围，不填色。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Yemeni_unification",
+            "https://worldstatesmen.org/Yemen.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1994-05-21",
+          "until": "1994-07-08",
+          "party": {"zh": "也门民主共和国"},
+          "draw": "dash",
+          "label": "1994 年脱离声索，不是实控",
+          "text": "声索指向原南部。虚线不是当时已经守住的土地。",
+          "sources": ["https://en.wikipedia.org/wiki/Yemeni_unification"]
+        },
+        {
+          "role": "recognition",
+          "from": "1994-05-21",
+          "until": "1994-07-08",
+          "text": "1994 年的也门民主共和国没有获得国际承认。联合国席位仍是一个也门。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Yemeni_unification",
+            "https://worldstatesmen.org/Yemen.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yemen_north",
+      "name_zh": "也门北部（原阿拉伯也门共和国一侧）",
+      "geom": "yemen_north",
+      "precision_zh": "轮廓是除南部六省和达利阿以外的也门省界，大致对应原阿拉伯也门共和国。达利阿横跨旧界，不在里面。标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1962-09-26",
+          "until": "1967-11-30",
+          "text": "1962-09-26 共和派政变以后，与王党的控制区分界没有收进几何，不画。不因为后来的省界就把北部涂成已经统一。",
+          "sources": ["https://en.wikipedia.org/wiki/North_Yemen_civil_war"]
+        },
+        {
+          "role": "control",
+          "from": "1967-11-30",
+          "until": "1990-05-22",
+          "party": {"zh": "阿拉伯也门共和国"},
+          "text": "与南也门并立到 1990-05-22。1970 年以前北部是否还有王党控制区，日子记载不一致，不另画，标待考。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Yemeni_unification",
+            "https://worldstatesmen.org/Yemen.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1967-11-30",
+          "until": "1990-05-22",
+          "party": {"zh": "阿拉伯也门共和国"},
+          "draw": "dash",
+          "label": "原北也门范围，大致",
+          "text": "虚线是与民主也门相对的国家范围，不含达利阿。不是内战接触线。",
+          "sources": ["https://en.wikipedia.org/wiki/Yemeni_unification"]
+        },
+        {
+          "role": "recognition",
+          "from": "1967-11-30",
+          "until": "1990-05-22",
+          "text": "阿拉伯也门共和国是联合国会员。1990-05-22 起与南方合并为一个也门。",
+          "sources": ["https://worldstatesmen.org/Yemen.html"]
+        }
+      ]
+    },
+    {
+      "id": "yemen_war",
+      "name_zh": "也门内战各方",
+      "geom": "yemen",
+      "precision_zh": "虚线是今天的也门国境，只表示各方都在这个国家的名义下说话。不是胡塞武装、国际承认政府或南方过渡委员会的控制线。达利阿不单独判给原北方或原南方。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2014-09-21",
+          "text": "2014-09-21 胡塞武装进入萨那。2015-03-26 沙特等开始军事干预。亚丁后来在国际承认政府与南方过渡委员会之间易手。全国分界没有收进几何，不填色。2022 年以后各城由谁日常管治，不外推，标待考。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen",
+            "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2014-09-21",
+          "party": {"zh": "也门国际承认政府"},
+          "draw": "dash",
+          "label": "内战各方声索的国家范围，不是控制线",
+          "text": "国际承认政府主张代表也门全国。虚线不是它控制的地区。",
+          "sources": ["https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"]
+        },
+        {
+          "role": "claim",
+          "from": "2014-09-21",
+          "party": {"zh": "胡塞武装"},
+          "text": "胡塞武装在萨那行使事实权力，并主张自己的政权。这不是一条已核实的全国控制线，也不是另一个被承认的国家。",
+          "sources": ["https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"]
+        },
+        {
+          "role": "claim",
+          "from": "2017-05-11",
+          "party": {"zh": "南方过渡委员会"},
+          "text": "南方过渡委员会 2017-05-11 成立，主张南部利益。不把 1967 年的六省填成它的控制区。实际控制随时段变化，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Southern_Transitional_Council"]
+        },
+        {
+          "role": "recognition",
+          "from": "2014-09-21",
+          "until": "2022-04-07",
+          "text": "联合国席位仍是一个也门。胡塞当局和南方过渡委员会都不是另一个主权国家。",
+          "sources": ["https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"]
+        },
+        {
+          "role": "recognition",
+          "from": "2022-04-07",
+          "text": "2022-04-07 总统领导委员会成立，仍是一个也门的总统安排。不把胡塞当局或南方过渡委员会写成被联合国承认为另一个国家。地面分界继续待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Presidential_Leadership_Council"]
+        }
+      ]
+    },
+    {
+      "id": "lebanon_civil_war",
+      "name_zh": "黎巴嫩内战各方",
+      "geom": null,
+      "precision_zh": "贝鲁特绿线、巴勒斯坦武装、叙利亚军队、以军和长枪党等的控制区都没有收进几何。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1975-04-13",
+          "until": "1976-06",
+          "text": "1975-04-13 内战开始。各武装的街区没有界线，不画。6 月 1 日不是叙利亚大举进入的法令日。",
+          "sources": ["https://en.wikipedia.org/wiki/Lebanese_Civil_War"]
+        },
+        {
+          "role": "control",
+          "from": "1976-06",
+          "until": "1978-03-19",
+          "party": {"zh": "叙利亚军队"},
+          "text": "1976 年 6 月叙利亚军队大举进入。10 月利雅得和开罗会议以后以阿拉伯威慑部队名义留驻。驻地不画。6 月 1 日不是入境日。",
+          "sources": ["https://en.wikipedia.org/wiki/Lebanese_Civil_War"]
+        },
+        {
+          "role": "control",
+          "from": "1978-03-19",
+          "until": "1982-06-06",
+          "text": "安理会第 425、426 号决议于 1978-03-19 通过，部署联黎部队。以色列没有从此永久占领南部。各派和叙利亚军队的分界仍不画。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_425"]
+        },
+        {
+          "role": "control",
+          "from": "1982-06-06",
+          "until": "1985-06",
+          "party": {"zh": "以色列"},
+          "text": "1982-06-06 以色列入侵。1985 年 6 月撤到南部安全带。安全带的逐段界线不画。6 月 1 日不是完成日。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lebanese_Civil_War",
+            "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1985-06",
+          "until": "1990-10-13",
+          "text": "以军留在南部安全带，叙利亚军队和其他武装仍在别处。1989-10-22 塔伊夫协议没有在当天划出控制线。1990-10-13 叙利亚军队攻入奥恩控制的地区，内战通常记到这一天。各方区域不画。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Taif_Agreement",
+            "https://en.wikipedia.org/wiki/Lebanese_Civil_War"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1990-10-13",
+          "until": "2000-05-24",
+          "party": {"zh": "以色列"},
+          "text": "内战结束后，以色列仍控制南部安全带，直到 2000-05-24 撤出。安全带不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon"]
+        },
+        {
+          "role": "claim",
+          "from": "1975-04-13",
+          "until": "2000-05-24",
+          "party": {"zh": "黎巴嫩"},
+          "text": "黎巴嫩共和国的主权声索没有因为占领或民兵控制而取消。没有单独轮廓，不画虚线。",
+          "sources": ["https://en.wikipedia.org/wiki/Taif_Agreement"]
+        },
+        {
+          "role": "recognition",
+          "from": "1978-03-19",
+          "until": "2000-05-24",
+          "text": "第 425 号决议要求以色列撤出，并部署联黎部队。它没有承认任何民兵或占领区为另一个国家。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_425"]
+        },
+        {
+          "role": "recognition",
+          "from": "2000-05-24",
+          "text": "2000-05-24 以色列撤出南部安全带。联合国在 2000-06-16 确认撤出。这一天起不再记为以色列控制。民兵区域不另画。",
+          "sources": ["https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon"]
+        }
+      ]
+    },
+    {
+      "id": "syria_civil_war",
+      "name_zh": "叙利亚内战各方",
+      "geom": null,
+      "precision_zh": "有公开地图的时点没有收进本数据包的多边形。不用今天的省界代替接触线。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2011-03-15",
+          "until": "2014-06-29",
+          "party": {"zh": "叙利亚政府"},
+          "text": "2011-03-15 是抗议浪潮的常用起点，不是一条控制线。政府仍掌握国家机构。武装分界不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Syrian_civil_war"]
+        },
+        {
+          "role": "control",
+          "from": "2014-06-29",
+          "until": "2016-12-22",
+          "text": "2014-06-29 伊斯兰国宣布哈里发国，在叙利亚占有土地。范围不是全国，本层没有它的多边形，不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Syrian_civil_war"]
+        },
+        {
+          "role": "control",
+          "from": "2016-12-22",
+          "until": "2019-03-23",
+          "party": {"zh": "叙利亚政府"},
+          "text": "2016-12-22 东阿勒颇撤离完成，政府收复该城。这不是阿勒颇全省。伊德利卜、东北部和土耳其军队的口袋都不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Aleppo_offensive_(November%E2%80%93December_2016)"]
+        },
+        {
+          "role": "control",
+          "from": "2019-03-23",
+          "until": "2019-10-09",
+          "text": "2019-03-23 叙利亚民主力量宣布在巴古兹结束伊斯兰国的成片领土。零星武装还在。东北部由民主力量管治的范围不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Battle_of_Baghuz_Fawqani"]
+        },
+        {
+          "role": "control",
+          "from": "2019-10-09",
+          "until": "2024-12-08",
+          "text": "2019-10-09 土耳其开始和平之泉行动，沿边界夺取一条地带。地带的宽度不画。政府、叙利亚民主力量、土耳其支持的武装和伊德利卜的沙姆解放组织同时存在，分界待考。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Operation_Peace_Spring",
+            "https://www.congress.gov/crs_external_products/RL/HTML/RL33487.web.html"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2024-12-08",
+          "until": "2025-01",
+          "text": "2024-12-08 阿萨德离开大马士革，反对派武装进入首都。当天不是全国已经由一个当局统一控制。民主力量等仍在东部。不画。1 月 1 日不是后来的胜利会议日。",
+          "sources": ["https://www.congress.gov/crs_external_products/RL/HTML/RL33487.web.html"]
+        },
+        {
+          "role": "control",
+          "from": "2025-01",
+          "until": "2026-05",
+          "party": {"zh": "叙利亚过渡政府"},
+          "text": "2025 年 1 月的胜利会议推举艾哈迈德·沙拉为过渡总统，并宣布解散沙姆解放组织和各武装派别。1 月 1 日不是会议日。2025-03-10 与叙利亚民主力量有整合协议，没有在当天完成。欧洲庇护局写到 2026 年 5 月初：政府控制国土的大部分，苏韦达的大片、哈塞克的哈塞克和卡米什利一带、以及阿勒颇省的科巴尼仍在外。这些例外没有多边形，不画。5 月 1 日不是那份地图的日期。",
+          "sources": [
+            "https://www.congress.gov/crs_external_products/RL/HTML/RL33487.web.html",
+            "https://www.euaa.europa.eu/syria-country-focus/111-territorial-control"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2026-05",
+          "text": "2026 年 5 月以后的变化，本层没有收进可公开核对的界线，标待考，不画。5 月 1 日不是新的分界日。",
+          "sources": ["https://www.euaa.europa.eu/syria-country-focus/111-territorial-control"]
+        },
+        {
+          "role": "claim",
+          "from": "2011-03-15",
+          "party": {"zh": "叙利亚"},
+          "text": "各方多半主张代表叙利亚这个国家，而不是把国土正式分成几个被承认的主权。声索不等于实控。没有轮廓，不画虚线。",
+          "sources": ["https://en.wikipedia.org/wiki/Syrian_civil_war"]
+        },
+        {
+          "role": "recognition",
+          "from": "2011-03-15",
+          "until": "2024-12-08",
+          "text": "联合国席位在这一阶段仍是叙利亚国家。伊斯兰国、叙利亚民主力量和沙姆解放组织都不是被承认为另一个主权国家。哪一个代表团占着席位，不在这里改写成领土承认。",
+          "sources": ["https://www.congress.gov/crs_external_products/RL/HTML/RL33487.web.html"]
+        },
+        {
+          "role": "recognition",
+          "from": "2024-12-08",
+          "text": "2024-12-08 以后的过渡机构是叙利亚国家的政府更迭。欧洲庇护局和美国国会研究处都没有把它写成国土被承认为几个国家。2026 年 5 月以后的承认变化标待考。",
+          "sources": [
+            "https://www.congress.gov/crs_external_products/RL/HTML/RL33487.web.html",
+            "https://www.euaa.europa.eu/syria-country-focus/111-territorial-control"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libya_governments",
+      "name_zh": "利比亚两个政府",
+      "geom": "libya",
+      "precision_zh": "虚线是利比亚的国家范围。两边都主张代表这个国家，不是东西分治的界线。实控分界不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2014-08",
+          "text": "2014 年 8 月起，的黎波里的国民代表大会与图卜鲁克的代表院同时存在。8 月 1 日不是一份法令日。此后民族团结政府、国民统一政府和东部机构先后出现。地面分界不画，不填色。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014%E2%80%932020)",
+            "https://studies.aljazeera.net/en/reports/libya%E2%80%99s-zero-sum-politics-and-defiance-legitimacy-%E2%80%93-part-1"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2014-08",
+          "party": {"zh": "利比亚的的黎波里方面"},
+          "draw": "dash",
+          "label": "两边都声索代表利比亚，不是分界",
+          "text": "的黎波里一方主张自己是利比亚政府。虚线是国家范围，不是它控制的地区。",
+          "sources": ["https://en.wikipedia.org/wiki/Libyan_civil_war_(2014%E2%80%932020)"]
+        },
+        {
+          "role": "claim",
+          "from": "2014-08",
+          "party": {"zh": "利比亚代表院"},
+          "text": "代表院及其在东部的安排也主张代表利比亚。这不是把东部划成另一个国家。",
+          "sources": ["https://en.wikipedia.org/wiki/Libyan_civil_war_(2014%E2%80%932020)"]
+        },
+        {
+          "role": "recognition",
+          "from": "2014-08",
+          "until": "2015-12-23",
+          "text": "国际承认的是利比亚这个国家，不是两块主权。安理会第 2259 号决议还没有通过。斯基拉特协议是 2015-12-17。这以前哪国承认哪一套政府，不编名单，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_2259"]
+        },
+        {
+          "role": "recognition",
+          "from": "2015-12-23",
+          "until": "2021-03-15",
+          "text": "安理会第 2259 号决议于 2015-12-23 支持民族团结政府为唯一合法政府。这是承认一套政府，不是把国土划给两个主权者。2016-03-30 该政府到达的黎波里，不是全国已经在它手里。东部武装的实控仍待考。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_2259",
+            "https://en.wikipedia.org/wiki/Government_of_National_Accord"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2021-03-15",
+          "until": "2022-03-01",
+          "text": "2021 年 3 月国民统一政府就职。3 月 10 日的信任表决和 3 月 15 日的就职都有记载，本层从就职日写名义上的统一政府。不把东部实控写成已经结束。",
+          "sources": ["https://en.wikipedia.org/wiki/Government_of_National_Unity_(Libya)"]
+        },
+        {
+          "role": "recognition",
+          "from": "2022-03-01",
+          "text": "2022-03-01 代表院通过对另一套政府的信任。2 月的任命不写成这一天以前已经就职。的黎波里不接受。本层没有收进安理会改认东部政府的决议，不把东部写成已经被联合国承认。2022 年以后的人事更替标待考。实控分界仍不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Government_of_National_Stability"]
+        }
+      ]
+    },
+    {
+      "id": "siachen",
+      "name_zh": "锡亚琴冰川",
+      "geom": null,
+      "precision_zh": "没有冰川和实际地面位置线的轮廓。不把拉达克或克什米尔全境拿来代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1972-07-02",
+          "until": "1984-04-13",
+          "text": "1972-07-02 西姆拉协定把控制线写到 NJ9842，再向北只写到冰川，没有划定。这一段不画成任何一方的实控。这里不是克什米尔全境。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Simla_Agreement",
+            "https://en.wikipedia.org/wiki/Siachen_conflict"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1984-04-13",
+          "party": {"zh": "印度"},
+          "text": "1984-04-13 印军发动 Meghdoot 行动，控制主冰川和萨尔托罗山脊。巴基斯坦在西侧谷地。这里不是克什米尔全境。实际地面位置线没有收进几何，不画。2003 年 11 月的停火不改变谁站在哪一侧，11 月 1 日不是公报日。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Operation_Meghdoot",
+            "https://en.wikipedia.org/wiki/Siachen_conflict"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1972-07-02",
+          "party": {"zh": "印度"},
+          "text": "印度主张 NJ9842 以北、包括锡亚琴在内的这一段。不是把整个克什米尔写成已经解决。",
+          "sources": ["https://en.wikipedia.org/wiki/Siachen_conflict"]
+        },
+        {
+          "role": "claim",
+          "from": "1972-07-02",
+          "party": {"zh": "巴基斯坦"},
+          "text": "巴基斯坦主张这一段。西姆拉协定没有把冰川判给任何一方。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Simla_Agreement",
+            "https://en.wikipedia.org/wiki/Siachen_conflict"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1972-07-02",
+          "text": "没有条约或联合国决议承认印度或巴基斯坦对锡亚琴的主权。停火不是承认。",
+          "sources": ["https://en.wikipedia.org/wiki/Siachen_conflict"]
+        }
+      ]
+    },
+    {
+      "id": "bd_enclaves",
+      "name_zh": "印孟飞地（2015 年前）",
+      "geom": null,
+      "precision_zh": "飞地小于 1:10m 底图能分开的程度。不画。不把西孟加拉或朗布尔整片当成飞地。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "1947-08-15",
+          "until": "1971-12-16",
+          "text": "1947 年分治留下飞地。东侧的法理归属是巴基斯坦，不是后来的孟加拉国。1971-03-26 至 12-15 日战争期间的管辖标待考。没有轮廓，不画。",
+          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1971-12-16",
+          "until": "2015-08-01",
+          "party": {"zh": "印度与孟加拉国"},
+          "text": "法理上，111 块印度飞地在孟加拉国境内，51 块孟加拉国飞地在印度境内。面积分别是 17160.63 英亩和 7110.02 英亩。主权仍是飞地所属国，不是包围它的国家。",
+          "sources": [
+            "https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf",
+            "https://mea.gov.in/lok-sabha.htm?dtl%2F29207%2FQUESTION_NO901_EXCHANGE_OF_ENCLAVES="
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1971-12-16",
+          "until": "2015-08-01",
+          "text": "印度外交部说明，飞地深在对方境内，本国实际上进不去，交换是把已经存在的事实变成法律。所以午夜交接以前，实际进出更接近包围它的国家，法理归属仍是飞地所属国。不画。",
+          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1974-05-16",
+          "until": "2015-06-06",
+          "text": "1974-05-16 两国在新德里签署陆地边界协定。公报所附第 5 条：协定须经批准，自交换批准书之日起生效。印度外交部小册子写印度当时没有批准，未了事项留到后来。2011-09-06 的议定书第 4 条同样写自交换批准书之日起生效。2015-06-06 交换批准书以前，飞地还没有按这次交换过户。联合国条约集的卷号这次没有查到，标待考。",
+          "sources": [
+            "https://www.almendron.com/tribuna/wp-content/uploads/2014/12/land-boundary-agreement-1974.pdf",
+            "https://www.mea.gov.in/Portal/LegalTreatiesDoc/BG11B0578.pdf",
+            "https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2015-06-06",
+          "until": "2015-08-01",
+          "text": "印度外交部 2015-06-06 第 9598/FS/2015 号信函：当天交换批准书，1974 年协定和 2011 年议定书生效。信函把飞地移交日定为 2015-07-31 午夜，称为指定日。6 月 6 日当天还没有过户。选择迁出的居民，迁移安排到 2015-11-30。不利占有地的管辖权也在指定日移交。地面标定写到 2016-06-30。",
+          "sources": [
+            "https://www.mea.gov.in/Uploads/PublicationDocs/25354_scan0006.pdf",
+            "https://mea.gov.in/lok-sabha.htm?dtl%2F29207%2FQUESTION_NO901_EXCHANGE_OF_ENCLAVES=",
+            "https://www.mea.gov.in/press-releases.htm?dtl%2F26048%2FExchange+of+enclaves+between+India+and+Bangladesh="
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2015-08-01",
+          "text": "自 2015-07-31 午夜起，111 块原印度飞地归孟加拉国，51 块原孟加拉国飞地归印度。飞地这一层不再把它们写成境外飞地。达哈格拉姆、安加尔波塔和贝鲁巴里不在这 111 块和 51 块里。不利占有地的亩数在同一份协定里，同样不画。",
+          "sources": ["https://www.mea.gov.in/press-releases.htm?dtl%2F26048%2FExchange+of+enclaves+between+India+and+Bangladesh="]
+        },
+        {
+          "role": "claim",
+          "from": "2015-08-01",
+          "text": "过户以后，这些地块的主权跟所在国走。不再是飞地声索。",
+          "sources": ["https://mea.gov.in/lok-sabha.htm?dtl%2F29207%2FQUESTION_NO901_EXCHANGE_OF_ENCLAVES="]
+        },
+        {
+          "role": "claim",
+          "from": "1974-05-16",
+          "party": {"zh": "印度"},
+          "text": "孟加拉国 1974-11-28 公报所附协定第 1 条第 14 款：印度保留南贝鲁巴里第 12 号联合村的南半部及相邻飞地，面积约 2.64 平方英里；孟加拉国保留达哈格拉姆和安加尔波塔。印度在丁比加附近永久租给孟加拉国 178 米乘 85 米，连接达哈格拉姆和孟加拉国的潘巴里乡。第 12 款：其余飞地从速交换。这两处不在后来交换的 111 块和 51 块里。联合国条约集的卷号这次没有查到，标待考。不画。",
+          "sources": [
+            "https://www.almendron.com/tribuna/wp-content/uploads/2014/12/land-boundary-agreement-1974.pdf",
+            "https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1992-06-26",
+          "party": {"zh": "孟加拉国"},
+          "text": "丁比加走廊按 1974 年协定第 1 条第 14 款，由印度永久租给孟加拉国，178 米乘 85 米。换文在 1982-10-07 和 1992-03-26。小册子第 7 页写租约于 1992-06-26 生效，连接达哈格拉姆、安加尔波塔和孟加拉国本土。2011 年 9 月同意全天通行，日待考。这两块飞地不在 2015-07-31 午夜交换的清单里。没有走廊多边形，不画。",
+          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1974-05-16",
+          "party": {"zh": "印度与孟加拉国"},
+          "text": "同一份小册子第 8 页：交换清单里孟加拉国的飞地都在西孟加拉的库奇比哈尔县。印度在孟加拉国境内的飞地在班乔戈尔、拉尔莫尼哈特、库里格拉姆、尼尔帕马里四县。不把县界画成飞地。",
+          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "ogaden",
+      "name_zh": "奥加登",
+      "geom": null,
+      "precision_zh": "没有奥加登的轮廓。埃塞俄比亚索马里州比历史上的奥加登大，不用整州代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1960-07-01",
+          "until": "1977-07-13",
+          "party": {"zh": "埃塞俄比亚"},
+          "text": "战争以前由埃塞俄比亚管治。索马里的政治主张没有变成地面控制。不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Ogaden_War"]
+        },
+        {
+          "role": "control",
+          "from": "1977-07-13",
+          "until": "1978-03-23",
+          "party": {"zh": "索马里"},
+          "text": "1977-07-13 起索马里军队进入奥加登。西索马里解放阵线不是被承认的第二个国家。1978-03-09 索马里决定撤军。埃塞俄比亚宣布收复最后的边境哨所是 03-23。3 月 9 日到 22 日不写成已经全部易手。最大占领线不画。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1977-80v17p1/d72",
+            "https://en.wikipedia.org/wiki/Ogaden_War"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1978-03-23",
+          "party": {"zh": "埃塞俄比亚"},
+          "text": "1978-03-23 埃塞俄比亚宣布收复边境。此后的地面控制记为埃塞俄比亚。索马里州的今界不拿来填色。",
+          "sources": ["https://en.wikipedia.org/wiki/Ogaden_War"]
+        },
+        {
+          "role": "claim",
+          "from": "1960-07-01",
+          "until": "1978-03-09",
+          "party": {"zh": "索马里"},
+          "text": "索马里主张索马里人居住的奥加登。具体宪法条款本层没有逐条核对，标待考。1978-03-09 的撤军声明仍要求自决，没有在当天写放弃声索。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1977-80v17p1/d72",
+            "https://en.wikipedia.org/wiki/Ogaden_War"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1960-07-01",
+          "party": {"zh": "埃塞俄比亚"},
+          "text": "埃塞俄比亚主张主权。战争没有被承认为并入索马里。",
+          "sources": ["https://en.wikipedia.org/wiki/Ogaden_War"]
+        },
+        {
+          "role": "claim",
+          "from": "1978-03-09",
+          "party": {"zh": "索马里"},
+          "text": "撤军声明要求在自决基础上谈判，没有写放弃主张。2012 年临时宪法是否还写大索马里，本层没有逐条核对，标待考。",
+          "sources": ["https://history.state.gov/historicaldocuments/frus1977-80v17p1/d72"]
+        },
+        {
+          "role": "recognition",
+          "from": "1977-07-13",
+          "text": "索马里的军事占领没有被承认为主权转移。国际承认的主权仍在埃塞俄比亚。1954-11-29 的协定谈的是保留区和当时仍由英国军事行政的那一部分奥加登，不是 1977 年这片战场。协定正文没有写“豪德”这个词。不画。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ogaden_War",
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%20207/v207.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1955-02-28",
+          "until": "1960-07-01",
+          "party": {"zh": "埃塞俄比亚"},
+          "text": "联合国条约集第 207 卷第 284 页，第 2811 号协定，1954-11-29 在伦敦签署，第 6 条写明签署日生效。第 1 条：自 1955-02-28 起，英国军事行政从 1944 年协定附表所定的保留区、以及当时仍由英国军事行政的那一部分奥加登撤出，埃塞俄比亚帝国政府从该日起重新行使管辖和行政。第 284 页脚注写协定于 1954-11-29 生效。放牧权仍在，这不是把这些地方交给后来的索马里。附表第 290 页用村名、道路和半径描述西界和南界，没有坐标，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%20207/v207.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1954-11-29",
+          "until": "1960-07-01",
+          "party": {"zh": "埃塞俄比亚"},
+          "text": "同一协定第 1 条重申埃塞俄比亚对附表所列领土的完全和排他主权，并写明这是 1897 年英埃条约已经承认的。索马里共和国 1960-07-01 成立以前，不把后来的索马里声索写进这一段。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%20207/v207.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "aouzou",
+      "name_zh": "奥祖地带",
+      "geom": null,
+      "precision_zh": "没有这条狭长地带的轮廓。不用提贝斯提省代替。不画。1935 年法意协定没有生效，不把它写成边界已经改过。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1973",
+          "until": "1994-05-30",
+          "party": {"zh": "利比亚"},
+          "text": "联合国观察团的记述是 1973 年起利比亚占领这条地带。1 月 1 日不是进占日。1987 年 8 月双方在奥祖一带的进退有反复，不把某一天写成已经最终易手。撤军完成以前仍记利比亚行政。不画。",
+          "sources": ["https://peacekeeping.un.org/sites/default/files/past/unasogB.htm"]
+        },
+        {
+          "role": "control",
+          "from": "1994-05-30",
+          "party": {"zh": "乍得"},
+          "text": "1994-04-04 的苏尔特协议规定撤军于 04-15 开始，05-30 零时结束。双方在 05-30 签署联合声明，确认撤军完成，联合国奥祖观察团见证。从这一天起记乍得控制。",
+          "sources": [
+            "https://peacekeeping.un.org/sites/default/files/past/unasogB.htm",
+            "https://www.icj-cij.org/case/83"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1973",
+          "until": "1994-02-03",
+          "party": {"zh": "利比亚"},
+          "text": "利比亚主张这条地带。国际法院 1994-02-03 判决以前，这只是声索。",
+          "sources": ["https://www.icj-cij.org/case/83"]
+        },
+        {
+          "role": "claim",
+          "from": "1973",
+          "party": {"zh": "乍得"},
+          "text": "乍得主张按 1955-08-10 法国与利比亚的友好睦邻条约划界。法院 1994-02-03 以 16 票对 1 票支持这条线。2 月 3 日是法律上的界，不是当天已经撤军。",
+          "sources": ["https://www.icj-cij.org/case/83"]
+        },
+        {
+          "role": "recognition",
+          "from": "1994-02-03",
+          "until": "1994-05-30",
+          "text": "国际法院 1994-02-03 判决主文：以十六票对一票认定利比亚与乍得的边界由 1955-08-10 法国与利比亚友好睦邻条约确定。界线从东经 24 度与北纬 19 度 30 分的交点，直线到北回归线与东经 16 度的交点，再直线到东经 15 度与北纬 23 度的交点。这是法律上的界，不是当天撤军。利比亚的行政维持到 05-30。3 月双方表示遵守判决，不另设 3 月 1 日的线。不画这条直线，因为本层没有把判决附图收成几何。",
+          "sources": [
+            "https://www.icj-cij.org/case/83",
+            "https://peacekeeping.un.org/sites/default/files/past/unasogB.htm"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1994-05-30",
+          "text": "撤军联合声明和安理会第 915 号决议设立的观察团，把 1994-02-03 的判决落到地面。此后不把这条地带写成利比亚领土。",
+          "sources": ["https://peacekeeping.un.org/sites/default/files/past/unasogB.htm"]
+        }
+      ]
+    },
+    {
+      "id": "timor_leste_1975",
+      "name_zh": "东帝汶（1975–2002）",
+      "geom": "timor_leste",
+      "precision_zh": "轮廓是 Natural Earth 的东帝汶，大致就是前葡属帝汶，含欧库西。不是 1975 年的战场线，标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1975-11-28",
+          "until": "1975-12-07",
+          "party": {"zh": "东帝汶独立革命阵线"},
+          "text": "1975-11-28 革阵单方面宣布独立。8 月内战以后葡萄牙总督已移到阿陶罗。这九天不是已经稳定控制全境，不填色。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/East_Timor_(province)",
+            "https://www.worldstatesmen.org/East_Timor.html"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1975-12-07",
+          "until": "1999-09-20",
+          "party": {"zh": "印度尼西亚"},
+          "draw": "fill",
+          "color_kind": "occupied",
+          "text": "1975-12-07 印尼入侵帝力。此后印尼占领并在 1976-07-17 把它设为省。山里的抵抗不另画。填色是领地轮廓，不是逐村控制。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/East_Timor_(province)",
+            "https://www.worldstatesmen.org/East_Timor.html"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1999-09-20",
+          "until": "1999-10-25",
+          "party": {"zh": "东帝汶国际部队"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "安理会第 1264 号决议于 1999-09-15 授权国际部队。部队 09-20 部署。这是稳定局势，还不是 10-25 的联合国过渡行政。",
+          "sources": ["https://www.worldstatesmen.org/East_Timor.html"]
+        },
+        {
+          "role": "control",
+          "from": "1999-10-25",
+          "until": "2002-05-20",
+          "party": {"zh": "联合国东帝汶过渡行政当局"},
+          "draw": "fill",
+          "color_kind": "de_facto",
+          "text": "安理会第 1272 号决议于 1999-10-25 设立过渡行政当局，管到 2002-05-20 独立。这不是印尼的省，也还不是主权国家。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1272"]
+        },
+        {
+          "role": "claim",
+          "from": "1975-11-28",
+          "until": "1999-10-25",
+          "party": {"zh": "葡萄牙"},
+          "draw": "dash",
+          "label": "葡萄牙的管理权，不是印尼省界",
+          "text": "联合国仍把葡萄牙视为管理国。革阵 1975-11-28 的宣布没有得到葡萄牙承认。虚线是前葡属领地的大致范围。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/East_Timor_(province)",
+            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_384"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1976-07-17",
+          "until": "1999-10-19",
+          "party": {"zh": "印度尼西亚"},
+          "text": "印尼于 1976-07-17 立法并入，称为东帝汶省。1999-10-19 印尼撤销这项立法。并入是声索，不是联合国的承认。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/East_Timor_(province)",
+            "https://www.worldstatesmen.org/East_Timor.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1975-12-22",
+          "until": "1999-08-30",
+          "text": "安理会第 384 号决议于 1975-12-22 要求印尼撤出，并维持葡萄牙的管理国地位。第 389 号决议是 1976-04-22。澳大利亚 1979 年的承认是个别国家的行为，不是联合国的承认。不是印尼的合法省份。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_384",
+            "https://en.wikipedia.org/wiki/East_Timor_(province)"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1999-08-30",
+          "until": "2002-05-20",
+          "text": "1999-08-30 公投拒绝自治、选择分离。随后由国际部队和过渡行政当局管理。还不是独立会员。",
+          "sources": ["https://www.worldstatesmen.org/East_Timor.html"]
+        },
+        {
+          "role": "recognition",
+          "from": "2002-05-20",
+          "until": "2002-09-27",
+          "text": "2002-05-20 独立。联合国会员是 09-27。这期间不再填成过渡行政。",
+          "sources": ["https://www.worldstatesmen.org/East_Timor.html"]
+        },
+        {
+          "role": "recognition",
+          "from": "2002-09-27",
+          "text": "2002-09-27 东帝汶成为联合国会员。独立日是 2002-05-20。本层不再把 1975–2002 年的占领或过渡行政画在这里。",
+          "sources": [
+            "https://www.worldstatesmen.org/East_Timor.html",
+            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1272"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hatay_1938",
+      "name_zh": "哈塔伊（1938–1939）",
+      "geom": null,
+      "precision_zh": "今土耳其哈塔伊省不是 1938 年的亚历山大勒塔桑贾克。不把省界套回 1938 年。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1938-09-02",
+          "until": "1939-06-29",
+          "party": {"zh": "哈塔伊国"},
+          "text": "1938-09-02 桑贾克议会把名称定为哈塔伊国。9 月 7 日宪法文本生效，内部事务称独立。法国和土耳其的军队仍在。这不是已经并入土耳其。不画。",
+          "sources": [
+            "https://www.archontology.org/nations/turkey/hatay/01_polity.php",
+            "https://en.wikipedia.org/wiki/Hatay_State"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1939-06-29",
+          "until": "1939-07-23",
+          "text": "1939-06-23 法土协定同意把哈塔伊交给土耳其。06-29 哈塔伊议会表决加入并解散。土耳其设省的法律 07-07 通过、07-11 公布。法军离开、移交完成是 07-23。6 月 29 日到 7 月 22 日不写成法国当局已经走完，也不填色。",
+          "sources": [
+            "https://www.archontology.org/nations/turkey/hatay/01_polity.php",
+            "https://en.wikipedia.org/wiki/Hatay_State"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1939-07-23",
+          "party": {"zh": "土耳其"},
+          "text": "1939-07-23 起记为土耳其实际控制。今省界含后来划入的区，不拿来画 1939 年的范围。",
+          "sources": ["https://en.wikipedia.org/wiki/Hatay_State"]
+        },
+        {
+          "role": "claim",
+          "from": "1938-09-02",
+          "until": "1939-06-29",
+          "party": {"zh": "哈塔伊国"},
+          "text": "哈塔伊国主张自己是脱离桑贾克安排的实体。叙利亚当时在法国委任统治下，委任统治当局不承认这种分离为叙利亚的自愿割让。",
+          "sources": ["https://en.wikipedia.org/wiki/Hatay_State"]
+        },
+        {
+          "role": "claim",
+          "from": "1939-06-23",
+          "party": {"zh": "土耳其"},
+          "text": "1939-06-23 的法土协定把边界划在哈塔伊归土耳其的一侧。议会表决和法军撤离是另外两天。",
+          "sources": [
+            "https://www.archontology.org/nations/turkey/hatay/01_polity.php",
+            "https://www.turkdunyasiansiklopedisi.gov.tr/detay/11324/Hatay-Devleti-%2802.09.1938-29.06.1939%29"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1938-09-02",
+          "until": "1939-07-23",
+          "text": "哈塔伊国是法国与土耳其之间的过渡安排，不是联合国会员。国际联盟 1937 年的桑贾克安排不在这里逐条展开。",
+          "sources": ["https://www.archontology.org/nations/turkey/hatay/01_polity.php"]
+        },
+        {
+          "role": "recognition",
+          "from": "1939-07-23",
+          "text": "移交完成后，土耳其把它视为本国省份。独立后的叙利亚是否仍以正式法律主张哈塔伊，公开记载不一致，标待考。不画今省界。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hatay_State",
+            "https://www.archontology.org/nations/turkey/hatay/01_polity.php"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "western_sahara_to_1976",
+      "name_zh": "西撒哈拉（1976-02-27 以前）",
+      "geom": "western_sahara",
+      "precision_zh": "虚线用的是已有的 Natural Earth 西撒哈拉整片轮廓，只补 1976-02-27 以前的空档。不是绿色进军的路线，也不是后来的沙墙。1976-02-27 起的三层仍在另一份数据里，这里不再重复。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1975-11-06",
+          "until": "1975-11-14",
+          "text": "1975-11-06 摩洛哥组织绿色进军。这一周西班牙仍是管理国，进军没有变成一条可画的控制线，不填色。",
+          "sources": ["https://en.wikipedia.org/wiki/Green_March"]
+        },
+        {
+          "role": "control",
+          "from": "1975-11-14",
+          "until": "1976-02-27",
+          "text": "1975-11-14 马德里协定约定西班牙在 1976 年 2 月底前撤出，由摩洛哥和毛里塔尼亚分区管理。西班牙实际撤出是 1976-02-26。分区界线不在数据包里，不填色。",
+          "sources": ["https://en.wikipedia.org/wiki/Madrid_Accords"]
+        },
+        {
+          "role": "claim",
+          "from": "1975-11-14",
+          "until": "1976-02-27",
+          "party": {"zh": "摩洛哥"},
+          "draw": "dash",
+          "label": "马德里协定所涉范围，不是实控",
+          "text": "摩洛哥根据马德里协定主张管理这片土地的一部分。虚线是整片西撒哈拉，大于后来划给摩洛哥的那一区。",
+          "sources": ["https://en.wikipedia.org/wiki/Madrid_Accords"]
+        },
+        {
+          "role": "claim",
+          "from": "1975-11-14",
+          "until": "1976-02-27",
+          "party": {"zh": "毛里塔尼亚"},
+          "text": "毛里塔尼亚同样根据马德里协定主张南部。南北分界不画。萨赫拉维阿拉伯民主共和国要到 1976-02-27 才宣布成立，这之前不把它写成声索方。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Madrid_Accords",
+            "https://en.wikipedia.org/wiki/Sahrawi_Arab_Democratic_Republic"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1975-11-14",
+          "until": "1976-02-27",
+          "text": "联合国没有承认马德里协定完成了主权转移。西班牙在撤出以前仍被写成管理国。承认名单不在这里开列，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Madrid_Accords"]
+        }
+      ]
+    },
+    {
+      "id": "northern_cyprus_july1974",
+      "name_zh": "塞浦路斯北部（1974-08-16 以前）",
+      "geom": null,
+      "precision_zh": "1974-08-16 以后的三层和轮廓已在另一份数据里。7 月 20 日到 8 月 15 日的战斗线不是后来的停火范围，不把那块轮廓套回来。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1974-07-20",
+          "until": "1974-08-16",
+          "party": {"zh": "土耳其"},
+          "text": "1974-07-20 土耳其出兵。7 月 22 日第一次停火，8 月 14 日再进攻，8 月 16 日第二阶段停火。这三周的地面线没有收进几何，不画。8 月 16 日起改由已有的那一层表示。",
+          "sources": ["https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"]
+        },
+        {
+          "role": "claim",
+          "from": "1974-07-20",
+          "until": "1974-08-16",
+          "party": {"zh": "塞浦路斯"},
+          "text": "塞浦路斯共和国的主权声索不因出兵而消失。范围不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"]
+        },
+        {
+          "role": "recognition",
+          "from": "1974-07-20",
+          "until": "1974-08-16",
+          "text": "安理会在出兵当天要求停火。这不是承认土耳其获得主权。决议编号不从后来的 541 号往回套。",
+          "sources": ["https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"]
+        }
+      ]
+    },
+    {
+      "id": "chagos",
+      "name_zh": "查戈斯群岛",
+      "geom": "chagos",
+      "precision_zh": "轮廓是 Natural Earth 的英属印度洋领地，也就是今天仍由英国管治的查戈斯，含迪戈加西亚。不是 1965 年还包含、1976 年归还塞舌尔的那几个岛。岛形是现代海岸，标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1965-11-08",
+          "until": "2025-05-22",
+          "party": {"zh": "英国"},
+          "text": "1965-11-08 设立英属印度洋领地，由英国管治。迪戈加西亚的基地由英美使用，使用不等于美国主权。不另铺填色。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS%5FMauritius%5F1.2025%5FAgreement%5FChagos%5FDiego%5FGarcia.pdf",
+            "https://www.bbc.co.uk/news/articles/c04x1lg1lygo",
+            "https://en.wikipedia.org/wiki/Agreement_concerning_the_Chagos_Archipelago_including_Diego_Garcia"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2025-05-22",
+          "party": {"zh": "英国"},
+          "text": "2025-05-22 的英毛协定尚未生效，实际管治仍记英国。2026 年 11 月仍未见生效，之后的变化标待考。不另铺填色。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS%5FMauritius%5F1.2025%5FAgreement%5FChagos%5FDiego%5FGarcia.pdf",
+            "https://www.bbc.co.uk/news/articles/c04x1lg1lygo"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1968-03-12",
+          "until": "2025-05-22",
+          "party": {"zh": "毛里求斯"},
+          "draw": "dash",
+          "label": "毛里求斯声索",
+          "text": "毛里求斯自 1968-03-12 独立起主张查戈斯属于自己。虚线不是实际控制。",
+          "sources": ["https://en.wikipedia.org/wiki/Chagos_Archipelago"]
+        },
+        {
+          "role": "claim",
+          "from": "2025-05-22",
+          "party": {"zh": "毛里求斯"},
+          "draw": "dash",
+          "label": "毛里求斯声索，不是已生效的移交",
+          "text": "2025-05-22 签署的协定写毛里求斯拥有主权，但协定自己写明尚未生效。虚线不是已经移交的界线。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS%5FMauritius%5F1.2025%5FAgreement%5FChagos%5FDiego%5FGarcia.pdf",
+            "https://en.wikipedia.org/wiki/Chagos_Archipelago"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1965-11-08",
+          "until": "2019-02-25",
+          "text": "这一阶段没有国际法院意见，也没有后来的大会决议。英国继续管治。",
+          "sources": ["https://www.icj-cij.org/case/169"]
+        },
+        {
+          "role": "recognition",
+          "from": "2019-02-25",
+          "until": "2019-05-22",
+          "text": "国际法院 2019-02-25 的咨询意见认为英国拆出查戈斯的行为违法，脱殖没有完成。咨询意见不是判决，也不等于已经移交。",
+          "sources": ["https://www.icj-cij.org/case/169"]
+        },
+        {
+          "role": "recognition",
+          "from": "2019-05-22",
+          "until": "2025-05-22",
+          "text": "联合国大会第 73/295 号决议于 2019-05-22 通过，要求英国在六个月内无条件撤出。决议没有在六个月后自动改变实际控制。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_73/295"]
+        },
+        {
+          "role": "recognition",
+          "from": "2025-05-22",
+          "text": "英毛协定于 2025-05-22 签署，文本写毛里求斯拥有包括迪戈加西亚在内的主权，但扉页写明尚未生效，生效要等双方完成国内程序并互换通知。2026 年 4 月英国实施法案未及通过。签署不是承认已经完成移交。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS%5FMauritius%5F1.2025%5FAgreement%5FChagos%5FDiego%5FGarcia.pdf",
+            "https://www.bbc.co.uk/news/articles/c04x1lg1lygo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mayotte",
+      "name_zh": "马约特",
+      "geom": "mayotte",
+      "precision_zh": "轮廓是 Natural Earth 的马约特省界，大致是该岛，不是整个科摩罗。现代海岸，标大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1975-07-06",
+          "party": {"zh": "法国"},
+          "text": "1975-07-06 科摩罗宣布独立，法国继续管治马约特。1976-02-08 和 04-11 的公投、2011-03-31 成为法国海外省，都是法国国内的地位，不改成科摩罗已经控制。不另铺填色。",
+          "sources": ["https://en.wikipedia.org/wiki/Mayotte"]
+        },
+        {
+          "role": "claim",
+          "from": "1975-07-06",
+          "party": {"zh": "科摩罗"},
+          "draw": "dash",
+          "label": "科摩罗声索，不是法国的省界改属",
+          "text": "科摩罗主张马约特是其四岛之一。虚线只是该岛，不是科摩罗全境。法国的管治不取消这一声索。",
+          "sources": ["https://en.wikipedia.org/wiki/Mayotte"]
+        },
+        {
+          "role": "recognition",
+          "from": "1975-07-06",
+          "until": "1976-10-21",
+          "text": "大会第 31/4 号决议还没有通过。1976-02-06 法国否决了安理会里要求取消公投的草案。否决不是联合国承认法国的主权主张。",
+          "sources": ["https://en.wikipedia.org/wiki/Mayotte"]
+        },
+        {
+          "role": "recognition",
+          "from": "1976-10-21",
+          "text": "联合国大会第 31/4 号决议于 1976-10-21 通过，宣布 1976 年 2 月 8 日和 4 月 11 日的公投无效，并要求法国撤出。决议没有约束力，法国不接受。此后直到 1990 年代中期大会又通过同类决议。2011-03-31 马约特成为法国第 101 个省，科摩罗的声索仍在。这不是实际控制已经易手。",
+          "sources": [
+            "https://mandates.un.org/mandate/A/RES/31/4",
+            "https://en.wikipedia.org/wiki/Mayotte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sabah_lease",
+      "name_zh": "沙巴（1878 年租让争议）",
+      "geom": null,
+      "precision_zh": "菲律宾主张的是 1878 年协议里从潘达桑河到锡布库河的东岸，不是今天整个沙巴州。没有这条河界的许可轮廓。不用整州代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1963-09-16",
+          "party": {"zh": "马来西亚"},
+          "text": "1963-09-16 沙巴加入马来西亚，实际管治在马来西亚。2013 年拉哈达图事件以后马来西亚停止按 1878 年协议付款。付款停止不是菲律宾取得控制。不画。",
+          "sources": ["https://en.wikipedia.org/wiki/North_Borneo_dispute"]
+        },
+        {
+          "role": "claim",
+          "from": "1878-01-22",
+          "until": "1963-09-16",
+          "text": "1878-01-22 苏禄苏丹与奥弗贝克、登特的协议用了 pajakkan。一方译成永久租让，一方译成割让。协议范围是东岸，不是后来的整个北婆罗洲。这条河界不画。",
+          "sources": ["https://en.wikipedia.org/wiki/North_Borneo_dispute"]
+        },
+        {
+          "role": "claim",
+          "from": "1963-09-16",
+          "party": {"zh": "菲律宾"},
+          "text": "菲律宾以苏禄苏丹继承者的名义保持对东沙巴的休眠声索。马来西亚把 1878 年协议看成割让，并把 1963 年的加入看成居民自决。两边都不是整州已经划定的线。",
+          "sources": ["https://en.wikipedia.org/wiki/North_Borneo_dispute"]
+        },
+        {
+          "role": "claim",
+          "from": "1963-09-16",
+          "party": {"zh": "马来西亚"},
+          "text": "马来西亚主张沙巴是联邦的一州。这是声索，也是它的实际管治。不把整州画成菲律宾的声索范围。",
+          "sources": ["https://en.wikipedia.org/wiki/North_Borneo_dispute"]
+        },
+        {
+          "role": "recognition",
+          "from": "1963-09-16",
+          "text": "国际承认的国家是马来西亚，沙巴不是另一个主权。2022 年仲裁把 1878 年协议写成私人租赁并判赔偿，那不是联合国承认菲律宾拥有东沙巴。法国法院后来的撤销程序不在这里择一，标待考。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/North_Borneo_dispute",
+            "https://queritius.com/the-iconic-case-of-the-heirs-of-the-sultan-of-sulu-vs-malaysia/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abu_musa_tunbs",
+      "name_zh": "阿布穆萨与大小通布岛",
+      "geom": null,
+      "precision_zh": "三座岛没有带名字的 Natural Earth 轮廓。不把霍尔木兹海峡或阿联酋、伊朗的省界拿来代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1971-11-30",
+          "until": "1992-04",
+          "party": {"zh": "伊朗"},
+          "text": "联合国条约登记第 55801 号收录阿布穆萨谅解备忘录。备忘录写明伊朗和沙迦都不放弃对阿布穆萨的主张，也不承认对方的主张。伊朗部队将登上该岛，占领附图上议定的区域，并在该区域有完全管辖权；其余部分仍由沙迦管辖。附图是示意图，没有可转写的坐标，不按这张图描岛界。备忘录没有写登陆日。1971-11-30 的登陆日不在这份登记文本里，标待考。通布两岛不在这份备忘录里。不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/55801/Part/I-55801-080000028035885f.pdf",
+            "https://en.wikipedia.org/wiki/Seizure_of_Abu_Musa_and_the_Greater_and_Lesser_Tunbs"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1992-04",
+          "party": {"zh": "伊朗"},
+          "text": "1992 年 4 月伊朗把阿布穆萨也收为单独管治，这一句仍只见于二手记载，登记的 1971 年备忘录没有写到 1992 年，标待考。4 月 1 日不是公告日。三岛此后的实际控制记为伊朗，标大致。不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Abu_Musa"]
+        },
+        {
+          "role": "claim",
+          "from": "1971-11-30",
+          "party": {"zh": "阿拉伯联合酋长国"},
+          "text": "阿联酋主张三岛。1971-12-02 建国以前，通布属哈伊马角、阿布穆萨属沙迦。建国不取消这项声索。",
+          "sources": ["https://en.wikipedia.org/wiki/Seizure_of_Abu_Musa_and_the_Greater_and_Lesser_Tunbs"]
+        },
+        {
+          "role": "claim",
+          "from": "1971-11-30",
+          "party": {"zh": "伊朗"},
+          "text": "伊朗主张三岛本来属于自己。这是声索。共管备忘录不写成已经得到普遍承认。",
+          "sources": ["https://en.wikipedia.org/wiki/Abu_Musa"]
+        },
+        {
+          "role": "recognition",
+          "from": "1971-11-30",
+          "text": "没有联合国决议把三岛判给伊朗或阿联酋。个别表态不编成承认名单，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Abu_Musa"]
+        }
+      ]
+    },
+    {
+      "id": "bakassi",
+      "name_zh": "巴卡西半岛",
+      "geom": null,
+      "precision_zh": "没有半岛轮廓。不用十字河州或喀麦隆西南区整片代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1960-10-01",
+          "until": "2006-06-12",
+          "party": {"zh": "尼日利亚"},
+          "text": "尼日利亚长期实际管治半岛。2002-10-10 国际法院以十三票对三票判定巴卡西半岛的主权属于喀麦隆，并要求尼日利亚撤出行政、军队和警察。判决日不是撤出日。法律归属和地面管治不是同一天。不画。",
+          "sources": [
+            "https://www.icj-cij.org/case/94",
+            "https://en.wikipedia.org/wiki/Bakassi"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2006-06-12",
+          "until": "2008-08-14",
+          "party": {"zh": "尼日利亚"},
+          "text": "2006-06-12 格林特里协定：尼日利亚在签署后六十天内撤出全部武装部队；武装部队撤完后，尼日利亚民事行政和维持秩序所需的警察再留两年，不可延长。这两年里半岛仍由尼日利亚民事行政。六十天和两年的截止日协定没有写成日历上的某一天，不另填一天。不画。",
+          "sources": [
+            "https://www.prc.cm/files/40/12/6d/6e6212ff88836dfb2287b4f36374264a.pdf",
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%202542/v2542.pdf"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2008-08-14",
+          "party": {"zh": "喀麦隆"},
+          "text": "2008-08-14 完成移交只见于二手记载，联合国或两国的交接公报这次没有打开，标待考。此后记喀麦隆实际控制，标大致。不画半岛。",
+          "sources": ["https://en.wikipedia.org/wiki/Bakassi"]
+        },
+        {
+          "role": "claim",
+          "from": "1960-10-01",
+          "until": "2002-10-10",
+          "party": {"zh": "尼日利亚"},
+          "text": "移交以前尼日利亚主张半岛。这是声索，和它的实际管治叠在一起。",
+          "sources": ["https://en.wikipedia.org/wiki/Bakassi"]
+        },
+        {
+          "role": "claim",
+          "from": "1960-10-01",
+          "party": {"zh": "喀麦隆"},
+          "text": "喀麦隆依据 1913 年英德协定主张半岛。2002-10-10 国际法院支持喀麦隆。判决日不是撤军日。",
+          "sources": ["https://www.icj-cij.org/case/94"]
+        },
+        {
+          "role": "recognition",
+          "from": "2002-10-10",
+          "until": "2006-06-12",
+          "text": "国际法院 2002-10-10 的判决确定主权在喀麦隆。判决日不是撤出日。",
+          "sources": ["https://www.icj-cij.org/case/94"]
+        },
+        {
+          "role": "recognition",
+          "from": "2006-06-12",
+          "until": "2008-08-14",
+          "text": "2006-06-12 格林特里协定第 1 条写明尼日利亚按该判决承认喀麦隆对巴卡西半岛的主权，协定签署日生效。联合国条约集第 2542 卷第 13 页登记为第 45354 号。协定第 7 条写明它不是对判决的解释或修改。",
+          "sources": [
+            "https://www.icj-cij.org/case/94",
+            "https://www.prc.cm/files/40/12/6d/6e6212ff88836dfb2287b4f36374264a.pdf",
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%202542/v2542.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2008-08-14",
+          "text": "判决确定的主权仍在喀麦隆。2008-08-14 是否已经完成移交，官方交接记录没有打开，标待考。本层不再把主权写成未决。",
+          "sources": ["https://en.wikipedia.org/wiki/Bakassi"]
+        }
+      ]
+    },
+    {
+      "id": "essequibo",
+      "name_zh": "圭亚那埃塞奎博",
+      "geom": null,
+      "precision_zh": "委内瑞拉声索的是埃塞奎博河以西。圭亚那的区界有的跨河，不能拼成这片。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1966-05-26",
+          "party": {"zh": "圭亚那"},
+          "text": "1966-05-26 圭亚那独立，河西仍由圭亚那管治。2023 年委内瑞拉的公投没有变成实际控制。不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"]
+        },
+        {
+          "role": "claim",
+          "from": "1966-02-17",
+          "party": {"zh": "委内瑞拉"},
+          "text": "1966-02-17 日内瓦协定把 1899 年裁决留下的争议继续交给双方处理。委内瑞拉主张河西，并认为 1899-10-03 的裁决无效。河线不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Geneva_Agreement_(1966)"]
+        },
+        {
+          "role": "claim",
+          "from": "1966-05-26",
+          "party": {"zh": "圭亚那"},
+          "text": "圭亚那主张 1899 年裁决划定的边界有效，河西是本国领土。",
+          "sources": ["https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"]
+        },
+        {
+          "role": "recognition",
+          "from": "1966-05-26",
+          "until": "2018-03-29",
+          "text": "各国一般按圭亚那的管治来往。这不是一项把河西判给圭亚那的新裁决。国际法院此案尚未起诉。",
+          "sources": ["https://www.icj-cij.org/case/171"]
+        },
+        {
+          "role": "recognition",
+          "from": "2018-03-29",
+          "text": "圭亚那于 2018-03-29 向国际法院起诉。法院后来确认有管辖权，但截至 2026-11 还没有就 1899 年裁决是否有效作出实体判决。不把审理中的案子写成已经判完。",
+          "sources": [
+            "https://www.icj-cij.org/case/171",
+            "https://en.wikipedia.org/wiki/Guyana%E2%80%93Venezuela_territorial_dispute"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tamil_eelam",
+      "name_zh": "泰米尔伊拉姆",
+      "geom": null,
+      "precision_zh": "猛虎组织的控制区随年份伸缩，北部和东部省界不是控制线。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1983-07-23",
+          "until": "2009-05-19",
+          "party": {"zh": "泰米尔伊拉姆猛虎解放组织"},
+          "text": "1983-07-23 黑色七月之后内战持续到 2009-05-18 猛虎组织的常规武装结束。控制区没有一条可以按年回放的界线，不画。5 月 18 日仍算在战争期内，5 月 19 日起不再记。",
+          "sources": ["https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"]
+        },
+        {
+          "role": "claim",
+          "from": "1983-07-23",
+          "until": "2009-05-19",
+          "party": {"zh": "泰米尔伊拉姆猛虎解放组织"},
+          "text": "猛虎组织声索北部和东部为泰米尔伊拉姆。省界大于它任何一年实际保住的土地。",
+          "sources": ["https://en.wikipedia.org/wiki/Tamil_Eelam"]
+        },
+        {
+          "role": "claim",
+          "from": "1983-07-23",
+          "party": {"zh": "斯里兰卡"},
+          "text": "斯里兰卡主张全国主权。内战和猛虎组织的声索不取消这一行。",
+          "sources": ["https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"]
+        },
+        {
+          "role": "recognition",
+          "from": "1983-07-23",
+          "until": "2009-05-19",
+          "text": "没有国家承认泰米尔伊拉姆。它不是联合国会员。",
+          "sources": ["https://en.wikipedia.org/wiki/Tamil_Eelam"]
+        },
+        {
+          "role": "control",
+          "from": "2009-05-19",
+          "party": {"zh": "斯里兰卡"},
+          "text": "2009-05-18 以后政府控制原战区。不追画当年的控制线。",
+          "sources": ["https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"]
+        }
+      ]
+    },
+    {
+      "id": "kuwait_1990",
+      "name_zh": "科威特（1990–1991 伊拉克占领）",
+      "geom": "kuwait",
+      "precision_zh": "轮廓是 Natural Earth 的科威特，大致就是 1990 年被占领的国家范围，不是逐日前线。2 月 26 日收复的是首都，不是一条新国界。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1990-08-02",
+          "until": "1991-02-27",
+          "party": {"zh": "伊拉克"},
+          "draw": "fill",
+          "color_kind": "occupied",
+          "text": "1990-08-02 伊拉克入侵并占领科威特。1991-02-26 科威特城被收复，这一天仍记在占领期内。2 月 27 日起不再把全国画成伊拉克占领。2 月 28 日停火不另作一条控制线。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Kuwait",
+            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_660"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1990-08-02",
+          "until": "1991-02-27",
+          "party": {"zh": "科威特"},
+          "draw": "dash",
+          "label": "科威特主权仍在，不是伊拉克的省",
+          "text": "科威特的主权声索没有中断。虚线是被占领的国家范围，不是伊拉克已经得到承认的省界。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_662"]
+        },
+        {
+          "role": "claim",
+          "from": "1990-08-08",
+          "until": "1991-02-27",
+          "party": {"zh": "伊拉克"},
+          "text": "1990-08-08 伊拉克宣布把科威特合并为第十九省。这是合并声称，不是国际承认，也不是 8 月 2 日入侵当天就已经宣布的。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_662"]
+        },
+        {
+          "role": "recognition",
+          "from": "1990-08-02",
+          "until": "1990-08-09",
+          "text": "安理会第 660 号决议于 1990-08-02 通过，要求伊拉克立即撤军。合并决议还没有通过。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_660"]
+        },
+        {
+          "role": "recognition",
+          "from": "1990-08-09",
+          "until": "1991-02-27",
+          "text": "安理会第 662 号决议于 1990-08-09 通过，宣布 8 月 8 日的合并完全无效。占领不成为主权。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_662"]
+        }
+      ]
+    },
+    {
+      "id": "western_sahara_front",
+      "name_zh": "西撒哈拉沙墙两侧",
+      "geom": null,
+      "precision_zh": "整片声索虚线已在另一份数据里。摩洛哥实控区、沙墙和波利萨里奥一侧没有公有领域轮廓。不把整片填成任何一方。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1976-02-27",
+          "until": "1979-08-05",
+          "text": "1976-02-27 以后摩洛哥管治北部，毛里塔尼亚管治南部的西提里斯。波利萨里奥在沙漠里另有活动区。三条范围都没有收进几何，不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Western_Sahara_War"]
+        },
+        {
+          "role": "control",
+          "from": "1979-08-05",
+          "text": "1979-08-05 毛里塔尼亚放弃西提里斯。摩洛哥随后进入原毛里塔尼亚区。沙墙在 1980 年代分段修筑，墙西多为摩洛哥实际控制，墙东多为波利萨里奥。1 月 1 日不是开工日。沙墙不是国界，没有公有领域轮廓，不画。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Western_Sahara_War",
+            "https://en.wikipedia.org/wiki/Moroccan_Western_Sahara_Wall"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1976-02-27",
+          "until": "1979-08-05",
+          "party": {"zh": "毛里塔尼亚"},
+          "text": "毛里塔尼亚声索并管治南部。1979-08-05 起放弃。这不是联合国划定的边界。",
+          "sources": ["https://en.wikipedia.org/wiki/Western_Sahara_War"]
+        },
+        {
+          "role": "claim",
+          "from": "1976-02-27",
+          "party": {"zh": "摩洛哥"},
+          "text": "摩洛哥声索整片。沙墙以西的实际控制不等于整片已经归属摩洛哥。",
+          "sources": ["https://en.wikipedia.org/wiki/Moroccan_Western_Sahara_Wall"]
+        },
+        {
+          "role": "claim",
+          "from": "1976-02-27",
+          "party": {"zh": "波利萨里奥阵线"},
+          "text": "波利萨里奥和萨赫拉维阿拉伯民主共和国声索整片，实际控制主要在后来的沙墙以东。声索不是实控。",
+          "sources": ["https://en.wikipedia.org/wiki/Moroccan_Western_Sahara_Wall"]
+        },
+        {
+          "role": "recognition",
+          "from": "1979-08-05",
+          "text": "毛里塔尼亚放弃南部，不等于联合国已经把西撒哈拉判给摩洛哥或萨赫拉维阿拉伯民主共和国。承认人数不固化，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Western_Sahara_War"]
+        }
+      ]
+    },
+    {
+      "id": "golan_disengagement",
+      "name_zh": "戈兰脱离接触线",
+      "geom": null,
+      "precision_zh": "戈兰的三层已在另一份数据里，并且没有单独轮廓。1974 年脱离接触线也不在公有领域数据里。不用库奈特拉全省代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1967-06-10",
+          "until": "1974-05-31",
+          "party": {"zh": "以色列"},
+          "text": "1967-06-10 停火以后以色列控制的范围大于 1974 年脱离接触之后留下的部分，包括后来交还的库奈特拉。6 月 10 日以前的逐日线不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Agreement_on_Disengagement_between_Israel_and_Syria"]
+        },
+        {
+          "role": "control",
+          "from": "1974-05-31",
+          "party": {"zh": "以色列"},
+          "text": "1974-05-31 以叙脱离接触协定。以色列撤到协定线，叙利亚收回库奈特拉一带，中间由联合国脱离接触观察员部队隔开。这条线没有公有领域轮廓，不画。以色列在线西的控制不是主权。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Agreement_on_Disengagement_between_Israel_and_Syria",
+            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_350"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1974-05-31",
+          "party": {"zh": "叙利亚"},
+          "text": "叙利亚声索包括以色列仍控制的戈兰。脱离接触不是边界条约。",
+          "sources": ["https://en.wikipedia.org/wiki/Agreement_on_Disengagement_between_Israel_and_Syria"]
+        },
+        {
+          "role": "recognition",
+          "from": "1974-05-31",
+          "text": "安理会第 350 号决议于 1974-05-31 设立联合国脱离接触观察员部队。这不是把戈兰判给以色列。1981 年的第 497 号决议仍在另一份数据里，这里不重复。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_350"]
+        }
+      ]
+    },
+    {
+      "id": "cyprus_buffer",
+      "name_zh": "塞浦路斯缓冲区",
+      "geom": null,
+      "precision_zh": "1974-08-16 以后的北部实控已在另一份数据里。联合国缓冲区夹在双方之间，不是北塞浦路斯的领土，也没有公有领域的逐段线。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1974-08-16",
+          "text": "1974-08-16 第二阶段停火之后，联合国驻塞部队隔开双方。缓冲区不归北塞浦路斯，也不归塞浦路斯政府的日常管治。宽度不固定，不画。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Buffer_Zone_in_Cyprus"]
+        },
+        {
+          "role": "claim",
+          "from": "1974-08-16",
+          "party": {"zh": "塞浦路斯"},
+          "text": "塞浦路斯共和国的主权声索覆盖全岛，包括缓冲区和北部。缓冲区的存在不改写这一声索。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Buffer_Zone_in_Cyprus"]
+        },
+        {
+          "role": "recognition",
+          "from": "1974-08-16",
+          "text": "缓冲区是停火安排，不是国际边界，也不是承认北塞浦路斯。安理会第 541 号决议仍在另一份数据里。",
+          "sources": ["https://en.wikipedia.org/wiki/United_Nations_Buffer_Zone_in_Cyprus"]
+        }
+      ]
+    },
+    {
+      "id": "kafia_kingi",
+      "name_zh": "卡菲亚金吉",
+      "geom": "kafia_kingi",
+      "precision_zh": "虚线是 OpenStreetMap 关系 13500718（ODbL）的县界，约 12800 平方公里，大致是名为卡菲亚金吉的那一块，不是 1956 年测绘，也不是南达尔富尔全省。不填实控。阿卜耶伊不在里面。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1956-01-01",
+          "party": {"zh": "苏丹"},
+          "text": "苏丹实际行政这块与中非共和国交界的地方。裂谷研究所引苏丹政府公报第 947 号、1960-06-15，第 473 页，题为加扎勒河省与达尔富尔省修订边界的说明。第 473 页是引文，公报原件未核對，不把 6 月 15 日写成签署日，只写成刊登日。英国地形说明第 3 页把法律上的线写成从阿拉伯河上北纬 9°49′01″、东经 24°50′34″ 到与中非交界的北纬 9°40′19″、东经 23°41′46″，并把苏丹主张的更南交点写成北纬 8°38′51″、东经 24°14′13″。这是端点，不是多边形，不另画。同一页把实际控制标成苏丹，把南苏丹按 1956 年行政的主张写成法律上的线。这是英国制图说明，不是判决。2011-07-09 南苏丹独立没有改变这里的实际行政。虚线不是实控，不画成已经划定的省界。",
+          "sources": [
+            "https://docs.southsudanngoforum.org/sites/default/files/2021-01/RVI%20Contested%20Borderlands%20-%20The%20Kafia%20Kingi%20Enclave.pdf",
+            "https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf",
+            "https://en.wikipedia.org/wiki/Kafia_Kingi"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "until": "2011-07-09",
+          "party": {"zh": "苏丹人民解放运动"},
+          "draw": "dash",
+          "label": "按 1956 年省界的声索，大致，不是实控",
+          "text": "2005-01-09 的全面和平协议把边界写成 1956-01-01 的省界。南方据此主张卡菲亚金吉属于加扎勒河一侧。虚线是这块的大致范围，不是已经移交。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kafia_Kingi",
+            "https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement",
+            "https://www.openstreetmap.org/relation/13500718",
+            "https://www.openstreetmap.org/copyright"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2011-07-09",
+          "party": {"zh": "南苏丹"},
+          "draw": "dash",
+          "label": "按 1956 年省界的声索，大致，不是实控",
+          "text": "2011-07-09 起由南苏丹继承这项按 1956 年省界的声索。苏丹仍主张按后来的行政归属。虚线不是实控。",
+          "sources": ["https://en.wikipedia.org/wiki/Kafia_Kingi"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议没有把卡菲亚金吉单独判给任何一方，也没有公投或国际法院判决。国际承认的两国边界在这里仍未划定，标待考。",
+          "sources": ["https://en.wikipedia.org/wiki/Kafia_Kingi"]
+        }
+      ]
+    },
+    {
+      "id": "ilemi",
+      "name_zh": "伊勒米三角",
+      "geom": null,
+      "precision_zh": "OpenStreetMap 关系 192797 约 3300 平方公里。英国地形说明第 3 页写超过 10000 平方公里，并只给两个端点，不是多边形。英文维基写约 11000 平方公里。两块对不上，不用该多边形。1914 年线、红线、莫德线和巡逻线也不另画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1963-12-12",
+          "party": {"zh": "肯尼亚"},
+          "text": "1963-12-12 肯尼亚独立后继续在三角区一侧实际行政。英国地形说明第 3 页写这块争议区超过 10000 平方公里，位置在北纬 4°37′41″、东经 34°24′22″ 与北纬 4°37′52″、东经 35°46′50″ 两点之间。这只是两个点，不是多边形，不画。同一页要求同时用虚线表示 1902 年莫德线和 1938 年红线：红线偏北，写成肯尼亚实际控制线；莫德线偏南，写成南苏丹声索线。本层没有这两条线的几何，不画。1914 年乌干达—苏丹界约写过一条平行直线，坐标没有收进本层。英国地形说明写 1928 年苏丹同意肯尼亚行政三角区的一部分，但不改变苏丹所理解的主权；英文维基写成允许肯尼亚部队越过 1914 年线。两说不并成同一范围，日待考，不画。1944 年英国外交部测过一条比红线更靠西北的蓝线，地图说明又写成 1947 年蓝线，两年不择一，标待考。1950 年苏丹另设巡逻线，英文维基写明它不是国界。巡逻线、蓝线、红线不并成一条，不画。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ilemi_Triangle",
+            "https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1956-01-01",
+          "until": "2011-07-09",
+          "party": {"zh": "苏丹"},
+          "text": "苏丹主张三角区。它和肯尼亚实际行政的范围不是同一条线。不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Ilemi_Triangle"]
+        },
+        {
+          "role": "claim",
+          "from": "2011-07-09",
+          "party": {"zh": "南苏丹"},
+          "text": "2011-07-09 以后常把苏丹的主张写成改由南苏丹提出。是否自动继承，本层没有核到一份双方文件，标待考。肯尼亚的实际行政不因此改变。",
+          "sources": ["https://en.wikipedia.org/wiki/Ilemi_Triangle"]
+        },
+        {
+          "role": "claim",
+          "from": "1963-12-12",
+          "party": {"zh": "肯尼亚"},
+          "text": "肯尼亚把实际行政的一侧视为自己的范围。这和苏丹或南苏丹的声索不是同一条线。",
+          "sources": ["https://en.wikipedia.org/wiki/Ilemi_Triangle"]
+        },
+        {
+          "role": "recognition",
+          "from": "1963-12-12",
+          "text": "没有条约或联合国决议把伊勒米三角判给肯尼亚、苏丹或南苏丹。埃塞俄比亚是否仍对整片提出声索，没有核到现行官方文件，标待考，不写成已经放弃。",
+          "sources": ["https://en.wikipedia.org/wiki/Ilemi_Triangle"]
+        }
+      ]
+    },
+    {
+      "id": "cpa_mile14",
+      "name_zh": "14 英里地带",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给两个端点，不是 14 英里宽的条带多边形。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "party": {"zh": "苏丹与苏丹人民解放运动"},
+          "text": "2005-01-09 的全面和平协议承认这是争议段之一，也叫萨马哈，在基尔河（阿拉伯河）以南、加扎勒河北缘，宽约 14 英里。英国地形说明第 3 页把范围写成北纬 10°22′27″、东经 25°55′59″ 与北纬 9°36′45″、东经 27°54′20″ 两点之间。这不是多边形，不画。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf",
+            "https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "text": "英国 2024 年地形说明写实际控制在苏丹，没有写从哪一天开始。2005-01-09 不是易手日。开始日待考，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议把这一段列为争议，没有把主权判给一方。不画。",
+          "sources": ["https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement"]
+        }
+      ]
+    },
+    {
+      "id": "cpa_joda",
+      "name_zh": "乔达",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给两个端点。没有写哪一方实际控制。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "text": "2005-01-09 的全面和平协议把乔达（Jawda）列为争议段。英国地形说明第 3 页写在北纬 12°08′14″、东经 32°44′18″ 与北纬 12°12′12″、东经 33°17′29″ 两点之间。这不是多边形，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "text": "同一页没有写乔达由哪一方实际控制。不择一，标待考，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议承认争议，没有判决。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "cpa_jabal_megeinus",
+      "name_zh": "迈盖尼斯山",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给两个端点。没有写哪一方实际控制。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "text": "2005-01-09 的全面和平协议把迈盖尼斯山列为争议段。英国地形说明第 3 页写在北纬 11°57′13″、东经 32°44′37″ 与北纬 11°57′00″、东经 32°05′51″ 两点之间。这不是多边形，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "text": "同一页没有写迈盖尼斯山由哪一方实际控制。不择一，标待考，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议承认争议，没有判决。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "cpa_kaka",
+      "name_zh": "卡卡",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给白尼罗河港镇卡卡及周围的两个端点。不把上尼罗省拿来代替。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2005-01-09",
+          "text": "2005-01-09 的全面和平协议把卡卡列为争议段。英国地形说明第 3 页写它是白尼罗河上的港镇及周围，在北纬 10°44′11″、东经 32°09′04″ 与北纬 10°17′25″、东经 31°46′48″ 两点之间。这不是多边形，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2005-01-09",
+          "text": "同一页没有写卡卡由哪一方实际控制。不择一，标待考，不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2005-01-09",
+          "text": "协议承认争议，没有判决。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "heglig",
+      "name_zh": "黑格里格",
+      "geom": null,
+      "precision_zh": "英国地形说明第 3 页只给一个中心点。不画圆，也不并进阿卜耶伊北界。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "2011-07-09",
+          "text": "英国地形说明第 3 页把黑格里格中心写在北纬 10°00′00″、东经 29°24′00″，当地也叫潘托。这个点在 2009-07-22 裁决东界东经 29°00′00″ 以东，不在阿卜耶伊北界线段上。2005 年全面和平协议没有把它列为争议段。这是一个点，不画圆。",
+          "sources": [
+            "https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf",
+            "https://pcacases.com/web/sendAttach/18820"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "2012-09-26",
+          "party": {"zh": "苏丹"},
+          "text": "同一页写 2012 年打过一场短战，2012-09-26 签署协议，南苏丹撤出。地形说明写实际控制在苏丹。9 月 26 日是协议日，不是一份进驻公报的时点，标大致。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2012-09-26",
+          "text": "地形说明写协议解决了冲突的大部分。没有把这个点收成一条边界几何。不画。",
+          "sources": ["https://assets.publishing.service.gov.uk/media/671267b5b40d67191077b398/South_Sudan_Toponymic_Factfile.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "eebc_2002",
+      "name_zh": "埃厄边界委员会裁决",
+      "geom": null,
+      "precision_zh": "坐标按决定书第 8.3 段的参照点表转写，精度到十分之一分，约 0.18 公里，不是标界后的 1:25000 界桩。河中线、察罗纳和扎兰贝萨的绕行留到标界。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2002-04-13",
+          "text": "厄立特里亚—埃塞俄比亚边界委员会于 2002-04-13 在海牙一致决定边界线。决定书收录的协议第 15 段写明划界和标界的结果对双方终局、有约束力。第 7.3 段把河中的线留到标界：在此之前维持现状，以枯水期主航道为准，并顾及当地人用水。第 8.3 段：除 7A 点是厄立特里亚提交的坐标外，其余点从 10 米分辨率的 SPOT 影像、WGS-84 量取，除另行标明的以外算到最近的十分之一分，约合地面 0.18 公里。标界时会重算。1:25000 的定稿图要等界桩坐标确定后才做。表里有些点主文第 8.1 段没有用。巴德梅镇落在线的哪一侧，正文没有用镇名下判词，不写成已经判给一方。地面界桩有没有立完，后续文件没有打开，标待考。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2002-04-13",
+          "text": "参照点表，汇编第 175–176 页。主文西段用到的是 1、6、9。1：北纬 14°15.4′、东经 36°33.6′，塞提特河中心，对着厄立特里亚、埃塞俄比亚、苏丹交点。6：北纬 14°11.0′、东经 37°31.7′，塞提特与托姆萨汇流。9：北纬 14°53.6′、东经 37°54.8′，马雷布与迈安贝萨汇流。表里另有、主文第 8.1 段没有用的：2 北纬 14°18.7′、东经 36°38.3′；3 的纬度原文印成 14° '19.1'，多一个引号，不改写成 14°19.1′，标未核對，东经 36°49.7′；4 北纬 14°24.8′、东经 37°21.1′；5 北纬 14°15′、东经 37°28′，原文没有十分位；7A 北纬 14°05′45.6″、东经 37°34′26.4″；7B 北纬 14°05.8′、东经 37°34.7′；8 北纬 14°04.0′、东经 37°35.8′；10 北纬 14°48′、东经 37°58′，星号说明只算到整分，因为只是历史地图上的大致位置。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2002-04-13",
+          "text": "中段主文用到的点，汇编第 176–178 页。11：北纬 14°38.0′、东经 39°01.3′，马雷布与贝莱萨汇流。12：北纬 14°38.3′、东经 39°06.2′，贝莱萨 A 与贝莱萨 B 汇流。察罗纳及其附近留给厄立特里亚，边界离当时外缘大约 1 公里，标界时再定，不把这 1 公里写成已经测定。14：北纬 14°29.1′、东经 39°16.0′。15：北纬 14°28.3′、东经 39°14.9′。16：北纬 14°28.0′、东经 39°14.8′。17：北纬 14°27.1′、东经 39°13.7′。18：北纬 14°27.8′、东经 39°21.6′，在阿迪格拉特通往扎兰贝萨的道路中心以西 100 米。扎兰贝萨及其附近留给埃塞俄比亚，绕行约 1 公里，并留下原厄立特里亚海关所在位置在厄立特里亚一侧；外缘标界时再定。20：北纬 14°31.1′、东经 39°23.0′，主文写大约在此回到条约线。21：北纬 14°30.1′、东经 39°32.3′。22：北纬 14°31.3′、东经 39°30.4′。23：北纬 14°32.9′、东经 39°30.5′。24：北纬 14°34.3′、东经 39°31.7′。25：北纬 14°34.8′、东经 39°31.9′。26：北纬 14°36.2′、东经 39°38.3′。27：北纬 14°30.7′、东经 39°47.4′。28：北纬 14°27′、东经 39°59′，双星号，只算到整分，因为穆纳/恩代利改称拉加利的位置不清楚。29：北纬 14°32.9′、东经 40°05.6′。30：北纬 14°33.1′、东经 40°08.5′。31：北纬 14°23.2′、东经 40°12.8′，1900 年条约的线到达盐湖、1908 年条约的线从这里起。表里另有、主文没有用的：12A 北纬 14°24.6′、东经 39°15.2′；13 北纬 14°35.0′、东经 39°14.2′；19 北纬 14°31.1′、东经 39°22.2′。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2002-04-13",
+          "text": "东段是连接十个点的直线，汇编第 178–179 页。32：北纬 14°24.1′、东经 40°14.9′。33：北纬 14°08.5′、东经 40°52.7′。34：北纬 13°32.9′、东经 41°19.4′。35：北纬 13°24.8′、东经 41°34.9′。36：北纬 13°20.3′、东经 41°39.7′。37：北纬 13°05.5′、东经 41°53.8′。38：北纬 12°48.2′、东经 42°02.3′。39：北纬 12°45.9′、东经 42°13.1′。40：坐标标界时再定，位于布雷双方检查站之间的等距点。41：北纬 12°28.3′、东经 42°24.1′，东端，与吉布提交界。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "2002-04-13",
+          "party": {"zh": "厄立特里亚与埃塞俄比亚"},
+          "text": "这是两国之间的划界，不是把奥加登或索马里州划进去。奥加登北部另记，不并进这条线。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2002-04-13",
+          "text": "划界决定不是当天的地面易手。谁实际站在线上，没有逐段打开，标待考，不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXV/83-195.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "doumeira",
+      "name_zh": "杜梅拉角与杜梅拉岛",
+      "geom": null,
+      "precision_zh": "没有杜梅拉角、杜梅拉岛的开放轮廓。不把吉布提或厄立特里亚全境拿来代替。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "1993-05-24",
+          "party": {"zh": "吉布提与厄立特里亚"},
+          "text": "争议在红海入口的杜梅拉角和杜梅拉岛。1900 年、1901 年法意协定与 1935 年没有互换批准书的协定，哪一份管这条线，这次没有打开协定原文，不择一，标待考。不画。",
+          "sources": ["https://www.aljazeera.net/encyclopedia/2017/6/18/%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%86-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a-%d8%a8%d9%8a%d9%86-%d8%ac%d9%8a%d8%a8%d9%88%d8%aa%d9%8a"]
+        },
+        {
+          "role": "control",
+          "from": "2008-06-10",
+          "text": "安理会第 1862（2009）号决议于 2009-01-14 第 6065 次会议通过。决议写 2008-06-10 在杜梅拉角和杜梅拉岛发生严重事件，并回顾 2008-06-12 的主席声明谴责厄立特里亚的军事行动、要求双方撤回到原状。决议写吉布提已经撤回，厄立特里亚没有撤回，并要求厄立特里亚在决议通过后五周内撤回。这不是把角或岛判给一方。卡塔尔 2010 年调解协议原文没有打开，协议日不写成已经核对。2017 年撤军只见于转述，标待考。不画。",
+          "sources": [
+            "https://documents.un.org/doc/UNDOC/GEN/N09/208/38/PDF/N0920838.PDF",
+            "https://www.aljazeera.net/encyclopedia/2017/6/18/%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%86-%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af%d9%8a-%d8%a8%d9%8a%d9%86-%d8%ac%d9%8a%d8%a8%d9%88%d8%aa%d9%8a"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2008-06-10",
+          "text": "第 1862（2009）号决议要求和平解决边界争议，没有把杜梅拉角或杜梅拉岛判给吉布提或厄立特里亚。不画。",
+          "sources": ["https://documents.un.org/doc/UNDOC/GEN/N09/208/38/PDF/N0920838.PDF"]
+        }
+      ]
+    },
+    {
+      "id": "hawar",
+      "name_zh": "哈瓦尔群岛",
+      "geom": null,
+      "precision_zh": "判决没有附可转写的岛界坐标。不把巴林或卡塔尔全境拿来代替。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2001-03-16",
+          "text": "国际法院 2001-03-16 判决，载《国际法院报告》2001 年第 40 页。主文第 252 段：以十二票对五票判定巴林对哈瓦尔群岛有主权；以十三票对四票判定卡塔尔对贾南岛、包括哈德贾南有主权。祖巴拉属卡塔尔。贾南岛不并进哈瓦尔群岛。地面由谁驻守，判决没有另作驻军记载，标待考。不画。",
+          "sources": ["https://www.icj-cij.org/case/87"]
+        },
+        {
+          "role": "claim",
+          "from": "2001-03-16",
+          "party": {"zh": "巴林"},
+          "text": "判决以后，哈瓦尔群岛的主权记为巴林。这不是把贾南岛也划给巴林。不画。",
+          "sources": ["https://www.icj-cij.org/case/87"]
+        },
+        {
+          "role": "control",
+          "from": "2001-03-16",
+          "text": "主权判决不是一份驻军公报。谁在岛上行政，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/87"]
+        }
+      ]
+    },
+    {
+      "id": "hanish",
+      "name_zh": "哈尼什群岛",
+      "geom": null,
+      "precision_zh": "1998-10-09 裁决按岛名分配主权，没有附可转写的岛界。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1998-10-09",
+          "text": "厄立特里亚与也门仲裁庭 1998-10-09 在伦敦作出第一阶段裁决，载《国际仲裁裁决汇编》第 XXII 卷第 330–331 页，第 527 段。祖盖尔—哈尼什群，包括大哈尼什、小哈尼什、祖盖尔岛等，主权属也门。莫哈巴卡群和海科克群主权属厄立特里亚。贾巴尔塔伊尔岛和祖贝尔群主权属也门。也门主权之下，传统捕鱼制度继续，厄立特里亚和也门渔民都可进入。第 528 段要求裁决在九十天内执行。九十天不是某一座岛的交接公报日。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1998-10-09",
+          "party": {"zh": "也门"},
+          "text": "裁决把祖盖尔—哈尼什群的主权判给也门。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1998-10-09",
+          "party": {"zh": "厄立特里亚"},
+          "text": "裁决把莫哈巴卡群和海科克群的主权判给厄立特里亚。这不是把大哈尼什也判给厄立特里亚。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1998-10-09",
+          "text": "裁决不是当天的驻军公报。各岛由谁驻守，这次没有打开交接记录，标待考，不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "sir_creek",
+      "name_zh": "锡尔克里克",
+      "geom": null,
+      "precision_zh": "没有河口界线的开放几何。不把古吉拉特或信德整片拿来代替。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1968-02-19",
+          "text": "印度与巴基斯坦西部边界仲裁庭 1968-02-19 的裁决，载《国际仲裁裁决汇编》第 XVII 卷。裁决书写明：双方同意提交仲裁的边界从蓝虚线与紫线的交点起算，锡尔克里克这一段边界不在提交事项之内，因此不予考虑。1968 年的裁决没有划定锡尔克里克。1914 年孟买决议原文这次没有打开，东岸线还是主航道，不择一，标待考。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1968-02-19",
+          "party": {"zh": "印度与巴基斯坦"},
+          "text": "双方对河口界线的主张这次没有打开各自的照会原文，不写成已经核对，标待考。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1968-02-19",
+          "text": "河口由谁实际控制，没有打开行政记录，标待考，不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "kalapani",
+      "name_zh": "卡拉帕尼",
+      "geom": null,
+      "precision_zh": "条约只写以迦利河为界，没有写卡拉帕尼，也没有坐标。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "1816-03-04",
+          "party": {"zh": "尼泊尔与印度"},
+          "text": "艾奇逊条约集所收塞哥里条约，1815-12-02 订于塞哥里。第 5 条：尼泊尔放弃迦利河以西各地的一切主张。条约末尾写明，1816-03-04 下午两点半在马克万普尔收到尼泊尔方面交来的条约，并交付英方文本。条约没有写卡拉帕尼，也没有写迦利河的哪一条源头是正源。哪一条是界河，标待考。不画。",
+          "sources": ["https://dl.tufts.edu/downloads/f7623q75r?filename=q811kw83k.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1816-03-04",
+          "text": "条约没有写卡拉帕尼由谁驻守。今天由谁行政，这次没有打开官方记录，标待考，不画。",
+          "sources": ["https://dl.tufts.edu/downloads/f7623q75r?filename=q811kw83k.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1816-03-04",
+          "text": "条约把迦利河写成尼泊尔西界，没有把卡拉帕尼判给一方。不画。",
+          "sources": ["https://dl.tufts.edu/downloads/f7623q75r?filename=q811kw83k.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "taba",
+      "name_zh": "塔巴界桩",
+      "geom": null,
+      "precision_zh": "裁决只定界桩位置，附录里的坐标没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1988-09-29",
+          "text": "埃及与以色列边界桩仲裁庭 1988-09-29 在日内瓦作出裁决，载《国际仲裁裁决汇编》第 XX 卷第 68–69 页。第 91 号界桩以四票对一票定为埃及提出、并记录在 1986-09-11 仲裁协定附录 A 里的位置。第 7、17、27、51、52 号也定为埃及提出的位置；第 14、15、46、56 号定为以色列提出的位置；第 85 至 88 号以四票对一票定为埃及提出的位置。执行交给 1979-03-26 和约附件一第七条的联络系统。裁决没有写塔巴镇整片的名字，不把界桩裁决扩写成另一块领土。交接完成日这次没有打开，标待考。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XX/1-118.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1988-09-29",
+          "text": "裁决日不是交接完成日。界桩重立和地面移交的日期没有打开，标待考，不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XX/1-118.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1988-09-29",
+          "party": {"zh": "埃及"},
+          "text": "裁决把第 91 号界桩定在埃及提出的位置。这是界桩位置，不是另画一条新边界。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XX/1-118.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "kasikili",
+      "name_zh": "卡西基利/塞杜杜岛",
+      "geom": null,
+      "precision_zh": "判决没有附可转写的岛界。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1999-12-13",
+          "text": "国际法院 1999-12-13 判决主文第 104 段：以十一票对四票认定博茨瓦纳与纳米比亚在卡西基利/塞杜杜岛周围的边界，沿乔贝河北汊最深点的连线；以十一票对四票认定该岛属于博茨瓦纳。两国国民和船舶在岛周围两条汊道里享有同等国民待遇，这一项一致通过。判决日不是一份驻军公报。不画。",
+          "sources": ["https://www.icj-cij.org/case/98"]
+        },
+        {
+          "role": "claim",
+          "from": "1999-12-13",
+          "party": {"zh": "博茨瓦纳"},
+          "text": "判决以后，该岛的主权记为博茨瓦纳。不画。",
+          "sources": ["https://www.icj-cij.org/case/98"]
+        },
+        {
+          "role": "control",
+          "from": "1999-12-13",
+          "text": "岛上由谁驻守，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/98"]
+        }
+      ]
+    },
+    {
+      "id": "benin_niger_islands",
+      "name_zh": "贝宁—尼日尔河岛",
+      "geom": null,
+      "precision_zh": "判决第 115 段的 154 个坐标点没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2005-07-12",
+          "text": "国际法院分庭 2005-07-12 判决主文第 146 段：以四票对一票认定尼日尔河段边界沿主航道最深点连线，在卡塔贡古岛附近改走左汊并绕到该岛左侧。河中各岛按判决第 117 段分属两国。莱特贡古属于尼日尔，不是贝宁。第 117 段列出的 25 座岛里，第 6、11 至 15、18 至 20 项属贝宁，其余属尼日尔。梅克鲁河段一致认定沿中线。154 个坐标点没有收进本层，不画。",
+          "sources": ["https://www.icj-cij.org/case/125"]
+        },
+        {
+          "role": "claim",
+          "from": "2005-07-12",
+          "party": {"zh": "尼日尔"},
+          "text": "判决把莱特贡古判给尼日尔。不画。",
+          "sources": ["https://www.icj-cij.org/case/125"]
+        },
+        {
+          "role": "claim",
+          "from": "2005-07-12",
+          "party": {"zh": "贝宁"},
+          "text": "判决把卡塔贡古等岛判给贝宁。不是把尼日尔河里所有的岛都判给贝宁。不画。",
+          "sources": ["https://www.icj-cij.org/case/125"]
+        },
+        {
+          "role": "control",
+          "from": "2005-07-12",
+          "text": "判决日不是交接日。各岛由谁驻守，这次没有打开交接记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/125"]
+        }
+      ]
+    },
+    {
+      "id": "burkina_mali",
+      "name_zh": "布基纳法索—马里边界",
+      "geom": null,
+      "precision_zh": "判决用点 A 到点 M 描述争议段。点 J、点 K 留给后来的专家测定。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1986-12-22",
+          "text": "国际法院分庭 1986-12-22 判决主文第 179 段，一致通过。争议段从点 A（西经 1 度 59 分 01 秒、北纬 14 度 24 分 40 秒）起，到点 M（东经 0 度 14 分 39 秒、北纬 14 度 54 分 48 秒），点 M 在卡比亚渡口以北约 3 公里。点 J 和点 K 的坐标由双方在专家协助下测定，两点在同一纬线上，并把因阿巴奥水塘的面积平分。专家后来测定的坐标这次没有打开，标待考。不画。",
+          "sources": ["https://www.icj-cij.org/case/69"]
+        },
+        {
+          "role": "control",
+          "from": "1986-12-22",
+          "text": "判决日不是地面标定日。谁在争议段驻守，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/69"]
+        },
+        {
+          "role": "claim",
+          "from": "1986-12-22",
+          "party": {"zh": "布基纳法索与马里"},
+          "text": "判决划定的是 1983-09-16 特别协定所指的争议段，不是两国全部边界。不画。",
+          "sources": ["https://www.icj-cij.org/case/69"]
+        }
+      ]
+    },
+    {
+      "id": "saudi_yemen",
+      "name_zh": "沙特—也门边界",
+      "geom": null,
+      "precision_zh": "1934 年条约按部落地界描述，没有坐标。2000 年条约的附件一、附件二坐标表是扫描页，没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1934-06-22",
+          "until": "2000-07-04",
+          "text": "塔伊夫条约，全称伊斯兰友好与阿拉伯兄弟条约，联合国条约集第 2389 卷第 281 页起，登记号 II-1297。登记说明写 1934-05-20 在吉达签订，1934-06-22 交换批准书后生效，作准文本是阿拉伯文。第 2 条：双方承认对方王国的独立和主权，并放弃条约所定边界以外的主张。也门国王放弃对纳季兰和亚姆的主张。第 4 条：边界从红海岸边米迪与穆瓦萨姆的分界点起，按部落地界走向，线右属也门，线左属沙特。纳季兰、亚姆写在沙特一侧。第 4 条把标定交给双方人数相等的委员会。沙特政府提供的英文译文写这条线在巴尼朱马附近转向西北；联合国法文译文写转向东北。阿拉伯文作准文本这次没有逐字核对，这一转向标待考。第 5 条：边界两侧五公里内不建防御工事。第 6 条要求立即撤出按条约已属对方的土地，撤军完成日这次没有打开。没有坐标，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1934-06-22",
+          "until": "2000-07-04",
+          "party": {"zh": "沙特阿拉伯"},
+          "text": "塔伊夫条约第 4 条把线左，包括纳季兰和亚姆，写给沙特阿拉伯王国。这是 1934 年的条约边界，不是 2000 年坐标线。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1934-06-22",
+          "until": "2000-07-04",
+          "party": {"zh": "也门"},
+          "text": "塔伊夫条约第 4 条把线右，包括米迪和哈拉德，写给也门王国。1990 年也门统一以后的国名不回填到 1934 年。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1934-06-22",
+          "until": "2000-07-04",
+          "text": "条约日不是沿线驻军公报。1934 年以后谁在纳季兰、亚姆和红海岸边实际控制，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "2000-06-12",
+          "until": "2000-07-04",
+          "text": "也门共和国与沙特阿拉伯王国国际边界条约 2000-06-12 在吉达签订，联合国条约集第 2389 卷，登记号 43167。第 5 条写自交换批准书之日起生效。联合国条约集登记页写 2000-07-04 交换批准书后生效。签订日条约还没有生效，不把 2000 年坐标线提前到 6 月 12 日。不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf",
+            "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028009066d"
+              ]
+        },
+        {
+          "role": "recognition",
+          "from": "2000-07-04",
+          "text": "吉达边界条约自 2000-07-04 生效。第 1 条确认塔伊夫条约及其附件、边界报告继续有效，并确认 1995-02-26 谅解备忘录。第 2 条分三段。第一段从红海岸标（拉斯穆阿瓦季沙米、拉迪夫卡拉德出口）北纬 16°24′14.8″、东经 42°46′19.7″，到杰贝勒塞尔，东经 44°21′58.0″、北纬 17°26′00.0″。中间界桩坐标在附件一，扫描表没有转写。第二段从杰贝勒塞尔到北纬 19 度与东经 52 度的交点，条约写这一段尚未划定，双方同意友好划定，坐标在附件二，也没有转写。第三段是海上边界，附件三：从岸标沿纬线到北纬 16°24′14.8″、东经 42°09′00.0″，再向西南到北纬 16°17′24.0″、东经 41°47′00.0″，再沿纬线向西到两国海上边界的尽头。尽头的坐标附件三没有给出。第 3 条要求按塔伊夫边界报告的距离和方位立桩，正式地图这次没有打开。不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf",
+            "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028009066d"
+              ]
+        },
+        {
+          "role": "claim",
+          "from": "2000-07-04",
+          "party": {"zh": "沙特阿拉伯"},
+          "text": "2000 年条约把边界写成最终、永久的线。第二段在条约里仍写尚未划定。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "2000-07-04",
+          "party": {"zh": "也门"},
+          "text": "也门共和国是 2000 年条约的一方。这不是把 1934 年的也门王国直接改名。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2000-07-04",
+          "text": "条约生效日不是立桩完成日。沿线由谁驻守，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%202389/v2389.pdf"]
+            }
+          ]
+    },
+    {
+      "id": "iraq_kuwait_boundary",
+      "name_zh": "伊拉克—科威特边界",
+      "geom": null,
+      "precision_zh": "划界委员会报告第十三节有 162 个界点。坐标表没有转写成线。不把 1990 年占领层的科威特轮廓再画一遍。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1991-04-03",
+          "until": "1993-05-27",
+          "text": "安全理事会第 687（1991）号决议，1991-04-03 通过。第 2 段要求伊拉克和科威特尊重 1963-10-04 巴格达《协议记录》所载国际边界和岛屿分配。决议回顾该记录重申 1932-07-21 伊拉克首相信件和 1932-08-10 科威特统治者复信所定边界。第 3 段请秘书长协助两国标定边界。第 4 段决定保障该边界不受侵犯。决议通过日还没有委员会的最终坐标。不画。",
+          "sources": ["https://documents.un.org/doc/RESOLUTION/GEN/NR0/596/23/PDF/NR059623.PDF"]
+        },
+        {
+          "role": "recognition",
+          "from": "1993-05-27",
+          "text": "安全理事会第 833（1993）号决议，1993-05-27 第 3224 次会议一致通过。决议欢迎秘书长 1993-05-21 来文所转 1993-05-20 伊拉克—科威特边界标定委员会报告，文件号 S/25811。第 4 段重申委员会的标定决定是最终的。第 5 段要求两国尊重委员会标定的边界和航行进入权。决议写明标定不是重新分配领土，只是第一次给出 1963 年协议记录所定边界的精确坐标。报告第 112 段写同样的话。第 113 段：陆地边界立了 106 座界桩和 28 座中间标。第 115 段：162 个界点。第 118 段：坐标系是 IKBD-92，椭球是 WGS 84。西段沿瓦迪巴廷最低点连线，第 1 号桩同时是伊拉克—沙特边界第 1 号桩。萨夫万以南的点所定纬线，报告第 75 段写北纬 30°06′13.3181″。乌姆盖斯尔港区和村庄留在伊拉克。霍尔阿卜杜拉段按中线。162 个坐标没有收进本层，不画。伊拉克后来正式承认这条边界的日期，这次没有打开原文，标待考。",
+          "sources": [
+            "https://documents.un.org/doc/RESOLUTION/GEN/NR0/700/18/PDF/NR070018.PDF",
+            "https://documents.un.org/doc/UNDOC/GEN/N93/295/64/PDF/N9329564.PDF",
+            "https://documents.un.org/doc/RESOLUTION/GEN/NR0/596/23/PDF/NR059623.PDF"
+              ]
+        },
+        {
+          "role": "claim",
+          "from": "1991-04-03",
+          "party": {"zh": "科威特"},
+          "text": "第 687 号决议要求尊重 1963 年协议记录所载边界。沃尔拜、布比延等岛在报告所引 1932 年划界用语里属科威特。这不是 1990 年占领层。不画。",
+          "sources": [
+            "https://documents.un.org/doc/RESOLUTION/GEN/NR0/596/23/PDF/NR059623.PDF",
+            "https://documents.un.org/doc/UNDOC/GEN/N93/295/64/PDF/N9329564.PDF"
+              ]
+        },
+        {
+          "role": "claim",
+          "from": "1991-04-03",
+          "party": {"zh": "伊拉克"},
+          "text": "第 687 号决议确认伊拉克和科威特都是独立主权国家，并要求伊拉克尊重协议记录所载边界。不把伊拉克写成仍主张科威特是第十九省。不画。",
+          "sources": ["https://documents.un.org/doc/RESOLUTION/GEN/NR0/596/23/PDF/NR059623.PDF"]
+        },
+        {
+          "role": "control",
+          "from": "1991-04-03",
+          "text": "决议日和标定日都不是沿线驻军公报。1991-02-27 以后科威特全境的实际控制，不在这一条边界记录里改写。沿线由谁驻守，标待考，不画。",
+          "sources": [
+            "https://documents.un.org/doc/RESOLUTION/GEN/NR0/596/23/PDF/NR059623.PDF",
+            "https://documents.un.org/doc/UNDOC/GEN/N93/295/64/PDF/N9329564.PDF"
+              ]
+            }
+          ]
+    },
+    {
+      "id": "burkina_niger",
+      "name_zh": "布基纳法索—尼日尔边界",
+      "geom": null,
+      "precision_zh": "判决用若干坐标点和 1960 年法国国家地理院地图线描述争议段。地图线没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2013-04-16",
+          "text": "国际法院 2013-04-16 判决，正式引用《国际法院判决、咨询意见和命令汇编》2013 年卷第 44 页。法文作准。主文一致通过。从通通天文标，北纬 14°24′53.2″、东经 00°12′51.7″，到塔奥天文标，边界是直线。塔奥的精确坐标判决第 72 段留给双方在标界时确定。第 72 段所引特别协定把通通标写成北纬 14°25′04″、东经 00°12′47″，与主文坐标不同，判决主文没有解释这个差别，标待考。从塔奥起，边界沿 1960 年版法国国家地理院二十万分之一地图上的线，到与锡尔巴河中线相交处，北纬 13°21′15.9″、东经 01°17′07.2″。再沿锡尔巴河中线上溯，到北纬 13°20′01.8″、东经 01°07′29.3″，然后沿该地图线到北纬 13°22′28.9″、东经 00°59′34.8″，再向正西到北纬 13°22′28.9″、东经 00°59′30.9″，再沿该经线向南到北纬 13°06′12.08″、东经 00°59′30.9″。从这一点到博图河湾起点，北纬 12°36′19.2″、东经 01°52′06.9″，边界是直线。第 6 项：专家由法院日后以命令指定。那份命令这次没有打开。不画。",
+          "sources": ["https://www.icj-cij.org/case/149"]
+        },
+        {
+          "role": "claim",
+          "from": "2013-04-16",
+          "party": {"zh": "布基纳法索与尼日尔"},
+          "text": "判决划定的是特别协定所指、尚待确定的争议段，不是两国全部边界。不画。",
+          "sources": ["https://www.icj-cij.org/case/149"]
+        },
+        {
+          "role": "control",
+          "from": "2013-04-16",
+          "text": "判决日不是地面标定日。争议段由谁驻守，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/149"]
+            }
+          ]
+    },
+    {
+      "id": "somalia_kenya_maritime",
+      "name_zh": "索马里—肯尼亚海上边界",
+      "geom": null,
+      "precision_zh": "判决给出起点、点 A、点 B 和方位角。领海中线在第 117 段，没有转写成线。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2021-10-12",
+          "text": "国际法院 2021-10-12 判决，正式引用《国际法院判决、咨询意见和命令汇编》2021 年卷第 206 页。英文作准。主文第 214 段。第一项一致认定：两国之间不存在沿第 35 段所述纬线的已协议海上边界。第 35 段所记肯尼亚主张的纬线是南纬 1°39′43.2″。第二项一致决定：单一海上边界起点是从最后一座永久界标 PB 29 沿与海岸总方向成直角的直线与低潮线的交点，南纬 1°39′44.0″、东经 41°33′34.4″（WGS 84）。第三项一致决定：领海内沿第 117 段所述中线，到十二海里界限，南纬 1°47′39.1″、东经 41°43′46.8″，即点 A。第四项以十票对四票决定：从点 A 起，专属经济区和二百海里以内大陆架沿起始方位角 114 度的大地线，到从肯尼亚领海基线量起的二百海里界限，南纬 3°4′21.3″、东经 44°35′30.7″，即点 B。第五项以九票对五票决定：从点 B 起，大陆架边界沿同一大地线，直到大陆架外部界限，或第三国权利可能受影响的区域。第六项一致驳回索马里第四项请求。判决没有给出大陆架外部界限的终点坐标。大陆架界限委员会后来的建议这次没有打开，标待考。不画。",
+          "sources": ["https://www.icj-cij.org/case/161"]
+        },
+        {
+          "role": "claim",
+          "from": "2021-10-12",
+          "party": {"zh": "索马里"},
+          "text": "判决划定的是海上区域，不是陆地边界，也不是把肯尼亚主张的纬线写成边界。不画。",
+          "sources": ["https://www.icj-cij.org/case/161"]
+        },
+        {
+          "role": "claim",
+          "from": "2021-10-12",
+          "party": {"zh": "肯尼亚"},
+          "text": "判决驳回了沿南纬 1°39′43.2″ 纬线已有协议边界的主张。肯尼亚一侧的海域按判决所定大地线划分。不画。",
+          "sources": ["https://www.icj-cij.org/case/161"]
+        },
+        {
+          "role": "control",
+          "from": "2021-10-12",
+          "text": "判决日不是海上执法交接日。争议海域由谁实际管辖，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/161"]
+            }
+          ]
+    },
+    {
+      "id": "rann_of_kutch",
+      "name_zh": "卡奇兰恩",
+      "geom": null,
+      "precision_zh": "裁决采用的边界画在裁决附图 C 上，点位依当时测图，没有转写成坐标。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1968-02-19",
+          "text": "印度与巴基斯坦西部边界仲裁庭 1968-02-19 在日内瓦作出裁决，载《国际仲裁裁决汇编》第 XVII 卷。裁决书第 572 页：主席意见所述、并经恩特扎姆同意的边界线获得所需多数，因此是仲裁庭确定的边界。主席意见第 570–571 页：西端 WT 到西三交点 A，沿地面已标定的竖线。A 到点 B 沿厄斯金最近一次测图。点 B 到点 C（萨达里亚贾戈特）为直线，再向东北东到点 D，然后沿测图符号到点 E。达拉班尼和恰德贝特一带用直线连接点 E、F、G、H、K。点 K 以后沿所列测图符号，但纳加尔帕卡尔两侧的两处深凹划归巴基斯坦：西凹在点 L 与点 M 之间取直线，东凹在点 N 与点 O 之间取直线，直到东端 ET。裁决写明，边界不得把印度未曾主张的土地划入印度。附图 C 和各点坐标这次没有转写。锡尔克里克不在这次提交事项之内，另见锡尔克里克一条。裁决没有写双方各得争议区的百分比，不补这个比例。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1968-02-19",
+          "party": {"zh": "巴基斯坦"},
+          "text": "主席意见把达拉班尼、恰德贝特，以及纳加尔帕卡尔两侧的两处凹地，划在巴基斯坦一侧。这是裁决采用的线，不是把整个卡奇兰恩划给巴基斯坦。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1968-02-19",
+          "party": {"zh": "印度"},
+          "text": "裁决确定的是西部边界，不是把卡奇兰恩全部划给印度。锡尔克里克不在这条裁决线里。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1968-02-19",
+          "text": "裁决日不是地面立桩完成日。1969 年立桩的日期这次没有打开公报，标待考。沿线由谁驻守，也不写成裁决当天已经交接。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "shatt_al_arab",
+      "name_zh": "阿拉伯河",
+      "geom": null,
+      "precision_zh": "河界画在 1975 年共同海图上。海图没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1975-03-06",
+          "until": "1976-06-22",
+          "text": "伊朗与伊拉克联合公报，联合国条约集第 1017 卷第 196–197 页，秘书处注明仅供参考。公报落款阿尔及尔，1975-03-06。第 2 项：双方沿主航道中心线划定河界。第 1 项：陆地边界按 1913 年君士坦丁堡议定书和 1914 年划界委员会会议记录作最后标定。第 4 项：上述各项是整体解决中不可分割的部分。公报本身不是已经生效的边界条约。1975-06-13 巴格达条约当时还没有签订。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201017/volume-1017-I-14903-English.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1975-06-13",
+          "until": "1976-06-22",
+          "text": "伊朗与伊拉克国家边界与睦邻关系条约 1975-06-13 在巴格达签订，联合国条约集第 1017 卷，登记号 14903，作准文本是法文。第 2 条确认阿拉伯河上的国界以河界议定书及其附件为准。河界议定书同日签订。第 1 条：河界由伊拉克、伊朗、阿尔及利亚混合委员会沿主航道中心线划定。1975-04-16 的河界委员会记录在阿拉伯河上的伊拉克船 El Thawra 签署。共同海图列出英国海军部第 3842 至 3845 号图等，图上标有 1975 年界线交点坐标。这些海图没有转写。第 3 条：河界止于河口两岸在天文最低低潮线上的直线。条约脚注写 1976-06-22 在德黑兰交换批准书后生效。签订日条约还没有生效。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201017/volume-1017-I-14903-English.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1976-06-22",
+          "text": "1975-06-13 边界条约自 1976-06-22 交换批准书之日起生效。第 4 条和第 5 条确认陆地和河流边界不可侵犯、永久、最终。河界议定书第 2 条：界线随主航道因自然原因发生的变化而变动；河床自然变化不改变界线仍沿主航道中心线。一方在变化被证实后两年内提出请求的，除另有协议外，应共同出资把水引回 1975 年海图所标河床。第 9 条：双方承认阿拉伯河主要是国际水道。1980 年以后的战争、伊拉克是否宣布废约、以及后来是否恢复这条河界，这次没有打开官方原文，标待考，不选边。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201017/volume-1017-I-14903-English.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1976-06-22",
+          "party": {"zh": "伊朗"},
+          "text": "生效后的条约把阿拉伯河界写成沿主航道中心线。这不是把整条河划给伊朗。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201017/volume-1017-I-14903-English.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1976-06-22",
+          "party": {"zh": "伊拉克"},
+          "text": "生效后的条约把阿拉伯河界写成沿主航道中心线。这不是把整条河划给伊拉克。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201017/volume-1017-I-14903-English.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1975-03-06",
+          "text": "公报日和条约生效日都不是河上驻军公报。1976 年以后谁实际控制航道，尤其是 1980 年以后，这次没有打开行政记录，标待考，不选边，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201017/volume-1017-I-14903-English.pdf"]
+            }
+          ]
+    },
+    {
+      "id": "saudi_kuwait_neutral",
+      "name_zh": "沙特—科威特中立区",
+      "geom": null,
+      "precision_zh": "1922 年协定按地名描述共管区。1969 年补充协定的坐标表列没有对齐，没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1922-12-02",
+          "until": "1966-07-25",
+          "text": "内志与科威特边界协定，1922-12-02 在欧凯尔港签订，联合国条约集第 1750 卷第 531–534 页，登记号 II-1083，作准文本是阿拉伯文，1993-12-02 由沙特阿拉伯提交备案。边界从西面瓦迪奥贾与瓦迪巴廷的交汇处起，鲁吉留给内志，直线接到北纬 29 度线和 1913-07-29 英土协定第 5 条所说的红半圆，再沿红半圆到拉斯库莱阿以南的海岸。北以这条线、西以沙格、东以海、南以从沙格经艾因阿卜德到拉斯米沙卜以北海岸的线所围的地方，由内志和科威特共有，双方权利平等，直到经英国政府斡旋另订协定。附图是 1918 年皇家地理学会一百万分之一亚洲图，没有转写。英译把英土协定日期印成 1918-07-29，这个日期标待考。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201750/v1750.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1922-12-02",
+          "until": "1966-07-25",
+          "party": {"zh": "内志与科威特"},
+          "text": "1922 年协定写共管区里双方权利平等，不是把北半划给科威特、南半划给内志。1932 年以后的国名不回填到 1922 年。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201750/v1750.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1922-12-02",
+          "until": "1966-07-25",
+          "text": "协定日不是驻军公报。共管期间谁在区内实际行政，这次没有打开记录，标待考，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201750/v1750.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1965-07-07",
+          "until": "1966-07-25",
+          "text": "沙特阿拉伯与科威特瓜分中立区协定 1965-07-07 在塔伊夫签订，联合国条约集第 1750 卷，登记号 30549。脚注写 1966-07-25 在吉达交换批准书后生效。签订日协定还没有生效。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201750/v1750.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1966-07-25",
+          "text": "瓜分协定自 1966-07-25 生效。序言回顾 1922-12-02 欧凯尔专约和 1961-03-29 科威特会议记录，并回顾 1963-08-05 互换照会同意结束临时状态。第 1 条：分界线把该区分成相等的两部分，从东岸低潮线的中点起，到该区西界止，由勘界委员会标定，并另订补充协定确认。第 2 条：线北并入科威特，线南并入沙特阿拉伯。第 3、4 条：各方在并入自己的一半行使行政、立法和防务，但不影响双方对整个分区自然资源的权利。第 7 条：毗连领水的分界线由双方另行确定；为开发自然资源，毗连海床和底土并入陆地的部分不超过六海里。1969-12-18 补充协定在科威特城签订，第 3 条写自签字之日起生效，确认分界线由若干直线连接坐标点。坐标表的度数栏在条约集页面上没有对齐，没有转写。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201750/v1750.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1966-07-25",
+          "party": {"zh": "科威特"},
+          "text": "瓜分协定把分界线以北并入科威特。自然资源仍由双方共享，不是把北半的石油权利单独划给科威特。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201750/v1750.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1966-07-25",
+          "party": {"zh": "沙特阿拉伯"},
+          "text": "瓜分协定把分界线以南并入沙特阿拉伯。自然资源仍由双方共享。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201750/v1750.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1966-07-25",
+          "text": "协定生效日不是地面交接公报。两半由谁实际行政，这次没有打开记录，标待考，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%201750/v1750.pdf"]
+            }
+          ]
+    },
+    {
+      "id": "saudi_iraq_neutral",
+      "name_zh": "沙特—伊拉克中立区",
+      "geom": null,
+      "precision_zh": "1981 年条约写 265 座界桩，坐标表在条约集第 15–49 页，这次打开的英译没有收入这些页。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1922-12-02",
+          "until": "1982-02-24",
+          "text": "1981-12-26 边界条约第 8 条写明，该约废止 1922-12-02 在欧凯尔签订的第一号和第二号议定书，以及 1923-03-13 第一号议定书附件、1925-11-01 巴赫拉协定、1938-05-19 中立区行政协定。第一号议定书正文这次没有在联合国条约集里打开，中立区四至和“双方权利平等”的原句不按二手引文写入，标待考。1975 年会议记录回顾这条边界依据 1922-05-05 穆罕默拉条约和 1922-12-02 欧凯尔第一号议定书。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/volume%201638/english.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1975-07-02",
+          "until": "1982-02-24",
+          "text": "利雅得会议记录，联合国条约集第 1638 卷。会议自 1975-06-28 开始，记录落款 1975-07-02，依据 1975-04-18 巴格达会议记录第 14 段。第一节：沙特—伊拉克中立区在瓦迪奥贾与巴廷交汇处、乌古巴、安萨卜、阿姆加尔等界点上最终分成面积相等的两部分，平分该区的线构成两国边界。线南一半成为沙特阿拉伯领土，线北一半成为伊拉克领土。第二节调整安萨卜到朱代达阿拉尔之间的边界，并使调整后双方增减的面积相等。记录写明，勘界完成并经两国政府批准后，再订新约取代 1922 年的条约和议定书。1975 年记录本身还不是 1981 年条约。附图没有转写。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/volume%201638/english.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1975-07-02",
+          "until": "1982-02-24",
+          "party": {"zh": "沙特阿拉伯"},
+          "text": "1975-07-02 会议记录把中立区线南一半写成沙特阿拉伯领土。新约当时还没有签订。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/volume%201638/english.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1975-07-02",
+          "until": "1982-02-24",
+          "party": {"zh": "伊拉克"},
+          "text": "1975-07-02 会议记录把中立区线北一半写成伊拉克领土。新约当时还没有签订。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/volume%201638/english.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1981-12-26",
+          "until": "1982-02-24",
+          "text": "沙特阿拉伯与伊拉克国际边界条约 1981-12-26 在巴格达签订，联合国条约集第 1638 卷，登记号 28158。英译把回历日期印成 1302 年萨法尔月三十日，对应公历 1981-12-26。回历年份与公历对不上，标待考，不改写。脚注写 1982-02-24 在利雅得交换批准书后生效。签订日条约还没有生效。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/volume%201638/english.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1982-02-24",
+          "text": "1981 年边界条约自 1982-02-24 生效。第 1 条：边界以 1975-07-02 利雅得会议记录所设联合委员会划定的线为准，地面立 265 座界桩，坐标见附表，并画在二十五万分之一地图上，最终报告 1980-09-28 在利雅得签署。第 2 条：边界从瓦迪奥贾与巴廷交汇处的第 1 号桩起，到阿纳扎山的第 265 号桩止，中间经过第 6 号维法格、第 58 号比尔安萨卜、第 125 号比尔利菲亚、第 167 号伊赫瓦、第 189 号朱代达阿拉尔、第 228 号穆库尔。第 8 条废止 1922 年欧凯尔第一号和第二号议定书。坐标表这次打开的英译本没有收入，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/volume%201638/english.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1982-02-24",
+          "party": {"zh": "沙特阿拉伯与伊拉克"},
+          "text": "生效后的条约把 1975 年所定、1980 年标定的线写成两国国际边界。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/volume%201638/english.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1922-12-02",
+          "text": "议定书日、会议记录日和条约生效日都不是驻军公报。中立区由谁实际控制，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/volume%201638/english.pdf"]
+            }
+          ]
+    },
+    {
+      "id": "jordan_saudi_1965",
+      "name_zh": "约旦—沙特边界",
+      "geom": null,
+      "precision_zh": "协定按经纬交点描述边界。附图没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1965-08-09",
+          "until": "1965-11-04",
+          "text": "约旦哈希姆王国与沙特阿拉伯王国划界协定 1965-08-09 在安曼签订，联合国条约集第 3017 卷，登记号 52457，作准文本是阿拉伯文。登记说明写 1965-11-04 生效，依据第 5 条。第 5 条写自交换批准书后一个月内生效。签订日协定还没有生效。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%203017/Part/volume-3017-I-52457.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1965-11-04",
+          "text": "安曼划界协定自 1965-11-04 生效。第 1 条甲款：边界从阿纳扎山一点起，即经线 39°18′ 与纬线 32°14′ 的交点，直线到经线 39° 与纬线 32° 的交点，再直线到经线 37° 与纬线 31°30′，再直线到经线 38° 与纬线 30°30′，再直线到经线 37°40′ 与纬线 30°20′，该点在下迈沙什哈德拉杰以北 2000 米，下迈沙什哈德拉杰留给沙特阿拉伯。再直线到经线 37°30′ 与纬线 30°，比尔纳阿姆留给约旦。再直线到经线 36°45′ 与纬线 29°52′，比尔拜尼穆拉和乌纳卜留给约旦。再直线到经线 36°30′ 与纬线 29°30′，再直线到经线 36°04′ 与纬线 29°11′，该点在哈拉特阿马尔以北约 1000 米，哈拉特阿马尔留给沙特阿拉伯。再直线到杜拉警察所以北 300 米，再延伸到海水。译文在这些交点上没有写东经、北纬，不补方向。第 1 条乙款：边界画在 1960 年两幅五十万分之一地图合并成的附图上。绿色表示协定线与图上黑断线之间的地带。油墨颜色有一处印成无法辨认。附图没有转写。第 2 条：绿色地带发现石油时，两国平分权益。第 4 条：与本协定冲突的以前边界协定予以废止。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%203017/Part/volume-3017-I-52457.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1965-11-04",
+          "party": {"zh": "约旦"},
+          "text": "协定把比尔纳阿姆、比尔拜尼穆拉和乌纳卜留给约旦。绿色地带的石油权益仍由两国平分。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%203017/Part/volume-3017-I-52457.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1965-11-04",
+          "party": {"zh": "沙特阿拉伯"},
+          "text": "协定把下迈沙什哈德拉杰和哈拉特阿马尔留给沙特阿拉伯。绿色地带的石油权益仍由两国平分。不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%203017/Part/volume-3017-I-52457.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1965-11-04",
+          "text": "协定生效日不是地面交接公报。沿线由谁实际控制，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://treaties.un.org/doc/Publication/UNTS/Volume%203017/Part/volume-3017-I-52457.pdf"]
+            }
+          ]
+    },
+    {
+      "id": "ghana_cote_divoire",
+      "name_zh": "加纳—科特迪瓦海上边界",
+      "geom": null,
+      "precision_zh": "判决给出起点和六个转折点。这些点没有连成图上的线。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2017-09-23",
+          "text": "国际海洋法法庭加纳与科特迪瓦特别分庭 2017-09-23 判决，案件编号 23。英文和法文同等作准。主文第 660 段，全部一致通过。第一项：分庭有管辖权划定领海、专属经济区和二百海里以内及以外大陆架的海上边界。第二项：双方没有以默示协议划定这些海域，并驳回加纳关于科特迪瓦不得反对“习惯等距离边界”的主张。第三项：单一海上边界起点是 BP 55+，北纬 05°05′23.2″、西经 03°06′21.2″，大地基准 WGS 84。转折点 A 北纬 05°01′03.7″、西经 03°07′18.3″；B 北纬 04°57′58.9″、西经 03°08′01.4″；C 北纬 04°26′41.6″、西经 03°14′56.9″；D 北纬 03°12′13.4″、西经 03°29′54.3″；E 北纬 02°59′04.8″、西经 03°32′40.2″；F 北纬 02°40′36.4″、西经 03°36′36.4″。各点以大地线连接。从点 F 起，边界沿起始方位角 191°38′06.7″ 的大地线，直到大陆架外部界限。判决没有给出外部界限的终点坐标。第四至七项：分庭有管辖权审理科特迪瓦的责任请求；加纳没有侵犯科特迪瓦的主权权利，没有违反公约第 83 条第 1 款和第 3 款，也没有违反 2015-04-25 临时措施命令。不画。",
+          "sources": ["https://www.itlos.org/fileadmin/itlos/documents/cases/case_no.23_merits/23_published_texts/C23_Judgment_20170923.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "2017-09-23",
+          "party": {"zh": "加纳"},
+          "text": "判决划定的是海上边界，不是陆地边界，也不是把加纳主张的习惯等距离线原样写成已有协议。不画。",
+          "sources": ["https://www.itlos.org/fileadmin/itlos/documents/cases/case_no.23_merits/23_published_texts/C23_Judgment_20170923.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "2017-09-23",
+          "party": {"zh": "科特迪瓦"},
+          "text": "判决驳回了双方已有默示海上边界的主张，并按主文所定转折点划线。不画。",
+          "sources": ["https://www.itlos.org/fileadmin/itlos/documents/cases/case_no.23_merits/23_published_texts/C23_Judgment_20170923.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "2017-09-23",
+          "text": "判决日不是海上执法交接日。争议海域由谁实际管辖，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.itlos.org/fileadmin/itlos/documents/cases/case_no.23_merits/23_published_texts/C23_Judgment_20170923.pdf"]
+        }
+      ]
+    }
+  ]
+}
