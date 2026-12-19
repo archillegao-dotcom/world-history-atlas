@@ -125,6 +125,29 @@
         "https://cultura.gov.py/2011/05/la-guerra-civil-de-1947/",
         "https://en.wikipedia.org/wiki/Paraguayan_Civil_War_(1947)"
       ]
+    },
+    {
+      "id": "vn-hue-1975",
+      "name": "顺化1975年陷落日",
+      "nominal": "越南共和国",
+      "actual": "待考",
+      "why": "《今日历史》写顺化3月24日陷落。英文维基「1975 in the Vietnam War」和公共电视战场年表写3月25日。两说并存，不择一，不画。",
+      "sources": [
+        "https://www.historytoday.com/archive/feature/fall-saigon",
+        "https://en.wikipedia.org/wiki/1975_in_the_Vietnam_War",
+        "https://www.pbs.org/battlefieldvietnam/timeline/index4.html"
+      ]
+    },
+    {
+      "id": "so-mogadishu-1991",
+      "name": "摩加迪沙1991年易手日",
+      "nominal": "索马里",
+      "actual": "待考",
+      "why": "合众国际社1月27日电讯写西亚德·巴雷星期六夜里约8时15分离开总统府，随后统一索马里大会接管。联合国人道主义事务协调厅年表写1月27日巴雷逃离、统一索马里大会占领该城。1月26日和1月27日两说并存，不择一，不画。",
+      "sources": [
+        "https://www.upi.com/Archives/1991/01/27/Somali-president-flees-rebels-control-capital/1808664952400/",
+        "https://www.thenewhumanitarian.org/report/2164/somalia-irin-chronology"
+      ]
     }
   ]
 }

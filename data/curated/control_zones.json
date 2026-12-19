@@ -12124,6 +12124,139 @@
     "https://history.state.gov/historicaldocuments/frus1948v09/d382",
     "https://en.wikipedia.org/wiki/Costa_Rican_Civil_War"
    ]
+  },
+  {
+   "id": "es_bilbao_1937",
+   "group": "spanish_civil_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "毕尔巴鄂活动点（国民军入城）",
+   "name_en": "Bilbao activity point, Nationalist entry",
+   "controller": {"qid": null, "zh": "国民军入城当天，不是西班牙全境"},
+   "from": "1937-06-19",
+   "until": "1937-06-20",
+   "geometry": {"polygon": [[-2.94361, 43.23694], [-2.90361, 43.23694], [-2.90361, 43.27694], [-2.94361, 43.27694], [-2.94361, 43.23694]]},
+   "activity_points": [{"name_zh": "毕尔巴鄂", "lat": 43.25694, "lon": -2.92361, "source": "https://en.wikipedia.org/wiki/Bilbao"}],
+   "approx": true,
+   "dates_note": "沃里克大学西班牙内战年表和卡萨诺瓦《西班牙共和国与内战》年表都写1937年6月19日国民军进入毕尔巴鄂。只标这一天。不把巴斯克地区画成已经全部易手。",
+   "note": "活动点，不是辖境。不用今天的省界或自治区界。名义所属仍是西班牙共和国底图，不改颜色。",
+   "sources": [
+    "https://warwick.ac.uk/services/library/mrc/collections/digital/scw/timeline2/",
+    "https://assets.cambridge.org/97805214/93888/frontmatter/9780521493888_frontmatter.pdf",
+    "https://en.wikipedia.org/wiki/Bilbao"
+   ]
+  },
+  {
+   "id": "es_barcelona_1939",
+   "group": "spanish_civil_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "巴塞罗那活动点（国民军入城）",
+   "name_en": "Barcelona activity point, Nationalist entry",
+   "controller": {"qid": null, "zh": "国民军入城当天，不是加泰罗尼亚全境"},
+   "from": "1939-01-26",
+   "until": "1939-01-27",
+   "geometry": {"polygon": [[2.15694, 41.36278], [2.19694, 41.36278], [2.19694, 41.40278], [2.15694, 41.40278], [2.15694, 41.36278]]},
+   "activity_points": [{"name_zh": "巴塞罗那", "lat": 41.38278, "lon": 2.17694, "source": "https://en.wikipedia.org/wiki/Barcelona"}],
+   "approx": true,
+   "dates_note": "沃里克大学年表和卡萨诺瓦年表都写1939年1月26日国民军进入巴塞罗那。共和国政府此前已迁往菲格拉斯。只标这一天。2月10日加泰罗尼亚战役结束不写成这一天已经占领全省。",
+   "note": "活动点，不是辖境。不用今天的省界。名义所属仍是西班牙共和国底图，不改颜色。",
+   "sources": [
+    "https://warwick.ac.uk/services/library/mrc/collections/digital/scw/timeline2/",
+    "https://assets.cambridge.org/97805214/93888/frontmatter/9780521493888_frontmatter.pdf",
+    "https://en.wikipedia.org/wiki/Barcelona"
+   ]
+  },
+  {
+   "id": "es_madrid_1939",
+   "group": "spanish_civil_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "马德里活动点（国民军入城）",
+   "name_en": "Madrid activity point, Nationalist entry",
+   "controller": {"qid": null, "zh": "国民军入城当天，不是西班牙全境"},
+   "from": "1939-03-28",
+   "until": "1939-03-29",
+   "geometry": {"polygon": [[-3.7233, 40.3969], [-3.6833, 40.3969], [-3.6833, 40.4369], [-3.7233, 40.4369], [-3.7233, 40.3969]]},
+   "activity_points": [{"name_zh": "马德里", "lat": 40.4169, "lon": -3.7033, "source": "https://en.wikipedia.org/wiki/Madrid"}],
+   "approx": true,
+   "dates_note": "沃里克大学年表和卡萨诺瓦年表都写1939年3月28日国民军进入马德里。4月1日是宣布战争结束，不写成入城日。只标3月28日。",
+   "note": "活动点，不是辖境。不用今天的自治区界。名义所属仍是西班牙共和国底图，不改颜色。",
+   "sources": [
+    "https://warwick.ac.uk/services/library/mrc/collections/digital/scw/timeline2/",
+    "https://assets.cambridge.org/97805214/93888/frontmatter/9780521493888_frontmatter.pdf",
+    "https://en.wikipedia.org/wiki/Madrid"
+   ]
+  },
+  {
+   "id": "vn_danang_1975",
+   "group": "vietnam_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "岘港活动点（北越军入城）",
+   "name_en": "Da Nang activity point, PAVN entry",
+   "controller": {"qid": null, "zh": "北越军入城当天，不是南越全境"},
+   "from": "1975-03-29",
+   "until": "1975-03-30",
+   "geometry": {"polygon": [[108.18972, 16.04944], [108.22972, 16.04944], [108.22972, 16.08944], [108.18972, 16.08944], [108.18972, 16.04944]]},
+   "activity_points": [{"name_zh": "岘港", "lat": 16.06944, "lon": 108.20972, "source": "https://en.wikipedia.org/wiki/Da_Nang"}],
+   "approx": true,
+   "dates_note": "英文维基「1975 in the Vietnam War」和《今日历史》都写1975年3月29日岘港陷落。只标这一天。不用今天的直辖市界。",
+   "note": "活动点，不是辖境。名义所属仍是越南共和国底图，不改颜色。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1975_in_the_Vietnam_War",
+    "https://www.historytoday.com/archive/feature/fall-saigon",
+    "https://en.wikipedia.org/wiki/Da_Nang"
+   ]
+  },
+  {
+   "id": "vn_saigon_1975",
+   "group": "vietnam_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "西贡活动点（北越军入城）",
+   "name_en": "Saigon activity point, PAVN entry",
+   "controller": {"qid": null, "zh": "北越军入城当天，不是越南全境"},
+   "from": "1975-04-30",
+   "until": "1975-05-01",
+   "geometry": {"polygon": [[106.68194, 10.75556], [106.72194, 10.75556], [106.72194, 10.79556], [106.68194, 10.79556], [106.68194, 10.75556]]},
+   "activity_points": [{"name_zh": "西贡", "lat": 10.77556, "lon": 106.70194, "source": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"}],
+   "approx": true,
+   "dates_note": "英文维基「1975 in the Vietnam War」、公共电视战场年表和《今日历史》都写1975年4月30日北越军进入西贡。只标这一天。1976年改名胡志明市不改这一天的点名。",
+   "note": "活动点，不是辖境。不用今天的市界。名义所属仍是越南共和国底图，不改颜色。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1975_in_the_Vietnam_War",
+    "https://www.pbs.org/battlefieldvietnam/timeline/index4.html",
+    "https://www.historytoday.com/archive/feature/fall-saigon",
+    "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+   ]
+  },
+  {
+   "id": "kh_phnompenh_1975",
+   "group": "cambodian_civil_war",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "金边活动点（红色高棉入城）",
+   "name_en": "Phnom Penh activity point, Khmer Rouge entry",
+   "controller": {"qid": null, "zh": "红色高棉入城当天，不是柬埔寨全境"},
+   "from": "1975-04-17",
+   "until": "1975-04-18",
+   "geometry": {"polygon": [[104.90111, 11.54944], [104.94111, 11.54944], [104.94111, 11.58944], [104.90111, 11.58944], [104.90111, 11.54944]]},
+   "activity_points": [{"name_zh": "金边", "lat": 11.56944, "lon": 104.92111, "source": "https://en.wikipedia.org/wiki/Phnom_Penh"}],
+   "approx": true,
+   "dates_note": "英文维基「1975 in the Vietnam War」和《今日历史》都写1975年4月17日红色高棉进入金边。只标这一天。当天开始的疏散不画成辖境。",
+   "note": "活动点，不是辖境。不用今天的省界。名义所属仍是高棉共和国底图，不改颜色。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1975_in_the_Vietnam_War",
+    "https://www.historytoday.com/archive/feature/fall-saigon",
+    "https://en.wikipedia.org/wiki/Phnom_Penh"
+   ]
   }
  ]
 }
