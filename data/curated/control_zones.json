@@ -11281,6 +11281,58 @@
    ]
   },
   {
+   "id": "ccw_changde_1949",
+   "group": "chinese_civil_war",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "共军控制区（常德）",
+   "name_en": "CCP-held 常德",
+   "controller": {
+    "qid": "Q17427",
+    "zh": "中国共产党"
+   },
+   "from": "1949-07-30",
+   "until": "1949-08-03",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s552"
+    ]
+   },
+   "approx": true,
+   "note": "常德县域。已核對《中華民國史事紀要》民國三十八年七月至九月，印页一六三（PDF 第171页），页眉八月一日。正文追述七月战役，写至三十日常德亦告失守。同段七月十五日陷沙市、十六日陷宜昌，已在湖北整省五月十五日之后，不另画。浏阳、萍乡、醴陵写相继沦陷，宜都、枝江、松滋、醴县写先后失陷，没有钉到一天。三十日是七月三十日。这一天记沦陷。1949-08-03 起并入湖南整省。大致。县域为治所泰森多边形近似。",
+   "dates_note": "常德 1949-07-30 起，收到 1949-08-03。已核對印页一六三。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13363,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "ccw_yongtai_1949",
+   "group": "chinese_civil_war",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "共军控制区（永泰）",
+   "name_en": "CCP-held 永泰",
+   "controller": {
+    "qid": "Q17427",
+    "zh": "中国共产党"
+   },
+   "from": "1949-08-11",
+   "until": "1949-08-17",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1357"
+    ]
+   },
+   "approx": true,
+   "note": "永泰县域。已核對《中華民國史事紀要》民國三十八年七月至九月，印页二四五（PDF 第253页），页眉八月十二、十三日。军方消息写十一日下午共军占领永泰县城，国军转进县城以东。注引八月十三日台北《中央日报》。同页另写颇欲占据永泰，那是企图，不以那句为入城。这一天记沦陷。1949-08-17 起并入福建整省。大致。县域为治所泰森多边形近似。",
+   "dates_note": "永泰 1949-08-11 起，收到 1949-08-17。已核對印页二四五。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13363,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
    "id": "sjw_cell_mcgd:s874_1937-12-13_南京",
    "group": "sino_japanese_war",
    "kind": "occupied",
@@ -12508,54 +12560,106 @@
    ]
   },
   {
-   "id": "ccw_changde_1949",
+   "id": "ccw_wengyuan_1949",
    "group": "chinese_civil_war",
    "kind": "de_facto",
    "as_polity": true,
-   "name_zh": "共军控制区（常德）",
-   "name_en": "CCP-held 常德",
+   "name_zh": "共军控制区（翁源）",
+   "name_en": "CCP-held 翁源",
    "controller": {
     "qid": "Q17427",
     "zh": "中国共产党"
    },
-   "from": "1949-07-30",
-   "until": "1949-08-03",
+   "from": "1949-09-17",
+   "until": "1949-10-13",
    "geometry": {
     "roc_counties": [
-     "mcgd:s552"
+     "mcgd:s1815"
     ]
    },
    "approx": true,
-   "note": "常德县域。已核對《中華民國史事紀要》民國三十八年七月至九月，印页一六三（PDF 第171页），页眉八月一日。正文追述七月战役，写至三十日常德亦告失守。同段七月十五日陷沙市、十六日陷宜昌，已在湖北整省五月十五日之后，不另画。浏阳、萍乡、醴陵写相继沦陷，宜都、枝江、松滋、醴县写先后失陷，没有钉到一天。三十日是七月三十日。这一天记沦陷。1949-08-03 起并入湖南整省。大致。县域为治所泰森多边形近似。",
-   "dates_note": "常德 1949-07-30 起，收到 1949-08-03。已核對印页一六三。",
+   "note": "翁源县域。已核對《中華民國史事紀要》民國三十八年十月至十二月，印页五二（PDF 第60页），页眉十月七日。正文追述九月十七日翁源失陷。同页九月上旬连陷龙川、五华、兴宁，没有钉到一天，不画。赣州、南康、大庾、信丰、龙南已在江西整省五月二十二日之后，不另画。这一天记沦陷。1949-10-13 起并入广东整省。大致。县域为治所泰森多边形近似。",
+   "dates_note": "翁源 1949-09-17 起，收到 1949-10-13。已核對印页五二。",
    "sources": [
-    "https://www.drnh.gov.tw/p/405-1003-13363,c169.php?Lang=zh-tw",
+    "https://www.drnh.gov.tw/p/405-1003-13359,c169.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   },
   {
-   "id": "ccw_yongtai_1949",
+   "id": "ccw_nanxiong_1949",
    "group": "chinese_civil_war",
    "kind": "de_facto",
    "as_polity": true,
-   "name_zh": "共军控制区（永泰）",
-   "name_en": "CCP-held 永泰",
+   "name_zh": "共军控制区（南雄）",
+   "name_en": "CCP-held 南雄",
    "controller": {
     "qid": "Q17427",
     "zh": "中国共产党"
    },
-   "from": "1949-08-11",
-   "until": "1949-08-17",
+   "from": "1949-09-26",
+   "until": "1949-10-13",
    "geometry": {
     "roc_counties": [
-     "mcgd:s1357"
+     "mcgd:s1851"
     ]
    },
    "approx": true,
-   "note": "永泰县域。已核對《中華民國史事紀要》民國三十八年七月至九月，印页二四五（PDF 第253页），页眉八月十二、十三日。军方消息写十一日下午共军占领永泰县城，国军转进县城以东。注引八月十三日台北《中央日报》。同页另写颇欲占据永泰，那是企图，不以那句为入城。这一天记沦陷。1949-08-17 起并入福建整省。大致。县域为治所泰森多边形近似。",
-   "dates_note": "永泰 1949-08-11 起，收到 1949-08-17。已核對印页二四五。",
+   "note": "南雄县域。已核對《中華民國史事紀要》民國三十八年十月至十二月，印页五二（PDF 第60页），页眉十月七日。正文追述二十六日南雄、始兴亦相继陷共。二十六日接在九月十七日之后，是九月二十六日。原文写相继，两县都钉在这一天。这一天记沦陷。1949-10-13 起并入广东整省。大致。县域为治所泰森多边形近似。",
+   "dates_note": "南雄 1949-09-26 起，收到 1949-10-13。已核對印页五二。",
    "sources": [
-    "https://www.drnh.gov.tw/p/405-1003-13363,c169.php?Lang=zh-tw",
+    "https://www.drnh.gov.tw/p/405-1003-13359,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "ccw_shixing_1949",
+   "group": "chinese_civil_war",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "共军控制区（始兴）",
+   "name_en": "CCP-held 始兴",
+   "controller": {
+    "qid": "Q17427",
+    "zh": "中国共产党"
+   },
+   "from": "1949-09-26",
+   "until": "1949-10-13",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1537"
+    ]
+   },
+   "approx": true,
+   "note": "始兴县域。已核對《中華民國史事紀要》民國三十八年十月至十二月，印页五二（PDF 第60页），页眉十月七日。正文追述二十六日南雄、始兴亦相继陷共。二十六日接在九月十七日之后，是九月二十六日。原文写相继，两县都钉在这一天。这一天记沦陷。1949-10-13 起并入广东整省。大致。县域为治所泰森多边形近似。",
+   "dates_note": "始兴 1949-09-26 起，收到 1949-10-13。已核對印页五二。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13359,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "ccw_qujiang_1949",
+   "group": "chinese_civil_war",
+   "kind": "de_facto",
+   "as_polity": true,
+   "name_zh": "共军控制区（曲江）",
+   "name_en": "CCP-held 曲江",
+   "controller": {
+    "qid": "Q17427",
+    "zh": "中国共产党"
+   },
+   "from": "1949-10-07",
+   "until": "1949-10-13",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1847"
+    ]
+   },
+   "approx": true,
+   "note": "曲江县域。韶关不是一九三一年的县名，治所在曲江。已核對《中華民國史事紀要》民國三十八年十月至十二月，印页五二（PDF 第60页），页眉十月七日。副题「廣東曲江本日失陷」。原文标题保留。正文写增援反攻一度击退，共军复增援反扑，曲江终告失陷。印页五八只写袭陷韶关，没有另写日子，不以那句改曲江的日子。这一天记沦陷。1949-10-13 起并入广东整省。大致。县域为治所泰森多边形近似。",
+   "dates_note": "曲江 1949-10-07 起，收到 1949-10-13。已核對印页五二。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13359,c169.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   },
