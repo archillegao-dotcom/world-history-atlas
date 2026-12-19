@@ -1513,6 +1513,42 @@ def main():
             })
             print("added hengyang tail", cid)
 
+    youxian_tail = "sjw_cell_s255_1945-08-16_攸县"
+    if not any(z.get("id") == youxian_tail for z in doc["zones"]):
+        cid = cell_at(features, tree, 113.353813788534, 27.1040486820242)
+        if not cid:
+            print("YOUXIAN TAIL NO CELL")
+        else:
+            doc["zones"].append({
+                "id": youxian_tail,
+                "group": "sino_japanese_war",
+                "kind": "occupied",
+                "as_polity": True,
+                "name_zh": "日军军事占领区（攸县）",
+                "name_en": "日军军事占领区（攸县）",
+                "controller": JP,
+                "from": "1945-08-16",
+                "until": "1945-08-22",
+                "geometry": {"roc_counties": [cid]},
+                "approx": True,
+                "note": (
+                    "攸县县域。汪精卫政权大块收到 1945-08-16。"
+                    "已核對《中華民國史事紀要》民國三十四年八月至九月，"
+                    "印页五三四（PDF 第546页），页眉八月二十二日，"
+                    "写衡阳东北之攸县亦在同日光复。"
+                    "印页六〇〇（PDF 第612页），页眉八月二十五日，又写本日收复安仁、攸县。"
+                    "史事纪要内记载不一，取较早写本日的八月二十二日。"
+                    "沦陷日没有锁，八月十六日以前仍在大块里。这一格收到八月二十二日，不含当天。"
+                    + PHRASE
+                ),
+                "dates_note": "攸县收到 1945-08-22。已核對印页五三四。八月二十五日另有收复，记载不一。",
+                "sources": [
+                    "https://www.drnh.gov.tw/p/404-1003-13343.php?Lang=zh-tw",
+                    "https://zenodo.org/records/5721459",
+                ],
+            })
+            print("added youxian tail", cid)
+
     if not any(z["id"] == "sjw_ccp_central_soviet" for z in doc["zones"]):
         doc["zones"].append({
             "id": "sjw_ccp_central_soviet",
@@ -1585,6 +1621,18 @@ def main():
          "印页九二九（PDF 第931页），页眉七月二十六、二十七日，标题在二十七日下，写本日攻克桂林。"
          "印页九三一（PDF 第933页），页眉七月二十七日，写二十七日午后十时完全克复桂林。"
          "从桂柳走廊移出，收到七月二十七日，不含当天。"),
+        ("平江", 113.579895248453, 28.7135261863398, "1945-02-25",
+         "平江县域。已核對《中華民國史事紀要》民國三十四年一月至四月，"
+         "印页六六七（PDF 第677页），页眉二月二十五日，标题湘境国军克复平江城，写至此又克复平江。"
+         "沦陷日没有锁到一天。三十三年六月六日页写改道南犯、攻陷平江，没有写成哪一天。"
+         "县在汪精卫政权大块里，收到一九四五年二月二十五日，不含当天。"),
+        ("安仁", 113.194867981926, 26.7614302635558, "1945-03-18",
+         "安仁县域。已核對《中華民國史事紀要》民國三十四年一月至四月，"
+         "印页八二六（PDF 第836页），页眉三月十八日，标题湘境国军攻入衡阳以东之安仁县城，"
+         "写本日国军收复安仁城垣。"
+         "印页六〇〇（PDF 第612页），页眉八月二十五日，又写本日收复安仁、攸县。"
+         "史事纪要内记载不一，取较早写本日的三月十八日。"
+         "沦陷日没有锁。县在汪精卫政权大块里，收到三月十八日，不含当天。"),
     ]
     for name, lon, lat, end, why in recovered:
         cid = cell_at(features, tree, lon, lat)
@@ -1636,11 +1684,23 @@ def main():
             "dates_note": (
                 f"桂林收到 {end}。沦陷日仍是 1944-11-09。已核對印页九二九、九三一。"
                 if name == "桂林"
+                else f"平江收到 {end}。已核對印页六六七。沦陷日没有锁到一天。"
+                if name == "平江"
+                else f"安仁收到 {end}。已核對印页八二六。八月二十五日另有收复，记载不一。"
+                if name == "安仁"
                 else f"{name}收到 {end}。已核對《中華民國史事紀要》民國二十八年七月至十二月。追述或本日见原文。"
             ),
             "sources": (
                 ["https://www.drnh.gov.tw/p/404-1003-13342.php?Lang=zh-tw", "https://zenodo.org/records/5721459"]
                 if name == "桂林"
+                else ["https://www.drnh.gov.tw/p/404-1003-13341.php?Lang=zh-tw", "https://zenodo.org/records/5721459"]
+                if name == "平江"
+                else [
+                    "https://www.drnh.gov.tw/p/404-1003-13341.php?Lang=zh-tw",
+                    "https://www.drnh.gov.tw/p/404-1003-13343.php?Lang=zh-tw",
+                    "https://zenodo.org/records/5721459",
+                ]
+                if name == "安仁"
                 else [vol28, "https://zenodo.org/records/5721459"]
             ),
         })

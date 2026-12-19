@@ -9187,11 +9187,9 @@
      "mcgd:s439",
      "mcgd:s440",
      "mcgd:s444",
-     "mcgd:s454",
      "mcgd:s458",
      "mcgd:s461",
      "mcgd:s465",
-     "mcgd:s471",
      "mcgd:s475",
      "mcgd:s477",
      "mcgd:s480",
@@ -12843,6 +12841,32 @@
    ]
   },
   {
+   "id": "sjw_cell_s255_1945-08-16_攸县",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军军事占领区（攸县）",
+   "name_en": "日军军事占领区（攸县）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1945-08-16",
+   "until": "1945-08-22",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s255"
+    ]
+   },
+   "approx": true,
+   "note": "攸县县域。汪精卫政权大块收到 1945-08-16。已核對《中華民國史事紀要》民國三十四年八月至九月，印页五三四（PDF 第546页），页眉八月二十二日，写衡阳东北之攸县亦在同日光复。印页六〇〇（PDF 第612页），页眉八月二十五日，又写本日收复安仁、攸县。史事纪要内记载不一，取较早写本日的八月二十二日。沦陷日没有锁，八月十六日以前仍在大块里。这一格收到八月二十二日，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "攸县收到 1945-08-22。已核對印页五三四。八月二十五日另有收复，记载不一。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13343.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
    "id": "sjw_cell_mcgd:s797_1939-07-11_武乡",
    "group": "sino_japanese_war",
    "kind": "occupied",
@@ -13073,6 +13097,59 @@
    "dates_note": "桂林收到 1945-07-27。沦陷日仍是 1944-11-09。已核對印页九二九、九三一。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13342.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s471_1945-02-25_平江",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（平江）",
+   "name_en": "汪精卫政权（平江）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1944-11-10",
+   "until": "1945-02-25",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s471"
+    ]
+   },
+   "approx": true,
+   "note": "平江县域。已核對《中華民國史事紀要》民國三十四年一月至四月，印页六六七（PDF 第677页），页眉二月二十五日，标题湘境国军克复平江城，写至此又克复平江。沦陷日没有锁到一天。三十三年六月六日页写改道南犯、攻陷平江，没有写成哪一天。县在汪精卫政权大块里，收到一九四五年二月二十五日，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "平江收到 1945-02-25。已核對印页六六七。沦陷日没有锁到一天。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13341.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s454_1945-03-18_安仁",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（安仁）",
+   "name_en": "汪精卫政权（安仁）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1944-11-10",
+   "until": "1945-03-18",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s454"
+    ]
+   },
+   "approx": true,
+   "note": "安仁县域。已核對《中華民國史事紀要》民國三十四年一月至四月，印页八二六（PDF 第836页），页眉三月十八日，标题湘境国军攻入衡阳以东之安仁县城，写本日国军收复安仁城垣。印页六〇〇（PDF 第612页），页眉八月二十五日，又写本日收复安仁、攸县。史事纪要内记载不一，取较早写本日的三月十八日。沦陷日没有锁。县在汪精卫政权大块里，收到三月十八日，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "安仁收到 1945-03-18。已核對印页八二六。八月二十五日另有收复，记载不一。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13341.php?Lang=zh-tw",
+    "https://www.drnh.gov.tw/p/404-1003-13343.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   }
