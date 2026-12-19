@@ -446,9 +446,10 @@
         {
           "role": "recognition",
           "from": "1983-11-18",
-          "text": "联合国安理会第 541 号决议于 1983-11-18 以 13 票赞成、1 票反对、1 票弃权通过，认为独立宣言在法律上无效，并敦促各国不要承认除塞浦路斯共和国以外的塞浦路斯国家。英文维基该页写明北塞浦路斯只获土耳其承认。其他变化不在这里另编名单。",
+          "text": "联合国安理会第 541 号决议于 1983-11-18 以 13 票赞成、1 票反对、1 票弃权通过，认为独立宣言在法律上无效，并呼吁各国不要承认塞浦路斯共和国以外的任何塞浦路斯国家。决议正文没有写土耳其已经承认。停火线没有收进几何，仍用现代轮廓，大致。",
           "sources": [
-            "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_541"
+            "https://www.cyprusun.org/?p=3551",
+            "https://digitallibrary.un.org/record/58970"
           ]
         }
       ]
@@ -562,6 +563,25 @@
           "text": "承认名单随时间变化，本批不固化人数，标待考。",
           "sources": [
             "https://en.wikipedia.org/wiki/Sahrawi_Arab_Democratic_Republic"
+          ],
+          "until": "1979-11-21"
+        },
+        {
+          "role": "recognition",
+          "from": "1975-10-16",
+          "until": "1976-02-27",
+          "text": "1975-10-16 国际法院咨询意见认为，殖民时西撒哈拉不是无主地，材料没有证明摩洛哥或毛里塔尼亚实体对这片土地有领土主权联系。咨询意见没有拘束力，也没有把土地判给一方。",
+          "sources": [
+            "https://www.icj-cij.org/case/61",
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/61/061-19751016-ADV-01-00-EN.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1979-11-21",
+          "text": "1979-11-21 大会第 34/37 号决议重申西撒哈拉人民的自决和独立权利，并对摩洛哥继续占领表示遗憾。决议没有把主权判给摩洛哥或萨赫拉维。承认名单随时间变化，人数不固化，标待考。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1979/en/9536"
           ]
         }
       ]
@@ -1392,7 +1412,8 @@
           "text": "日本声索齿舞、色丹、国后、择捉。1951-09-08 旧金山和约写日本放弃千岛群岛，1952-04-28 生效，苏联不是缔约方。日本的立场是这四岛不在所放弃的千岛之内。这是声索，不是实控。得抚以北不在虚线里。",
           "sources": [
             "https://en.wikipedia.org/wiki/Kuril_Islands_dispute",
-            "https://en.wikipedia.org/wiki/Treaty_of_San_Francisco"
+            "https://en.wikipedia.org/wiki/Treaty_of_San_Francisco",
+            "https://www.mofa.go.jp/region/europe/russia/territory/overview.html"
           ]
         },
         {
@@ -3097,6 +3118,15 @@
           "sources": [
             "https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS_Mauritius_1.2025_Agreement_Chagos_Diego_Garcia.pdf",
             "https://questions-statements.parliament.uk/written-questions/detail/2025-07-22/69813/"
+          ],
+          "until": "2026-10-08"
+        },
+        {
+          "role": "recognition",
+          "from": "2026-10-08",
+          "text": "英国下议院图书馆 2026-10-08 的简报写：2025-05-22 条约还没有生效，英国批准已暂停，直到英美就迪戈加西亚基地达成安排。实施条约的法案在 2025-2026 会期结束时未能通过。实控仍记英国。生效日继续待考。",
+          "sources": [
+            "https://commonslibrary.parliament.uk/research-briefings/cbp-10512/"
           ]
         }
       ]
@@ -5419,6 +5449,90 @@
           "text": "2025-10-30 加拿大外交部向议会说明，双方仍在处理进出和通行问题，以便能够批准 2022 年条约。这一天仍不把协定写成已经生效。生效日继续待考。",
           "sources": [
             "https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/parliamentary-committee/2025-10-30-faae"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "olivenza",
+      "name_zh": "奥利文萨",
+      "geom": null,
+      "precision_zh": "葡萄牙主张的范围包括奥利文萨市及邻近小块，不是整个巴达霍斯省。没有市镇轮廓，不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1817-05-07",
+          "party": {
+            "qid": "Q29",
+            "zh": "西班牙"
+          },
+          "text": "西班牙管治奥利文萨。这是实际管治，不是葡萄牙已经放弃主张。范围不画。",
+          "sources": [
+            "https://www.europarl.europa.eu/doceo/document/E-5-2003-1298_EN.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "1817-05-07",
+          "party": {
+            "qid": "Q45",
+            "zh": "葡萄牙"
+          },
+          "text": "葡萄牙依据维也纳会议最后文件第 105 条主张奥利文萨。西班牙 1817-05-07 加入该文件。土地没有交还。不画。",
+          "sources": [
+            "https://www.europarl.europa.eu/doceo/document/E-5-2003-1298_EN.html",
+            "https://www.arquivo-parlamento.pt/artigo/800071"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1817-05-07",
+          "text": "第 105 条写明各国承认葡萄牙对奥利文萨及 1801 年《巴达霍斯条约》所割土地的要求是正当的，并承诺以调解促成交还。西班牙把这一条读成调解，不读成必须交还。没有把土地判给一方的后来条约收进本层。",
+          "sources": [
+            "https://www.europarl.europa.eu/doceo/document/E-5-2003-1298_EN.html",
+            "https://www.arquivo-parlamento.pt/artigo/800071"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sakhalin_south",
+      "name_zh": "南库页岛",
+      "geom": null,
+      "precision_zh": "不画库页岛。日本外务省把领土问题限定在北方四岛，南库页岛不在那一层里。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1952-04-28",
+          "until": "1991-12-26",
+          "party": {
+            "qid": "Q15180",
+            "zh": "苏联"
+          },
+          "text": "1952-04-28 旧金山和约生效后，这里不记成日本领土。这一段记苏联管治。不画整岛。",
+          "sources": [
+            "https://www.mofa.go.jp/region/europe/russia/territory/edition92/period4.html"
+          ]
+        },
+        {
+          "role": "control",
+          "from": "1991-12-26",
+          "party": {
+            "qid": "Q159",
+            "zh": "俄罗斯"
+          },
+          "text": "1991-12-26 起记俄罗斯管治。不把苏联时期改写成俄罗斯。不画整岛。",
+          "sources": [
+            "https://www.mofa.go.jp/region/europe/russia/territory/edition92/period4.html"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1952-04-28",
+          "text": "日本外务省刊出的和约第 2 条（c）写：日本放弃对库页岛南部及附属岛屿的一切权利、权原和要求。日本主张的北方四岛是齿舞、色丹、国后、择捉，不是库页岛。",
+          "sources": [
+            "https://www.mofa.go.jp/region/europe/russia/territory/edition92/period4.html",
+            "https://www.mofa.go.jp/region/europe/russia/territory/overview.html"
           ]
         }
       ]
