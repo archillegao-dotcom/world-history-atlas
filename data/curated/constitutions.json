@@ -12,6 +12,150 @@
   },
   "instruments": [
     {
+      "id": "fr_1791",
+      "title_zh": "1791年宪法",
+      "title_orig": "Constitution de 1791",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1791-09-14",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「1791年宪法——1791年9月3日和4日」。同一委员会的宪法页把一幅图题为「1791年9月14日的宪法」。条文没有另写施行日。9月3日巴黎点到的是另一个王国编号，不挂上去。本条从页内写明的9月14日起列，列到1792年9月22日共和国编号出现。不把9月3日写成生效日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1791年9月3日和4日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"},
+        {"label": "法国宪法委员会：1791年宪法页，图题写1791年9月14日", "url": "https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-de-1791"}
+      ],
+      "spans": [{"qid": "Q69323", "from": "1791-09-14", "until": "1792-09-22"}]
+    },
+    {
+      "id": "fr_1793",
+      "title_zh": "1793年宪法",
+      "title_orig": "Constitution du 24 juin 1793",
+      "kind": "formal",
+      "adopted": "1793-06-24",
+      "promulgated": "1793-06-24",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和元年宪法——1793年6月24日」。这一页没有另印施行日，也没有印出公民接受日。1792年9月21日的法令写只有经人民接受的文本才是宪法。本条从目录日期起列，列到下一部目录日期1795年8月22日。这一段不写成已经逐日证明施行。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1793年6月24日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"},
+        {"label": "法国宪法委员会：1793年6月24日宪法", "url": "https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-du-24-juin-1793"}
+      ],
+      "spans": [{"qid": "Q58296", "from": "1793-06-24", "until": "1795-08-22"}],
+      "phases": [
+        {"from": "1793-06-24", "until": "1795-08-22", "force_zh": "目录日期；施行日未印出", "force_note": "这一页没有印出施行日和公民接受日，这一段不写成已经证明每天都在施行。"}
+      ]
+    },
+    {
+      "id": "fr_1795",
+      "title_zh": "1795年宪法",
+      "title_orig": "Constitution du 5 fructidor an III",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1795-08-22",
+      "effective": "1795-08-22",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和三年宪法——共和三年果月5日——1795年8月22日」。公历日期是目录自己换算的，不是另推的。从这一天列到下一部目录日期1799年12月13日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1795年8月22日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q58296", "from": "1795-08-22", "until": "1799-12-13"}]
+    },
+    {
+      "id": "fr_1799",
+      "title_zh": "1799年宪法",
+      "title_orig": "Constitution du 22 frimaire an VIII",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1799-12-13",
+      "effective": "1799-12-13",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和八年宪法——共和八年霜月22日——1799年12月13日」。宪法页还收了执政的公告，日期是共和八年霜月24日，即1799年12月15日。本条从宪法的目录日期起列，不把公告日写成另一部宪法。列到下一部目录日期1802年8月4日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1799年12月13日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"},
+        {"label": "法国宪法委员会：共和八年宪法，并收1799年12月15日执政公告", "url": "https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-du-22-frimaire-an-viii"}
+      ],
+      "spans": [{"qid": "Q58296", "from": "1799-12-13", "until": "1802-08-04"}]
+    },
+    {
+      "id": "fr_1802",
+      "title_zh": "1802年宪法",
+      "title_orig": "Constitution de l'An X",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1802-08-04",
+      "effective": "1802-08-04",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和十年宪法——终身执政——共和十年热月16日——1802年8月4日」。从这一天列到下一部目录日期1804年5月18日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1802年8月4日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q58296", "from": "1802-08-04", "until": "1804-05-18"}]
+    },
+    {
+      "id": "fr_1804",
+      "title_zh": "1804年宪法",
+      "title_orig": "Constitution de l'An XII",
+      "kind": "imperial",
+      "adopted": null,
+      "promulgated": "1804-05-18",
+      "effective": "1804-05-18",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和十二年宪法——帝国——共和十二年花月28日——1804年5月18日」。这一天巴黎点到的是帝国编号。地图上这个编号到1814年4月6日为止，这一天起不再列。1814年宪章的目录日期是1814年6月4日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1804年5月18日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q71084", "from": "1804-05-18", "until": "1814-04-06"}]
+    },
+    {
+      "id": "fr_1814",
+      "title_zh": "1814年宪章",
+      "title_orig": "Charte de 1814",
+      "kind": "charter",
+      "adopted": null,
+      "promulgated": "1814-06-04",
+      "effective": "1814-06-04",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「1814年宪章——第一次复辟——1814年6月4日」。从这一天列到1830年宪章的目录日期1830年8月14日。百日期间地图换成另一个编号，这一条不跟着那个编号走。目录还列了1815年4月22日的帝国宪法附加法令，这一批没有单列。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1814年6月4日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q207162", "from": "1814-06-04", "until": "1830-08-14"}]
+    },
+    {
+      "id": "fr_1830",
+      "title_zh": "1830年宪章",
+      "title_orig": "Charte de 1830",
+      "kind": "charter",
+      "adopted": null,
+      "promulgated": "1830-08-14",
+      "effective": "1830-08-14",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「1830年宪章，七月王朝——1830年8月14日」。这一天巴黎点到的是七月王朝编号。地图上这个编号到1848年2月24日为止，这一天起不再列。1848年宪法从1848年11月4日起另列。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1830年8月14日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q58202", "from": "1830-08-14", "until": "1848-02-24"}]
+    },
+    {
+      "id": "fr_1852",
+      "title_zh": "1852年宪法",
+      "title_orig": "Constitution de 1852",
+      "kind": "imperial",
+      "adopted": null,
+      "promulgated": "1852-01-14",
+      "effective": "1852-01-14",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「1852年宪法，第二帝国——1852年1月14日」。这一天巴黎仍是第二共和国编号，从这一天列上。1852年12月2日起地图换成帝国编号，继续列这一部。1870年9月4日地图换成另一个编号，这一天起不再列。本批没有打开废止这部宪法的法令。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1852年1月14日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [
+        {"qid": "Q58326", "from": "1852-01-14", "until": "1852-12-02"},
+        {"qid": "Q71092", "from": "1852-12-02", "until": "1870-09-04"}
+      ]
+    },
+    {
       "id": "fr_1848",
       "title_zh": "1848年宪法",
       "title_orig": "Constitution de 1848",
@@ -20,7 +164,7 @@
       "promulgated": "1848-11-04",
       "effective": "1848-11-04",
       "repealed": null,
-      "summary_zh": "第二共和国的成文宪法，日期用法国宪法委员会历史页所列的1848年11月4日。1852年1月14日另有一部宪法，本批没有收录那一部，所以这一天起不再把1848年文本当作在行宪法。",
+      "summary_zh": "第二共和国的成文宪法，日期用法国宪法委员会历史页所列的1848年11月4日。1852年1月14日起改列1852年宪法，这一天起不再列1848年文本。",
       "sources": [
         {"label": "法国宪法委员会：历史上的宪法", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
       ],
