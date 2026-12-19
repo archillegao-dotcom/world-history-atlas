@@ -1136,14 +1136,57 @@ def oas_org() -> dict:
     members += _rows((("Venezuela", "1951-12-29"),), lambda name, day: (
         f"同一脚注写宪章对委内瑞拉从1951年12月29日交存批准书之日起生效。 {url}"
     ))
-    return _linked_org(
+    org = _linked_org(
         "oas", "美洲国家组织", "Organization of American States",
         "1951-12-13", "1948-04-30",
         "美洲国家组织宪章1948年4月30日在波哥大签署。条约集脚注写1951年12月13日生效。这一卷只列出当时已经生效的国家。后来批准的国家这一份没有日子，不补。",
-        "写入15行。名单不完整。",
+        "写入15行。后来交存批准书的国家见美洲国家间人权委员会转载的交存表。",
         [{"label": "联合国条约集第119卷：美洲国家组织宪章生效脚注", "url": url}],
         members,
     )
+    # 宪章第140条：对其余国家，按交存批准书的先后生效。交存日用美洲国家间人权委员会页。
+    later_url = "https://cidh.oas.org/Basicos/English/Basic22b.CharterOAS_ratif.htm"
+    charter = "https://www.oas.org/en/sla/dil/inter_american_treaties_A-41_charter_OAS.asp"
+    later = (
+        ("Cuba", "1952-07-16"),
+        ("Chile", "1953-06-05"),
+        ("Peru", "1954-02-12"),
+        ("Guatemala", "1955-04-06"),
+        ("Uruguay", "1955-09-01"),
+        ("Argentina", "1956-04-10"),
+        ("Trinidad and Tobago", "1967-03-17"),
+        ("Barbados", "1967-11-15"),
+        ("Jamaica", "1969-08-20"),
+        ("Grenada", "1975-05-13"),
+        ("Suriname", "1977-06-08"),
+        ("Dominica", "1979-05-22"),
+        ("Saint Lucia", "1979-05-22"),
+        ("Antigua and Barbuda", "1981-12-03"),
+        ("Saint Vincent and the Grenadines", "1981-12-03"),
+        ("Bahamas", "1982-03-03"),
+        ("Saint Kitts and Nevis", "1984-03-12"),
+        ("Canada", "1990-01-08"),
+        ("Belize", "1991-01-08"),
+        ("Guyana", "1991-01-08"),
+    )
+    extra = _rows(later, lambda name, day: (
+        f"美洲国家间人权委员会转载的宪章交存表写 {name} 的批准书交存日是 {day}。"
+        f"宪章第140条：宪章对其余国家按交存批准书的先后生效。 {later_url} {charter}"
+    ))
+    org["members"].extend(extra)
+    linked = link_polities(org["members"], lambda m: True)
+    org["list_note"] = (
+        "条约集第119卷写入生效时已交存的15国。后来20国用交存表的交存日，共35行。"
+        "古巴1962年被停止参加的日子、委内瑞拉和尼加拉瓜退出的生效日，这一批没有在交存表上核到，不写停止日。"
+        f"加入日当天能唯一对上政权编号的有{linked['linked']}行，对不上的{linked['unlinked']}行不挂。"
+    )
+    org["sources"].append({"label": "美洲国家间人权委员会：宪章签署与批准交存表", "url": later_url})
+    org["sources"].append({"label": "美洲国家组织：宪章第140条", "url": charter})
+    org["summary"] = (
+        "美洲国家组织宪章1948年4月30日在波哥大签署。条约集脚注写1951年12月13日生效。"
+        "后来国家按第140条从交存批准书之日起算。古巴、委内瑞拉、尼加拉瓜的停止日这一批未核。"
+    )
+    return org
 
 
 def arab_org() -> dict:
@@ -1160,14 +1203,87 @@ def arab_org() -> dict:
     members = _rows(pairs, lambda name, day: (
         f"联合国条约集第70卷第248页：阿拉伯国家联盟公约对 {name} 从 {day} 起生效。名称用这一页的写法。 {url}"
     ))
-    return _linked_org(
+    org = _linked_org(
         "arab", "阿拉伯国家联盟", "League of Arab States",
         "1945-05-10", "1945-03-22",
         "公约1945年3月22日在开罗签署。条约集第248页写1945年5月10日生效。也门1945年5月5日才签署，1946年2月24日生效。后来加入的国家这一页没有，不补。",
-        "写入7个创始缔约方。名单不完整。外约旦、也门用条约集当时的名称。",
+        "写入7个创始缔约方。后来加入的国家用联盟史页。",
         [{"label": "联合国条约集第70卷：阿拉伯国家联盟公约生效表", "url": url}],
         members,
     )
+    hist = "http://www.leagueofarabstates.net/en/aboutlas/Pages/HistoricalOverView.aspx"
+    hist_ar = "http://www.leagueofarabstates.net/ar/aboutlas/Pages/HistoricalOverView.aspx"
+    country = "http://www.leagueofarabstates.net/en/aboutlas/Pages/CountryDataDetails.aspx"
+    later = (
+        ("Libya", "1953-03-28"),
+        ("Tunisia", "1958-10-01"),
+        ("Morocco", "1958-10-01"),
+        ("Kuwait", "1961-07-20"),
+        ("Algeria", "1962-08-16"),
+        ("People's Democratic Republic of Yemen", "1967-12-12"),
+        ("Bahrain", "1971-09-11"),
+        ("Qatar", "1971-09-11"),
+        ("Oman", "1971-09-29"),
+        ("Mauritania", "1973-11-26"),
+        ("Somalia", "1974-02-14"),
+        ("Palestine", "1976-09-09"),
+        ("Djibouti", "1977-09-04"),
+        ("Comoros", "1993-11-20"),
+    )
+    extra = _rows(later, lambda name, day: (
+        f"阿拉伯国家联盟史页写 {name} 加入的日子是 {day}。英文史页和阿拉伯文史页一致。 {hist}"
+    ))
+    for row in extra:
+        if row["name"] == "People's Democratic Republic of Yemen":
+            row["note"] += "史页写它后来在1990年5月22日与阿拉伯也门共和国统一。单独席位哪一天结束，史页没有写成会籍停止日，不设停止日。"
+        if row["name"] == "Palestine":
+            row["note"] += "史页写巴勒斯坦由巴勒斯坦解放组织代表，取得完全会员资格。不挂国家政权编号。"
+    sudan = {
+        "name": "Sudan",
+        "from": "1957-01-19",
+        "track": "dated",
+        "hide_before": True,
+        "role": "成员国",
+        "join_uncertain_from": "1956-01-19",
+        "join_uncertain_until": "1957-01-18",
+        "note": (
+            "会员国页写苏丹加入日是1956年1月19日。史页写1957年1月19日加入。"
+            f"两说不择一。会籍从较晚的一天起算，较早的一天到前一天标加入日待考。 {country} {hist}"
+        ),
+    }
+    uae = {
+        "name": "United Arab Emirates",
+        "from": "1971-12-06",
+        "track": "dated",
+        "hide_before": True,
+        "role": "成员国",
+        "join_uncertain_from": "1971-06-12",
+        "join_uncertain_until": "1971-12-05",
+        "note": (
+            "会员国页写阿联酋加入日是1971年6月12日。史页写1971年12月6日。"
+            f"两说不择一。会籍从较晚的一天起算，较早的一天到前一天标加入日待考。 {country} {hist}"
+        ),
+    }
+    org["members"].extend(extra)
+    org["members"].extend([sudan, uae])
+    # 巴勒斯坦不是国家政权，不参与挂编号。
+    linked = link_polities([m for m in org["members"] if m["name"] != "Palestine"], lambda m: True)
+    org["list_note"] = (
+        "创始7国仍用条约集生效日。后来16行用联盟史页；苏丹和阿联酋的会员国页与史页日子不一致，标加入日待考。"
+        "创始国页上的加入日写成1945年3月22日签署日，与条约集生效日不同，创始行不改。"
+        "埃及1979年暂停、利比亚2011年暂停，这一批没有核到官方决议日，不写。"
+        f"除巴勒斯坦外，加入日当天能唯一对上政权编号的有{linked['linked']}行，对不上的{linked['unlinked']}行不挂。"
+    )
+    org["sources"].extend([
+        {"label": "阿拉伯国家联盟史页：后来会员加入日", "url": hist},
+        {"label": "阿拉伯国家联盟阿拉伯文史页", "url": hist_ar},
+        {"label": "阿拉伯国家联盟会员国页", "url": country},
+    ])
+    org["summary"] = (
+        "公约1945年3月22日在开罗签署。条约集写1945年5月10日生效。"
+        "后来会员的加入日用联盟史页。苏丹和阿联酋两说不择一。"
+    )
+    return org
 
 
 def oecd_org() -> dict:
@@ -1291,6 +1407,72 @@ def cento_org() -> dict:
         "伊拉克和土耳其1955年2月24日在巴格达签署互助合作公约。条约集脚注写1955年4月15日生效。英国、巴基斯坦、伊朗按脚注的加入书写入。解散日这一卷没有写。",
         "写入5行。解散日待考。",
         [{"label": "联合国条约集第233卷：巴格达条约生效与加入脚注", "url": url}],
+        members,
+    )
+
+
+def eu_org() -> dict:
+    rome = "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en"
+    hist = "https://enlargement.ec.europa.eu/enlargement-policy/history-enlargement-6-27-members_en"
+    d1973 = "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A31973D0101%2801%29"
+    gr = "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A11979H%2FTXT"
+    es = "https://eur-lex.europa.eu/eli/treaty/acc_1985/sign/eng"
+    d1995 = "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31995D0001"
+    n2004 = "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52004XG0430%2802%29"
+    n2007 = "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52006XG1229%2801%29"
+    hr = "https://eur-lex.europa.eu/eli/treaty/acc_2012/sign/eng"
+    leave = "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3Aenlargement"
+    founders = ("Belgium", "France", "Germany", "Italy", "Luxembourg", "Netherlands")
+    members = _rows(tuple((n, "1958-01-01") for n in founders), lambda name, day: (
+        f"欧盟创始条约页写罗马条约1957年3月25日签署，1958年1月1日生效。委员会扩员史页写这一天的创始会员包括 {name}。 {rome} {hist}"
+    ))
+    waves = (
+        (("Denmark", "Ireland", "United Kingdom"), "1973-01-01",
+         f"委员会扩员史页写丹麦、爱尔兰、英国1973年1月1日加入。理事会1973年1月1日决定写挪威没有按期交存，因此没有成为会员。 {hist} {d1973}"),
+        (("Greece",), "1981-01-01",
+         f"希腊加入条约第2条写条约在1981年1月1日生效。 {gr}"),
+        (("Spain", "Portugal"), "1986-01-01",
+         f"西班牙和葡萄牙加入条约第2条第2款写条约在1986年1月1日生效。 {es}"),
+        (("Austria", "Finland", "Sweden"), "1995-01-01",
+         f"1994年加入条约写在1995年1月1日生效。理事会1995年1月1日决定写挪威没有按期交存，因此没有在这一天成为会员。 {d1995}"),
+        (("Czech Republic", "Estonia", "Cyprus", "Latvia", "Lithuania", "Hungary", "Malta", "Poland", "Slovenia", "Slovakia"), "2004-05-01",
+         f"官方公报2004年4月30日通知：2003年加入条约在2004年5月1日生效。 {n2004}"),
+        (("Bulgaria", "Romania"), "2007-01-01",
+         f"官方公报2006年12月29日通知：2005年加入条约在2007年1月1日生效。 {n2007}"),
+        (("Croatia",), "2013-07-01",
+         f"克罗地亚加入条约第3条第3款写条约在2013年7月1日生效。 {hr}"),
+    )
+    for names, day, note in waves:
+        for name in names:
+            members.append({
+                "name": name,
+                "from": day,
+                "track": "dated",
+                "hide_before": True,
+                "role": "成员国",
+                "note": note,
+            })
+    uk = next(m for m in members if m["name"] == "United Kingdom")
+    uk["until"] = "2020-02-01"
+    uk["how"] = "withdraw"
+    uk["note"] += f" EUR-Lex扩员摘要写英国从2020年2月1日起不再是欧盟成员国。 {leave}"
+    return _linked_org(
+        "eu", "欧洲共同体／欧洲联盟", "European Communities / European Union",
+        "1958-01-01", "1957-03-25",
+        "罗马条约1958年1月1日生效，六个创始会员从这一天写入。后来扩员用加入条约生效日或官方公报的生效通知。英国从2020年2月1日起不再是会员。挪威两次都没有加入。",
+        "写入28行。挪威不写入。德国统一没有另开一行。",
+        [
+            {"label": "欧盟创始条约页：罗马条约1958年1月1日生效", "url": rome},
+            {"label": "委员会扩员史页", "url": hist},
+            {"label": "理事会1973年1月1日决定：挪威未加入", "url": d1973},
+            {"label": "希腊加入条约", "url": gr},
+            {"label": "西班牙和葡萄牙加入条约", "url": es},
+            {"label": "理事会1995年1月1日决定：挪威未加入", "url": d1995},
+            {"label": "2004年加入条约生效通知", "url": n2004},
+            {"label": "2007年加入条约生效通知", "url": n2007},
+            {"label": "克罗地亚加入条约", "url": hr},
+            {"label": "EUR-Lex扩员摘要：英国从2020年2月1日起不再是会员", "url": leave},
+        ],
         members,
     )
 
@@ -1559,6 +1741,7 @@ def main():
     _upsert(data, coe_org(), "oecd")
     _upsert(data, seato_org(), "coe")
     _upsert(data, cento_org(), "seato")
+    _upsert(data, eu_org(), "cento")
 
     dip_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
