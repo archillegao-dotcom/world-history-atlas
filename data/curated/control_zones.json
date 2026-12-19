@@ -12716,6 +12716,84 @@
     "https://www.drnh.gov.tw/p/405-1003-13294,c169.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
+  },
+  {
+   "id": "shiji2936_changli_1933",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（昌黎）",
+   "name_en": "Japanese-occupied 昌黎",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1933-04-16",
+   "until": "1935-11-25",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s569"
+    ]
+   },
+   "approx": true,
+   "note": "昌黎县域。已核對《中華民國史事紀要》民國二十二年一月至六月，印页七九六（PDF 第802页），页眉五月九日，标题日军再陷卢龙、抚宁、迁安。写上月十五日日军陷秦皇岛，十六日陷昌黎，本日沿平榆大道向卢龙城进犯，并陷抚宁、迁安。十六日在上月十五日之后，是四月十六日。正文写向卢龙城进犯，不把卢龙写成已经入城。秦皇岛不改记临榆。后来各册没有收复这三县。1935-11-25 起并入冀东二十二县。收到这一天，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "昌黎 1933-04-16 起，收到 1935-11-25。十六日陷昌黎，已核對印页七九六。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13300,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_funing_1933",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（抚宁）",
+   "name_en": "Japanese-occupied 抚宁",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1933-05-09",
+   "until": "1935-11-25",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s532"
+    ]
+   },
+   "approx": true,
+   "note": "抚宁县域。已核對《中華民國史事紀要》民國二十二年一月至六月，印页七九六（PDF 第802页），页眉五月九日，标题日军再陷卢龙、抚宁、迁安。写上月十五日日军陷秦皇岛，十六日陷昌黎，本日沿平榆大道向卢龙城进犯，并陷抚宁、迁安。十六日在上月十五日之后，是四月十六日。正文写向卢龙城进犯，不把卢龙写成已经入城。秦皇岛不改记临榆。后来各册没有收复这三县。1935-11-25 起并入冀东二十二县。收到这一天，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "抚宁 1933-05-09 起，收到 1935-11-25。本日陷抚宁，已核對印页七九六。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13300,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "shiji2936_qianan_1933",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（迁安）",
+   "name_en": "Japanese-occupied 迁安",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1933-05-09",
+   "until": "1935-11-25",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s297"
+    ]
+   },
+   "approx": true,
+   "note": "迁安县域。已核對《中華民國史事紀要》民國二十二年一月至六月，印页七九六（PDF 第802页），页眉五月九日，标题日军再陷卢龙、抚宁、迁安。写上月十五日日军陷秦皇岛，十六日陷昌黎，本日沿平榆大道向卢龙城进犯，并陷抚宁、迁安。十六日在上月十五日之后，是四月十六日。正文写向卢龙城进犯，不把卢龙写成已经入城。秦皇岛不改记临榆。后来各册没有收复这三县。1935-11-25 起并入冀东二十二县。收到这一天，不含当天。大致。县域为治所泰森多边形近似。",
+   "dates_note": "迁安 1933-05-09 起，收到 1935-11-25。本日陷迁安，已核對印页七九六。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/405-1003-13300,c169.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
   }
  ]
 }
