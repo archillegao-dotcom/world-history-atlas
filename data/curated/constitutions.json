@@ -1521,6 +1521,53 @@
         {"label": "西班牙众议院：1876年宪法有效至1923年，没有月日", "url": "https://constitucion.congreso.es/otras-constituciones/constituciones-espanolas"}
       ],
       "spans": [{"qid": "Q1044536", "from": "1876-06-30", "until": "1924-01-01"}]
+    },
+    {
+      "id": "fi_1919",
+      "title_zh": "1919年芬兰政府组织法",
+      "title_orig": "Suomen Hallitusmuoto",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1919-07-17",
+      "effective": null,
+      "repealed": "2000-03-01",
+      "summary_zh": "芬兰法律数据库的原文落款是赫尔辛基1919年7月17日，编号94-001/1919。第94条写第一任总统在这部组织法生效后立即选举，但打开的原文没有印出生效日，不另写生效日。从落款日期起列。1999年宪法第131条写明废止1919年7月17日的政府组织法，第130条写1999年宪法2000年3月1日生效。本条列到2000年3月1日。",
+      "sources": [
+        {"label": "芬兰法律数据库：1919年政府组织法原文，落款1919年7月17日", "url": "https://www.finlex.fi/en/legislation/collection/1919/94-001"},
+        {"label": "芬兰法律数据库：1999年宪法第130条、第131条", "url": "https://www.finlex.fi/fi/lainsaadanto/1999/731"}
+      ],
+      "spans": [{"qid": "Q33", "from": "1919-07-17", "until": "2000-03-01"}]
+    },
+    {
+      "id": "fi_1999",
+      "title_zh": "1999年芬兰宪法",
+      "title_orig": "Suomen perustuslaki",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1999-06-11",
+      "effective": "2000-03-01",
+      "repealed": null,
+      "summary_zh": "芬兰法律数据库写1999年第731号宪法，签发日1999年6月11日，公布日1999年6月17日。第130条写「这部宪法于2000年3月1日生效」。第131条废止1919年政府组织法、1928年议会法，以及1922年的两部宪法性法律。从2000年3月1日起列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "芬兰法律数据库：1999年第731号，第130条写2000年3月1日生效", "url": "https://www.finlex.fi/fi/lainsaadanto/1999/731"}
+      ],
+      "spans": [{"qid": "Q33", "from": "2000-03-01", "until": null}]
+    },
+    {
+      "id": "gr_1975",
+      "title_zh": "1975年希腊宪法",
+      "title_orig": "Σύνταγμα της Ελλάδας",
+      "kind": "formal",
+      "adopted": "1975-06-07",
+      "promulgated": null,
+      "effective": "1975-06-11",
+      "repealed": null,
+      "summary_zh": "希腊议会网站所载宪法第120条写：这部宪法由第五届修正议会通过，由议长签署，由临时总统在政府公报公布，并从1975年6月11日起生效。议会2004年的宪法史书写，1975年6月7日全案通过，6月9日第12号决议把生效日定为1975年6月11日。从6月11日起列。后来的修正不是新的一部宪法。此前几部宪法这一批没有打开。",
+      "sources": [
+        {"label": "希腊议会：宪法第120条，1975年6月11日起生效", "url": "https://www.hellenicparliament.gr/Vouli-ton-Ellinon/To-Politevma/Syntagma/article-124"},
+        {"label": "希腊议会2004年宪法史书：1975年6月7日通过，6月11日生效", "url": "https://www.hellenicparliament.gr/UserFiles/8c3e9046-78fb-48f4-bd82-bbba28ca1ef5/SYNTAGMATA.PDF"}
+      ],
+      "spans": [{"qid": "Q41", "from": "1975-06-11", "until": null}]
     }
   ],
   "gaps": [
