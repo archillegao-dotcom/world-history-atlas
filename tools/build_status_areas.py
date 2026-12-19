@@ -52,6 +52,8 @@ SPECS = {
     "bajo_nuevo": ("admin0", ["BJN"]),
     "serranilla": ("admin0", ["SER"]),
     "belize": ("admin0", ["BLZ"]),
+    # 菲律宾主张的是沙巴这一州，不是马来西亚全国。
+    "sabah": ("admin1", ["MY-12"]),
     # 克利珀顿是单独的国家多边形，不是法国本土。
     "clipperton": ("admin0", ["CLP"]),
     "paracel": ("admin1", ["CN-X01~"]),
@@ -196,6 +198,21 @@ def greater_tunb():
     return minor_in(box(55.27, 26.23, 55.34, 26.30), 1)
 
 
+def mayotte():
+    """马约特。法国多边形里的大岛和小岛。不用科摩罗全国代替。"""
+    return country_parts("FRA", box(44.90, -13.10, 45.40, -12.60), 2)
+
+
+def mbanie():
+    """姆巴涅。加蓬多边形里这一小块。科科蒂耶和孔加没有单独轮廓。"""
+    return country_parts("GAB", box(9.37, 0.80, 9.39, 0.82), 1)
+
+
+def hans():
+    """汉斯岛。格陵兰多边形里这一块。2022 年协定的分界线不在这图上。"""
+    return country_parts("GRL", box(-66.60, 80.70, -66.20, 80.95), 1)
+
+
 def _wedge(lon0, lon1):
     """南纬 60 度到南极点的经度扇区。lon0 < lon1，不跨日期变更线。"""
     n = max(4, int(abs(lon1 - lon0)))
@@ -291,6 +308,9 @@ def main():
         ("hanish", hanish(), "Natural Earth 1:10m Yemen fragments, Greater Hanish and Zuqar"),
         ("abu_musa", abu_musa(), "Natural Earth 1:10m minor island, Abu Musa"),
         ("greater_tunb", greater_tunb(), "Natural Earth 1:10m minor island, Greater Tunb"),
+        ("mayotte", mayotte(), "Natural Earth 1:10m France fragments of Mayotte"),
+        ("mbanie", mbanie(), "Natural Earth 1:10m Gabon fragment at Mbanie"),
+        ("hans", hans(), "Natural Earth 1:10m Greenland fragment, Hans Island"),
         ("ant_uk", antarctic_sector([(-80, -20)]), "NE Antarctica land inside 20W-80W"),
         ("ant_ar", antarctic_sector([(-74, -25)]), "NE Antarctica land inside 25W-74W"),
         ("ant_cl", antarctic_sector([(-90, -53)]), "NE Antarctica land inside 53W-90W"),

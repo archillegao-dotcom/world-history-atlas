@@ -5201,6 +5201,227 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mayotte",
+      "name_zh": "马约特",
+      "geom": "mayotte",
+      "precision_zh": "法国多边形里的马约特大岛和小岛。底图已是法国，不另铺实控。科摩罗声索画虚线。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1976-10-21",
+          "text": "法国仍在马约特。大会决议把这写成占领，并要求法国撤出。底图已经画成法国，这里不另填色。",
+          "sources": [
+            "https://digitallibrary.un.org/record/188920",
+            "https://www.refworld.org/legal/resolution/unga/1976/en/6766"
+          ],
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1976-10-21",
+          "text": "科摩罗主张马约特。虚线是这两块岸线，不是科摩罗全国。",
+          "sources": [
+            "https://digitallibrary.un.org/record/188920",
+            "https://www.refworld.org/legal/resolution/unga/1976/en/6766"
+          ],
+          "party": {
+            "qid": "Q970",
+            "zh": "科摩罗"
+          },
+          "draw": "dash",
+          "label": "科摩罗声索，不是实控"
+        },
+        {
+          "role": "claim",
+          "from": "1976-10-21",
+          "text": "法国继续管治马约特。这是实际管治，不是大会已经承认的主权。",
+          "sources": [
+            "https://digitallibrary.un.org/record/188920"
+          ],
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1976-10-21",
+          "text": "1976-10-21 大会第 31/4 号决议以 102 票赞成、1 票反对、28 票弃权通过。决议认为 1976-02-08 和 04-11 的公民投票无效，并写马约特是独立的科摩罗共和国领土的一部分。反对票不在这里转写成承认名单。",
+          "sources": [
+            "https://digitallibrary.un.org/record/188920",
+            "https://www.refworld.org/legal/resolution/unga/1976/en/6766"
+          ],
+          "until": "1994-11-28"
+        },
+        {
+          "role": "recognition",
+          "from": "1994-11-28",
+          "text": "1994-11-28 大会第 49/18 号决议以 87 票赞成、2 票反对、38 票弃权通过，仍重申科摩罗对马约特的主权。以后各届有没有再通过同样决议，本层不逐条开列，标待考。这不是联合国会员资格的改变。",
+          "sources": [
+            "https://digitallibrary.un.org/record/165500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sabah",
+      "name_zh": "沙巴",
+      "geom": "sabah",
+      "precision_zh": "轮廓是今天的沙巴州。菲律宾主张的是北婆罗洲，大致用这一州。不是马来西亚全国。底图已是马来西亚，不另铺实控。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2025-03-19",
+          "text": "马来西亚管治沙巴。底图已经画成马来西亚，这里不另填色。1963 年马来西亚成立前后的管治日，本层不回贴。",
+          "sources": [
+            "https://www.un.org/Depts/los/clcs_new/submissions_files/phl1/20250319Phl1NvUn004.pdf"
+          ],
+          "party": {
+            "qid": "Q833",
+            "zh": "马来西亚"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "2025-03-19",
+          "text": "2025-03-19 菲律宾常驻联合国代表团照会写：菲律宾从未放弃对北婆罗洲的主权，并回顾 1963-07-31《马尼拉协定》。照会以前的主张日不另画。虚线用今天的沙巴州界，大致。",
+          "sources": [
+            "https://www.un.org/Depts/los/clcs_new/submissions_files/phl1/20250319Phl1NvUn004.pdf"
+          ],
+          "party": {
+            "qid": "Q928",
+            "zh": "菲律宾"
+          },
+          "draw": "dash",
+          "label": "菲律宾声索，不是实控"
+        },
+        {
+          "role": "recognition",
+          "from": "2025-03-19",
+          "text": "照会重申这项主张。没有把沙巴判给一方的法院判决收进本层。",
+          "sources": [
+            "https://www.un.org/Depts/los/clcs_new/submissions_files/phl1/20250319Phl1NvUn004.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mbanie",
+      "name_zh": "姆巴涅",
+      "geom": "mbanie",
+      "precision_zh": "只画姆巴涅这一小块。科科蒂耶和孔加没有轮廓，不画。不用加蓬或赤道几内亚全国代替。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2025-05-19",
+          "text": "2025-05-19 判决把三岛主权判给赤道几内亚。判决日加蓬是否已经撤出，待考，不把判决日写成已经移交。填色暂记加蓬实际控制，直到有核对过的撤出日。1972 年加蓬进入的具体日子待考，不回贴。",
+          "sources": [
+            "https://www.icj-cij.org/case/179",
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/179/179-20250519-jud-01-00-en.pdf",
+            "https://gouvernement.presentation.gouv.ga/2025/05/28/fin-dun-conflit-territorial-le-gabon-perd-lile-mbanie-mais-ouvre-la-voie-aux-negociations-avec-la-guinee-equatoriale/"
+          ],
+          "party": {
+            "qid": "Q1000",
+            "zh": "加蓬"
+          },
+          "draw": "fill",
+          "label": "加蓬实控，撤出日待考",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "2025-05-19",
+          "text": "赤道几内亚的主权以判决主文第 213 段第 (3) 项为准。撤出完成以前这还不是实控。虚线是姆巴涅。",
+          "sources": [
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/179/179-20250519-jud-01-00-en.pdf"
+          ],
+          "party": {
+            "qid": "Q983",
+            "zh": "赤道几内亚"
+          },
+          "draw": "dash",
+          "label": "赤道几内亚主权，撤出日待考"
+        },
+        {
+          "role": "recognition",
+          "from": "2025-05-19",
+          "text": "主文第 (3) 项：有法律效力的权源是西班牙在 1968-10-12 所持、由赤道几内亚继承的权源。第 (1) 项认定《巴塔公约》不是有法律效力的条约。2025-05-28 加蓬政府页写总统收到判决，并写海域划界仍待确定。海域线不画。撤出日待考。",
+          "sources": [
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/179/179-20250519-jud-01-00-en.pdf",
+            "https://gouvernement.presentation.gouv.ga/2025/05/28/fin-dun-conflit-territorial-le-gabon-perd-lile-mbanie-mais-ouvre-la-voie-aux-negociations-avec-la-guinee-equatoriale/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hans",
+      "name_zh": "汉斯岛",
+      "geom": "hans",
+      "precision_zh": "整岛岸线。2022 年协定把岛沿冲沟分开，分界线不在这图上，不把整岛填成一方。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2022-06-14",
+          "text": "岛上没有写成某一方的排他实控。不填色。",
+          "sources": [
+            "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2022-06-14",
+          "text": "加拿大主张汉斯岛。协定签署以后，分界线仍不在图上，虚线仍是整岛。",
+          "sources": [
+            "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html",
+            "https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/parliamentary-committee/2025-10-30-faae"
+          ],
+          "party": {
+            "qid": "Q16",
+            "zh": "加拿大"
+          },
+          "draw": "dash",
+          "label": "双方声索，协定尚未写成已经生效"
+        },
+        {
+          "role": "claim",
+          "from": "2022-06-14",
+          "text": "丹麦与格陵兰主张汉斯岛。虚线是整岛，不是协定里的东半部。",
+          "sources": [
+            "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html",
+            "https://www.retsinformation.dk/api/pdf/239124"
+          ],
+          "party": {
+            "qid": "Q35",
+            "zh": "丹麦"
+          },
+          "draw": "dash",
+          "label": "丹麦声索，不是实控"
+        },
+        {
+          "role": "recognition",
+          "from": "2022-06-14",
+          "text": "协定第 4 条把岛上界线定为沿冲沟连接 T1 至 T3。条约登记页只列 2022-06-14 签署。生效日待考。海域界不画。",
+          "sources": [
+            "https://treaty-accord.gc.ca/details.aspx?id=105726&lang=eng",
+            "https://www.retsinformation.dk/api/pdf/239124",
+            "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html"
+          ],
+          "until": "2025-10-30"
+        },
+        {
+          "role": "recognition",
+          "from": "2025-10-30",
+          "text": "2025-10-30 加拿大外交部向议会说明，双方仍在处理进出和通行问题，以便能够批准 2022 年条约。这一天仍不把协定写成已经生效。生效日继续待考。",
+          "sources": [
+            "https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/parliamentary-committee/2025-10-30-faae"
+          ]
+        }
+      ]
     }
   ]
 }
