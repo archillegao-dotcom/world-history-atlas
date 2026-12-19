@@ -1005,6 +1005,171 @@ def nato_org() -> dict:
     }
 
 
+def _linked_org(oid, zh, en, start, signed, summary, note, sources, members, until=None):
+    linked = link_polities(members, lambda m: True)
+    return {
+        "id": oid,
+        "zh": zh,
+        "en": en,
+        "type": "organization",
+        "type_zh": "正式国际组织",
+        "from": start,
+        "until": until,
+        "signed": signed,
+        "effective": start,
+        "headquarters": [{"from": start, "text": "这一份来源没有写总部启用日。"}],
+        "summary": summary,
+        "incomplete": True,
+        "list_note": note + f"加入日当天能唯一对上政权编号的有{linked['linked']}行，对不上的{linked['unlinked']}行不挂。",
+        "sources": sources,
+        "members": members,
+    }
+
+
+def _rows(pairs, note):
+    return [{
+        "name": name,
+        "from": day,
+        "track": "dated",
+        "hide_before": True,
+        "role": "成员国",
+        "note": note(name, day),
+    } for name, day in pairs]
+
+
+def au_org() -> dict:
+    url = "https://au.int/en/member_states/countryprofiles2"
+    members = []
+    for rec in read_tsv(SRC / "au_members.tsv"):
+        members.append({
+            "name": rec["name"] + "（页上现称）",
+            "from": rec["member_since"],
+            "track": "dated",
+            "hide_before": True,
+            "role": "成员国",
+            "note": f"非洲联盟会员页写加入非统或非盟的日子是 {rec['member_since']}。页上用现在的国名，不改写成当时政权。 {url}",
+        })
+    return _linked_org(
+        "au", "非洲统一组织／非洲联盟", "African Union",
+        "1963-05-25", "1963-05-25",
+        "非洲联盟会员页写：下列日期是加入非盟或其前身非统的日子。页上写非盟现有55个会员国，这一页列出52个有日子的。非盟接替非统的日子这一页没有写。退出和暂停没有写到日。",
+        "写入52行。页上说55个会员，缺的3个这一页没有列出日子，不补。名称用页上的现称。",
+        [{"label": "非洲联盟会员国及加入非统或非盟的日子", "url": url}],
+        members,
+    )
+
+
+def asean_org() -> dict:
+    guide = "https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf"
+    decl = "https://treaties.un.org/doc/Publication/UNTS/Volume%201331/volume-1331-I-22341-English.pdf"
+    pairs = (
+        ("Indonesia", "1967-08-08"),
+        ("Malaysia", "1967-08-08"),
+        ("The Philippines", "1967-08-08"),
+        ("Singapore", "1967-08-08"),
+        ("Thailand", "1967-08-08"),
+        ("Brunei Darussalam", "1984-01-07"),
+        ("Viet Nam", "1995-07-28"),
+        ("Lao PDR", "1997-07-23"),
+        ("Myanmar", "1997-07-23"),
+        ("Cambodia", "1999-04-30"),
+    )
+    members = _rows(pairs, lambda name, day: (
+        f"东盟秘书处《模拟东盟会议指南》第2章表2.1写 {name} 的加入日是 {day}。"
+        "联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。"
+        "文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。"
+        f" {guide}"
+    ))
+    return _linked_org(
+        "asean", "东南亚国家联盟", "Association of Southeast Asian Nations",
+        "1967-08-08", "1967-08-08",
+        "《曼谷宣言》1967年8月8日在曼谷签署，条约集脚注写当天因五国确定签署而生效。后来五个会员的加入日用东盟秘书处指南表2.1。东帝汶的加入日各份文件不一致，不写入。",
+        "写入10行。东帝汶不写入：入约文书写2025年10月20日签署，秘书处收到戳是10月25日，秘书长讲话写10月26日至28日峰会正式欢迎。日子不择一。",
+        [
+            {"label": "东盟秘书处指南表2.1：会员加入日", "url": guide},
+            {"label": "联合国条约集：东盟宣言1967年8月8日生效", "url": decl},
+            {"label": "文莱加入东盟宣言", "url": "https://asean.org/wp-content/uploads/2021/09/D-0089-OCRWatermark.pdf"},
+        ],
+        members,
+    )
+
+
+def warsaw_org() -> dict:
+    url = "https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf"
+    deposits = {
+        "Polish People's Republic": "1955-05-19",
+        "German Democratic Republic": "1955-05-24",
+        "Czechoslovak Republic": "1955-05-27",
+        "People's Republic of Bulgaria": "1955-05-31",
+        "Union of Soviet Socialist Republics": "1955-06-01",
+        "Hungarian People's Republic": "1955-06-02",
+        "Romanian People's Republic": "1955-06-03",
+        "People's Republic of Albania": "1955-06-06",
+    }
+    members = _rows(tuple(deposits.items()), lambda name, day: (
+        f"联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。"
+        f"{name} 的批准书交存日是 {deposits[name]}。会籍从生效日算，不从交存日提前。"
+        f" {url}"
+    ))
+    for m in members:
+        m["from"] = "1955-06-06"
+    return _linked_org(
+        "warsaw", "华沙条约组织", "Warsaw Treaty Organization",
+        "1955-06-06", "1955-05-14",
+        "友好合作互助条约1955年5月14日在华沙签署。条约集脚注写1955年6月6日生效。八个签署国从生效日起列入。终止议定书的生效日这一批没有核到，不写停止日。",
+        "写入8行。阿尔巴尼亚后来停止参加的日子、组织解散的日子，这一份条约集文本没有写，标待考。",
+        [{"label": "联合国条约集第219卷：华沙条约及生效脚注", "url": url}],
+        members,
+    )
+
+
+def oas_org() -> dict:
+    url = "https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf"
+    early = (
+        "Bolivia", "Brazil", "Colombia", "Costa Rica", "Dominican Republic", "Ecuador",
+        "El Salvador", "Haiti", "Honduras", "Mexico", "Nicaragua", "Panama", "Paraguay",
+        "United States of America",
+    )
+    members = _rows(tuple((n, "1951-12-13") for n in early), lambda name, day: (
+        f"联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。{name} 在这一批名单里。 {url}"
+    ))
+    members += _rows((("Venezuela", "1951-12-29"),), lambda name, day: (
+        f"同一脚注写宪章对委内瑞拉从1951年12月29日交存批准书之日起生效。 {url}"
+    ))
+    return _linked_org(
+        "oas", "美洲国家组织", "Organization of American States",
+        "1951-12-13", "1948-04-30",
+        "美洲国家组织宪章1948年4月30日在波哥大签署。条约集脚注写1951年12月13日生效。这一卷只列出当时已经生效的国家。后来批准的国家这一份没有日子，不补。",
+        "写入15行。名单不完整。",
+        [{"label": "联合国条约集第119卷：美洲国家组织宪章生效脚注", "url": url}],
+        members,
+    )
+
+
+def arab_org() -> dict:
+    url = "https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf"
+    pairs = (
+        ("Transjordan", "1945-05-10"),
+        ("Egypt", "1945-05-10"),
+        ("Saudi Arabia", "1945-05-10"),
+        ("Iraq", "1945-05-10"),
+        ("Lebanon", "1945-06-01"),
+        ("Syria", "1945-06-04"),
+        ("Yemen", "1946-02-24"),
+    )
+    members = _rows(pairs, lambda name, day: (
+        f"联合国条约集第70卷第248页：阿拉伯国家联盟公约对 {name} 从 {day} 起生效。名称用这一页的写法。 {url}"
+    ))
+    return _linked_org(
+        "arab", "阿拉伯国家联盟", "League of Arab States",
+        "1945-05-10", "1945-03-22",
+        "公约1945年3月22日在开罗签署。条约集第248页写1945年5月10日生效。也门1945年5月5日才签署，1946年2月24日生效。后来加入的国家这一页没有，不补。",
+        "写入7个创始缔约方。名单不完整。外约旦、也门用条约集当时的名称。",
+        [{"label": "联合国条约集第70卷：阿拉伯国家联盟公约生效表", "url": url}],
+        members,
+    )
+
+
 def main():
     dip_path = CUR / "diplomacy.json"
     data = json.loads(dip_path.read_text(encoding="utf-8"))
@@ -1260,6 +1425,11 @@ def main():
     _upsert(data, nato_org(), "un")
     _upsert(data, who_org(), "nato")
     _upsert(data, wto_org(), "who")
+    _upsert(data, au_org(), "wto")
+    _upsert(data, asean_org(), "au")
+    _upsert(data, warsaw_org(), "asean")
+    _upsert(data, oas_org(), "warsaw")
+    _upsert(data, arab_org(), "oas")
 
     dip_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

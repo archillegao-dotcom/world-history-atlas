@@ -9800,6 +9800,1190 @@
           "note": "《WTO法律文件状况》2021年版会员表写 Zimbabwe, Republic of 的会籍日是 1995-03-05。关贸总协定1947年的加入日这一表没有，不另编。脚注写2009年12月1日欧洲联盟接替欧洲共同体，会籍日仍是1995年1月1日，不另开一行。 https://www.wto.org/english/res_e/booksp_e/sli_e/4WTOMembers.pdf"
         }
       ]
+    },
+    {
+      "id": "au",
+      "zh": "非洲统一组织／非洲联盟",
+      "en": "African Union",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1963-05-25",
+      "until": null,
+      "signed": "1963-05-25",
+      "effective": "1963-05-25",
+      "headquarters": [
+        {
+          "from": "1963-05-25",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "非洲联盟会员页写：下列日期是加入非盟或其前身非统的日子。页上写非盟现有55个会员国，这一页列出52个有日子的。非盟接替非统的日子这一页没有写。退出和暂停没有写到日。",
+      "incomplete": true,
+      "list_note": "写入52行。页上说55个会员，缺的3个这一页没有列出日子，不补。名称用页上的现称。加入日当天能唯一对上政权编号的有42行，对不上的10行不挂。",
+      "sources": [
+        {
+          "label": "非洲联盟会员国及加入非统或非盟的日子",
+          "url": "https://au.int/en/member_states/countryprofiles2"
+        }
+      ],
+      "members": [
+        {
+          "name": "Republic of Burundi（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有布隆迪。",
+          "qid": "Q967",
+          "match": [
+            "Q967"
+          ]
+        },
+        {
+          "name": "Republic of Cameroon（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有喀麦隆。",
+          "qid": "Q1009",
+          "match": [
+            "Q1009"
+          ]
+        },
+        {
+          "name": "Central African Republic（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有中非共和国。",
+          "qid": "Q929",
+          "match": [
+            "Q929"
+          ]
+        },
+        {
+          "name": "Republic of Chad（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有乍得。",
+          "qid": "Q657",
+          "match": [
+            "Q657"
+          ]
+        },
+        {
+          "name": "Republic of the Congo（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有刚果共和国。",
+          "qid": "Q971",
+          "match": [
+            "Q971"
+          ]
+        },
+        {
+          "name": "Democratic Republic of Congo（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有刚果民主共和国。",
+          "qid": "Q974",
+          "match": [
+            "Q974"
+          ]
+        },
+        {
+          "name": "Republic of Equatorial Guinea（页上现称）",
+          "from": "1968-10-12",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1968-10-12。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有赤道几内亚。",
+          "qid": "Q983",
+          "match": [
+            "Q983"
+          ]
+        },
+        {
+          "name": "Gabonese Republic（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有加蓬。",
+          "qid": "Q1000",
+          "match": [
+            "Q1000"
+          ]
+        },
+        {
+          "name": "Democratic Republic of São Tomé and Príncipe（页上现称）",
+          "from": "1975-07-18",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1975-07-18。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有圣多美和普林西比。",
+          "qid": "Q1039",
+          "match": [
+            "Q1039"
+          ]
+        },
+        {
+          "name": "Union of the Comoros（页上现称）",
+          "from": "1975-07-18",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1975-07-18。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有科摩罗。",
+          "qid": "Q970",
+          "match": [
+            "Q970"
+          ]
+        },
+        {
+          "name": "Republic of Djibouti（页上现称）",
+          "from": "1977-06-27",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1977-06-27。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有吉布提。",
+          "qid": "Q977",
+          "match": [
+            "Q977"
+          ]
+        },
+        {
+          "name": "State of Eritrea（页上现称）",
+          "from": "1993-05-24",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1993-05-24。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有厄立特里亚。",
+          "qid": "Q986",
+          "match": [
+            "Q986"
+          ]
+        },
+        {
+          "name": "Federal Democratic Republic of Ethiopia（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Kenya（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Madagascar（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有马达加斯加。",
+          "qid": "Q1019",
+          "match": [
+            "Q1019"
+          ]
+        },
+        {
+          "name": "Republic of Rwanda（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有卢旺达。",
+          "qid": "Q1037",
+          "match": [
+            "Q1037"
+          ]
+        },
+        {
+          "name": "Republic of Seychelles（页上现称）",
+          "from": "1976-06-29",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1976-06-29。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有塞舌尔。",
+          "qid": "Q1042",
+          "match": [
+            "Q1042"
+          ]
+        },
+        {
+          "name": "Federal Republic of Somalia（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有索马里。",
+          "qid": "Q1045",
+          "match": [
+            "Q1045"
+          ]
+        },
+        {
+          "name": "Republic of South Sudan（页上现称）",
+          "from": "2011-07-27",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 2011-07-27。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有南苏丹。",
+          "qid": "Q958",
+          "match": [
+            "Q958"
+          ]
+        },
+        {
+          "name": "Republic of the Sudan（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有苏丹。",
+          "qid": "Q1049",
+          "match": [
+            "Q1049"
+          ]
+        },
+        {
+          "name": "United Republic of Tanzania（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Uganda（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有乌干达。",
+          "qid": "Q1036",
+          "match": [
+            "Q1036"
+          ]
+        },
+        {
+          "name": "People’s Democratic Republic of Algeria（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有阿尔及利亚。",
+          "qid": "Q262",
+          "match": [
+            "Q262"
+          ]
+        },
+        {
+          "name": "Arab Republic of Egypt（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有埃及。",
+          "qid": "Q79",
+          "match": [
+            "Q79"
+          ]
+        },
+        {
+          "name": "Libya（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有利比亚。",
+          "qid": "Q1016",
+          "match": [
+            "Q1016"
+          ]
+        },
+        {
+          "name": "Islamic Republic of Mauritania（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有毛里塔尼亚。",
+          "qid": "Q1025",
+          "match": [
+            "Q1025"
+          ]
+        },
+        {
+          "name": "Sahrawi Arab Democratic Republic（页上现称）",
+          "from": "1982-02-22",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1982-02-22。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有阿拉伯撒哈拉民主共和国。",
+          "qid": "Q40362",
+          "match": [
+            "Q40362"
+          ]
+        },
+        {
+          "name": "Republic of Tunisia（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有突尼斯。",
+          "qid": "Q948",
+          "match": [
+            "Q948"
+          ]
+        },
+        {
+          "name": "Republic of Angola（页上现称）",
+          "from": "1975-02-11",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1975-02-11。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Botswana（页上现称）",
+          "from": "1966-10-31",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1966-10-31。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有博茨瓦纳。",
+          "qid": "Q963",
+          "match": [
+            "Q963"
+          ]
+        },
+        {
+          "name": "Kingdom of Eswatini（页上现称）",
+          "from": "1968-09-24",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1968-09-24。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有斯威士兰。",
+          "qid": "Q1050",
+          "match": [
+            "Q1050"
+          ]
+        },
+        {
+          "name": "Kingdom of Lesotho（页上现称）",
+          "from": "1966-10-31",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1966-10-31。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Malawi（页上现称）",
+          "from": "1964-07-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1964-07-13。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有马拉维。",
+          "qid": "Q1020",
+          "match": [
+            "Q1020"
+          ]
+        },
+        {
+          "name": "Republic of Mozambique（页上现称）",
+          "from": "1975-07-18",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1975-07-18。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有莫桑比克。",
+          "qid": "Q1029",
+          "match": [
+            "Q1029"
+          ]
+        },
+        {
+          "name": "Republic of South Africa（页上现称）",
+          "from": "1994-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1994-06-06。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有南非。",
+          "qid": "Q258",
+          "match": [
+            "Q258"
+          ]
+        },
+        {
+          "name": "Republic of Zambia（页上现称）",
+          "from": "1964-12-16",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1964-12-16。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有赞比亚。",
+          "qid": "Q953",
+          "match": [
+            "Q953"
+          ]
+        },
+        {
+          "name": "Republic of Zimbabwe（页上现称）",
+          "from": "1980-06-18",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1980-06-18。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有津巴布韦。",
+          "qid": "Q954",
+          "match": [
+            "Q954"
+          ]
+        },
+        {
+          "name": "Republic of Benin（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有贝宁。",
+          "qid": "Q962",
+          "match": [
+            "Q962"
+          ]
+        },
+        {
+          "name": "Burkina Faso（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有布基纳法索。",
+          "qid": "Q965",
+          "match": [
+            "Q965"
+          ]
+        },
+        {
+          "name": "Republic of Cabo Verde（页上现称）",
+          "from": "1975-07-18",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1975-07-18。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有佛得角。",
+          "qid": "Q1011",
+          "match": [
+            "Q1011"
+          ]
+        },
+        {
+          "name": "Republic of Côte d’Ivoire（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有科特迪瓦。",
+          "qid": "Q1008",
+          "match": [
+            "Q1008"
+          ]
+        },
+        {
+          "name": "Republic of the Gambia（页上现称）",
+          "from": "1965-03-09",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1965-03-09。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Ghana（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Guinea（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有几内亚。",
+          "qid": "Q1006",
+          "match": [
+            "Q1006"
+          ]
+        },
+        {
+          "name": "Republic of Guinea-Bissau（页上现称）",
+          "from": "1973-11-19",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1973-11-19。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Liberia（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有利比里亚。",
+          "qid": "Q1014",
+          "match": [
+            "Q1014"
+          ]
+        },
+        {
+          "name": "Republic of Mali（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有马里共和国。",
+          "qid": "Q912",
+          "match": [
+            "Q912"
+          ]
+        },
+        {
+          "name": "Republic of Niger（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有尼日尔。",
+          "qid": "Q1032",
+          "match": [
+            "Q1032"
+          ]
+        },
+        {
+          "name": "Federal Republic of Nigeria（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Republic of Senegal（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有塞内加尔。",
+          "qid": "Q1041",
+          "match": [
+            "Q1041"
+          ]
+        },
+        {
+          "name": "Republic of Sierra Leone（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2"
+        },
+        {
+          "name": "Togolese Republic（页上现称）",
+          "from": "1963-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "非洲联盟会员页写加入非统或非盟的日子是 1963-05-25。页上用现在的国名，不改写成当时政权。 https://au.int/en/member_states/countryprofiles2编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有多哥。",
+          "qid": "Q945",
+          "match": [
+            "Q945"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asean",
+      "zh": "东南亚国家联盟",
+      "en": "Association of Southeast Asian Nations",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1967-08-08",
+      "until": null,
+      "signed": "1967-08-08",
+      "effective": "1967-08-08",
+      "headquarters": [
+        {
+          "from": "1967-08-08",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "《曼谷宣言》1967年8月8日在曼谷签署，条约集脚注写当天因五国确定签署而生效。后来五个会员的加入日用东盟秘书处指南表2.1。东帝汶的加入日各份文件不一致，不写入。",
+      "incomplete": true,
+      "list_note": "写入10行。东帝汶不写入：入约文书写2025年10月20日签署，秘书处收到戳是10月25日，秘书长讲话写10月26日至28日峰会正式欢迎。日子不择一。加入日当天能唯一对上政权编号的有9行，对不上的1行不挂。",
+      "sources": [
+        {
+          "label": "东盟秘书处指南表2.1：会员加入日",
+          "url": "https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf"
+        },
+        {
+          "label": "联合国条约集：东盟宣言1967年8月8日生效",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201331/volume-1331-I-22341-English.pdf"
+        },
+        {
+          "label": "文莱加入东盟宣言",
+          "url": "https://asean.org/wp-content/uploads/2021/09/D-0089-OCRWatermark.pdf"
+        }
+      ],
+      "members": [
+        {
+          "name": "Indonesia",
+          "from": "1967-08-08",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Indonesia 的加入日是 1967-08-08。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有印度尼西亚。",
+          "qid": "Q252",
+          "match": [
+            "Q252"
+          ]
+        },
+        {
+          "name": "Malaysia",
+          "from": "1967-08-08",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Malaysia 的加入日是 1967-08-08。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有马来西亚。",
+          "qid": "Q833",
+          "match": [
+            "Q833"
+          ]
+        },
+        {
+          "name": "The Philippines",
+          "from": "1967-08-08",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 The Philippines 的加入日是 1967-08-08。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有菲律宾。",
+          "qid": "Q928",
+          "match": [
+            "Q928"
+          ]
+        },
+        {
+          "name": "Singapore",
+          "from": "1967-08-08",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Singapore 的加入日是 1967-08-08。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有新加坡。",
+          "qid": "Q334",
+          "match": [
+            "Q334"
+          ]
+        },
+        {
+          "name": "Thailand",
+          "from": "1967-08-08",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Thailand 的加入日是 1967-08-08。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有泰国。",
+          "qid": "Q869",
+          "match": [
+            "Q869"
+          ]
+        },
+        {
+          "name": "Brunei Darussalam",
+          "from": "1984-01-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Brunei Darussalam 的加入日是 1984-01-07。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf"
+        },
+        {
+          "name": "Viet Nam",
+          "from": "1995-07-28",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Viet Nam 的加入日是 1995-07-28。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有越南。",
+          "qid": "Q881",
+          "match": [
+            "Q881"
+          ]
+        },
+        {
+          "name": "Lao PDR",
+          "from": "1997-07-23",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Lao PDR 的加入日是 1997-07-23。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有老挝。",
+          "qid": "Q819",
+          "match": [
+            "Q819"
+          ]
+        },
+        {
+          "name": "Myanmar",
+          "from": "1997-07-23",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Myanmar 的加入日是 1997-07-23。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有缅甸。",
+          "qid": "Q836",
+          "match": [
+            "Q836"
+          ]
+        },
+        {
+          "name": "Cambodia",
+          "from": "1999-04-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "东盟秘书处《模拟东盟会议指南》第2章表2.1写 Cambodia 的加入日是 1999-04-30。联合国条约集第1331卷脚注写《曼谷宣言》1967年8月8日因五国确定签署而生效。文莱加入宣言写1984年1月7日在雅加达签署，文莱成为第六个会员。 https://asean.org/wp-content/uploads/2021/11/Model-ASEAN-Meeting-a-Guidebook-understanding-ASEAN-Processes-and-mechanisms.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有柬埔寨。",
+          "qid": "Q424",
+          "match": [
+            "Q424"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warsaw",
+      "zh": "华沙条约组织",
+      "en": "Warsaw Treaty Organization",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1955-06-06",
+      "until": null,
+      "signed": "1955-05-14",
+      "effective": "1955-06-06",
+      "headquarters": [
+        {
+          "from": "1955-06-06",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "友好合作互助条约1955年5月14日在华沙签署。条约集脚注写1955年6月6日生效。八个签署国从生效日起列入。终止议定书的生效日这一批没有核到，不写停止日。",
+      "incomplete": true,
+      "list_note": "写入8行。阿尔巴尼亚后来停止参加的日子、组织解散的日子，这一份条约集文本没有写，标待考。加入日当天能唯一对上政权编号的有5行，对不上的3行不挂。",
+      "sources": [
+        {
+          "label": "联合国条约集第219卷：华沙条约及生效脚注",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf"
+        }
+      ],
+      "members": [
+        {
+          "name": "Polish People's Republic",
+          "from": "1955-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。Polish People's Republic 的批准书交存日是 1955-05-19。会籍从生效日算，不从交存日提前。 https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf编号：加入日当天政权链只有波兰人民共和国。https://en.wikipedia.org/wiki/Polish_People's_Republic",
+          "qid": "Q211274",
+          "match": [
+            "Q211274"
+          ]
+        },
+        {
+          "name": "German Democratic Republic",
+          "from": "1955-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。German Democratic Republic 的批准书交存日是 1955-05-24。会籍从生效日算，不从交存日提前。 https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf"
+        },
+        {
+          "name": "Czechoslovak Republic",
+          "from": "1955-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。Czechoslovak Republic 的批准书交存日是 1955-05-27。会籍从生效日算，不从交存日提前。 https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf"
+        },
+        {
+          "name": "People's Republic of Bulgaria",
+          "from": "1955-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。People's Republic of Bulgaria 的批准书交存日是 1955-05-31。会籍从生效日算，不从交存日提前。 https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有保加利亚人民共和国。",
+          "qid": "Q121932",
+          "match": [
+            "Q121932"
+          ]
+        },
+        {
+          "name": "Union of Soviet Socialist Republics",
+          "from": "1955-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。Union of Soviet Socialist Republics 的批准书交存日是 1955-06-01。会籍从生效日算，不从交存日提前。 https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf编号：加入日当天政权链只有苏联。https://en.wikipedia.org/wiki/Soviet_Union",
+          "qid": "Q15180",
+          "match": [
+            "Q15180"
+          ]
+        },
+        {
+          "name": "Hungarian People's Republic",
+          "from": "1955-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。Hungarian People's Republic 的批准书交存日是 1955-06-02。会籍从生效日算，不从交存日提前。 https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有匈牙利人民共和国。",
+          "qid": "Q16410",
+          "match": [
+            "Q16410"
+          ]
+        },
+        {
+          "name": "Romanian People's Republic",
+          "from": "1955-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。Romanian People's Republic 的批准书交存日是 1955-06-03。会籍从生效日算，不从交存日提前。 https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有罗马尼亚人民共和国。",
+          "qid": "Q2685298",
+          "match": [
+            "Q2685298"
+          ]
+        },
+        {
+          "name": "People's Republic of Albania",
+          "from": "1955-06-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第219卷第2962号脚注：条约1955年6月6日生效，这一天是最后一份批准书交存日。People's Republic of Albania 的批准书交存日是 1955-06-06。会籍从生效日算，不从交存日提前。 https://treaties.un.org/doc/Publication/UNTS/Volume%20219/volume-219-I-2962-English.pdf"
+        }
+      ]
+    },
+    {
+      "id": "oas",
+      "zh": "美洲国家组织",
+      "en": "Organization of American States",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1951-12-13",
+      "until": null,
+      "signed": "1948-04-30",
+      "effective": "1951-12-13",
+      "headquarters": [
+        {
+          "from": "1951-12-13",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "美洲国家组织宪章1948年4月30日在波哥大签署。条约集脚注写1951年12月13日生效。这一卷只列出当时已经生效的国家。后来批准的国家这一份没有日子，不补。",
+      "incomplete": true,
+      "list_note": "写入15行。名单不完整。加入日当天能唯一对上政权编号的有13行，对不上的2行不挂。",
+      "sources": [
+        {
+          "label": "联合国条约集第119卷：美洲国家组织宪章生效脚注",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf"
+        }
+      ],
+      "members": [
+        {
+          "name": "Bolivia",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Bolivia 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有玻利维亚。",
+          "qid": "Q750",
+          "match": [
+            "Q750"
+          ]
+        },
+        {
+          "name": "Brazil",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Brazil 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有巴西。",
+          "qid": "Q155",
+          "match": [
+            "Q155"
+          ]
+        },
+        {
+          "name": "Colombia",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Colombia 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有哥伦比亚。",
+          "qid": "Q739",
+          "match": [
+            "Q739"
+          ]
+        },
+        {
+          "name": "Costa Rica",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Costa Rica 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有哥斯达黎加。",
+          "qid": "Q800",
+          "match": [
+            "Q800"
+          ]
+        },
+        {
+          "name": "Dominican Republic",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Dominican Republic 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有多米尼加。",
+          "qid": "Q786",
+          "match": [
+            "Q786"
+          ]
+        },
+        {
+          "name": "Ecuador",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Ecuador 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有厄瓜多尔。",
+          "qid": "Q736",
+          "match": [
+            "Q736"
+          ]
+        },
+        {
+          "name": "El Salvador",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。El Salvador 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有萨尔瓦多。",
+          "qid": "Q792",
+          "match": [
+            "Q792"
+          ]
+        },
+        {
+          "name": "Haiti",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Haiti 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有海地。",
+          "qid": "Q790",
+          "match": [
+            "Q790"
+          ]
+        },
+        {
+          "name": "Honduras",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Honduras 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有洪都拉斯。",
+          "qid": "Q783",
+          "match": [
+            "Q783"
+          ]
+        },
+        {
+          "name": "Mexico",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Mexico 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf"
+        },
+        {
+          "name": "Nicaragua",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Nicaragua 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有尼加拉瓜。",
+          "qid": "Q811",
+          "match": [
+            "Q811"
+          ]
+        },
+        {
+          "name": "Panama",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Panama 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有巴拿马。",
+          "qid": "Q804",
+          "match": [
+            "Q804"
+          ]
+        },
+        {
+          "name": "Paraguay",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。Paraguay 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有巴拉圭。",
+          "qid": "Q733",
+          "match": [
+            "Q733"
+          ]
+        },
+        {
+          "name": "United States of America",
+          "from": "1951-12-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第119卷第1609号脚注：宪章1951年12月13日对已交存批准书的国家生效。United States of America 在这一批名单里。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有美国。",
+          "qid": "Q30",
+          "match": [
+            "Q30"
+          ]
+        },
+        {
+          "name": "Venezuela",
+          "from": "1951-12-29",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "同一脚注写宪章对委内瑞拉从1951年12月29日交存批准书之日起生效。 https://treaties.un.org/doc/Publication/UNTS/Volume%20119/volume-119-I-1609-English.pdf"
+        }
+      ]
+    },
+    {
+      "id": "arab",
+      "zh": "阿拉伯国家联盟",
+      "en": "League of Arab States",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1945-05-10",
+      "until": null,
+      "signed": "1945-03-22",
+      "effective": "1945-05-10",
+      "headquarters": [
+        {
+          "from": "1945-05-10",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "公约1945年3月22日在开罗签署。条约集第248页写1945年5月10日生效。也门1945年5月5日才签署，1946年2月24日生效。后来加入的国家这一页没有，不补。",
+      "incomplete": true,
+      "list_note": "写入7个创始缔约方。名单不完整。外约旦、也门用条约集当时的名称。加入日当天能唯一对上政权编号的有6行，对不上的1行不挂。",
+      "sources": [
+        {
+          "label": "联合国条约集第70卷：阿拉伯国家联盟公约生效表",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf"
+        }
+      ],
+      "members": [
+        {
+          "name": "Transjordan",
+          "from": "1945-05-10",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第70卷第248页：阿拉伯国家联盟公约对 Transjordan 从 1945-05-10 起生效。名称用这一页的写法。 https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有外约旦地区。",
+          "qid": "Q1121819",
+          "match": [
+            "Q1121819"
+          ]
+        },
+        {
+          "name": "Egypt",
+          "from": "1945-05-10",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第70卷第248页：阿拉伯国家联盟公约对 Egypt 从 1945-05-10 起生效。名称用这一页的写法。 https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有埃及。",
+          "qid": "Q79",
+          "match": [
+            "Q79"
+          ]
+        },
+        {
+          "name": "Saudi Arabia",
+          "from": "1945-05-10",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第70卷第248页：阿拉伯国家联盟公约对 Saudi Arabia 从 1945-05-10 起生效。名称用这一页的写法。 https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有沙特阿拉伯。",
+          "qid": "Q851",
+          "match": [
+            "Q851"
+          ]
+        },
+        {
+          "name": "Iraq",
+          "from": "1945-05-10",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第70卷第248页：阿拉伯国家联盟公约对 Iraq 从 1945-05-10 起生效。名称用这一页的写法。 https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有伊拉克。",
+          "qid": "Q796",
+          "match": [
+            "Q796"
+          ]
+        },
+        {
+          "name": "Lebanon",
+          "from": "1945-06-01",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第70卷第248页：阿拉伯国家联盟公约对 Lebanon 从 1945-06-01 起生效。名称用这一页的写法。 https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有黎巴嫩。",
+          "qid": "Q822",
+          "match": [
+            "Q822"
+          ]
+        },
+        {
+          "name": "Syria",
+          "from": "1945-06-04",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第70卷第248页：阿拉伯国家联盟公约对 Syria 从 1945-06-04 起生效。名称用这一页的写法。 https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有叙利亚。",
+          "qid": "Q858",
+          "match": [
+            "Q858"
+          ]
+        },
+        {
+          "name": "Yemen",
+          "from": "1946-02-24",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第70卷第248页：阿拉伯国家联盟公约对 Yemen 从 1946-02-24 起生效。名称用这一页的写法。 https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf"
+        }
+      ]
     }
   ]
 }
