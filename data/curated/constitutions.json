@@ -12,6 +12,150 @@
   },
   "instruments": [
     {
+      "id": "fr_1791",
+      "title_zh": "1791年宪法",
+      "title_orig": "Constitution de 1791",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1791-09-14",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「1791年宪法——1791年9月3日和4日」。同一委员会的宪法页把一幅图题为「1791年9月14日的宪法」。条文没有另写施行日。9月3日巴黎点到的是另一个王国编号，不挂上去。本条从页内写明的9月14日起列，列到1792年9月22日共和国编号出现。不把9月3日写成生效日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1791年9月3日和4日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"},
+        {"label": "法国宪法委员会：1791年宪法页，图题写1791年9月14日", "url": "https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-de-1791"}
+      ],
+      "spans": [{"qid": "Q69323", "from": "1791-09-14", "until": "1792-09-22"}]
+    },
+    {
+      "id": "fr_1793",
+      "title_zh": "1793年宪法",
+      "title_orig": "Constitution du 24 juin 1793",
+      "kind": "formal",
+      "adopted": "1793-06-24",
+      "promulgated": "1793-06-24",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和元年宪法——1793年6月24日」。这一页没有另印施行日，也没有印出公民接受日。1792年9月21日的法令写只有经人民接受的文本才是宪法。本条从目录日期起列，列到下一部目录日期1795年8月22日。这一段不写成已经逐日证明施行。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1793年6月24日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"},
+        {"label": "法国宪法委员会：1793年6月24日宪法", "url": "https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-du-24-juin-1793"}
+      ],
+      "spans": [{"qid": "Q58296", "from": "1793-06-24", "until": "1795-08-22"}],
+      "phases": [
+        {"from": "1793-06-24", "until": "1795-08-22", "force_zh": "目录日期；施行日未印出", "force_note": "这一页没有印出施行日和公民接受日，这一段不写成已经证明每天都在施行。"}
+      ]
+    },
+    {
+      "id": "fr_1795",
+      "title_zh": "1795年宪法",
+      "title_orig": "Constitution du 5 fructidor an III",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1795-08-22",
+      "effective": "1795-08-22",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和三年宪法——共和三年果月5日——1795年8月22日」。公历日期是目录自己换算的，不是另推的。从这一天列到下一部目录日期1799年12月13日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1795年8月22日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q58296", "from": "1795-08-22", "until": "1799-12-13"}]
+    },
+    {
+      "id": "fr_1799",
+      "title_zh": "1799年宪法",
+      "title_orig": "Constitution du 22 frimaire an VIII",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1799-12-13",
+      "effective": "1799-12-13",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和八年宪法——共和八年霜月22日——1799年12月13日」。宪法页还收了执政的公告，日期是共和八年霜月24日，即1799年12月15日。本条从宪法的目录日期起列，不把公告日写成另一部宪法。列到下一部目录日期1802年8月4日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1799年12月13日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"},
+        {"label": "法国宪法委员会：共和八年宪法，并收1799年12月15日执政公告", "url": "https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-du-22-frimaire-an-viii"}
+      ],
+      "spans": [{"qid": "Q58296", "from": "1799-12-13", "until": "1802-08-04"}]
+    },
+    {
+      "id": "fr_1802",
+      "title_zh": "1802年宪法",
+      "title_orig": "Constitution de l'An X",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1802-08-04",
+      "effective": "1802-08-04",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和十年宪法——终身执政——共和十年热月16日——1802年8月4日」。从这一天列到下一部目录日期1804年5月18日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1802年8月4日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q58296", "from": "1802-08-04", "until": "1804-05-18"}]
+    },
+    {
+      "id": "fr_1804",
+      "title_zh": "1804年宪法",
+      "title_orig": "Constitution de l'An XII",
+      "kind": "imperial",
+      "adopted": null,
+      "promulgated": "1804-05-18",
+      "effective": "1804-05-18",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「共和十二年宪法——帝国——共和十二年花月28日——1804年5月18日」。这一天巴黎点到的是帝国编号。地图上这个编号到1814年4月6日为止，这一天起不再列。1814年宪章的目录日期是1814年6月4日。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1804年5月18日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q71084", "from": "1804-05-18", "until": "1814-04-06"}]
+    },
+    {
+      "id": "fr_1814",
+      "title_zh": "1814年宪章",
+      "title_orig": "Charte de 1814",
+      "kind": "charter",
+      "adopted": null,
+      "promulgated": "1814-06-04",
+      "effective": "1814-06-04",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「1814年宪章——第一次复辟——1814年6月4日」。从这一天列到1830年宪章的目录日期1830年8月14日。百日期间地图换成另一个编号，这一条不跟着那个编号走。目录还列了1815年4月22日的帝国宪法附加法令，这一批没有单列。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1814年6月4日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q207162", "from": "1814-06-04", "until": "1830-08-14"}]
+    },
+    {
+      "id": "fr_1830",
+      "title_zh": "1830年宪章",
+      "title_orig": "Charte de 1830",
+      "kind": "charter",
+      "adopted": null,
+      "promulgated": "1830-08-14",
+      "effective": "1830-08-14",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「1830年宪章，七月王朝——1830年8月14日」。这一天巴黎点到的是七月王朝编号。地图上这个编号到1848年2月24日为止，这一天起不再列。1848年宪法从1848年11月4日起另列。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1830年8月14日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [{"qid": "Q58202", "from": "1830-08-14", "until": "1848-02-24"}]
+    },
+    {
+      "id": "fr_1852",
+      "title_zh": "1852年宪法",
+      "title_orig": "Constitution de 1852",
+      "kind": "imperial",
+      "adopted": null,
+      "promulgated": "1852-01-14",
+      "effective": "1852-01-14",
+      "repealed": null,
+      "summary_zh": "法国宪法委员会历史目录写「1852年宪法，第二帝国——1852年1月14日」。这一天巴黎仍是第二共和国编号，从这一天列上。1852年12月2日起地图换成帝国编号，继续列这一部。1870年9月4日地图换成另一个编号，这一天起不再列。本批没有打开废止这部宪法的法令。",
+      "sources": [
+        {"label": "法国宪法委员会：历史上的宪法，1852年1月14日", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
+      ],
+      "spans": [
+        {"qid": "Q58326", "from": "1852-01-14", "until": "1852-12-02"},
+        {"qid": "Q71092", "from": "1852-12-02", "until": "1870-09-04"}
+      ]
+    },
+    {
       "id": "fr_1848",
       "title_zh": "1848年宪法",
       "title_orig": "Constitution de 1848",
@@ -20,7 +164,7 @@
       "promulgated": "1848-11-04",
       "effective": "1848-11-04",
       "repealed": null,
-      "summary_zh": "第二共和国的成文宪法，日期用法国宪法委员会历史页所列的1848年11月4日。1852年1月14日另有一部宪法，本批没有收录那一部，所以这一天起不再把1848年文本当作在行宪法。",
+      "summary_zh": "第二共和国的成文宪法，日期用法国宪法委员会历史页所列的1848年11月4日。1852年1月14日起改列1852年宪法，这一天起不再列1848年文本。",
       "sources": [
         {"label": "法国宪法委员会：历史上的宪法", "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-constitutions-dans-l-histoire"}
       ],
@@ -732,6 +876,1002 @@
         {"label": "中国人大网：1982年宪法", "url": "http://www.npc.gov.cn/npc/c12434/dzlfxzgcl70nlflc/202108/t20210824_313204.html"}
       ],
       "spans": [{"qid": "Q148", "from": "1982-12-04", "until": null}]
+    },
+    {
+      "id": "roc_provisional_1912",
+      "title_zh": "中华民国临时约法",
+      "title_orig": "中華民國臨時約法",
+      "kind": "provisional",
+      "adopted": "1912-03-08",
+      "promulgated": "1912-03-11",
+      "effective": "1912-03-11",
+      "repealed": "1914-05-01",
+      "summary_zh": "临时参议院起草，国父年谱记到三月八日全案告终、由参议院宣布，公布记在三月十一日。维基文库所转公布令落款中华民国元年三月十一日，附则写自公布之日施行，并写明临时政府组织大纲于施行之日废止。1914年约法第68条写明临时约法于该约法施行之日废止。只挂在中华民国这个政权上。日本扶植的政权不套用。",
+      "sources": [
+        {"label": "国父年谱：三月八日全案告终，三月十一日公布", "url": "https://sunology.culture.tw/detail/c730e283a8a15f7f9f1b6fbbae06f75f/"},
+        {"label": "维基文库：临时约法公布令与附则", "url": "https://zh.wikisource.org/zh-hans/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%87%A8%E6%99%82%E7%B4%84%E6%B3%95"}
+      ],
+      "spans": [{"qid": "Q13426199", "from": "1912-03-11", "until": "1914-05-01"}]
+    },
+    {
+      "id": "roc_compact_1914",
+      "title_zh": "中华民国约法",
+      "title_orig": "中華民國約法",
+      "kind": "provisional",
+      "adopted": null,
+      "promulgated": "1914-05-01",
+      "effective": "1914-05-01",
+      "repealed": null,
+      "summary_zh": "约法会议议决，大总统令落款中华民国三年五月一日。第64条写明宪法未施行以前，本约法的效力与宪法等。第68条写明自公布之日施行，并写明元年三月十一日的临时约法于施行之日废止。1916年恢复临时约法的命令本批没有打开，所以1914年5月1日到1923年10月10日这一段不能写成已经逐日证明持续有效，也不另写一个恢复日。1923年宪法的转录页把文本日期写成10月10日，本图从这一天起改列那一部，不把10月10日写成1914年约法条文里写明的废止日。只挂在中华民国上。",
+      "sources": [
+        {"label": "维基文库：1914年中华民国约法", "url": "https://zh.wikisource.org/zh-hans/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B4%84%E6%B3%95"}
+      ],
+      "spans": [{"qid": "Q13426199", "from": "1914-05-01", "until": "1923-10-10"}],
+      "phases": [
+        {"from": "1914-05-01", "until": "1923-10-10", "force_zh": "公布当日施行；此后至1923年10月10日未逐日核对", "force_note": "第68条只写到公布当日。1916年恢复令没有打开，这一段不写成已经证明每天都仍有效。"}
+      ]
+    },
+    {
+      "id": "roc_tutelage_1931",
+      "title_zh": "中华民国训政时期约法",
+      "title_orig": "中華民國訓政時期約法",
+      "kind": "provisional",
+      "adopted": "1931-05-12",
+      "promulgated": "1931-06-01",
+      "effective": "1931-06-01",
+      "repealed": null,
+      "summary_zh": "国民会议民国二十年五月十二日制定，六月一日国民政府公布。第89条写明自公布之日施行。1947年12月25日起本图改列宪法，不把这一天写成约法文本里写明的废止日。大陆多边形上的中华民国，以及1945年10月25日起地图上的台湾中华民国，都列这一部，列到宪法施行日。日本扶植的政权不套用。",
+      "sources": [
+        {"label": "维基文库：训政时期约法", "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%A8%93%E6%94%BF%E6%99%82%E6%9C%9F%E7%B4%84%E6%B3%95"}
+      ],
+      "spans": [
+        {"qid": "Q13426199", "from": "1931-06-01", "until": "1947-12-25"},
+        {"qid": "Q865", "from": "1945-10-25", "until": "1947-12-25"}
+      ]
+    },
+    {
+      "id": "roc_1947",
+      "title_zh": "中华民国宪法",
+      "title_orig": "中華民國憲法",
+      "kind": "formal",
+      "adopted": "1946-12-25",
+      "promulgated": "1947-01-01",
+      "effective": "1947-12-25",
+      "repealed": null,
+      "summary_zh": "维基文库版本信息写：制宪国民大会民国三十五年十二月二十五日通过，三十六年一月一日国民政府令公布，刊公报第2715号，三十六年十二月二十五日施行。全国法规资料库的公布日期是民国三十六年一月一日。第175条只写施行准备程序由制定宪法的国民大会议定，条文里没有写1947年12月25日。同日公布的准备程序写明于一月一日公布，也没有写十二月二十五日。增修条文改的是这一部，不另立一部宪法。中华人民共和国不套用。日本扶植的政权不套用。",
+      "sources": [
+        {"label": "全国法规资料库：中华民国宪法，公布日期民国三十六年一月一日", "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000001"},
+        {"label": "维基文库：中华民国宪法版本信息", "url": "https://zh.wikisource.org/zh-hans/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%86%B2%E6%B3%95"},
+        {"label": "维基文库：宪法实施之准备程序，公报第2715号", "url": "https://zh.wikisource.org/zh-hans/%E6%86%B2%E6%B3%95%E5%AF%A6%E6%96%BD%E4%B9%8B%E6%BA%96%E5%82%99%E7%A8%8B%E5%BA%8F"}
+      ],
+      "spans": [
+        {"qid": "Q13426199", "from": "1947-12-25", "until": null},
+        {"qid": "Q865", "from": "1947-12-25", "until": null}
+      ]
+    },
+    {
+      "id": "pr_1850",
+      "title_zh": "1850年普鲁士宪法",
+      "title_orig": "Verfassungsurkunde für den Preußischen Staat",
+      "kind": "imperial",
+      "adopted": null,
+      "promulgated": "1850-01-31",
+      "effective": "1850-01-31",
+      "repealed": "1920-11-30",
+      "summary_zh": "钦定宪法，文献页题为1850年1月31日的普鲁士国家宪法文书。前言提到1848年12月5日的文本，本批没有把那一部单列。页首写明由1920年11月30日的宪法废止，并写1918年11月的命令只是部分废止，那些命令本批没有逐条打开。1871年以后地图上的柏林、柯尼斯堡点到的是德意志帝国，不把这部普鲁士宪法套到帝国上。",
+      "sources": [
+        {"label": "德国宪法文献：1850年普鲁士宪法", "url": "https://www.verfassungen.de/preussen/preussen50.htm"}
+      ],
+      "spans": [{"qid": "Q27306", "from": "1850-01-31", "until": "1920-11-30"}]
+    },
+    {
+      "id": "de_reich_1871",
+      "title_zh": "1871年德意志帝国宪法",
+      "title_orig": "Gesetz betreffend die Verfassung des Deutschen Reiches",
+      "kind": "imperial",
+      "adopted": null,
+      "promulgated": "1871-04-16",
+      "effective": "1871-04-16",
+      "repealed": null,
+      "summary_zh": "文献页题为1871年4月16日关于德意志帝国宪法的法律。页首写明由1919年8月11日帝国宪法第178条废止。本图从魏玛宪法在本文件里的生效日、即1919年8月14日起不再显示，不另推一个废止时刻。普通帝国法律十四日后生效的规则是这部宪法对后来法律的规定，本批不把它套到这部宪法自己的生效日上。只挂在德意志帝国上，不套到普鲁士王国。",
+      "sources": [
+        {"label": "德国宪法文献：1871年帝国宪法", "url": "https://www.verfassungen.de/de67-18/verfassung71.htm"}
+      ],
+      "spans": [{"qid": "Q43287", "from": "1871-04-16", "until": "1919-08-14"}]
+    },
+    {
+      "id": "at_bvg",
+      "title_zh": "奥地利联邦宪法",
+      "title_orig": "Bundes-Verfassungsgesetz",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "1945-12-19",
+      "repealed": null,
+      "summary_zh": "法律信息系统的汇订本把 Stammfassung 标为 BGBl. Nr. 1/1930（重新公布）。1920年原始通过日本批没有打开，不写1920年10月1日。同页说明：为记录起见，把全部条文重新完全生效的日期定为1945年12月19日；1945年5月1日是否已经重新生效仍有争议。本批跟随这个记录日期，不选5月1日。1934年5月宪法本批没有打开。不挂到奥匈帝国这一个多边形上，也不挂到1945年5月维也纳点到的苏联占领区编号上。",
+      "sources": [
+        {"label": "奥地利法律信息系统：联邦宪法，1945年12月19日的记录日期", "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138"}
+      ],
+      "spans": [
+        {"qid": "Q596239", "from": "1945-12-19", "until": "1955-07-27"},
+        {"qid": "Q40", "from": "1955-07-27", "until": null}
+      ]
+    },
+    {
+      "id": "nl_1815",
+      "title_zh": "荷兰王国宪法",
+      "title_orig": "Grondwet voor het Koninkrijk der Nederlanden",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1815-08-24",
+      "effective": "1815-08-24",
+      "repealed": null,
+      "summary_zh": "政府法律网站的标题是1815年8月24日的荷兰王国宪法，并标明现行汇订文本仍有效。后来的修改不是新的一部宪法，本批不单列。1815年的荷兰联合王国和后来的荷兰王国都挂这一部。比利时不套用。",
+      "sources": [
+        {"label": "荷兰政府法律网站：1815年8月24日宪法", "url": "https://wetten.overheid.nl/BWBR0001840/2023-02-22"}
+      ],
+      "spans": [
+        {"qid": "Q15864", "from": "1815-08-24", "until": null},
+        {"qid": "Q29999", "from": "1815-08-24", "until": null}
+      ]
+    },
+    {
+      "id": "mx_1917",
+      "title_zh": "1917年墨西哥合众国政治宪法",
+      "title_orig": "Constitución Política de los Estados Unidos Mexicanos",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1917-02-05",
+      "effective": "1917-02-05",
+      "repealed": null,
+      "summary_zh": "众议院页面把制宪国会辩论记为1916年11月21日至1917年1月31日，原始公布写在1917年2月5日《联邦官方日报》，2月6日有勘误。本批从2月5日的公布日起列入，不把勘误日写成另一个生效日。页面标的是现行文本。后来的修正不是新的一部宪法。1824年和1857年宪法本批没有打开。",
+      "sources": [
+        {"label": "墨西哥众议院：1917年宪法，原始公布1917年2月5日", "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum.htm"}
+      ],
+      "spans": [{"qid": "Q96", "from": "1917-02-05", "until": null}]
+    },
+    {
+      "id": "kr_1987",
+      "title_zh": "大韩民国宪法",
+      "title_orig": "Constitution of the Republic of Korea",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1987-10-29",
+      "effective": "1988-02-25",
+      "repealed": null,
+      "summary_zh": "韩国法令信息中心英文本标为宪法第10号，1987年10月29日全部修订，1988年2月25日施行。全部修订是新的一部，不是在旧文本上改几个字。1948年宪法和此前几次全部修订本批没有打开，不把这一部提前列入。朝鲜不套用。",
+      "sources": [
+        {"label": "韩国法令信息中心：宪法，1987年10月29日全部修订，1988年2月25日施行", "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=61603&chrClsCd=010202&urlMode=engLsInfoR&viewCls=engLsInfoR"}
+      ],
+      "spans": [{"qid": "Q884", "from": "1988-02-25", "until": null}]
+    },
+    {
+      "id": "in_1950",
+      "title_zh": "印度宪法",
+      "title_orig": "Constitution of India",
+      "kind": "formal",
+      "adopted": "1949-11-26",
+      "promulgated": null,
+      "effective": "1950-01-26",
+      "repealed": null,
+      "summary_zh": "制宪会议文本写明1949年11月26日通过。第394条写明所列若干条立即生效，其余条文自1950年1月26日起生效，并把这一天称为这部宪法的开始施行日。本图从这一天起、在地图标成印度的政权上列入整部。立即生效的少数条文不单独提前整部列入。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "Constitute Project：印度宪法第394条，1950年1月26日开始施行", "url": "https://www.constituteproject.org/constitution/India_2016?lang=en"}
+      ],
+      "spans": [{"qid": "Q668", "from": "1950-01-26", "until": null}]
+    },
+    {
+      "id": "th_interim_2014",
+      "title_zh": "泰王国临时宪法（2014年）",
+      "title_orig": "Constitution of the Kingdom of Thailand (Interim), B.E. 2557",
+      "kind": "provisional",
+      "adopted": null,
+      "promulgated": "2014-07-22",
+      "effective": "2014-07-22",
+      "repealed": "2017-04-06",
+      "summary_zh": "日期用2017年宪法前言所写：佛历2557年7月22日颁布的临时宪法，自2017年宪法颁布之日起被取代。本批没有另打开临时宪法自己的生效条款，从它所写的颁布日起列入，到2017年4月6日为止。1932年以来更早的各部宪法本批没有打开。",
+      "sources": [
+        {"label": "Constitute Project：2017年泰国宪法前言所记临时宪法颁布日", "url": "https://www.constituteproject.org/constitution/Thailand_2017?lang=en"}
+      ],
+      "spans": [{"qid": "Q869", "from": "2014-07-22", "until": "2017-04-06"}]
+    },
+    {
+      "id": "th_2017",
+      "title_zh": "泰王国宪法（2017年）",
+      "title_orig": "Constitution of the Kingdom of Thailand, B.E. 2560",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "2017-04-06",
+      "effective": "2017-04-06",
+      "repealed": null,
+      "summary_zh": "前言把颁布日写成佛历2560年、阳历4月6日，并写明自颁布之日起取代佛历2557年7月22日颁布的临时宪法。本图从2017年4月6日起列入。",
+      "sources": [
+        {"label": "Constitute Project：2017年泰王国宪法前言", "url": "https://www.constituteproject.org/constitution/Thailand_2017?lang=en"}
+      ],
+      "spans": [{"qid": "Q869", "from": "2017-04-06", "until": null}]
+    },
+    {
+      "id": "pl_1997",
+      "title_zh": "1997年波兰共和国宪法",
+      "title_orig": "Konstytucja Rzeczypospolitej Polskiej",
+      "kind": "formal",
+      "adopted": "1997-04-02",
+      "promulgated": null,
+      "effective": "1997-10-17",
+      "repealed": null,
+      "summary_zh": "议会法律数据库的标题是1997年4月2日的波兰共和国宪法，发布机关是国民大会。同一记录把 announcementDate 写成1997-04-02，把 entryIntoForce 和 validFrom 写成1997-10-17，状态是现行。Constitute 文本第243条写自公布之日起三个月期满生效，本图采用数据库给出的生效日，不自己把三个月折成另一个日子，也不把 announcementDate 改称为公布日。1992年小宪法和1952年宪法的沿用本批没有打开。",
+      "sources": [
+        {"label": "波兰议会法律数据库：1997年第78卷第483项，生效日1997-10-17", "url": "https://api.sejm.gov.pl/eli/acts/DU/1997/483"},
+        {"label": "Constitute Project：波兰宪法第243条", "url": "https://www.constituteproject.org/constitution/Poland_2009?lang=en"}
+      ],
+      "spans": [{"qid": "Q36", "from": "1997-10-17", "until": null}]
+    },
+    {
+      "id": "roc_1923",
+      "title_zh": "1923年中华民国宪法",
+      "title_orig": "中華民國憲法",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1923-10-10",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "维基文库转录页把宪法会议和文本日期写成中华民国十二年十月十日，并写明收录于十二年十月十八日《政府公报》第2728号。条文从序言开始，没有另写施行日。第141条写非依本章修正程序，无论何种事变永不失其效力。1947年未完成的《中华民国宪法史料》目录写「十二年十月一日公布」，与这一页的十月十日、十月十八日公报不一致，本批不采用十月一日。1931年6月1日起改列训政时期约法，不把这一天写成第141条已经被废止。1916年恢复令没有打开。只挂在中华民国上。",
+      "sources": [
+        {"label": "维基文库：曹锟宪法，文本日期十二年十月十日，公报十二年十月十八日", "url": "https://zh.wikisource.org/wiki/%E6%9B%B9%E9%8C%95%E6%86%B2%E6%B3%95"}
+      ],
+      "spans": [{"qid": "Q13426199", "from": "1923-10-10", "until": "1931-06-01"}],
+      "phases": [
+        {"from": "1923-10-10", "until": "1931-06-01", "force_zh": "转录页写10月10日；条文未写施行日", "force_note": "第141条写非依修正程序不失效力。本图从训政约法公布日起不再列这一部，不把那一天写成废止日。"}
+      ]
+    },
+    {
+      "id": "ca_1867",
+      "title_zh": "1867年宪法法",
+      "title_orig": "Constitution Act, 1867",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1867-03-29",
+      "effective": "1867-07-01",
+      "repealed": null,
+      "summary_zh": "司法部汇订本所载法律日期是1867年3月29日。条文把联合日留给公告指定。汇订本尾注写明：1867年7月1日由1867年5月22日的公告指定。1982年宪法法没有废止这一部，两部同时列出。",
+      "sources": [
+        {"label": "加拿大司法部：1867年宪法法，日期1867年3月29日", "url": "https://laws-lois.justice.gc.ca/eng/const/page-1.html"},
+        {"label": "加拿大司法部尾注：1867年7月1日由5月22日公告指定", "url": "https://laws-lois.justice.gc.ca/eng/const/endNotes.html"}
+      ],
+      "spans": [{"qid": "Q16", "from": "1867-07-01", "until": null}]
+    },
+    {
+      "id": "ca_1982",
+      "title_zh": "1982年宪法法",
+      "title_orig": "Constitution Act, 1982",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": "1982-04-17",
+      "repealed": null,
+      "summary_zh": "司法部汇订本尾注写明《1982年宪法法》于1982年4月17日生效。它没有废止1867年宪法法。这一页没有另打开1982年文本的生效条款原文，日期用尾注所写的生效日。",
+      "sources": [
+        {"label": "加拿大司法部尾注：1982年宪法法于1982年4月17日生效", "url": "https://laws-lois.justice.gc.ca/eng/const/endNotes.html"}
+      ],
+      "spans": [{"qid": "Q16", "from": "1982-04-17", "until": null}]
+    },
+    {
+      "id": "ie_1922",
+      "title_zh": "1922年爱尔兰自由邦宪法",
+      "title_orig": "Constitution of the Irish Free State (Saorstát Eireann)",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": null,
+      "effective": null,
+      "effective_clause": "于英王公告发出之日施行；公告最迟在1922年12月6日",
+      "repealed": null,
+      "summary_zh": "第83条写明：制宪会议和英国议会通过并采用这部宪法，应由英王公告宣布，越快越好，最迟不晚于1922年12月6日；宪法自该公告发出之日起施行。打开的文本没有印出公告实际发出的日子。本图从条文所写的最迟日列入，不把12月6日写成公告上的日期。1937年宪法写明自1937年12月29日起施行，这一天起不再列这一部。只挂在爱尔兰自由邦上。",
+      "sources": [
+        {"label": "爱尔兰法令汇编：1922年自由邦宪法第83条", "url": "https://www.irishstatutebook.ie/eli/1922/act/1/enacted/en/print.html"}
+      ],
+      "spans": [{"qid": "Q31747", "from": "1922-12-06", "until": "1937-12-29"}]
+    },
+    {
+      "id": "ie_1937",
+      "title_zh": "1937年爱尔兰宪法",
+      "title_orig": "Constitution of Ireland",
+      "kind": "formal",
+      "adopted": "1937-07-01",
+      "promulgated": null,
+      "effective": "1937-12-29",
+      "repealed": null,
+      "summary_zh": "法令汇编首页写明：人民于1937年7月1日制定，自1937年12月29日起施行。12月28日地图上仍是爱尔兰自由邦，列1922年宪法。12月29日起列这一部。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "爱尔兰法令汇编：1937年7月1日制定，1937年12月29日起施行", "url": "https://www.irishstatutebook.ie/eli/cons/en/html"}
+      ],
+      "spans": [{"qid": "Q27", "from": "1937-12-29", "until": null}]
+    },
+    {
+      "id": "lu_1868",
+      "title_zh": "1868年卢森堡宪法",
+      "title_orig": "Constitution du Grand-Duché de Luxembourg",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1868-10-17",
+      "effective": "1868-10-17",
+      "repealed": null,
+      "summary_zh": "官方公报所载文本落款「Au Loo, le 17 octobre 1868」，由国王兼大公纪尧姆签署。打开的这一页没有另写一条更晚的生效句，从落款日起列入。后来的修改不是新的一部宪法。",
+      "sources": [
+        {"label": "卢森堡官方公报：1868年10月17日宪法", "url": "https://legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/jo"}
+      ],
+      "spans": [{"qid": "Q32", "from": "1868-10-17", "until": null}]
+    },
+    {
+      "id": "no_1814",
+      "title_zh": "1814年挪威王国宪法",
+      "title_orig": "Kongeriket Norges Grunnlov",
+      "kind": "formal",
+      "adopted": "1814-05-16",
+      "promulgated": "1814-05-17",
+      "effective": "1814-05-17",
+      "repealed": null,
+      "summary_zh": "挪威法律数据库在这部法律的页面上写明：制宪会议于1814年5月16日在埃兹沃尔通过，1814年5月17日注明日期并签署。页面没有另写一个生效日，从签署日起列入。后来的修改不是新的一部宪法。瑞典－挪威联盟这个多边形和斯德哥尔摩点到的是同一个政权编号，不把挪威宪法套上去。只挂在1814年5月17日的挪威王国和后来单独的挪威上。",
+      "sources": [
+        {"label": "挪威法律数据库：1814年5月16日通过，5月17日签署", "url": "https://lovdata.no/dokument/NL/lov/1814-05-17"}
+      ],
+      "spans": [
+        {"qid": "Q2597352", "from": "1814-05-17", "until": null},
+        {"qid": "Q20", "from": "1814-05-17", "until": null}
+      ]
+    },
+    {
+      "id": "be_coord_1994",
+      "title_zh": "比利时宪法",
+      "title_orig": "La Constitution belge",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1994-02-17",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "众议院法律与议会文献处出版物第3页写明，所收是1994年2月17日协调的宪法文本，并列出此后的修订。这一册没有印出1831年2月7日，本批不写那一天。协调不是新的一部宪法。从这一册写明的协调日起列入。",
+      "sources": [
+        {"label": "比利时众议院：宪法协调文本，第3页，1994年2月17日", "url": "https://www.dekamer.be/kvvcr/pdf_sections/publications/constitution/GrondwetFR.pdf"}
+      ],
+      "spans": [{"qid": "Q31", "from": "1994-02-17", "until": null}]
+    },
+    {
+      "id": "is_1944",
+      "title_zh": "1944年冰岛共和国宪法",
+      "title_orig": "Constitution of the Republic of Iceland",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1944-06-17",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "冰岛政府网站写《冰岛共和国宪法》第33号，日期1944年6月17日，并列出1984、1991、1995、1999年的修正。页面没有另写这部宪法的施行句。第79条写的是以后修正案的生效办法，不是1944年文本的施行日。1944年6月17日地图上雷克雅未克仍是冰岛王国，不把共和国宪法套到王国编号上。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "冰岛政府网站：宪法第33号，1944年6月17日", "url": "https://www.government.is/constitution/"}
+      ],
+      "spans": [{"qid": "Q189", "from": "1944-06-17", "until": null}]
+    },
+    {
+      "id": "ch_1874",
+      "title_zh": "1874年瑞士联邦宪法",
+      "title_orig": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1874-05-29",
+      "effective": null,
+      "repealed": "2000-01-01",
+      "summary_zh": "联邦总理府汇订本第72页最后条款写明废止「1874年5月29日的瑞士联邦宪法」。这一册没有另印1874年文本的施行句，只给出这个日期，从这一天起列入。同页写新生效日期是2000年1月1日，这一天起不再列这一部。1848年宪法从1848年9月12日另列，到这一天为止。",
+      "sources": [
+        {"label": "瑞士联邦法律汇编汇订本第72页：废止1874年5月29日宪法", "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20240101-de-pdf-a.pdf"}
+      ],
+      "spans": [{"qid": "Q39", "from": "1874-05-29", "until": "2000-01-01"}]
+    },
+    {
+      "id": "ch_1999",
+      "title_zh": "1999年瑞士联邦宪法",
+      "title_orig": "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999",
+      "kind": "formal",
+      "adopted": "1999-04-18",
+      "promulgated": null,
+      "effective": "2000-01-01",
+      "repealed": null,
+      "summary_zh": "联邦总理府汇订本封面写「1999年4月18日」，首页脚注写1999年4月18日公民投票通过。第72页写「生效日期：2000年1月1日」，脚注155是1999年9月28日联邦决议（AS 1999 2555）。同页最后条款废止1874年宪法。封面「截至2024年1月1日」是汇订本的版本日，不是这部宪法的施行日。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "瑞士联邦法律汇编汇订本首页与第72页脚注155", "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20240101-de-pdf-a.pdf"}
+      ],
+      "spans": [{"qid": "Q39", "from": "2000-01-01", "until": null}]
+    },
+    {
+      "id": "dk_1953",
+      "title_zh": "1953年丹麦王国宪法",
+      "title_orig": "Danmarks Riges Grundlov",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1953-06-05",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "丹麦法律信息网这份记录的标题是《丹麦王国宪法》，年份1953，编号169，签署日字段是1953-06-05，状态为现行。这份摘录没有条文里的生效句，从签署日起列入，不把记录里的公布字段1999-01-22写成一部新宪法。1849年宪法不在这份记录里，没有单列。",
+      "sources": [
+        {"label": "丹麦法律信息网元数据：1953年第169号，签署日1953-06-05", "url": "https://www.retsinformation.dk/eli/lta/1953/169/xml"}
+      ],
+      "spans": [{"qid": "Q35", "from": "1953-06-05", "until": null}]
+    },
+    {
+      "id": "be_1831",
+      "title_zh": "1831年比利时宪法",
+      "title_orig": "Constitution de la Belgique",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1831-02-07",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "比利时司法部Justel数据库把题名写成「1831年2月7日——比利时宪法」，公布日也是1831年2月7日，编号1831020701。同一页写「生效：未定」。本条从公布日起列，不另写生效日。1994年2月17日的协调文本另列，这一天起本条不再列。",
+      "sources": [
+        {"label": "比利时司法部Justel：1831年2月7日公布，生效未定", "url": "https://www.ejustice.just.fgov.be/eli/constitution/1831/02/07/1831020701/justel"}
+      ],
+      "spans": [{"qid": "Q31", "from": "1831-02-07", "until": "1994-02-17"}]
+    },
+    {
+      "id": "nz_1986",
+      "title_zh": "1986年宪法法",
+      "title_orig": "Constitution Act 1986",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1986-12-13",
+      "effective": "1987-01-01",
+      "repealed": null,
+      "summary_zh": "新西兰立法网站写御准日1986年12月13日。第1条第2款写「本法自1987年1月1日起施行」。第26条写，自本法施行时起，1852年《新西兰宪法法》等英国法律不再作为新西兰法律的一部分发生效力。这是一部成文的宪法性法律，不是把不成文宪法全部写成一部法典。",
+      "sources": [
+        {"label": "新西兰立法网站：1986年第114号公法，第1条第2款与第26条", "url": "https://www.legislation.govt.nz/act/public/1986/0114/latest/DLM94204.html"}
+      ],
+      "spans": [{"qid": "Q664", "from": "1987-01-01", "until": null}]
+    },
+    {
+      "id": "ch_1848",
+      "title_zh": "1848年瑞士联邦宪法",
+      "title_orig": "Bundesverfassung der Schweizerischen Eidgenossenschaft, vom 12. September 1848",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1848-09-12",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "瑞士联邦法律数据库的联邦公报条目题名是「1848年9月12日的瑞士联邦宪法」，公报号 BBl 1849 I 3，页码3至40，公布日字段是1849年2月24日。这条目录没有另写施行日，从题名日期起列入，不把后来汇编里的11月21日写进来。1874年5月29日起改列1874年宪法。",
+      "sources": [
+        {"label": "瑞士联邦法律数据库：联邦公报1849年I卷第3页，题名日期1848年9月12日", "url": "https://www.fedlex.admin.ch/eli/fga/1849/1_3__/de"}
+      ],
+      "spans": [{"qid": "Q39", "from": "1848-09-12", "until": "1874-05-29"}]
+    },
+    {
+      "id": "se_1974",
+      "title_zh": "1974年政府组织法",
+      "title_orig": "Kungörelse (1974:152) om beslutad ny regeringsform",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1974-02-28",
+      "effective": "1975-01-01",
+      "repealed": null,
+      "summary_zh": "瑞典议会文本库的公布令是 Kungörelse (1974:152)，签发日1974年2月28日。过渡条款只写旧政府组织法适用到议会最终通过新法的那一年年底，没有印出日历日。议会宪法委员会1974年第65号报告写明，议会当年春季最终通过的新政府组织法应自1975年1月1日起全部开始适用。1809年政府组织法列到这一天为止。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "瑞典议会：1974:152公布令，签发日1974年2月28日", "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/kungorelse-1974152-om-beslutad-ny-regeringsform_sfs-1974-152/"},
+        {"label": "瑞典议会宪法委员会1974年第65号报告：1975年1月1日起全部适用", "url": "https://data.riksdagen.se/dokument/FX01KU65"}
+      ],
+      "spans": [{"qid": "Q34", "from": "1975-01-01", "until": null}]
+    },
+    {
+      "id": "at_1920",
+      "title_zh": "1920年奥地利联邦宪法",
+      "title_orig": "Gesetz vom 1. Oktober 1920, womit die Republik Österreich als Bundesstaat eingerichtet wird (Bundes-Verfassungsgesetz)",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1920-10-01",
+      "effective": "1920-11-10",
+      "repealed": null,
+      "summary_zh": "奥地利法律信息系统的1920年文本题名是「1920年10月1日的法律」，联邦法律公报第1号。第151条写本法在国民议会第一次会议之日生效，但第50条第1款和第66条第2款在公布之日生效。同一系统把整部的生效日写成1920年11月10日，本条从这一天起列。文档记录上的失效日1925年9月30日是1925年重新公布（联邦法律公报第367号）的著录，不是这部宪法的终止日。1934年宪法自1934年7月1日起另列，这一天起本条不再列。",
+      "sources": [
+        {"label": "奥地利法律信息系统：1920年联邦宪法，生效日1920年11月10日", "url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR11000041/NOR11000041.html"},
+        {"label": "奥地利法律信息系统：1920年12月1日文本，第151条", "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&FassungVom=1920-12-01&Gesetzesnummer=10000041"}
+      ],
+      "spans": [
+        {"qid": "Q518101", "from": "1920-11-10", "until": "1934-05-01"},
+        {"qid": "Q176495", "from": "1934-05-01", "until": "1934-07-01"}
+      ]
+    },
+    {
+      "id": "at_1934",
+      "title_zh": "1934年奥地利宪法",
+      "title_orig": "Verfassung 1934",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1934-05-01",
+      "effective": "1934-07-01",
+      "repealed": null,
+      "summary_zh": "奥地利法律信息系统的旧公报记录：1934年5月1日联邦政府公告，宣布公布1934年宪法，公报日期1934年5月1日。同系统在联邦宪法1934年6月30日文本的说明里写，依照1934年宪法过渡法第3条第56款（联邦法律公报II第75号），1934年宪法除若干例外于1934年7月1日生效。本条从7月1日起列。地图上的联邦国这一行到1938年3月13日为止，这一天起不再列。本批没有打开废止这部宪法的法令。",
+      "sources": [
+        {"label": "奥地利法律信息系统：1934年5月1日公告，公布1934年宪法", "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAlt&Dokumentnummer=bgl1934_0001_00001"},
+        {"label": "奥地利法律信息系统：1934年6月30日文本说明，1934年7月1日生效", "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&FassungVom=1934-06-30&Gesetzesnummer=10000138"}
+      ],
+      "spans": [{"qid": "Q176495", "from": "1934-07-01", "until": "1938-03-13"}]
+    },
+    {
+      "id": "se_1809",
+      "title_zh": "1809年政府组织法",
+      "title_orig": "1809 års regeringsform",
+      "kind": "formal",
+      "adopted": "1809-06-06",
+      "promulgated": "1809-06-06",
+      "effective": "1809-06-06",
+      "repealed": null,
+      "summary_zh": "瑞典议会历史页写，四个等级在1809年6月6日通过这部政府组织法。议会图书馆2024年的书说明，文本由四个等级的议长签署盖印，日期是1809年6月6日；农民等级在这一日期之后又拖了几个星期才同意，事后仍把确认日看成6月6日。议会教学年表写新法从1809年6月6日起开始适用。本条从这一天列到1975年1月1日的新政府组织法。",
+      "sources": [
+        {"label": "瑞典议会历史页：1809年6月6日由四个等级通过", "url": "https://www.riksdagen.se/sv/sa-fungerar-riksdagen/riksdagens-historia/regeringsformen-50-ar/"},
+        {"label": "瑞典议会图书馆2024年书：签署日期1809年6月6日，并说明农民等级事后才同意", "url": "https://www.riksdagen.se/globalassets/03.-dokument-och-lagar/bestall-och-ladda-ner/informationsmaterial-och-bocker/regeringsformen-50-ar-web-2-maj.pdf"}
+      ],
+      "spans": [{"qid": "Q34", "from": "1809-06-06", "until": "1975-01-01"}]
+    },
+    {
+      "id": "dk_1849",
+      "title_zh": "1849年丹麦王国宪法",
+      "title_orig": "Danmarks Riges Grundlov af 5. Juni 1849",
+      "kind": "formal",
+      "adopted": "1849-05-25",
+      "promulgated": "1849-06-05",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "丹麦皇家图书馆扫描的是1883年在尼克宾印的小册，封面题名是《1849年6月5日丹麦王国宪法》。前言写制宪议会在1849年5月25日星期五以119票对4票通过，腓特烈七世在6月5日批准。1849年法律公报的原本这次没有打开，不把小册前言写成公报条文。皇家图书馆另一条书目把修订本题为「1849年6月5日的宪法，1866年7月28日修订」。本条列到1866年7月28日。1915年文本没有打开。",
+      "sources": [
+        {"label": "丹麦皇家图书馆：1883年版《1849年6月5日丹麦王国宪法》封面与前言", "url": "https://www.kb.dk/e-mat/dod/113418010795.pdf"},
+        {"label": "丹麦皇家图书馆书目题名：1866年7月28日修订本", "url": "https://www.kb.dk/e-mat/dod/11341801118D.pdf"}
+      ],
+      "spans": [{"qid": "Q35", "from": "1849-06-05", "until": "1866-07-28"}]
+    },
+    {
+      "id": "pt_1822",
+      "title_zh": "1822年葡萄牙宪法",
+      "title_orig": "Constituição de 1822",
+      "kind": "formal",
+      "adopted": "1822-09-23",
+      "promulgated": null,
+      "effective": "1822-09-23",
+      "repealed": "1823-06-03",
+      "summary_zh": "葡萄牙议会页面写，宪法在1822年9月23日通过。国王在1822年10月1日到议会接受并宣誓遵守。页面写这部宪法有效不到一年，从1822年9月23日到1823年6月3日。1836年九月革命后还有一段，从1836年9月10日到1838年4月4日，后一天是1838年宪法的宣誓日。1838年宪法本文这一批没有打开。两段都挂在葡萄牙王国编号上。",
+      "sources": [
+        {"label": "葡萄牙议会：1822年宪法，1822年9月23日通过，有效至1823年6月3日", "url": "https://www.parlamento.pt/Parlamento/Paginas/Constituicao-1822.aspx"}
+      ],
+      "spans": [
+        {"qid": "Q45670", "from": "1822-09-23", "until": "1823-06-04"},
+        {"qid": "Q45670", "from": "1836-09-10", "until": "1838-04-04"}
+      ]
+    },
+    {
+      "id": "pt_1911",
+      "title_zh": "1911年葡萄牙宪法",
+      "title_orig": "Constituição de 21 de agosto de 1911",
+      "kind": "formal",
+      "adopted": "1911-08-21",
+      "promulgated": "1911-08-21",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "葡萄牙议会出版物《议会如何运作》把这部宪法称作「1911年8月21日的宪法」，并引第82条。这一页没有另写施行日，从题名日期起列。地图上第一共和国这一行到1926年5月28日为止，这一天起不再列。议会的新国家体制页写，1926年军事政变之后，1911年宪法只在理论上继续有效，并被政府法令改动。这一页没有印出废止日。",
+      "sources": [
+        {"label": "葡萄牙议会：《议会如何运作》，称作1911年8月21日的宪法", "url": "https://www.parlamento.pt/ArquivoDocumentacao/Documents/Como-funciona-o-Parlamento.pdf"},
+        {"label": "葡萄牙议会：新国家体制页，写1926年政变后1911年宪法只在理论上有效", "url": "https://www.parlamento.pt/Parlamento/Paginas/EstadoNovo.aspx"}
+      ],
+      "spans": [{"qid": "Q167360", "from": "1911-08-21", "until": "1926-05-28"}]
+    },
+    {
+      "id": "pt_1933",
+      "title_zh": "1933年葡萄牙宪法",
+      "title_orig": "Constituição de 11 de abril de 1933",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1933-04-11",
+      "effective": "1933-04-11",
+      "repealed": null,
+      "summary_zh": "葡萄牙议会出版物《议会如何运作》把这部宪法称作「1933年4月11日的宪法」，并引第137条。从这一天起列。地图上新国家体制这一行到1974年4月25日为止，这一天起不再列。议会的新国家体制页写，1974年4月25日武装部队运动结束了这个体制。本批没有打开废止这部宪法的法令。",
+      "sources": [
+        {"label": "葡萄牙议会：《议会如何运作》，称作1933年4月11日的宪法", "url": "https://www.parlamento.pt/ArquivoDocumentacao/Documents/Como-funciona-o-Parlamento.pdf"},
+        {"label": "葡萄牙议会：新国家体制页，1974年4月25日结束", "url": "https://www.parlamento.pt/Parlamento/Paginas/EstadoNovo.aspx"}
+      ],
+      "spans": [{"qid": "Q824489", "from": "1933-04-11", "until": "1974-04-25"}]
+    },
+    {
+      "id": "pt_1976",
+      "title_zh": "1976年葡萄牙共和国宪法",
+      "title_orig": "Constituição da República Portuguesa",
+      "kind": "formal",
+      "adopted": "1976-04-02",
+      "promulgated": "1976-04-02",
+      "effective": "1976-04-25",
+      "repealed": null,
+      "summary_zh": "葡萄牙议会所印原始文本第67页第312条写：批准令由制宪议会议长签署、共和国总统颁布，并至迟在1976年4月10日公布；宪法日期是制宪议会通过之日；1976年4月25日生效。同页落款「1976年4月2日颁布」。从4月25日起列。后来的宪法修订不是新的一部宪法。",
+      "sources": [
+        {"label": "葡萄牙议会：1976年宪法原始文本第67页第312条", "url": "https://www.parlamento.pt/Parlamento/Documents/CRP1976.pdf"}
+      ],
+      "spans": [{"qid": "Q45", "from": "1976-04-25", "until": null}]
+    },
+    {
+      "id": "es_1812",
+      "title_zh": "1812年西班牙宪法",
+      "title_orig": "Constitución política de la Monarquía española",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1812-03-19",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "西班牙众议院PDF开头写「1812年3月19日在加的斯公布」，结尾落款也是加的斯1812年3月19日。众议院宪法目录只写有效年份：1812至1814、1820至1823、1836至1837，没有月日。1812年3月19日地图上的马德里和加的斯是约瑟夫·波拿巴治下的西班牙，不把这部宪法套到那个政权上。后来两段只按年界列入，标大致：1820年1月1日至1824年1月1日，1836年1月1日至1838年1月1日。年界不是法令里印出的日子。",
+      "sources": [
+        {"label": "西班牙众议院：1812年宪法PDF，加的斯1812年3月19日公布", "url": "https://www.congreso.es/constitucion/ficheros/historicas/cons_1812.pdf"},
+        {"label": "西班牙众议院：1812年宪法的有效年份，没有月日", "url": "https://constitucion.congreso.es/otras-constituciones/constituciones-espanolas"}
+      ],
+      "spans": [
+        {"qid": "Q80702", "from": "1820-01-01", "until": "1824-01-01"},
+        {"qid": "Q2638796", "from": "1836-01-01", "until": "1838-01-01"}
+      ]
+    },
+    {
+      "id": "es_1876",
+      "title_zh": "1876年西班牙宪法",
+      "title_orig": "Constitución de la Monarquía española",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1876-06-30",
+      "effective": null,
+      "repealed": null,
+      "summary_zh": "西班牙众议院PDF结尾写「1876年6月30日在王宫」。众议院目录写这部宪法有效至1923年，没有月日。本条从6月30日起列，把1923年整年列入，到1924年1月1日为止。这一截止是大致的年界，不写9月13日。",
+      "sources": [
+        {"label": "西班牙众议院：1876年宪法PDF，1876年6月30日在王宫", "url": "https://www.congreso.es/constitucion/ficheros/historicas/cons_1876.pdf"},
+        {"label": "西班牙众议院：1876年宪法有效至1923年，没有月日", "url": "https://constitucion.congreso.es/otras-constituciones/constituciones-espanolas"}
+      ],
+      "spans": [{"qid": "Q1044536", "from": "1876-06-30", "until": "1924-01-01"}]
+    },
+    {
+      "id": "fi_1919",
+      "title_zh": "1919年芬兰政府组织法",
+      "title_orig": "Suomen Hallitusmuoto",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1919-07-17",
+      "effective": null,
+      "repealed": "2000-03-01",
+      "summary_zh": "芬兰法律数据库的原文落款是赫尔辛基1919年7月17日，编号94-001/1919。第94条写第一任总统在这部组织法生效后立即选举，但打开的原文没有印出生效日，不另写生效日。从落款日期起列。1999年宪法第131条写明废止1919年7月17日的政府组织法，第130条写1999年宪法2000年3月1日生效。本条列到2000年3月1日。",
+      "sources": [
+        {"label": "芬兰法律数据库：1919年政府组织法原文，落款1919年7月17日", "url": "https://www.finlex.fi/en/legislation/collection/1919/94-001"},
+        {"label": "芬兰法律数据库：1999年宪法第130条、第131条", "url": "https://www.finlex.fi/fi/lainsaadanto/1999/731"}
+      ],
+      "spans": [{"qid": "Q33", "from": "1919-07-17", "until": "2000-03-01"}]
+    },
+    {
+      "id": "fi_1999",
+      "title_zh": "1999年芬兰宪法",
+      "title_orig": "Suomen perustuslaki",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1999-06-11",
+      "effective": "2000-03-01",
+      "repealed": null,
+      "summary_zh": "芬兰法律数据库写1999年第731号宪法，签发日1999年6月11日，公布日1999年6月17日。第130条写「这部宪法于2000年3月1日生效」。第131条废止1919年政府组织法、1928年议会法，以及1922年的两部宪法性法律。从2000年3月1日起列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "芬兰法律数据库：1999年第731号，第130条写2000年3月1日生效", "url": "https://www.finlex.fi/fi/lainsaadanto/1999/731"}
+      ],
+      "spans": [{"qid": "Q33", "from": "2000-03-01", "until": null}]
+    },
+    {
+      "id": "gr_1975",
+      "title_zh": "1975年希腊宪法",
+      "title_orig": "Σύνταγμα της Ελλάδας",
+      "kind": "formal",
+      "adopted": "1975-06-07",
+      "promulgated": null,
+      "effective": "1975-06-11",
+      "repealed": null,
+      "summary_zh": "希腊议会网站所载宪法第120条写：这部宪法由第五届修正议会通过，由议长签署，由临时总统在政府公报公布，并从1975年6月11日起生效。议会2004年的宪法史书写，1975年6月7日全案通过，6月9日第12号决议把生效日定为1975年6月11日。从6月11日起列。后来的修正不是新的一部宪法。此前几部宪法这一批没有打开。",
+      "sources": [
+        {"label": "希腊议会：宪法第120条，1975年6月11日起生效", "url": "https://www.hellenicparliament.gr/Vouli-ton-Ellinon/To-Politevma/Syntagma/article-124"},
+        {"label": "希腊议会2004年宪法史书：1975年6月7日通过，6月11日生效", "url": "https://www.hellenicparliament.gr/UserFiles/8c3e9046-78fb-48f4-bd82-bbba28ca1ef5/SYNTAGMATA.PDF"}
+      ],
+      "spans": [{"qid": "Q41", "from": "1975-06-11", "until": null}]
+    },
+    {
+      "id": "cs_1920",
+      "title_zh": "1920年捷克斯洛伐克宪法",
+      "title_orig": "Ústavní listina Československé republiky",
+      "kind": "formal",
+      "adopted": "1920-02-29",
+      "promulgated": "1920-03-06",
+      "effective": "1920-03-06",
+      "repealed": null,
+      "summary_zh": "捷克众议院2020年公报写：1920年2月29日的施行法于1920年3月6日在法律汇编公布，宪法在这一天生效，1918年临时宪法同时失效。同一公报写宪法于1920年2月29日通过，总统马萨里克1920年3月5日签署。公报又写它在1948年5月被1948年5月9日的宪法取代。本条从1920年3月6日列到1948年5月9日。1948年宪法本文这一批没有打开。只挂在捷克斯洛伐克编号上。",
+      "sources": [
+        {"label": "捷克众议院2020年公报：1920年3月6日公布并生效", "url": "https://www.psp.cz/eknih/cdrom/pk/publikace/bulletin_01.pdf"},
+        {"label": "捷克众议院：1920年宪法文本", "url": "https://www.psp.cz/docs/texts/constitution_1920.html"}
+      ],
+      "spans": [{"qid": "Q33946", "from": "1920-03-06", "until": "1948-05-09"}]
+    },
+    {
+      "id": "cz_1993",
+      "title_zh": "1993年捷克宪法",
+      "title_orig": "Ústava České republiky",
+      "kind": "formal",
+      "adopted": "1992-12-16",
+      "promulgated": "1992-12-16",
+      "effective": "1993-01-01",
+      "repealed": null,
+      "summary_zh": "捷克众议院所载宪法性法律第1/1993号，日期1992年12月16日。末条写「这部宪法于1993年1月1日生效」。这一天布拉格点到的是捷克编号，从这一天列上。不挂到前一天仍在的捷克斯洛伐克编号上。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "捷克众议院：1993年宪法，1993年1月1日生效", "url": "https://www.psp.cz/docs/laws/constitution.html"}
+      ],
+      "spans": [{"qid": "Q213", "from": "1993-01-01", "until": null}]
+    },
+    {
+      "id": "hu_2011",
+      "title_zh": "2011年匈牙利基本法",
+      "title_orig": "Magyarország Alaptörvénye",
+      "kind": "basic_law",
+      "adopted": "2011-04-25",
+      "promulgated": "2011-04-25",
+      "effective": "2012-01-01",
+      "repealed": null,
+      "summary_zh": "匈牙利国家法规库所载基本法，日期2011年4月25日。结尾与杂项规定第1点写「匈牙利基本法于2012年1月1日生效」。从这一天列上。1949年第20号法律的原本生效日这一批没有打开，不把那一部提前列入。",
+      "sources": [
+        {"label": "匈牙利国家法规库：基本法，2012年1月1日生效", "url": "https://njt.hu/jogszabaly/2011-4301-02-00"}
+      ],
+      "spans": [{"qid": "Q28", "from": "2012-01-01", "until": null}]
+    },
+    {
+      "id": "bg_1991",
+      "title_zh": "1991年保加利亚宪法",
+      "title_orig": "Конституция на Република България",
+      "kind": "formal",
+      "adopted": "1991-07-12",
+      "promulgated": "1991-07-13",
+      "effective": "1991-07-13",
+      "repealed": null,
+      "summary_zh": "保加利亚国民议会所载宪法：国家公报1991年第56期，1991年7月13日公布，同日生效。过渡和最后条款第9条写，这部宪法自国民议会主席在国家公报公布之日起生效，并废止1971年5月18日通过的宪法。议会历史页写第七届大国民议会在1991年7月12日通过。从7月13日起列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "保加利亚国民议会：1991年宪法，1991年7月13日公布并生效", "url": "https://www.parliament.bg/bg/const"},
+        {"label": "保加利亚国民议会历史页：1991年7月12日通过", "url": "https://www.parliament.bg/bg/15"}
+      ],
+      "spans": [{"qid": "Q219", "from": "1991-07-13", "until": null}]
+    },
+    {
+      "id": "sk_1992",
+      "title_zh": "1992年斯洛伐克宪法",
+      "title_orig": "Ústava Slovenskej republiky",
+      "kind": "formal",
+      "adopted": "1992-09-01",
+      "promulgated": "1992-10-01",
+      "effective": "1992-10-01",
+      "repealed": null,
+      "summary_zh": "斯洛伐克法律汇编公布本写第460/1992号，1992年9月1日的宪法，1992年10月1日公布。第156条写这部宪法自公布之日起生效，另有几条推迟到联邦宪法关系改变时再生效。公布日布拉迪斯拉发点到的仍是捷克斯洛伐克，不把这部宪法挂上去。地图从1993年1月1日起才是斯洛伐克编号，本条从这一天列。",
+      "sources": [
+        {"label": "斯洛伐克法律汇编公布本：第460/1992号，1992年10月1日公布，第156条", "url": "https://static.slov-lex.sk/pdf/SK/ZZ/1992/460/ZZ_1992_460.pdf"}
+      ],
+      "spans": [{"qid": "Q214", "from": "1993-01-01", "until": null}]
+    },
+    {
+      "id": "hr_1990",
+      "title_zh": "1990年克罗地亚宪法",
+      "title_orig": "Ustav Republike Hrvatske",
+      "kind": "formal",
+      "adopted": "1990-12-21",
+      "promulgated": "1990-12-22",
+      "effective": "1990-12-22",
+      "repealed": null,
+      "summary_zh": "克罗地亚官方公报1990年第56期第1091号：公布决定写议会1990年12月22日通过，宪法公布并生效；决定又写这部宪法是议会1990年12月21日通过的。宪法末条写自议会公布之日起适用。议会纪念页把1990年12月22日写成通过日，公报决定写通过日是12月21日。两个日子都记下，通过日空着。生效按公报决定的12月22日。这一天到1991年10月7日，萨格勒布点到的是南斯拉夫，不挂上去。地图从1991年10月8日起才是克罗地亚编号，本条从这一天列。",
+      "sources": [
+        {"label": "克罗地亚官方公报：1990年第56期第1091号，1990年12月22日公布并生效", "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_12_56_1091.html"},
+        {"label": "克罗地亚官方公报：1990年宪法，自议会公布之日起适用", "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/1990_12_56_1092.html"},
+        {"label": "克罗地亚议会纪念页：1990年12月22日", "url": "https://sabor.hr/hr/22-prosinca-1990-donesen-prvi-ustav-neovisne-hrvatske-bozicni-ustav"}
+      ],
+      "spans": [{"qid": "Q224", "from": "1991-10-08", "until": null}]
+    },
+    {
+      "id": "si_1991",
+      "title_zh": "1991年斯洛文尼亚宪法",
+      "title_orig": "Ustava Republike Slovenije",
+      "kind": "formal",
+      "adopted": "1991-12-23",
+      "promulgated": "1991-12-23",
+      "effective": "1991-12-23",
+      "repealed": null,
+      "summary_zh": "斯洛文尼亚宪法法院所载宪法：官方公报第33/91-I号，1991年12月23日宣布。第172条写「这部宪法自宣布之日起生效」。第173条写条文自宣布之日起适用，实施宪法另有规定的除外。从1991年12月23日起列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "斯洛文尼亚宪法法院：宪法第172条，1991年12月23日宣布", "url": "https://www.us-rs.si/sl/pravna-podlaga/ustava-republike-slovenije"}
+      ],
+      "spans": [{"qid": "Q215", "from": "1991-12-23", "until": null}]
+    },
+    {
+      "id": "ee_1992",
+      "title_zh": "1992年爱沙尼亚宪法",
+      "title_orig": "Eesti Vabariigi põhiseadus",
+      "kind": "formal",
+      "adopted": "1992-06-28",
+      "promulgated": null,
+      "effective": "1992-07-03",
+      "repealed": null,
+      "summary_zh": "爱沙尼亚国家公报写1992年宪法于1992年6月28日通过，公报1992年第26期第349号，生效日1992年7月3日。选举委员会1992年7月2日的决定写：宪法和施行法在公民投票中通过，并宣布自1992年7月3日起生效。从7月3日起列。",
+      "sources": [
+        {"label": "爱沙尼亚国家公报：1992年宪法，1992年7月3日生效", "url": "https://www.riigiteataja.ee/akt/ps"},
+        {"label": "爱沙尼亚国家公报：选举委员会1992年7月2日决定，自1992年7月3日起生效", "url": "https://www.riigiteataja.ee/akt/13079640"}
+      ],
+      "spans": [{"qid": "Q191", "from": "1992-07-03", "until": null}]
+    },
+    {
+      "id": "lt_1992",
+      "title_zh": "1992年立陶宛宪法",
+      "title_orig": "Lietuvos Respublikos Konstitucija",
+      "kind": "formal",
+      "adopted": "1992-10-25",
+      "promulgated": "1992-11-06",
+      "effective": "1992-11-02",
+      "repealed": null,
+      "summary_zh": "立陶宛议会宪法页写：1992年10月25日公民投票通过，1992年11月2日生效。第151条写宪法在公民投票结果正式公布的次日生效，条件是有选举权的公民过半数赞成。同一页写1992年11月6日在维尔纽斯签署，并刊于1992年11月10日的《立陶宛晨报》和1992年11月30日的《国家公报》。生效日早于签署日和这两次刊载日，页上就是这样印的，不改成另一个日子。从1992年11月2日起列。",
+      "sources": [
+        {"label": "立陶宛议会：1992年宪法，1992年11月2日生效", "url": "https://www.lrs.lt/home/Konstitucija/Konstitucija.htm"}
+      ],
+      "spans": [{"qid": "Q37", "from": "1992-11-02", "until": null}]
+    },
+    {
+      "id": "ua_1996",
+      "title_zh": "1996年乌克兰宪法",
+      "title_orig": "Конституція України",
+      "kind": "formal",
+      "adopted": "1996-06-28",
+      "promulgated": null,
+      "effective": "1996-06-28",
+      "repealed": null,
+      "summary_zh": "乌克兰最高拉达法律库写宪法于1996年6月28日通过。第160条写「乌克兰宪法自通过之日起生效」。宪法法院1997年10月3日第4-зп号决定把第160条解释为1996年6月28日生效，并写第94条关于法律公布后生效的规则不适用于宪法本身。从1996年6月28日起列。",
+      "sources": [
+        {"label": "乌克兰最高拉达：1996年宪法第160条", "url": "https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80/print"},
+        {"label": "乌克兰宪法法院1997年10月3日第4-зп号决定", "url": "https://zakon.rada.gov.ua/laws/show/v004p710-97"}
+      ],
+      "spans": [{"qid": "Q212", "from": "1996-06-28", "until": null}]
+    },
+    {
+      "id": "pl_1921",
+      "title_zh": "1921年波兰宪法",
+      "title_orig": "Konstytucja Rzeczypospolitej Polskiej",
+      "kind": "formal",
+      "adopted": "1921-03-17",
+      "promulgated": "1921-06-01",
+      "effective": "1921-06-01",
+      "repealed": "1935-04-24",
+      "summary_zh": "波兰法律公报1921年第44期封面印1921年6月1日，第267项是1921年3月17日的宪法。第126条写这部宪法自公布之日起有拘束力。公报目录页把公布日写成空缺，本条用的是这一期封面印出的日期。1935年宪法性法律第81条写自公布之日起生效，并废止1921年3月17日的法律，第99、109至118和120条除外。本条列到1935年4月24日。",
+      "sources": [
+        {"label": "波兰法律公报1921年第44期，封面1921年6月1日，第267项", "url": "https://dziennikustaw.gov.pl/D1921044000001.pdf"},
+        {"label": "波兰法律公报1935年第30期第227项第81条", "url": "https://www.dziennikustaw.gov.pl/D1935030022701.pdf"}
+      ],
+      "spans": [{"qid": "Q207272", "from": "1921-06-01", "until": "1935-04-24"}]
+    },
+    {
+      "id": "pl_1935",
+      "title_zh": "1935年波兰宪法性法律",
+      "title_orig": "Ustawa Konstytucyjna z dnia 23 kwietnia 1935 r.",
+      "kind": "formal",
+      "adopted": "1935-04-23",
+      "promulgated": "1935-04-24",
+      "effective": "1935-04-24",
+      "repealed": null,
+      "summary_zh": "波兰法律公报1935年第30期封面印1935年4月24日，第227项是1935年4月23日的宪法性法律。第81条写「本法自公布之日起生效」，并废止1921年宪法，列出的几条除外。公报目录页把公布日写成空缺，本条用的是这一期封面印出的日期。从1935年4月24日起列。1939年9月28日华沙点到的已是德军波兰军事管理区，不挂上去。打开的公报没有印出后来的废止日，本条列到地图上第二共和国这一行结束。",
+      "sources": [
+        {"label": "波兰法律公报1935年第30期，封面1935年4月24日，第227项第81条", "url": "https://www.dziennikustaw.gov.pl/D1935030022701.pdf"}
+      ],
+      "spans": [{"qid": "Q207272", "from": "1935-04-24", "until": "1939-09-28"}]
+    },
+    {
+      "id": "pl_1952",
+      "title_zh": "1952年波兰人民共和国宪法",
+      "title_orig": "Konstytucja Polskiej Rzeczypospolitej Ludowej",
+      "kind": "formal",
+      "adopted": "1952-07-22",
+      "promulgated": "1952-07-23",
+      "effective": "1952-07-22",
+      "repealed": null,
+      "summary_zh": "波兰法律公报1952年第33期封面印1952年7月23日。第232项是1952年7月22日通过的宪法。同期刊出的施行宪法性法律第1条写「波兰人民共和国宪法自1952年7月22日起生效」。第8条写施行法自公布之日起生效，效力溯及1952年7月22日。从7月22日起列。地图上波兰人民共和国这一行到1989年12月31日结束。这一天以后沿用的文本和1992年小宪法没有打开，不把1952年宪法续列到第三共和国上。",
+      "sources": [
+        {"label": "波兰法律公报1952年第33期，封面1952年7月23日，施行法第1条", "url": "https://dziennikustaw.gov.pl/D1952033000001.pdf"}
+      ],
+      "spans": [{"qid": "Q211274", "from": "1952-07-22", "until": "1989-12-31"}]
+    },
+    {
+      "id": "lv_1922",
+      "title_zh": "1922年拉脱维亚宪法",
+      "title_orig": "Latvijas Republikas Satversme",
+      "kind": "formal",
+      "adopted": "1922-02-15",
+      "promulgated": null,
+      "effective": "1922-11-07",
+      "repealed": null,
+      "summary_zh": "拉脱维亚法规库写宪法由制宪会议1922年2月15日通过，1922年11月7日生效。战间期从11月7日起列。1940年8月5日里加点到的是苏联，不挂上去。打开的法规页没有印出战间期的废止日，这一段列到地图上拉脱维亚这一行结束。1990年5月4日的决定写恢复1922年宪法的效力，同时除列明的条文外暂停施行。1991年8月21日的宪法性法律写国家地位由1922年宪法确定。这两天里加点到的仍是苏联，不挂上去。1993年7月6日议会公告写宪法全文生效。地图从1991年9月6日起已是拉脱维亚，全文生效以前不列整部宪法。从1993年7月6日起再列。",
+      "sources": [
+        {"label": "拉脱维亚法规库：1922年宪法，1922年2月15日通过，1922年11月7日生效", "url": "https://likumi.lv/ta/id/57980-latvijas-republikas-satversme"},
+        {"label": "拉脱维亚法规库：1990年5月4日决定，恢复宪法效力并暂停大部分条文", "url": "https://likumi.lv/ta/id/75539"},
+        {"label": "拉脱维亚法规库：1991年8月21日宪法性法律", "url": "https://likumi.lv/ta/id/69512-par-latvijas-republikas-valstisko-statusu"},
+        {"label": "拉脱维亚法规库：1993年7月6日议会公告，宪法全文生效", "url": "https://likumi.lv/ta/id/286979-saeimas-pazinojums"}
+      ],
+      "spans": [
+        {"qid": "Q211", "from": "1922-11-07", "until": "1940-08-05"},
+        {"qid": "Q211", "from": "1993-07-06", "until": null}
+      ]
+    },
+    {
+      "id": "me_2007",
+      "title_zh": "2007年黑山宪法",
+      "title_orig": "Ustav Crne Gore",
+      "kind": "formal",
+      "adopted": "2007-10-19",
+      "promulgated": "2007-10-22",
+      "effective": "2007-10-22",
+      "repealed": null,
+      "summary_zh": "黑山议会所收公布决定写：制宪议会2007年10月22日公布宪法，宪法是2007年10月19日通过的。官方公报登记页写第1/2007号，公布日2007年10月25日，生效日2007年10月22日。第158条写实施宪法的宪法性法律与宪法同时公布并生效，条文没有另印日历日。从公报登记页写明的2007年10月22日起列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "黑山议会：2007年10月22日公布决定", "url": "https://apisindikat.skupstina.me/api/importantDocuments/3601629a-7387-4bb5-baa0-3bcf88562529/download/"},
+        {"label": "黑山官方公报登记页：公布日2007年10月25日，生效日2007年10月22日", "url": "https://www.sluzbenilist.me/propisi/297951"}
+      ],
+      "spans": [{"qid": "Q236", "from": "2007-10-22", "until": null}]
+    },
+    {
+      "id": "al_1998",
+      "title_zh": "1998年阿尔巴尼亚宪法",
+      "title_orig": "Kushtetuta e Republikës së Shqipërisë",
+      "kind": "formal",
+      "adopted": "1998-10-21",
+      "promulgated": "1998-11-28",
+      "effective": "1998-11-28",
+      "repealed": null,
+      "summary_zh": "阿尔巴尼亚官方出版中心的2016年宪法册写：第8417号法律，1998年10月21日通过；1998年11月22日公民投票通过；总统第2260号令，1998年11月28日公布。第183条写「这部宪法自共和国总统公布时生效」。议会历史页和宪法法院历史页都写1998年11月28日生效。从这一天列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "阿尔巴尼亚官方出版中心2016年宪法册：第183条，1998年11月28日公布", "url": "http://www.instat.gov.al/media/3922/kushtetuta-1.pdf"},
+        {"label": "阿尔巴尼亚议会历史页：1998年11月28日生效", "url": "https://parlament.al/Kuvendi/Historiku"},
+        {"label": "阿尔巴尼亚宪法法院历史页：1998年11月28日生效", "url": "https://www.gjk.gov.al/web/Historiku_97_1.php"}
+      ],
+      "spans": [{"qid": "Q222", "from": "1998-11-28", "until": null}]
+    },
+    {
+      "id": "mk_1991",
+      "title_zh": "1991年北马其顿宪法",
+      "title_orig": "Устав на Република Македонија",
+      "kind": "formal",
+      "adopted": "1991-11-17",
+      "promulgated": "1991-11-17",
+      "effective": "1991-11-17",
+      "repealed": null,
+      "summary_zh": "北马其顿议会所收公布决定写：议会1991年11月17日通过并公布宪法。第134条写「这部宪法自议会公布之日起生效」。议会英译本注写官方公报1991年第52期，1991年11月22日。公布日和公报日都记下。1991年11月17日至19日，斯科普里点到的仍是南斯拉夫，不挂上去。地图从1991年11月20日起才是北马其顿编号，本条从这一天列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "北马其顿议会：1991年11月17日公布决定和宪法第134条", "url": "https://www.sobranie.mk/content/Odluki%20USTAV/Odluka%20za%20proglasuvanje%20na%20Ustavot%20na%20RM.pdf"},
+        {"label": "北马其顿议会英译本注：官方公报1991年第52期，1991年11月22日", "url": "https://www.sobranie.mk/content/EN%20DOKUMENTI/USTAVen.pdf"}
+      ],
+      "spans": [{"qid": "Q221", "from": "1991-11-20", "until": null}]
+    },
+    {
+      "id": "ba_1995",
+      "title_zh": "1995年波斯尼亚和黑塞哥维那宪法",
+      "title_orig": "Ustav Bosne i Hercegovine",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1995-12-14",
+      "effective": "1995-12-14",
+      "repealed": null,
+      "summary_zh": "高级代表办公室所载代顿总框架协定写：1995年11月21日在代顿草签，1995年12月14日在巴黎签署，协定自签署时生效。附件四是这部宪法。宪法法院所收文本第十二条写：宪法自总框架协定签署时生效，作为修正并取代波斯尼亚和黑塞哥维那共和国宪法的宪法性文件。从1995年12月14日起列。",
+      "sources": [
+        {"label": "高级代表办公室：总框架协定1995年12月14日在巴黎签署，自签署时生效", "url": "https://www.ohr.int/dayton-peace-agreement/"},
+        {"label": "波黑宪法法院：宪法第十二条，自总框架协定签署时生效", "url": "https://www.ustavnisud.ba/public/down/USTAV_BOSNE_I_HERCEGOVINE_bos.pdf"}
+      ],
+      "spans": [{"qid": "Q225", "from": "1995-12-14", "until": null}]
+    },
+    {
+      "id": "se_ygl_1991",
+      "title_zh": "1991年表达自由基本法",
+      "title_orig": "Yttrandefrihetsgrundlag (1991:1469)",
+      "kind": "basic_law",
+      "adopted": null,
+      "promulgated": "1991-11-14",
+      "effective": "1992-01-01",
+      "repealed": null,
+      "summary_zh": "瑞典议会文本库写表达自由基本法第1991:1469号，签发日1991年11月14日。过渡条款写「这部基本法于1992年1月1日生效」。议会2023年基本法册写瑞典有四部基本法：政府组织法、王位继承法、出版自由法和表达自由基本法。政府组织法已经另列。出版自由法的议会册只写1949年通过、1950年生效，没有印出月日，这一批不列。王位继承法的施行日这一批没有打开。",
+      "sources": [
+        {"label": "瑞典议会文本库：表达自由基本法1991:1469，1992年1月1日生效", "url": "https://data.riksdagen.se/dokument/sfs-1991-1469.text"},
+        {"label": "瑞典议会2023年基本法册：四部基本法", "url": "https://www.riksdagen.se/globalassets/03.-dokument-och-lagar/bestall-och-ladda-ner/informationsmaterial-och-bocker/sveriges-grundlagar-och-riksdagsordningen-2023.pdf"}
+      ],
+      "spans": [{"qid": "Q34", "from": "1992-01-01", "until": null}]
     }
   ],
   "gaps": [
@@ -764,6 +1904,144 @@
       "from": "1945-05-08",
       "until": "1949-10-07",
       "note": "已核对：苏联占领区不是联邦共和国，也不提前使用东德1949年10月7日的宪法。"
+    },
+    {
+      "qids": ["Q708865", "Q696242", "Q704714"],
+      "from": null,
+      "until": null,
+      "note": "已核对：这是日本扶植的政权。不套中华民国的约法或宪法。它们自己的组织法本批没有打开。"
+    },
+    {
+      "qids": ["Q96"],
+      "from": null,
+      "until": "1917-02-05",
+      "note": "已核对：1917年2月5日以前的墨西哥宪法本批没有打开。不把1917年文本提前列入。"
+    },
+    {
+      "qids": ["Q884"],
+      "from": "1948-08-15",
+      "until": "1988-02-25",
+      "note": "已核对：1948年宪法和此后、1987年全部修订以前的文本本批没有打开。1988年2月25日以前不列现行宪法。"
+    },
+    {
+      "qids": ["Q28513"],
+      "from": null,
+      "until": null,
+      "note": "已核对：奥地利法律信息系统有《1867年12月21日关于一般公民权利的国家基本法》，帝国法律公报第142号，决议日1867年12月21日，公布日1867年12月22日，生效日字段1867年12月23日。题名写明只适用于在帝国议会有代表的各王国和地区，不是匈牙利的法律，也不是十二月宪法的全部。这张图的奥匈帝国没有拆开，不把这部法律铺到整个帝国上。"
+    },
+    {
+      "qids": ["Q518101", "Q176495"],
+      "from": null,
+      "until": "1920-11-10",
+      "note": "已核对：1920年联邦宪法从1920年11月10日起另列。这一天以前不列。不把1945年12月19日以后采用的文本提前套到这里。"
+    },
+    {
+      "qids": ["Q596239"],
+      "from": "1945-04-27",
+      "until": "1945-12-19",
+      "note": "已核对：法律信息系统写明5月1日是否重新生效仍有争议，记录上采用的完全生效日是1945年12月19日。这一天以前不列联邦宪法。"
+    },
+    {
+      "qids": ["Q27306"],
+      "from": null,
+      "until": "1850-01-31",
+      "note": "已核对：1848年12月5日的文本只在1850年钦定宪法的前言里被提到，本批没有单列。"
+    },
+    {
+      "qids": ["Q43287"],
+      "from": null,
+      "until": "1871-04-16",
+      "note": "已核对：北德意志邦联宪法本批没有打开。1871年4月16日以前不列帝国宪法。"
+    },
+    {
+      "qids": ["Q34"],
+      "from": null,
+      "until": "1809-06-06",
+      "note": "已核对：议会出版物把1809年政府组织法的日期写成1809年6月6日。这一天以前不列。"
+    },
+    {
+      "qids": ["Q31"],
+      "from": null,
+      "until": "1831-02-07",
+      "note": "已核对：比利时司法部Justel把1831年宪法的公布日写成1831年2月7日，生效栏写未定。公布日以前不列。"
+    },
+    {
+      "qids": ["Q408"],
+      "from": null,
+      "until": null,
+      "note": "已核对：澳大利亚联邦立法登记册把《澳大利亚联邦宪法法》的制定日标为1900年7月9日，并标为现行。同一登记把“在行”的起始写成1900年1月1日，早于制定日，本批不采用。指定生效日的公告本批没有打开，所以不写1901年1月1日。"
+    },
+    {
+      "qids": ["Q39"],
+      "from": null,
+      "until": "1848-09-12",
+      "note": "已核对：联邦公报题名日期是1848年9月12日。这一天以前不列1848年宪法，也不把1874年文本提前列入。"
+    },
+    {
+      "qids": ["Q35"],
+      "from": null,
+      "until": "1849-06-05",
+      "note": "已核对：皇家图书馆1883年版封面印1849年6月5日。这一天以前不列。1953年文本不提前列入。"
+    },
+    {
+      "qids": ["Q35"],
+      "from": "1866-07-28",
+      "until": "1953-06-05",
+      "note": "已核对：1849年宪法列到皇家图书馆书目里1866年7月28日的修订本题名为止。1915年6月5日的宪法只在1953年文本的引语里出现，正文没有打开，这一段不单列。1953年6月5日以前不把1953年文本提前列入。"
+    },
+    {
+      "qids": ["Q774783"],
+      "from": null,
+      "until": "1815-08-24",
+      "note": "已核对：皇家图书馆Delpher所收1814年政府公报第45号，写1814年3月30日在阿姆斯特丹宣誓就职，并说将着手施行宪法。这一页没有印出宪法本文，也没有印出3月29日。不把3月29日写成已核日期。"
+    },
+    {
+      "qids": ["Q1709185"],
+      "from": null,
+      "until": null,
+      "note": "已核对：1812年3月19日的加的斯宪法不套到约瑟夫·波拿巴治下的西班牙。地图上这一天的马德里和加的斯都是这个政权。"
+    },
+    {
+      "qids": ["Q1044536"],
+      "from": null,
+      "until": "1876-06-30",
+      "note": "已核对：1876年宪法PDF的落款是1876年6月30日。这一天以前不列。"
+    },
+    {
+      "qids": ["Q1044536"],
+      "from": "1924-01-01",
+      "until": null,
+      "note": "已核对：众议院目录只写1876年宪法有效至1923年，没有月日。1924年1月1日起不再列，这一界是大致的年界。"
+    },
+    {
+      "qids": ["Q664"],
+      "from": null,
+      "until": "1987-01-01",
+      "note": "已核对：英国法令库《1852年新西兰宪法法》法题下印的御准日是1852年6月30日。同法写明由总督在新西兰公告之日起生效，公告日没有印出，本批不写生效日。1986年宪法法从1987年1月1日起另列。"
+    },
+    {
+      "qids": ["Q869"],
+      "from": null,
+      "until": "2014-07-22",
+      "note": "已核对：2014年7月22日以前的泰国宪法，包括1932年的文本，本批没有打开。"
+    },
+    {
+      "qids": ["Q1775277"],
+      "from": "1947-08-15",
+      "until": "1950-01-26",
+      "note": "已核对：印度宪法第394条把开始施行日定为1950年1月26日。这一天以前的印度联邦不提前列整部宪法。"
+    },
+    {
+      "qids": ["Q36"],
+      "from": "1989-12-31",
+      "until": "1997-10-17",
+      "note": "已核对：1997年宪法的生效日是10月17日。这一天以前第三共和国沿用的1952年宪法和1992年小宪法本批没有打开。"
+    },
+    {
+      "qids": ["Q211"],
+      "from": "1991-09-06",
+      "until": "1993-07-06",
+      "note": "已核对：1990年5月4日的决定恢复1922年宪法的效力，同时除列明条文外暂停施行。1993年7月6日议会公告写宪法全文生效。这一段不列整部宪法。"
     }
   ]
 }
