@@ -6704,6 +6704,352 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tanganyika",
+      "name_zh": "坦噶尼喀",
+      "geom": null,
+      "precision_zh": "坦噶尼喀不是今天的坦桑尼亚，桑给巴尔不在这一层。界线没有收进几何。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1922-07-20",
+          "text": "国际联盟 1945 年的说明写：坦噶尼喀委任统治 1922-07-20 由行政院确认并生效。不画。",
+          "sources": [
+            "https://deriv.nls.uk/dcn23/1943/8912/194389125.23.pdf"
+          ],
+          "until": "1946-12-13",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1946-12-13",
+          "text": "联合国图书馆目录写：托管协定由大会 1946-12-13 第 63 号决议核准。不画。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/tanganyika"
+          ],
+          "until": "1961-12-09",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1961-12-09",
+          "text": "第 1642 号决议写：托管协定在坦噶尼喀 1961-12-09 独立时停止生效。不画。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1961/en/7141"
+          ],
+          "party": {
+            "qid": "Q924",
+            "zh": "坦桑尼亚"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1961-04-21",
+          "text": "第 1609 号决议曾按当时的协议写独立日是 1961-12-28。这一天后来被提前。本层从较早决议日起只记录当时的协议，不把 12 月 28 日写成已经独立。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1961/en/7141"
+          ],
+          "until": "1961-11-06"
+        },
+        {
+          "role": "recognition",
+          "from": "1961-11-06",
+          "text": "第 1642（XVI）号决议 1961-11-06 通过，写明独立日提前到 1961-12-09。通过日不是独立日。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1961/en/7141"
+          ],
+          "until": "1961-12-09"
+        },
+        {
+          "role": "recognition",
+          "from": "1961-12-09",
+          "text": "独立日起托管终止。加入联合国是后来的事，这份决议没有把独立日写成加入日。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1961/en/7141"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruanda_urundi",
+      "name_zh": "卢安达—乌隆迪",
+      "geom": null,
+      "precision_zh": "托管领土后来分成卢旺达和布隆迪。今天的两国国界不能回贴。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1922-07-20",
+          "text": "国际联盟 1945 年的说明写：卢安达—乌隆迪委任统治 1922-07-20 确认并生效，由比利时管理。不画。",
+          "sources": [
+            "https://deriv.nls.uk/dcn23/1943/8912/194389125.23.pdf"
+          ],
+          "until": "1946-12-13",
+          "party": {
+            "qid": "Q31",
+            "zh": "比利时"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1946-12-13",
+          "text": "托管协定由大会 1946-12-13 核准。不画。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1962/en/10174"
+          ],
+          "until": "1962-07-01",
+          "party": {
+            "qid": "Q31",
+            "zh": "比利时"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1962-07-01",
+          "text": "第 1746 号决议写：1962-07-01 终止托管，卢旺达和布隆迪成为两个独立国家。比利时军队撤完的期限是 1962-08-01，不是独立日。不画。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1962/en/10174"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1962-06-27",
+          "text": "第 1746（XVI）号决议 1962-06-27 通过。通过日不是独立日。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1962/en/10174"
+          ],
+          "until": "1962-07-01"
+        },
+        {
+          "role": "recognition",
+          "from": "1962-07-01",
+          "text": "独立日起托管终止。决议要求比利时军队在 1962-08-01 以前撤完。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1962/en/10174"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "western_samoa",
+      "name_zh": "西萨摩亚",
+      "geom": null,
+      "precision_zh": "西萨摩亚不是今天萨摩亚的全部称呼变化所能代替的历史界线。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1920-12-17",
+          "text": "国际联盟 1945 年的说明写：西萨摩亚委任统治 1920-12-17 由行政院确认，交新西兰。不画。",
+          "sources": [
+            "https://deriv.nls.uk/dcn23/1943/8912/194389125.23.pdf"
+          ],
+          "until": "1946-12-13",
+          "party": {
+            "qid": "Q664",
+            "zh": "新西兰"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1946-12-13",
+          "text": "第 1626 号决议写：西萨摩亚托管协定由大会 1946-12-13 核准。不画。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1961/en/10176"
+          ],
+          "until": "1962-01-01",
+          "party": {
+            "qid": "Q664",
+            "zh": "新西兰"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1962-01-01",
+          "text": "第 1626 号决议写：托管协定在西萨摩亚 1962-01-01 独立时停止生效。不画。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1961/en/10176"
+          ],
+          "party": {
+            "qid": "Q683",
+            "zh": "西萨摩亚"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1961-10-18",
+          "text": "第 1626（XVI）号决议 1961-10-18 通过，并认可 1961-05-09 公民投票。通过日不是独立日。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1961/en/10176"
+          ],
+          "until": "1962-01-01"
+        },
+        {
+          "role": "recognition",
+          "from": "1962-01-01",
+          "text": "独立日起托管终止。决议只表示希望西萨摩亚愿意时加入联合国，没有把独立日写成加入日。",
+          "sources": [
+            "https://www.refworld.org/legal/resolution/unga/1961/en/10176",
+            "https://research.un.org/en/docs/tc/westernsamoa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new_guinea_trust",
+      "name_zh": "新几内亚托管领土",
+      "geom": null,
+      "precision_zh": "托管范围是新几内亚领土，不包括当时的巴布亚。今天的巴布亚新几内亚国界不能回贴。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1920-12-17",
+          "text": "国际联盟 1945 年的说明写：新几内亚委任统治 1920-12-17 确认，交澳大利亚。不画。",
+          "sources": [
+            "https://deriv.nls.uk/dcn23/1943/8912/194389125.23.pdf"
+          ],
+          "until": "1946-12-13",
+          "party": {
+            "qid": "Q408",
+            "zh": "澳大利亚"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1946-12-13",
+          "text": "联合国图书馆目录写：托管协定由大会 1946-12-13 第 63 号决议核准。不画。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/newguinea"
+          ],
+          "until": "1975-09-16",
+          "party": {
+            "qid": "Q408",
+            "zh": "澳大利亚"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1975-09-16",
+          "text": "联合国 1975 年年鉴写：澳大利亚 1975-06-19 通知秘书长，巴布亚新几内亚 1975-09-16 独立，新几内亚托管协定当天停止生效。托管领土与巴布亚合并成巴布亚新几内亚。不画。",
+          "sources": [
+            "https://cdn.un.org/unyearbook/yun/pdf/1975/1975_759.pdf",
+            "https://research.un.org/en/docs/tc/newguinea"
+          ],
+          "party": {
+            "qid": "Q691",
+            "zh": "巴布亚新几内亚"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1974-12-13",
+          "text": "第 3284（XXIX）号决议 1974-12-13 通过，写明独立之日托管协定停止生效。通过日不是独立日。",
+          "sources": [
+            "https://research.un.org/en/docs/tc/newguinea"
+          ],
+          "until": "1975-09-16"
+        },
+        {
+          "role": "recognition",
+          "from": "1975-09-16",
+          "text": "独立日起托管终止。巴布亚原来不是这块托管领土。",
+          "sources": [
+            "https://cdn.un.org/unyearbook/yun/pdf/1975/1975_759.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syria_lebanon_mandate",
+      "name_zh": "叙利亚与黎巴嫩委任统治",
+      "geom": null,
+      "precision_zh": "委任统治包括后来分开的叙利亚和黎巴嫩。今天的两国国界，以及亚历山大勒塔后来的变动，都不能回贴。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1923-09-29",
+          "text": "行政院 1923-09-29 会议记录写：叙利亚委任统治与巴勒斯坦委任统治同时生效。管理国是法国。不画。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-204395/"
+          ],
+          "until": "1945-10-24",
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1923-09-29",
+          "text": "生效日按行政院记录。批准条款的日子这份记录没有另写，标待考。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-204395/"
+          ],
+          "until": "1945-10-24"
+        },
+        {
+          "role": "recognition",
+          "from": "1945-10-24",
+          "text": "联合国会员名单写：叙利亚和黎巴嫩自 1945-10-24 起是创始会员。这一天是联合国会员资格的开始，不是国联文件里写出的委任统治终止日。",
+          "sources": [
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "until": "1946-04-18"
+        },
+        {
+          "role": "recognition",
+          "from": "1946-04-18",
+          "text": "联合国秘书处目录所列国联大会 1946-04-18 关于委任统治的决议，欢迎叙利亚和黎巴嫩的委任地位已经终止。决议没有写出终止的具体日子。终止日标待考，不在 1945-10-24 和 1946-04-18 之间选一个。不画。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-179778/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iraq_mandate",
+      "name_zh": "伊拉克委任统治",
+      "geom": null,
+      "precision_zh": "伊拉克委任统治没有单独的委任状。今天的伊拉克国界不能回贴。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1932-10-03",
+          "text": "国联大会 1932-10-03 会议记录写：伊拉克加入国联，终止委任统治的最后一个条件已经完成。不画。",
+          "sources": [
+            "https://www.lawandisrael.org/wp-content/uploads/History/Palestine-Mandate/Termination-of-non-Pal-Mandates/League-Assembly-Admission-of-Iraq.pdf"
+          ],
+          "party": {
+            "qid": "Q796",
+            "zh": "伊拉克"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1932-10-03",
+          "text": "国际联盟 1945 年的说明写：伊拉克委任统治在 1932 年终止，而且没有单独的委任状，条件写在条约里。委任统治的开始日这份说明没有写成某一天，标待考。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-176218/",
+            "https://www.lawandisrael.org/wp-content/uploads/History/Palestine-Mandate/Termination-of-non-Pal-Mandates/League-Assembly-Admission-of-Iraq.pdf"
+          ],
+          "until": "1946-04-09"
+        },
+        {
+          "role": "recognition",
+          "from": "1946-04-09",
+          "text": "英国代表在国联最后一次大会上说伊拉克在 1923 年独立。这与 1932 年大会记录和 1945 年说明不一致。两说都记下，不选边。1932-10-03 仍按大会记录写成加入国联并完成终止条件的日子。",
+          "sources": [
+            "https://www.lawandisrael.org/wp-content/uploads/History/Palestine-Mandate/Termination-of-non-Pal-Mandates/League-Assembly-Admission-of-Iraq.pdf",
+            "https://www.un.org/unispal/document/auto-insert-176218/",
+            "https://www.aalco.int/9thsession/Part%2018.pdf"
+          ]
+        }
+      ]
     }
   ]
 }
