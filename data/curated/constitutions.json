@@ -1791,6 +1791,87 @@
         {"qid": "Q211", "from": "1922-11-07", "until": "1940-08-05"},
         {"qid": "Q211", "from": "1993-07-06", "until": null}
       ]
+    },
+    {
+      "id": "me_2007",
+      "title_zh": "2007年黑山宪法",
+      "title_orig": "Ustav Crne Gore",
+      "kind": "formal",
+      "adopted": "2007-10-19",
+      "promulgated": "2007-10-22",
+      "effective": "2007-10-22",
+      "repealed": null,
+      "summary_zh": "黑山议会所收公布决定写：制宪议会2007年10月22日公布宪法，宪法是2007年10月19日通过的。官方公报登记页写第1/2007号，公布日2007年10月25日，生效日2007年10月22日。第158条写实施宪法的宪法性法律与宪法同时公布并生效，条文没有另印日历日。从公报登记页写明的2007年10月22日起列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "黑山议会：2007年10月22日公布决定", "url": "https://apisindikat.skupstina.me/api/importantDocuments/3601629a-7387-4bb5-baa0-3bcf88562529/download/"},
+        {"label": "黑山官方公报登记页：公布日2007年10月25日，生效日2007年10月22日", "url": "https://www.sluzbenilist.me/propisi/297951"}
+      ],
+      "spans": [{"qid": "Q236", "from": "2007-10-22", "until": null}]
+    },
+    {
+      "id": "al_1998",
+      "title_zh": "1998年阿尔巴尼亚宪法",
+      "title_orig": "Kushtetuta e Republikës së Shqipërisë",
+      "kind": "formal",
+      "adopted": "1998-10-21",
+      "promulgated": "1998-11-28",
+      "effective": "1998-11-28",
+      "repealed": null,
+      "summary_zh": "阿尔巴尼亚官方出版中心的2016年宪法册写：第8417号法律，1998年10月21日通过；1998年11月22日公民投票通过；总统第2260号令，1998年11月28日公布。第183条写「这部宪法自共和国总统公布时生效」。议会历史页和宪法法院历史页都写1998年11月28日生效。从这一天列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "阿尔巴尼亚官方出版中心2016年宪法册：第183条，1998年11月28日公布", "url": "http://www.instat.gov.al/media/3922/kushtetuta-1.pdf"},
+        {"label": "阿尔巴尼亚议会历史页：1998年11月28日生效", "url": "https://parlament.al/Kuvendi/Historiku"},
+        {"label": "阿尔巴尼亚宪法法院历史页：1998年11月28日生效", "url": "https://www.gjk.gov.al/web/Historiku_97_1.php"}
+      ],
+      "spans": [{"qid": "Q222", "from": "1998-11-28", "until": null}]
+    },
+    {
+      "id": "mk_1991",
+      "title_zh": "1991年北马其顿宪法",
+      "title_orig": "Устав на Република Македонија",
+      "kind": "formal",
+      "adopted": "1991-11-17",
+      "promulgated": "1991-11-17",
+      "effective": "1991-11-17",
+      "repealed": null,
+      "summary_zh": "北马其顿议会所收公布决定写：议会1991年11月17日通过并公布宪法。第134条写「这部宪法自议会公布之日起生效」。议会英译本注写官方公报1991年第52期，1991年11月22日。公布日和公报日都记下。1991年11月17日至19日，斯科普里点到的仍是南斯拉夫，不挂上去。地图从1991年11月20日起才是北马其顿编号，本条从这一天列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "北马其顿议会：1991年11月17日公布决定和宪法第134条", "url": "https://www.sobranie.mk/content/Odluki%20USTAV/Odluka%20za%20proglasuvanje%20na%20Ustavot%20na%20RM.pdf"},
+        {"label": "北马其顿议会英译本注：官方公报1991年第52期，1991年11月22日", "url": "https://www.sobranie.mk/content/EN%20DOKUMENTI/USTAVen.pdf"}
+      ],
+      "spans": [{"qid": "Q221", "from": "1991-11-20", "until": null}]
+    },
+    {
+      "id": "ba_1995",
+      "title_zh": "1995年波斯尼亚和黑塞哥维那宪法",
+      "title_orig": "Ustav Bosne i Hercegovine",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1995-12-14",
+      "effective": "1995-12-14",
+      "repealed": null,
+      "summary_zh": "高级代表办公室所载代顿总框架协定写：1995年11月21日在代顿草签，1995年12月14日在巴黎签署，协定自签署时生效。附件四是这部宪法。宪法法院所收文本第十二条写：宪法自总框架协定签署时生效，作为修正并取代波斯尼亚和黑塞哥维那共和国宪法的宪法性文件。从1995年12月14日起列。",
+      "sources": [
+        {"label": "高级代表办公室：总框架协定1995年12月14日在巴黎签署，自签署时生效", "url": "https://www.ohr.int/dayton-peace-agreement/"},
+        {"label": "波黑宪法法院：宪法第十二条，自总框架协定签署时生效", "url": "https://www.ustavnisud.ba/public/down/USTAV_BOSNE_I_HERCEGOVINE_bos.pdf"}
+      ],
+      "spans": [{"qid": "Q225", "from": "1995-12-14", "until": null}]
+    },
+    {
+      "id": "se_ygl_1991",
+      "title_zh": "1991年表达自由基本法",
+      "title_orig": "Yttrandefrihetsgrundlag (1991:1469)",
+      "kind": "basic_law",
+      "adopted": null,
+      "promulgated": "1991-11-14",
+      "effective": "1992-01-01",
+      "repealed": null,
+      "summary_zh": "瑞典议会文本库写表达自由基本法第1991:1469号，签发日1991年11月14日。过渡条款写「这部基本法于1992年1月1日生效」。议会2023年基本法册写瑞典有四部基本法：政府组织法、王位继承法、出版自由法和表达自由基本法。政府组织法已经另列。出版自由法的议会册只写1949年通过、1950年生效，没有印出月日，这一批不列。王位继承法的施行日这一批没有打开。",
+      "sources": [
+        {"label": "瑞典议会文本库：表达自由基本法1991:1469，1992年1月1日生效", "url": "https://data.riksdagen.se/dokument/sfs-1991-1469.text"},
+        {"label": "瑞典议会2023年基本法册：四部基本法", "url": "https://www.riksdagen.se/globalassets/03.-dokument-och-lagar/bestall-och-ladda-ner/informationsmaterial-och-bocker/sveriges-grundlagar-och-riksdagsordningen-2023.pdf"}
+      ],
+      "spans": [{"qid": "Q34", "from": "1992-01-01", "until": null}]
     }
   ],
   "gaps": [
