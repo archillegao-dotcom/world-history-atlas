@@ -7152,7 +7152,6 @@
      "mcgd:s1139",
      "mcgd:s1141",
      "mcgd:s1145",
-     "mcgd:s115",
      "mcgd:s1171",
      "mcgd:s1173",
      "mcgd:s1175",
@@ -7186,7 +7185,6 @@
      "mcgd:s1828",
      "mcgd:s1839",
      "mcgd:s1859",
-     "mcgd:s1868",
      "mcgd:s1872",
      "mcgd:s1925",
      "mcgd:s1926",
@@ -7243,7 +7241,6 @@
      "mcgd:s387",
      "mcgd:s388",
      "mcgd:s389",
-     "mcgd:s390",
      "mcgd:s391",
      "mcgd:s392",
      "mcgd:s395",
@@ -7773,7 +7770,6 @@
      "mcgd:s1139",
      "mcgd:s1141",
      "mcgd:s1145",
-     "mcgd:s115",
      "mcgd:s117",
      "mcgd:s1171",
      "mcgd:s1173",
@@ -7814,7 +7810,6 @@
      "mcgd:s1864",
      "mcgd:s1865",
      "mcgd:s1866",
-     "mcgd:s1868",
      "mcgd:s1872",
      "mcgd:s1875",
      "mcgd:s1925",
@@ -7880,7 +7875,6 @@
      "mcgd:s387",
      "mcgd:s388",
      "mcgd:s389",
-     "mcgd:s390",
      "mcgd:s391",
      "mcgd:s392",
      "mcgd:s395",
@@ -8413,7 +8407,6 @@
      "mcgd:s1139",
      "mcgd:s1141",
      "mcgd:s1145",
-     "mcgd:s115",
      "mcgd:s117",
      "mcgd:s1171",
      "mcgd:s1173",
@@ -8454,7 +8447,6 @@
      "mcgd:s1864",
      "mcgd:s1865",
      "mcgd:s1866",
-     "mcgd:s1868",
      "mcgd:s1872",
      "mcgd:s1875",
      "mcgd:s1925",
@@ -8521,7 +8513,6 @@
      "mcgd:s387",
      "mcgd:s388",
      "mcgd:s389",
-     "mcgd:s390",
      "mcgd:s391",
      "mcgd:s392",
      "mcgd:s395",
@@ -9063,7 +9054,6 @@
      "mcgd:s1139",
      "mcgd:s1141",
      "mcgd:s1145",
-     "mcgd:s115",
      "mcgd:s117",
      "mcgd:s1171",
      "mcgd:s1173",
@@ -9104,7 +9094,6 @@
      "mcgd:s1864",
      "mcgd:s1865",
      "mcgd:s1866",
-     "mcgd:s1868",
      "mcgd:s1872",
      "mcgd:s1875",
      "mcgd:s1925",
@@ -9171,7 +9160,6 @@
      "mcgd:s387",
      "mcgd:s388",
      "mcgd:s389",
-     "mcgd:s390",
      "mcgd:s391",
      "mcgd:s392",
      "mcgd:s395",
@@ -12783,9 +12771,87 @@
    },
    "approx": true,
    "note": "罗山县域。已核對《中華民國史事紀要》民國三十一年四月至六月，印页五四六（PDF 第554页），页眉五月二十八日，追述十七日晨分路向罗山围击，一举攻抵城关，残敌突围西窜，该城完全克复。县在汪精卫政权大块里，收到一九四二年五月十七日。一九三八年九月那一格仍收到十月二十五日。大致。县域为治所泰森多边形近似。",
-   "dates_note": "罗山收到 1942-05-17。已核對《中華民國史事紀要》民國三十一年四月至六月。追述见原文。",
+   "dates_note": "罗山收到 1942-05-17。已核對《中華民國史事紀要》。追述见原文。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13327.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1868_1943-01-09_商城",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（商城）",
+   "name_en": "汪精卫政权（商城）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1940-03-30",
+   "until": "1943-01-09",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1868"
+    ]
+   },
+   "approx": true,
+   "note": "商城县域。已核對《中華民國史事紀要》民國三十二年一月至六月，印页九八（PDF 第106页），页眉一月九日，写七日晚向商城反攻，激战至本日，城被克复，敌军窜向光山。印页一七二（PDF 第180页），页眉一月十二日，追述九日克商城。两处都是一月九日。县在汪精卫政权大块里，收到一九四三年一月九日。失陷日没有锁，不另起一格。大致。县域为治所泰森多边形近似。",
+   "dates_note": "商城收到 1943-01-09。已核對《中華民國史事紀要》。追述见原文。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13331.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s115_1943-01-11_光山",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（光山）",
+   "name_en": "汪精卫政权（光山）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1940-03-30",
+   "until": "1943-01-11",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s115"
+    ]
+   },
+   "approx": true,
+   "note": "光山县域。已核對《中華民國史事紀要》民國三十二年一月至六月，印页一七二（PDF 第180页），页眉一月十二日，追述十一日克复光山，日军向罗山逃窜。县在汪精卫政权大块里，收到一九四三年一月十一日。失陷日没有锁，不另起一格。大致。县域为治所泰森多边形近似。",
+   "dates_note": "光山收到 1943-01-11。已核對《中華民國史事紀要》。追述见原文。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13331.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s390_1943-01-11_太湖",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（太湖）",
+   "name_en": "汪精卫政权（太湖）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1940-03-30",
+   "until": "1943-01-11",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s390"
+    ]
+   },
+   "approx": true,
+   "note": "太湖县域。已核對《中華民國史事紀要》民國三十二年一月至六月，印页一五四（PDF 第162页），页眉一月十一日，写本月二日由宿松侵入太湖，本日皖西国军克复太湖县。印页二〇一（PDF 第209页），页眉一月十五日，追述十二月二十六日连陷宿松、太湖、潜山，其后克复太湖、潜山，没有写克复日；又写元月二日再陷太湖。再陷与一月十一日页的本月二日一致。克复用一月十一日本日。一九三八年七月那一格仍收到八月二十七日。县在汪精卫政权大块里，收到一九四三年一月十一日。印页一七二写再陷太湖，没有日子，不另画。大致。县域为治所泰森多边形近似。",
+   "dates_note": "太湖收到 1943-01-11。已核對《中華民國史事紀要》。追述见原文。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13331.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   }
