@@ -1568,6 +1568,68 @@
         {"label": "希腊议会2004年宪法史书：1975年6月7日通过，6月11日生效", "url": "https://www.hellenicparliament.gr/UserFiles/8c3e9046-78fb-48f4-bd82-bbba28ca1ef5/SYNTAGMATA.PDF"}
       ],
       "spans": [{"qid": "Q41", "from": "1975-06-11", "until": null}]
+    },
+    {
+      "id": "cs_1920",
+      "title_zh": "1920年捷克斯洛伐克宪法",
+      "title_orig": "Ústavní listina Československé republiky",
+      "kind": "formal",
+      "adopted": "1920-02-29",
+      "promulgated": "1920-03-06",
+      "effective": "1920-03-06",
+      "repealed": null,
+      "summary_zh": "捷克众议院2020年公报写：1920年2月29日的施行法于1920年3月6日在法律汇编公布，宪法在这一天生效，1918年临时宪法同时失效。同一公报写宪法于1920年2月29日通过，总统马萨里克1920年3月5日签署。公报又写它在1948年5月被1948年5月9日的宪法取代。本条从1920年3月6日列到1948年5月9日。1948年宪法本文这一批没有打开。只挂在捷克斯洛伐克编号上。",
+      "sources": [
+        {"label": "捷克众议院2020年公报：1920年3月6日公布并生效", "url": "https://www.psp.cz/eknih/cdrom/pk/publikace/bulletin_01.pdf"},
+        {"label": "捷克众议院：1920年宪法文本", "url": "https://www.psp.cz/docs/texts/constitution_1920.html"}
+      ],
+      "spans": [{"qid": "Q33946", "from": "1920-03-06", "until": "1948-05-09"}]
+    },
+    {
+      "id": "cz_1993",
+      "title_zh": "1993年捷克宪法",
+      "title_orig": "Ústava České republiky",
+      "kind": "formal",
+      "adopted": "1992-12-16",
+      "promulgated": "1992-12-16",
+      "effective": "1993-01-01",
+      "repealed": null,
+      "summary_zh": "捷克众议院所载宪法性法律第1/1993号，日期1992年12月16日。末条写「这部宪法于1993年1月1日生效」。这一天布拉格点到的是捷克编号，从这一天列上。不挂到前一天仍在的捷克斯洛伐克编号上。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "捷克众议院：1993年宪法，1993年1月1日生效", "url": "https://www.psp.cz/docs/laws/constitution.html"}
+      ],
+      "spans": [{"qid": "Q213", "from": "1993-01-01", "until": null}]
+    },
+    {
+      "id": "hu_2011",
+      "title_zh": "2011年匈牙利基本法",
+      "title_orig": "Magyarország Alaptörvénye",
+      "kind": "basic_law",
+      "adopted": "2011-04-25",
+      "promulgated": "2011-04-25",
+      "effective": "2012-01-01",
+      "repealed": null,
+      "summary_zh": "匈牙利国家法规库所载基本法，日期2011年4月25日。结尾与杂项规定第1点写「匈牙利基本法于2012年1月1日生效」。从这一天列上。1949年第20号法律的原本生效日这一批没有打开，不把那一部提前列入。",
+      "sources": [
+        {"label": "匈牙利国家法规库：基本法，2012年1月1日生效", "url": "https://njt.hu/jogszabaly/2011-4301-02-00"}
+      ],
+      "spans": [{"qid": "Q28", "from": "2012-01-01", "until": null}]
+    },
+    {
+      "id": "bg_1991",
+      "title_zh": "1991年保加利亚宪法",
+      "title_orig": "Конституция на Република България",
+      "kind": "formal",
+      "adopted": "1991-07-12",
+      "promulgated": "1991-07-13",
+      "effective": "1991-07-13",
+      "repealed": null,
+      "summary_zh": "保加利亚国民议会所载宪法：国家公报1991年第56期，1991年7月13日公布，同日生效。过渡和最后条款第9条写，这部宪法自国民议会主席在国家公报公布之日起生效，并废止1971年5月18日通过的宪法。议会历史页写第七届大国民议会在1991年7月12日通过。从7月13日起列。后来的修正不是新的一部宪法。",
+      "sources": [
+        {"label": "保加利亚国民议会：1991年宪法，1991年7月13日公布并生效", "url": "https://www.parliament.bg/bg/const"},
+        {"label": "保加利亚国民议会历史页：1991年7月12日通过", "url": "https://www.parliament.bg/bg/15"}
+      ],
+      "spans": [{"qid": "Q219", "from": "1991-07-13", "until": null}]
     }
   ],
   "gaps": [
