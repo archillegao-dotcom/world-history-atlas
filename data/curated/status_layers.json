@@ -245,35 +245,93 @@
         {
           "role": "recognition",
           "from": "2008-08-26",
-          "text": "俄罗斯总统于 2008-08-26 签署法令承认阿布哈兹共和国独立。其他国家的承认名单随时间变化，本批不固化，标待考。",
-          "sources": ["https://www.mid.ru/print-country/?COUNTRY_CODE=ab&id=18852"]
+          "text": "俄罗斯总统令第 1260 号《关于承认阿布哈兹共和国》于 2008-08-26 签署，自签署当日起生效。南奥塞梯是另一份第 1261 号令。其他国家的承认名单随时间变化，本批不固化，标待考。",
+          "sources": [
+            "http://www.kremlin.ru/acts/bank/27957",
+            "https://www.mid.ru/print-country/?COUNTRY_CODE=ab&id=18852"
+          ]
         }
       ]
     },
     {
       "id": "south_ossetia",
       "name_zh": "南奥塞梯",
-      "geom": null,
-      "precision_zh": "没有可用轮廓，不画。不把北奥塞梯或什达-卡特利的行政界拿来代替。",
+      "geom": "south_ossetia",
+      "precision_zh": "虚线是 OpenStreetMap 关系 1152717（ODbL）的行政轮廓，约 3900 平方公里，与公开记载的面积同级。大致，不是 2008 年 8 月的逐日控制线。不是北奥塞梯，也不是什达-卡特利全省。不填实控。",
       "statements": [
         {
           "role": "control",
           "from": "2008-08",
-          "text": "2008 年 8 月战争之后的实际控制线没有收进几何，标待考，不画。8 月 1 日不是停火日。",
+          "text": "2008 年 8 月战争之后的逐日控制线仍待考。虚线只是今天的行政轮廓，不把它填成已经换手的实控。8 月 1 日不是停火日。",
           "sources": ["https://en.wikipedia.org/wiki/Russo-Georgian_War"]
         },
         {
           "role": "claim",
           "from": "2008-08",
           "party": {"qid": "Q230", "zh": "格鲁吉亚"},
-          "text": "格鲁吉亚主张主权。范围待考。",
-          "sources": ["https://en.wikipedia.org/wiki/Russo-Georgian_War"]
+          "draw": "dash",
+          "label": "格鲁吉亚声索，大致，不是逐日控制线",
+          "text": "格鲁吉亚主张主权。虚线是约 3900 平方公里的行政轮廓，不是 8 月战争的逐日线。8 月 1 日不是停火日。",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Russo-Georgian_War",
+            "https://www.openstreetmap.org/relation/1152717",
+            "https://www.openstreetmap.org/copyright"
+          ]
         },
         {
           "role": "recognition",
           "from": "2008-08",
-          "text": "俄罗斯承认南奥塞梯的法令日不从阿布哈兹页面套用，标待考。其他国家的承认名单不固化。",
-          "sources": ["https://www.mid.ru/print-country/?COUNTRY_CODE=ab&id=18852"]
+          "until": "2008-08-26",
+          "text": "8 月 1 日不是法令日。南奥塞梯自己的总统令要到 8 月 26 日。这以前不写成已经承认。",
+          "sources": ["http://www.kremlin.ru/acts/bank/27958"]
+        },
+        {
+          "role": "recognition",
+          "from": "2008-08-26",
+          "text": "俄罗斯总统令第 1261 号《关于承认南奥塞梯共和国》于 2008-08-26 签署，自签署当日起生效。阿布哈兹是另一份第 1260 号令，不套用。其他国家不逐一写成完整名单，标待考。",
+          "sources": [
+            "http://www.kremlin.ru/acts/bank/27958",
+            "http://kremlin.ru/events/president/news/1223"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2008-09-05",
+          "text": "尼加拉瓜的承认法令按塔斯社记在 2008-09-05。9 月 3 日的集会宣布不写成法令。名单仍不完整，标待考。",
+          "sources": ["https://tass.com/world/1007058"]
+        },
+        {
+          "role": "recognition",
+          "from": "2009-09-10",
+          "text": "委内瑞拉于 2009-09-10 承认。这不是完整名单，标待考。",
+          "sources": ["https://tass.com/world/1007058"]
+        },
+        {
+          "role": "recognition",
+          "from": "2009-12-16",
+          "text": "瑙鲁于 2009-12-16 承认南奥塞梯。阿布哈兹是前一天，不混用。图瓦卢、瓦努阿图后来承认又撤销，撤销日没有打开原文，不写入已核实名单，标待考。",
+          "sources": [
+            "https://tass.com/world/1007058",
+            "https://en.wikipedia.org/wiki/International_recognition_of_Abkhazia_and_South_Ossetia"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2018-05-29",
+          "text": "叙利亚于 2018-05-29 承认。2024 年底叙利亚政府更迭以后是否撤销，没有核到文件，标待考。写明日期的联合国会员是俄罗斯、尼加拉瓜、委内瑞拉、瑙鲁、叙利亚。不是完整名单。",
+          "sources": [
+            "https://tass.com/world/1007058",
+            "https://en.wikipedia.org/wiki/International_recognition_of_Abkhazia_and_South_Ossetia"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "2026-07-21",
+          "text": "格鲁吉亚外交部称瑙鲁于 2026-07-21 撤销关系。瑙鲁自己的公报没有打开，不把这一天写成已经核实的撤销法令。俄罗斯第 1261 号令仍然有效。其余名单仍不完整，标待考。",
+          "sources": [
+            "http://www.kremlin.ru/acts/bank/27958",
+            "https://oc-media.org/nauru-revokes-recognition-of-abkhazia-and-south-ossetia/"
+          ]
         }
       ]
     },
