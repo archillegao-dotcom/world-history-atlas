@@ -5536,6 +5536,295 @@
           ]
         }
       ]
+    },
+    {
+      "id": "matthew_hunter",
+      "name_zh": "马修岛和亨特岛",
+      "geom": "matthew_hunter",
+      "precision_zh": "马修用新喀里多尼亚多边形里的那一块，亨特用微型岛。不是新喀里多尼亚全境。现代岸线。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2026-02-10",
+          "text": "法国答复写这两岛在法国主权之下，并挂在新喀里多尼亚。填色是这两块岸线。1980 年独立日不回贴。",
+          "sources": [
+            "https://questions.assemblee-nationale.fr/q17/17-11997QE.htm"
+          ],
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          },
+          "draw": "fill",
+          "label": "法国实控",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "2026-02-10",
+          "text": "法国主张这两岛的主权。答复写没有谈割让。",
+          "sources": [
+            "https://questions.assemblee-nationale.fr/q17/17-11997QE.htm"
+          ],
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "2026-02-10",
+          "text": "法国国民议会 2026-02-10 刊出的答复写：争议从瓦努阿图 1980 年独立时起。独立的具体日子这份答复没有写，标待考。海域界线不画。",
+          "sources": [
+            "https://questions.assemblee-nationale.fr/q17/17-11997QE.htm"
+          ],
+          "until": "2026-09-01"
+        },
+        {
+          "role": "claim",
+          "from": "2026-09-02",
+          "text": "瓦努阿图总理府 2026-09-02 的新闻稿写，这两岛属于瓦努阿图。虚线不是实控。",
+          "sources": [
+            "https://pmo.gov.vu/en/public-information/press-release/1168-vanuatu-takes-france-to-the-icj-over-sovereignty-of-umaenupne-matthew-and-umaeneg-leka-hunter-islands-and-maritime-boundary-delimitation.html"
+          ],
+          "party": {
+            "qid": "Q686",
+            "zh": "瓦努阿图"
+          },
+          "draw": "dash",
+          "label": "瓦努阿图声索，不是实控"
+        },
+        {
+          "role": "recognition",
+          "from": "2026-09-01",
+          "text": "国际法院 2026-09-01 新闻稿写：瓦努阿图前一日提交申请。法国尚未同意管辖以前，法院不采取诉讼步骤。没有判决。新闻稿自己写明不是正式文件。",
+          "sources": [
+            "https://icj-web.leman.un-icc.cloud/sites/default/files/press-releases/0/000-20260901-pre-01-00-en.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "navassa",
+      "name_zh": "纳瓦萨岛",
+      "geom": "navassa",
+      "precision_zh": "美国本土外小岛屿里这一块。现代岸线。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1946-10-04",
+          "text": "1946-10-04 美国代理国务卿指示：美国认为纳瓦萨在美国主权之下。填色是这岛。更早的占有日不回贴。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1946v11/d783"
+          ],
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          },
+          "draw": "fill",
+          "label": "美国实控",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "1946-10-04",
+          "text": "海地新宪法第 1 条把纳瓦萨写成海地领土。美国指示保留自己的权利。虚线不是实控。1932 年宪法里的主张不另画一个开始日。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1946v11/d783"
+          ],
+          "party": {
+            "qid": "Q790",
+            "zh": "海地"
+          },
+          "draw": "dash",
+          "label": "海地声索，不是实控"
+        },
+        {
+          "role": "recognition",
+          "from": "2026-03-31",
+          "text": "美国国务院 2026-03-31 的属地名单仍把纳瓦萨的主权记为美国，由华盛顿管理。这不是海地已经放弃主张。",
+          "sources": [
+            "https://www.state.gov/dependencies-and-areas-of-special-sovereignty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perejil",
+      "name_zh": "佩雷希尔岛",
+      "geom": "perejil",
+      "precision_zh": "西班牙多边形里这一小块。休达市界不在这里。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2002-07-20",
+          "text": "2002-07-20 美国国务卿鲍威尔的信写：双方同意恢复并维持 7 月以前的状况，撤出并保持没有军队、官员、哨所和旗帜。不把岛填成一方。7 月 11 日和 17 日的进驻日子这封信没有写，标待考。",
+          "sources": [
+            "https://2001-2009.state.gov/r/pa/prs/ps/2002/12032.htm"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2002-07-20",
+          "text": "西班牙和摩洛哥都保留对这岛地位的立场。信里写这些行动不妨害各自的立场。虚线不是实控。",
+          "sources": [
+            "https://2001-2009.state.gov/r/pa/prs/ps/2002/12032.htm"
+          ],
+          "party": {
+            "qid": "Q29",
+            "zh": "西班牙"
+          },
+          "draw": "dash",
+          "label": "双方保留立场，不是实控"
+        },
+        {
+          "role": "claim",
+          "from": "2002-07-20",
+          "text": "摩洛哥的立场同样被保留。不画成已经解决。",
+          "sources": [
+            "https://2001-2009.state.gov/r/pa/prs/ps/2002/12032.htm"
+          ],
+          "party": {
+            "qid": "Q1028",
+            "zh": "摩洛哥"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "2002-07-20",
+          "text": "信里写双方只通过和平手段解决分歧，并善意执行。这不是把主权判给一方。",
+          "sources": [
+            "https://2001-2009.state.gov/r/pa/prs/ps/2002/12032.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mont_blanc",
+      "name_zh": "勃朗峰顶",
+      "geom": null,
+      "precision_zh": "争议的是峰顶和巨人山口一带约三公里。没有这条线的轮廓，不画，也不用法意国界代替。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2021-05-06",
+          "text": "2021-05-06 法国外交部答复写：与意大利的边界大部分已经共同标定，但包括勃朗峰顶和巨人山口在内约三公里仍有争议。不画。",
+          "sources": [
+            "https://www.senat.fr/questions/base/2021/qSEQ210119889.html"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2021-05-06",
+          "text": "意大利对这一段的主张，答复里写成已经持续数十年。开始日答复没有写，标待考。不画。",
+          "sources": [
+            "https://www.senat.fr/questions/base/2021/qSEQ210119889.html"
+          ],
+          "party": {
+            "qid": "Q38",
+            "zh": "意大利"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "2021-05-06",
+          "text": "答复写双方可在 1983-05-26 协定设立的混合委员会里继续技术交换。没有把峰顶判给一方。瑞士地图的画法不在这份答复里。",
+          "sources": [
+            "https://www.senat.fr/questions/base/2021/qSEQ210119889.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isla_de_aves",
+      "name_zh": "鸟岛",
+      "geom": "isla_de_aves",
+      "precision_zh": "委内瑞拉多边形里这一小块。现代岸线，大致。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1865-06-30",
+          "text": "1865-06-30 仲裁把鸟岛的主权判给委内瑞拉。填色是这岛。更早的占有日不回贴。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXVIII/115-124.pdf"
+          ],
+          "party": {
+            "qid": "Q717",
+            "zh": "委内瑞拉"
+          },
+          "draw": "fill",
+          "label": "委内瑞拉实控",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "1865-06-30",
+          "text": "委内瑞拉的主权以裁决为准。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXVIII/115-124.pdf"
+          ],
+          "party": {
+            "qid": "Q717",
+            "zh": "委内瑞拉"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1865-06-30",
+          "text": "裁决处理的是荷兰与委内瑞拉之间的主权问题。多米尼克后来的主张，本层没有收到多米尼克官方文本，标待考，不画虚线。",
+          "sources": [
+            "https://legal.un.org/riaa/cases/vol_XXVIII/115-124.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "machias_seal",
+      "name_zh": "马奇亚斯海豹岛",
+      "geom": null,
+      "precision_zh": "没有对上的小岛轮廓。附近那块美国岸线不是这岛。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "2025-09-29",
+          "text": "美国国务院给国会的报告写：加拿大海岸警卫队仍派守塔人。报告没有把这写成主权已经解决。不画。",
+          "sources": [
+            "https://www.state.gov/wp-content/uploads/2026/01/2025_09_29_H20250001486_006866_Tab_1_Updated_Report_Text_Fisheries_Canada-HRC1281755-Accessi.pdf"
+          ]
+        },
+        {
+          "role": "claim",
+          "from": "2025-09-29",
+          "text": "美国主张马奇亚斯海豹岛和北岩属于美国。加拿大不承认。虚线没有轮廓，不画。",
+          "sources": [
+            "https://www.state.gov/wp-content/uploads/2026/01/2025_09_29_H20250001486_006866_Tab_1_Updated_Report_Text_Fisheries_Canada-HRC1281755-Accessi.pdf"
+          ],
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "2025-09-29",
+          "text": "报告转述加拿大的立场：加拿大不承认美国对这两岛的主权。",
+          "sources": [
+            "https://www.state.gov/wp-content/uploads/2026/01/2025_09_29_H20250001486_006866_Tab_1_Updated_Report_Text_Fisheries_Canada-HRC1281755-Accessi.pdf"
+          ],
+          "party": {
+            "qid": "Q16",
+            "zh": "加拿大"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "2025-09-29",
+          "text": "报告写 1984 年国际法院对缅因湾海域界的判决没有处理这两岛的主权。2026 年 5 月的后续报告写没有重大变化，那份报告的具体日子待考。",
+          "sources": [
+            "https://www.state.gov/wp-content/uploads/2026/01/2025_09_29_H20250001486_006866_Tab_1_Updated_Report_Text_Fisheries_Canada-HRC1281755-Accessi.pdf",
+            "https://www.state.gov/wp-content/uploads/2026/05/Report-to-Congress-International-Fisheries-Management-Coordination-in-the-Gulf-of-Maine-HRC1.pdf"
+          ]
+        }
+      ]
     }
   ]
 }

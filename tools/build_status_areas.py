@@ -213,6 +213,28 @@ def hans():
     return country_parts("GRL", box(-66.60, 80.70, -66.20, 80.95), 1)
 
 
+def matthew_hunter():
+    """马修岛和亨特岛。马修在新喀里多尼亚多边形里，亨特只在微型岛里。"""
+    matthew = country_parts("NCL", box(171.32, -22.36, 171.36, -22.33), 1)
+    hunter = minor_in(box(172.04, -22.41, 172.07, -22.38), 1)
+    return make_valid(unary_union([matthew, hunter]))
+
+
+def perejil():
+    """佩雷希尔。西班牙多边形里这一小块。"""
+    return country_parts("ESP", box(-5.43, 35.90, -5.41, 35.92), 1)
+
+
+def navassa():
+    """纳瓦萨。美国本土外小岛屿这一块。"""
+    return country_parts("UMI", box(-75.05, 18.38, -74.99, 18.43), 1)
+
+
+def isla_de_aves():
+    """鸟岛。委内瑞拉多边形里这一小块。"""
+    return country_parts("VEN", box(-63.66, 15.68, -63.62, 15.72), 1)
+
+
 def _wedge(lon0, lon1):
     """南纬 60 度到南极点的经度扇区。lon0 < lon1，不跨日期变更线。"""
     n = max(4, int(abs(lon1 - lon0)))
@@ -311,6 +333,10 @@ def main():
         ("mayotte", mayotte(), "Natural Earth 1:10m France fragments of Mayotte"),
         ("mbanie", mbanie(), "Natural Earth 1:10m Gabon fragment at Mbanie"),
         ("hans", hans(), "Natural Earth 1:10m Greenland fragment, Hans Island"),
+        ("matthew_hunter", matthew_hunter(), "Natural Earth 1:10m Matthew and Hunter"),
+        ("perejil", perejil(), "Natural Earth 1:10m Spain fragment, Perejil"),
+        ("navassa", navassa(), "Natural Earth 1:10m US Minor Outlying Islands, Navassa"),
+        ("isla_de_aves", isla_de_aves(), "Natural Earth 1:10m Venezuela fragment, Isla de Aves"),
         ("ant_uk", antarctic_sector([(-80, -20)]), "NE Antarctica land inside 20W-80W"),
         ("ant_ar", antarctic_sector([(-74, -25)]), "NE Antarctica land inside 25W-74W"),
         ("ant_cl", antarctic_sector([(-90, -53)]), "NE Antarctica land inside 53W-90W"),
