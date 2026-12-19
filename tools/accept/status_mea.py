@@ -246,6 +246,14 @@ for aid, date, needle in (
     ("burkina_niger", "2013-04-16", "塔奥"),
     ("somalia_kenya_maritime", "2021-10-12", "114"),
     ("rann_of_kutch", "1968-02-19", "恰德贝特"),
+    ("shatt_al_arab", "1975-03-06", "主航道中心线"),
+    ("shatt_al_arab", "1976-06-22", "不选边"),
+    ("saudi_kuwait_neutral", "1922-12-02", "权利平等"),
+    ("saudi_kuwait_neutral", "1966-07-25", "六海里"),
+    ("saudi_iraq_neutral", "1975-07-02", "面积相等"),
+    ("saudi_iraq_neutral", "1982-02-24", "265"),
+    ("jordan_saudi_1965", "1965-11-04", "哈拉特阿马尔"),
+    ("ghana_cote_divoire", "2017-09-23", "BP 55+"),
 ):
     a = area(date, aid)
     blob = text(a["rows"])
@@ -335,6 +343,18 @@ sk = text(area("2021-10-12", "somalia_kenya_maritime")["rows"])
 check("2021 索肯海上边界驳回纬线，点 B 坐标在", "1°39′43.2″" in sk and "3°4′21.3″" in sk and "不画" in sk, sk[:200])
 rk = text(area("1968-02-19", "rann_of_kutch")["rows"])
 check("1968 卡奇兰恩不写百分比，锡尔克里克另条", "百分比" in rk and "锡尔克里克" in rk and "不画" in rk, rk[:200])
+sh = text(area("1985-06-01", "shatt_al_arab")["rows"])
+check("1985 阿拉伯河不选边，战争后的废约标待考", "不选边" in sh and "待考" in sh and "不画" in sh and area("1985-06-01", "shatt_al_arab")["probe"] is None, sh[:200])
+check("1975-06-13 巴格达条约还没有生效", "还没有生效" in text(area("1975-06-13", "shatt_al_arab")["rows"]), "shatt signed")
+nk = text(area("1969-12-18", "saudi_kuwait_neutral")["rows"])
+check("1969 沙特—科威特分界坐标没有转写", "没有转写" in nk and "自然资源" in nk, nk[:180])
+si = text(area("1922-12-02", "saudi_iraq_neutral")["rows"])
+check("1922 沙特—伊拉克中立区议定书正文未打开", "没有在联合国条约集里打开" in si and "待考" in si, si[:180])
+check("1981 条约回历年份标待考", "1302" in text(area("1981-12-26", "saudi_iraq_neutral")["rows"]) and "待考" in text(area("1981-12-26", "saudi_iraq_neutral")["rows"]), "hijri")
+js = text(area("1965-11-04", "jordan_saudi_1965")["rows"])
+check("1965 约旦—沙特不补东经北纬，绿色地带石油平分", "不补方向" in js and "平分" in js and "不画" in js, js[:180])
+gc = text(area("2017-09-23", "ghana_cote_divoire")["rows"])
+check("2017 加纳—科特迪瓦写点 F 和方位角", "02°40′36.4″" in gc and "191°38′06.7″" in gc and "不画" in gc, gc[:180])
 check("1990 锡亚琴实控写印度", "印度" in text(area("1990-06-01", "siachen")["rows"]) and "巴基斯坦" in text(area("1990-06-01", "siachen")["rows"]), "siachen parties")
 
 print(f"FAILS {len(fails)}")
