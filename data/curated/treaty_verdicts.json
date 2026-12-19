@@ -44,5 +44,14 @@
         "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=047"
       ]
     }
+  },
+  "Q87405160": {
+    "long_gap": {
+      "verdict": "verified_ok",
+      "note": "联邦法律公报索引写明1967年11月23日签署、1987年6月13日生效。间隔是同一协定的生效过程。",
+      "sources": [
+        "https://www.recht.bund.de/shareddocs/downloads/de/fundstellennachweise/fnb/FNB_2022.pdf?__blob=publicationFile&v=1"
+      ]
+    }
   }
 }
