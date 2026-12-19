@@ -7912,5 +7912,392 @@
       "d": 15,
       "p": 11
     }
+  },
+  "Q5638826": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 2013,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "2007年11月23日订立，2013年1月1日生效。",
+    "status": "signed_then_effective",
+    "note": "国际追索儿童抚养费公约。海牙国际私法会议状态表第38号。不是后来的抚养费议定书。",
+    "sources": [
+      "https://www.hcch.net/en/instruments/conventions/status-table/?cid=131"
+    ],
+    "signed": {
+      "y": 2007,
+      "m": 11,
+      "d": 23,
+      "p": 11
+    }
+  },
+  "Q6048121": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1976,
+      "m": 5,
+      "d": 26,
+      "p": 11
+    },
+    "summary_zh": "1973年11月15日在奥斯陆订立，1976年5月26日生效。",
+    "status": "signed_then_effective",
+    "note": "北极熊保护协定。联合国条约集登记号50540，第2898卷第243页，第10条。名单不改。",
+    "sources": [
+      "https://treaties.un.org/pages/showDetails.aspx?objid=0800000280363c19"
+    ],
+    "signed": {
+      "y": 1973,
+      "m": 11,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q4787547": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 2013,
+      "m": 1,
+      "d": 19,
+      "p": 11
+    },
+    "summary_zh": "2011年5月12日在努克订立，2013年1月19日生效。",
+    "status": "signed_then_effective",
+    "note": "北极航空和海上搜救合作协定。加拿大条约库与美国国务院条约事务司。",
+    "sources": [
+      "https://www.treaty-accord.gc.ca/details.aspx?id=105240&lang=eng",
+      "https://www.state.gov/13-119"
+    ],
+    "signed": {
+      "y": 2011,
+      "m": 5,
+      "d": 12,
+      "p": 11
+    }
+  },
+  "Q47142474": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1945,
+      "m": 1,
+      "d": 30,
+      "p": 11
+    },
+    "summary_zh": "1944年12月7日在芝加哥订立，1945年1月30日生效。",
+    "status": "signed_then_effective",
+    "note": "国际航班过境协定。联合国条约集登记号252，第84卷第389页，第6条。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280156f42"
+    ],
+    "signed": {
+      "y": 1944,
+      "m": 12,
+      "d": 7,
+      "p": 11
+    }
+  },
+  "Q4693809": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 2004,
+      "m": 7,
+      "d": 22,
+      "p": 11
+    },
+    "summary_zh": "2002年9月9日在纽约通过，2004年7月22日生效。",
+    "status": "signed_then_effective",
+    "note": "国际刑事法院特权和豁免协定。联合国条约集第十八章第13号，登记号40446，第2271卷第3页。第35条第1款。",
+    "sources": [
+      "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-13&chapter=18&clang=_en"
+    ],
+    "adopted": {
+      "y": 2002,
+      "m": 9,
+      "d": 9,
+      "p": 11
+    }
+  },
+  "Q10384337": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1980,
+      "m": 8,
+      "d": 12,
+      "p": 11
+    },
+    "summary_zh": "1978年7月3日在巴西利亚订立，1980年8月12日生效。",
+    "status": "signed_then_effective",
+    "note": "亚马孙合作条约。联合国条约集登记号19194，第1202卷第51页，第28条。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800eb7e6"
+    ],
+    "signed": {
+      "y": 1978,
+      "m": 7,
+      "d": 3,
+      "p": 11
+    }
+  },
+  "Q5086771": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1945,
+      "m": 5,
+      "d": 10,
+      "p": 11
+    },
+    "summary_zh": "1945年3月22日在开罗订立，1945年5月10日生效。",
+    "status": "signed_then_effective",
+    "note": "阿拉伯国家联盟公约。联合国条约集登记号241，第70卷第237页，第20条。",
+    "sources": [
+      "https://treaties.un.org/pages/showDetails.aspx?objid=080000028015a44b"
+    ],
+    "signed": {
+      "y": 1945,
+      "m": 3,
+      "d": 22,
+      "p": 11
+    }
+  },
+  "Q31835989": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1994,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1992年5月2日在波尔图订立，1994年1月1日生效。",
+    "status": "signed_then_effective",
+    "note": "欧洲经济区协定。欧洲自由贸易联盟问答页。后来加入的日期不写入。",
+    "sources": [
+      "https://www.efta.int/eea-relations-eu/qa-about-eea-agreement"
+    ],
+    "signed": {
+      "y": 1992,
+      "m": 5,
+      "d": 2,
+      "p": 11
+    }
+  },
+  "Q4189826": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 2003,
+      "m": 11,
+      "d": 9,
+      "p": 11
+    },
+    "summary_zh": "2002年6月10日在吉隆坡订立，2003年11月9日生效。",
+    "status": "signed_then_effective",
+    "note": "东盟跨境烟霾污染协定。联合国多边环境协定门户。",
+    "sources": [
+      "https://www.informea.org/en/treaties/asean-agreement-transboundary-haze-pollution"
+    ],
+    "signed": {
+      "y": 2002,
+      "m": 6,
+      "d": 10,
+      "p": 11
+    }
+  },
+  "Q109346458": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1963,
+      "m": 7,
+      "d": 30,
+      "p": 11
+    },
+    "summary_zh": "1961年12月6日在布鲁塞尔订立，1963年7月30日生效。",
+    "status": "signed_then_effective",
+    "note": "临时进口货物报关单证册海关公约。联合国条约集登记号6864，第473卷第219页，第21条。原先摘要里的生效日与条约集不符，已改。",
+    "sources": [
+      "https://treaties.un.org/pages/showDetails.aspx?objid=0800000280131992",
+      "https://treaties.un.org/doc/Publication/UNTS/Volume%20473/volume-473-I-6864-English.pdf"
+    ],
+    "signed": {
+      "y": 1961,
+      "m": 12,
+      "d": 6,
+      "p": 11
+    }
+  },
+  "Q12120337": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1892,
+      "m": 7,
+      "d": 15,
+      "p": 11
+    },
+    "summary_zh": "1891年4月14日在马德里通过，1892年7月15日生效。",
+    "status": "signed_then_effective",
+    "note": "商标国际注册马德里协定。通过日见世界知识产权组织协定页，生效日见该组织条约库总表。后来的修订文本和议定书不写入这一条。",
+    "sources": [
+      "https://www.wipo.int/wipolex/en/treaties/details/21",
+      "https://www.wipo.int/wipolex/en/treaties/collection"
+    ],
+    "adopted": {
+      "y": 1891,
+      "m": 4,
+      "d": 14,
+      "p": 11
+    }
+  },
+  "Q11542232": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1995,
+      "m": 12,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1989年6月27日在马德里通过，1995年12月1日生效。",
+    "status": "signed_then_effective",
+    "note": "马德里协定议定书。通过日见世界知识产权组织议定书页，生效日见该组织条约库总表。",
+    "sources": [
+      "https://www.wipo.int/wipolex/en/treaties/details/8",
+      "https://www.wipo.int/wipolex/en/treaties/collection"
+    ],
+    "adopted": {
+      "y": 1989,
+      "m": 6,
+      "d": 27,
+      "p": 11
+    }
+  },
+  "Q3480221": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1928,
+      "m": 6,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1925年11月6日在海牙通过，1928年6月1日生效。",
+    "status": "signed_then_effective",
+    "note": "工业品外观设计国际保存海牙协定。通过日见世界知识产权组织协定页，生效日见该组织条约库总表。后来各次修订文本不写入这一条。",
+    "sources": [
+      "https://www.wipo.int/wipolex/en/treaties/details/9",
+      "https://www.wipo.int/wipolex/en/treaties/collection"
+    ],
+    "adopted": {
+      "y": 1925,
+      "m": 11,
+      "d": 6,
+      "p": 11
+    }
+  },
+  "Q98489540": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1961,
+      "m": 4,
+      "d": 8,
+      "p": 11
+    },
+    "summary_zh": "1957年6月15日在尼斯通过，1961年4月8日生效。",
+    "status": "signed_then_effective",
+    "note": "商标注册用商品和服务国际分类尼斯协定。通过日见世界知识产权组织协定页，生效日见该组织条约库总表。后来的修订文本不写入。",
+    "sources": [
+      "https://www.wipo.int/wipolex/en/treaties/details/12",
+      "https://www.wipo.int/wipolex/en/treaties/collection"
+    ],
+    "adopted": {
+      "y": 1957,
+      "m": 6,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q11542231": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1985,
+      "m": 8,
+      "d": 9,
+      "p": 11
+    },
+    "summary_zh": "1973年6月12日在维也纳通过，1985年8月9日生效。",
+    "status": "signed_then_effective",
+    "note": "商标图形要素国际分类维也纳协定。通过日见世界知识产权组织协定页，生效日见该组织条约库总表。",
+    "sources": [
+      "https://www.wipo.int/wipolex/en/treaties/details/13",
+      "https://www.wipo.int/wipolex/en/treaties/collection"
+    ],
+    "adopted": {
+      "y": 1973,
+      "m": 6,
+      "d": 12,
+      "p": 11
+    }
+  },
+  "Q98490697": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1991,
+      "m": 2,
+      "d": 27,
+      "p": 11
+    },
+    "summary_zh": "1989年4月20日在日内瓦通过，1991年2月27日生效。",
+    "status": "signed_then_effective",
+    "note": "视听作品国际登记条约。世界知识产权组织缔约方表。后来暂停适用，暂停年份不写入摘要。",
+    "sources": [
+      "https://www.wipo.int/documents/d/treaties/docs-en-other-treaties-frt-parties.pdf",
+      "https://www.wipo.int/en/web/treaties/other_treaties"
+    ],
+    "adopted": {
+      "y": 1989,
+      "m": 4,
+      "d": 20,
+      "p": 11
+    }
+  },
+  "Q98489990": {
+    "batch": "2026-12-19",
+    "adopted": {
+      "y": 1973,
+      "m": 6,
+      "d": 12,
+      "p": 11
+    },
+    "summary_zh": "1973年6月12日在维也纳通过。这一页没有写生效日。",
+    "note": "商标注册条约。世界知识产权组织其他条约页只写通过日和地点，不写生效日。",
+    "sources": [
+      "https://www.wipo.int/en/web/treaties/other_treaties"
+    ]
+  },
+  "Q98490521": {
+    "batch": "2026-12-19",
+    "adopted": {
+      "y": 1978,
+      "m": 3,
+      "d": 3,
+      "p": 11
+    },
+    "summary_zh": "1978年3月3日在日内瓦通过。这一页没有写生效日。",
+    "note": "科学发现国际登记日内瓦条约。世界知识产权组织其他条约页只写通过日和地点，不写生效日。",
+    "sources": [
+      "https://www.wipo.int/en/web/treaties/other_treaties"
+    ]
+  },
+  "Q331576": {
+    "batch": "2026-12-19",
+    "effective": {
+      "y": 1985,
+      "m": 5,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1980年5月9日在伯尔尼订立，1985年5月1日生效。",
+    "status": "signed_then_effective",
+    "note": "国际铁路运输公约。签署日沿用原记录。生效日见联合国条约集登记号23353，第1396卷第2页。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800d4f86"
+    ]
   }
 }
