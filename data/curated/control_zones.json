@@ -5337,7 +5337,6 @@
      "mcgd:s376",
      "mcgd:s378",
      "mcgd:s388",
-     "mcgd:s396",
      "mcgd:s4",
      "mcgd:s401",
      "mcgd:s410",
@@ -13368,6 +13367,162 @@
    "approx": true,
    "note": "中牟县域。已核對《中華民國史事紀要》民國27年1–6月，印页五三七（PDF 第541页），页眉六月八日，八日这一条写本日攻陷陇海路上开封至郑州的中牟县城。开封仍是六月六日。收到下一块。大致。县域为治所泰森多边形近似。",
    "dates_note": "中牟 1938-06-08 起，收到 1944-04-19。已核對印页五三七。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1671_1938-05-11_郓城",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "中华民国临时政府（郓城）",
+   "name_en": "中华民国临时政府（郓城）",
+   "controller": {
+    "qid": "Q704714",
+    "zh": "中华民国临时政府"
+   },
+   "from": "1938-05-11",
+   "until": "1938-06-06",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1671"
+    ]
+   },
+   "approx": true,
+   "note": "郓城县域。已核對《中華民國史事紀要》民國27年1–6月，印页四五七（PDF 第461页），页眉五月十一日，十一日这一条写本日郓城陷落。禹城只写激战，不画。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "郓城 1938-05-11 起，收到 1938-06-06。已核對印页四五七。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1708_1938-05-14_金乡",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "中华民国临时政府（金乡）",
+   "name_en": "中华民国临时政府（金乡）",
+   "controller": {
+    "qid": "Q704714",
+    "zh": "中华民国临时政府"
+   },
+   "from": "1938-05-14",
+   "until": "1938-06-06",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1708"
+    ]
+   },
+   "approx": true,
+   "note": "金乡县域。已核對《中華民國史事紀要》民國27年1–6月，印页四八〇（PDF 第484页），页眉五月十九日，追述五月十四日攻陷金乡。嘉祥只写敌军从那里南下，不画。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "金乡 1938-05-14 起，收到 1938-06-06。已核對印页四八〇。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1159_1938-05-14_菏泽",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "中华民国临时政府（菏泽）",
+   "name_en": "中华民国临时政府（菏泽）",
+   "controller": {
+    "qid": "Q704714",
+    "zh": "中华民国临时政府"
+   },
+   "from": "1938-05-14",
+   "until": "1938-06-06",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1159"
+    ]
+   },
+   "approx": true,
+   "note": "菏泽县域。已核對《中華民國史事紀要》民國27年1–6月，印页四六五（PDF 第469页），页眉五月十四日，十四日这一条写日军侵陷菏泽、鱼台，合肥亦失守。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "菏泽 1938-05-14 起，收到 1938-06-06。已核對印页四六五。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1714_1938-05-14_鱼台",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "中华民国临时政府（鱼台）",
+   "name_en": "中华民国临时政府（鱼台）",
+   "controller": {
+    "qid": "Q704714",
+    "zh": "中华民国临时政府"
+   },
+   "from": "1938-05-14",
+   "until": "1938-06-06",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1714"
+    ]
+   },
+   "approx": true,
+   "note": "鱼台县域。已核對《中華民國史事紀要》民國27年1–6月，印页四六五（PDF 第469页），页眉五月十四日，十四日这一条写日军侵陷菏泽、鱼台。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "鱼台 1938-05-14 起，收到 1938-06-06。已核對印页四六五。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s346_1938-05-14_合肥",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "中华民国维新政府（合肥）",
+   "name_en": "中华民国维新政府（合肥）",
+   "controller": {
+    "qid": "Q708865",
+    "zh": "中华民国维新政府"
+   },
+   "from": "1938-05-14",
+   "until": "1938-06-06",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s346"
+    ]
+   },
+   "approx": true,
+   "note": "合肥县域。已核對《中華民國史事紀要》民國27年1–6月，印页四六五（PDF 第469页），页眉五月十四日，十四日这一条写合肥亦失守。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "合肥 1938-05-14 起，收到 1938-06-06。已核對印页四六五。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s396_1938-06-09_舒城",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "中华民国维新政府（舒城）",
+   "name_en": "中华民国维新政府（舒城）",
+   "controller": {
+    "qid": "Q708865",
+    "zh": "中华民国维新政府"
+   },
+   "from": "1938-06-09",
+   "until": "1938-10-21",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s396"
+    ]
+   },
+   "approx": true,
+   "note": "舒城县域。已核對《中華民國史事紀要》民國27年1–6月，印页五五八（PDF 第562页），页眉六月九日，九日这一条写本日舒城亦失陷。桃溪镇不是县。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "舒城 1938-06-09 起，收到 1938-10-21。已核對印页五五八。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
