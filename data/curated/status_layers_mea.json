@@ -1135,15 +1135,20 @@
           "role": "recognition",
           "from": "1974-05-16",
           "until": "2015-06-06",
-          "text": "1974-05-16 两国签署陆地边界协定。2011-09-06 的议定书在 2015-06-06 交换批准书以前还没有按这次交换生效。飞地在法律上还没有过户。",
-          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
+          "text": "1974-05-16 两国在新德里签署陆地边界协定。公报所附第 5 条：协定须经批准，自交换批准书之日起生效。印度外交部小册子写印度当时没有批准，未了事项留到后来。2011-09-06 的议定书第 4 条同样写自交换批准书之日起生效。2015-06-06 交换批准书以前，飞地还没有按这次交换过户。联合国条约集的卷号这次没有查到，标待考。",
+          "sources": [
+            "https://www.almendron.com/tribuna/wp-content/uploads/2014/12/land-boundary-agreement-1974.pdf",
+            "https://www.mea.gov.in/Portal/LegalTreatiesDoc/BG11B0578.pdf",
+            "https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"
+          ]
         },
         {
           "role": "recognition",
           "from": "2015-06-06",
           "until": "2015-08-01",
-          "text": "2015-06-06 交换批准书。双方信函规定飞地在 2015-07-31 午夜移交。6 月 6 日当天还没有过户。",
+          "text": "印度外交部 2015-06-06 第 9598/FS/2015 号信函：当天交换批准书，1974 年协定和 2011 年议定书生效。信函把飞地移交日定为 2015-07-31 午夜，称为指定日。6 月 6 日当天还没有过户。选择迁出的居民，迁移安排到 2015-11-30。不利占有地的管辖权也在指定日移交。地面标定写到 2016-06-30。",
           "sources": [
+            "https://www.mea.gov.in/Uploads/PublicationDocs/25354_scan0006.pdf",
             "https://mea.gov.in/lok-sabha.htm?dtl%2F29207%2FQUESTION_NO901_EXCHANGE_OF_ENCLAVES=",
             "https://www.mea.gov.in/press-releases.htm?dtl%2F26048%2FExchange+of+enclaves+between+India+and+Bangladesh="
           ]
@@ -1164,8 +1169,11 @@
           "role": "claim",
           "from": "1974-05-16",
           "party": {"zh": "印度"},
-          "text": "印度外交部小册子第 8 页：1974-05-16 的陆地边界协定使印度保留与本土相连的贝鲁巴里，孟加拉国保留达哈格拉姆和安加尔波塔。这两处不在后来交换的 111 块和 51 块里。贝鲁巴里起于拉德克利夫裁决漏写博达乡。1958 年尼赫鲁—努恩协定要把贝鲁巴里第 12 号联合村对半划分，没有在 1971 年以前办完。不画。",
-          "sources": ["https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"]
+          "text": "孟加拉国 1974-11-28 公报所附协定第 1 条第 14 款：印度保留南贝鲁巴里第 12 号联合村的南半部及相邻飞地，面积约 2.64 平方英里；孟加拉国保留达哈格拉姆和安加尔波塔。印度在丁比加附近永久租给孟加拉国 178 米乘 85 米，连接达哈格拉姆和孟加拉国的潘巴里乡。第 12 款：其余飞地从速交换。这两处不在后来交换的 111 块和 51 块里。联合国条约集的卷号这次没有查到，标待考。不画。",
+          "sources": [
+            "https://www.almendron.com/tribuna/wp-content/uploads/2014/12/land-boundary-agreement-1974.pdf",
+            "https://www.mea.gov.in/Uploads/PublicationDocs/24529_LBA_MEA_Booklet_final.pdf"
+          ]
         },
         {
           "role": "control",
@@ -1310,7 +1318,7 @@
           "role": "recognition",
           "from": "1994-02-03",
           "until": "1994-05-30",
-          "text": "1994-02-03 的判决确定边界在乍得一侧。利比亚的行政维持到 05-30。法律归属和实际撤出不是同一天。3 月双方表示遵守判决，不另设 3 月 1 日的线。",
+          "text": "国际法院 1994-02-03 判决主文：以十六票对一票认定利比亚与乍得的边界由 1955-08-10 法国与利比亚友好睦邻条约确定。界线从东经 24 度与北纬 19 度 30 分的交点，直线到北回归线与东经 16 度的交点，再直线到东经 15 度与北纬 23 度的交点。这是法律上的界，不是当天撤军。利比亚的行政维持到 05-30。3 月双方表示遵守判决，不另设 3 月 1 日的线。不画这条直线，因为本层没有把判决附图收成几何。",
           "sources": [
             "https://www.icj-cij.org/case/83",
             "https://peacekeeping.un.org/sites/default/files/past/unasogB.htm"
@@ -2554,6 +2562,121 @@
           "from": "1816-03-04",
           "text": "条约把迦利河写成尼泊尔西界，没有把卡拉帕尼判给一方。不画。",
           "sources": ["https://dl.tufts.edu/downloads/f7623q75r?filename=q811kw83k.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "taba",
+      "name_zh": "塔巴界桩",
+      "geom": null,
+      "precision_zh": "裁决只定界桩位置，附录里的坐标没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1988-09-29",
+          "text": "埃及与以色列边界桩仲裁庭 1988-09-29 在日内瓦作出裁决，载《国际仲裁裁决汇编》第 XX 卷第 68–69 页。第 91 号界桩以四票对一票定为埃及提出、并记录在 1986-09-11 仲裁协定附录 A 里的位置。第 7、17、27、51、52 号也定为埃及提出的位置；第 14、15、46、56 号定为以色列提出的位置；第 85 至 88 号以四票对一票定为埃及提出的位置。执行交给 1979-03-26 和约附件一第七条的联络系统。裁决没有写塔巴镇整片的名字，不把界桩裁决扩写成另一块领土。交接完成日这次没有打开，标待考。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XX/1-118.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1988-09-29",
+          "text": "裁决日不是交接完成日。界桩重立和地面移交的日期没有打开，标待考，不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XX/1-118.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1988-09-29",
+          "party": {"zh": "埃及"},
+          "text": "裁决把第 91 号界桩定在埃及提出的位置。这是界桩位置，不是另画一条新边界。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XX/1-118.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "kasikili",
+      "name_zh": "卡西基利/塞杜杜岛",
+      "geom": null,
+      "precision_zh": "判决没有附可转写的岛界。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1999-12-13",
+          "text": "国际法院 1999-12-13 判决主文第 104 段：以十一票对四票认定博茨瓦纳与纳米比亚在卡西基利/塞杜杜岛周围的边界，沿乔贝河北汊最深点的连线；以十一票对四票认定该岛属于博茨瓦纳。两国国民和船舶在岛周围两条汊道里享有同等国民待遇，这一项一致通过。判决日不是一份驻军公报。不画。",
+          "sources": ["https://www.icj-cij.org/case/98"]
+        },
+        {
+          "role": "claim",
+          "from": "1999-12-13",
+          "party": {"zh": "博茨瓦纳"},
+          "text": "判决以后，该岛的主权记为博茨瓦纳。不画。",
+          "sources": ["https://www.icj-cij.org/case/98"]
+        },
+        {
+          "role": "control",
+          "from": "1999-12-13",
+          "text": "岛上由谁驻守，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/98"]
+        }
+      ]
+    },
+    {
+      "id": "benin_niger_islands",
+      "name_zh": "贝宁—尼日尔河岛",
+      "geom": null,
+      "precision_zh": "判决第 115 段的 154 个坐标点没有转写。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2005-07-12",
+          "text": "国际法院分庭 2005-07-12 判决主文第 146 段：以四票对一票认定尼日尔河段边界沿主航道最深点连线，在卡塔贡古岛附近改走左汊并绕到该岛左侧。河中各岛按判决第 117 段分属两国。莱特贡古属于尼日尔，不是贝宁。第 117 段列出的 25 座岛里，第 6、11 至 15、18 至 20 项属贝宁，其余属尼日尔。梅克鲁河段一致认定沿中线。154 个坐标点没有收进本层，不画。",
+          "sources": ["https://www.icj-cij.org/case/125"]
+        },
+        {
+          "role": "claim",
+          "from": "2005-07-12",
+          "party": {"zh": "尼日尔"},
+          "text": "判决把莱特贡古判给尼日尔。不画。",
+          "sources": ["https://www.icj-cij.org/case/125"]
+        },
+        {
+          "role": "claim",
+          "from": "2005-07-12",
+          "party": {"zh": "贝宁"},
+          "text": "判决把卡塔贡古等岛判给贝宁。不是把尼日尔河里所有的岛都判给贝宁。不画。",
+          "sources": ["https://www.icj-cij.org/case/125"]
+        },
+        {
+          "role": "control",
+          "from": "2005-07-12",
+          "text": "判决日不是交接日。各岛由谁驻守，这次没有打开交接记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/125"]
+        }
+      ]
+    },
+    {
+      "id": "burkina_mali",
+      "name_zh": "布基纳法索—马里边界",
+      "geom": null,
+      "precision_zh": "判决用点 A 到点 M 描述争议段。点 J、点 K 留给后来的专家测定。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1986-12-22",
+          "text": "国际法院分庭 1986-12-22 判决主文第 179 段，一致通过。争议段从点 A（西经 1 度 59 分 01 秒、北纬 14 度 24 分 40 秒）起，到点 M（东经 0 度 14 分 39 秒、北纬 14 度 54 分 48 秒），点 M 在卡比亚渡口以北约 3 公里。点 J 和点 K 的坐标由双方在专家协助下测定，两点在同一纬线上，并把因阿巴奥水塘的面积平分。专家后来测定的坐标这次没有打开，标待考。不画。",
+          "sources": ["https://www.icj-cij.org/case/69"]
+        },
+        {
+          "role": "control",
+          "from": "1986-12-22",
+          "text": "判决日不是地面标定日。谁在争议段驻守，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/69"]
+        },
+        {
+          "role": "claim",
+          "from": "1986-12-22",
+          "party": {"zh": "布基纳法索与马里"},
+          "text": "判决划定的是 1983-09-16 特别协定所指的争议段，不是两国全部边界。不画。",
+          "sources": ["https://www.icj-cij.org/case/69"]
         }
       ]
     }

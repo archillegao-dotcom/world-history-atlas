@@ -234,6 +234,10 @@ for aid, date, needle in (
     ("hanish", "1998-10-09", "大哈尼什"),
     ("sir_creek", "1968-02-19", "不予考虑"),
     ("kalapani", "1816-03-04", "迦利河"),
+    ("taba", "1988-09-29", "第 91 号"),
+    ("kasikili", "1999-12-13", "博茨瓦纳"),
+    ("benin_niger_islands", "2005-07-12", "莱特贡古"),
+    ("burkina_mali", "1986-12-22", "点 M"),
 ):
     a = area(date, aid)
     blob = text(a["rows"])
