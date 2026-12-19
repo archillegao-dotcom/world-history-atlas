@@ -237,6 +237,10 @@ for aid, date, needle in (
 
 ee = text(area("2010-06-01", "eebc_2002")["rows"])
 check("2010 埃厄坐标表含东端和布雷待定点，不对巴德梅下判词", "12°28.3" in ee and "标界时再定" in ee and "巴德梅" in ee and "不写成已经判给一方" in ee and "14° '19.1'" in ee, ee[:180])
+dm = text(area("2009-01-14", "doumeira")["rows"])
+check("2009-01-14 杜梅拉写第 1862 号决议且不判给一方", "1862" in dm and "没有把杜梅拉角或杜梅拉岛判给" in dm and "不画" in dm, dm[:200])
+og = text(area("1955-03-01", "ogaden")["rows"])
+check("1955-03 保留区写 1955-02-28 撤出且不画", "1955-02-28" in og and "保留区" in og and "不画" in og and area("1955-03-01", "ogaden")["probe"] is None, og[:200])
 enc = text(area("2015-08-01", "bd_enclaves")["rows"])
 check("2015-08-01 飞地过户不含达哈格拉姆和贝鲁巴里", "达哈格拉姆" in enc and "贝鲁巴里" in enc and "库奇比哈尔" in enc and "不再把它们写成境外飞地" in enc, enc[:240])
 
