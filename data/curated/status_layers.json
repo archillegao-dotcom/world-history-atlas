@@ -1865,102 +1865,116 @@
       "id": "saar",
       "name_zh": "萨尔",
       "geom": null,
-      "precision_zh": "今天的萨尔州界不能当作 1920 年萨尔盆地或 1947 年保护区的边界。不画。",
+      "precision_zh": "凡尔赛条约第 48 条用当时的县界和法国边界描述萨尔盆地。今天的萨尔州界不能回贴。不画。",
       "statements": [
         {
           "role": "control",
           "from": "1920-01-10",
-          "until": "1935-03-01",
-          "text": "凡尔赛条约 1920-01-10 生效。萨尔盆地由国际联盟行政，煤矿归法国。盆地界没有收进几何，不画，标待考。",
+          "text": "凡尔赛条约 1920-01-10 生效。第 49 条写：德国把这一地区的治理让给国际联盟，由国际联盟以受托人身份行使。盆地界没有收进几何，不画。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Territory_of_the_Saar_Basin"
-          ]
+            "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch4",
+            "https://austlii.edu.au/au/other/dfat/treaties/1920/1.html"
+          ],
+          "until": "1935-03-01"
         },
         {
           "role": "control",
           "from": "1935-03-01",
+          "text": "联合国转述的国际联盟行政记录写：1935-01-13 公投后，行政院 1935-01-17 决定整个萨尔盆地与德国合并，并定 1935-03-01 为德国恢复治理的日子。1945 年以后的占领开始日这份记录没有写，标待考。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-179951/"
+          ],
           "until": "1947-12-15",
           "party": {
+            "qid": "Q183",
             "zh": "德国"
-          },
-          "text": "1935-01-13 公投，1935-03-01 归还德国。1945 年以后的占领分界不在本层另画，标待考。",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Territory_of_the_Saar_Basin"
-          ]
+          }
         },
         {
           "role": "control",
           "from": "1947-12-15",
-          "until": "1957-01-01",
-          "party": {
-            "zh": "萨尔保护领"
-          },
-          "text": "1947-12-15 萨尔宪法。法国的保护关系不是并入法国。边界不画。",
+          "text": "1947-12-15 萨尔宪法序言写：政治上脱离德意志帝国，国防和对外代表由法兰西共和国行使。这不是把萨尔写成法国的一省。边界不画。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Saar_Protectorate"
-          ]
+            "https://www.verfassungen.de/saar/verf47.htm"
+          ],
+          "until": "1957-01-01"
         },
         {
           "role": "control",
           "from": "1957-01-01",
+          "text": "1956-10-27 萨尔条约第 1 条写：法国同意德意志联邦共和国基本法的适用范围自 1957-01-01 起扩展到萨尔。联合国条约集写明条约 1957-01-01 生效。这一天起不再单列。边界仍然不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201053/v1053.pdf"
+          ],
           "party": {
             "qid": "Q183",
             "zh": "德国"
-          },
-          "text": "1956-10-27《萨尔条约》，1957-01-01 加入联邦德国。这一天起不再单列。边界仍然不画。",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Saar_Protectorate"
-          ]
+          }
         },
         {
           "role": "claim",
           "from": "1920-01-10",
+          "text": "第 45 条把萨尔盆地煤矿的完全占有和开采权给法国。这不是把盆地写成法国的一省。",
+          "sources": [
+            "https://austlii.edu.au/au/other/dfat/treaties/1920/1.html"
+          ],
           "until": "1935-03-01",
           "party": {
             "qid": "Q142",
             "zh": "法国"
-          },
-          "text": "法国取得煤矿，不是把萨尔盆地写成法国的一省。",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Territory_of_the_Saar_Basin"
-          ]
+          }
         },
         {
           "role": "claim",
           "from": "1920-01-10",
+          "text": "附件规定公投可选择维持现状、并入法国或并入德国。1935-03-01 以前，并入德国是公投选项，不是已经收回。",
+          "sources": [
+            "https://austlii.edu.au/au/other/dfat/treaties/1920/1.html"
+          ],
+          "until": "1935-03-01",
           "party": {
             "qid": "Q183",
             "zh": "德国"
-          },
-          "text": "德国主张这块地方应当回归。1935-03-01 以前这是主张，不是已经收回。1955-10-23 的公投否决了欧洲章程，不把章程写成已经生效。",
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1947-12-15",
+          "text": "宪法序言把对外代表交给法国。1955-10-23 萨尔统计机关的结果写：对欧洲章程的表决，否定票多于肯定票。章程没有写成已经生效。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Saar_Protectorate"
-          ]
+            "https://www.verfassungen.de/saar/verf47.htm",
+            "https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SLMonografie_derivate_00000004/SL_Volksbefragung_am_23_Oktober_1955.pdf"
+          ],
+          "until": "1957-01-01",
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
         },
         {
           "role": "recognition",
           "from": "1920-01-10",
-          "until": "1935-03-01",
-          "text": "国际联盟的行政不是法国的吞并，也不是德国的日常管治。",
+          "text": "国际联盟的受托治理不是法国吞并，也不是德国的日常管治。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Territory_of_the_Saar_Basin"
-          ]
+            "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch4"
+          ],
+          "until": "1935-03-01"
         },
         {
           "role": "recognition",
           "from": "1947-12-15",
-          "until": "1957-01-01",
-          "text": "保护领不是法国的一省。1955-10-23 公投否决欧洲章程。个别国家的承认不逐一开列，标待考。",
+          "text": "1947 年宪法写的是政治独立加上法国的国防和对外代表。个别国家的承认不逐一开列，标待考。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Saar_Protectorate"
-          ]
+            "https://www.verfassungen.de/saar/verf47.htm"
+          ],
+          "until": "1957-01-01"
         },
         {
           "role": "recognition",
           "from": "1957-01-01",
-          "text": "1957-01-01 起作为联邦德国的一部分。本层不再单列承认问题。",
+          "text": "1957-01-01 起基本法适用于萨尔。条约第 3 条还规定一段过渡期，最迟 1959-12-31 结束。过渡期的实际结束日这份条约正文没有写，标待考。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Saar_Protectorate"
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201053/v1053.pdf"
           ]
         }
       ]
@@ -1969,88 +1983,95 @@
       "id": "danzig",
       "name_zh": "但泽自由市",
       "geom": null,
-      "precision_zh": "没有自由市的边界几何。不拿今天的格但斯克市或波美拉尼亚省代替。不画。",
+      "precision_zh": "凡尔赛条约第 100 条描述了界线，并指向附图。附图和后来的标定线没有收进几何。不拿今天的格但斯克市代替。不画。",
       "statements": [
         {
           "role": "control",
-          "from": "1920-11-15",
-          "until": "1939-09-01",
-          "party": {
-            "zh": "但泽自由市"
-          },
-          "text": "1920-11-15 自由市成立。市界不画，标待考。",
+          "from": "1920-01-10",
+          "text": "条约 1920-01-10 生效后、自由市成立前，这一段的临时行政本层没有收到官方文本，标待考。不画。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Free_City_of_Danzig",
-            "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
-          ]
+            "https://austlii.edu.au/au/other/dfat/treaties/1920/1.html"
+          ],
+          "until": "1920-11-15"
+        },
+        {
+          "role": "control",
+          "from": "1920-11-15",
+          "text": "国际联盟 1930 年出版物的摘录写：自由市于 1920-11-15 正式成立。第 102 条把它置于国际联盟保护之下。市界不画。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-210766/",
+            "https://austlii.edu.au/au/other/dfat/treaties/1920/1.html"
+          ],
+          "until": "1939-09-01"
         },
         {
           "role": "control",
           "from": "1939-09-01",
+          "text": "1939-09-01 的法律写：自由市宪法即时废止，自由市成为德意志帝国的一部分。这是单方法律，不是各国已经承认的边界。市界仍不画。",
+          "sources": [
+            "https://www.verfassungen.de/de33-45/danzig39.htm"
+          ],
           "until": "1945-08-02",
           "party": {
             "qid": "Q7318",
             "zh": "纳粹德国"
-          },
-          "text": "1939-09-01 德国军队进入并宣布合并。这是占领加上单方宣布，不是已经得到各国承认的边界。市界仍不画。",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Free_City_of_Danzig"
-          ]
+          }
         },
         {
           "role": "control",
           "from": "1945-08-02",
+          "text": "1945-08-02 波茨坦公报写：在波兰西部边界最后划定以前，原但泽自由市地区由波兰国家行政，并且不作为德国苏联占领区的一部分。最后和约的日子公报没有写。不画。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1945Berlinv02/d1384"
+          ],
           "party": {
             "qid": "Q36",
             "zh": "波兰"
-          },
-          "text": "波茨坦议定书 1945-08-02 把但泽交给波兰行政。最终和约的日子本层不另写，标待考。不画。",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Potsdam_Agreement"
-          ]
+          }
         },
         {
           "role": "claim",
           "from": "1920-11-15",
+          "text": "国际联盟出版物的摘录写：但泽居民不归波兰统治，也不构成波兰国家的一部分。波兰取得若干经济权利。",
+          "sources": [
+            "https://www.un.org/unispal/document/auto-insert-210766/"
+          ],
           "until": "1939-09-01",
           "party": {
             "qid": "Q36",
             "zh": "波兰"
-          },
-          "text": "波兰有港口和外交上的权利。自由市不是波兰的一省。",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Free_City_of_Danzig"
-          ]
+          }
         },
         {
           "role": "claim",
           "from": "1939-09-01",
+          "text": "1939-09-01 的法律宣布并入。这是主张落地的单方行为，不是国际承认。",
+          "sources": [
+            "https://www.verfassungen.de/de33-45/danzig39.htm"
+          ],
           "until": "1945-08-02",
           "party": {
             "qid": "Q7318",
             "zh": "纳粹德国"
-          },
-          "text": "德国宣布合并。这是主张，不是国际承认。",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Free_City_of_Danzig"
-          ]
+          }
         },
         {
           "role": "recognition",
-          "from": "1920-11-15",
-          "until": "1939-09-01",
-          "text": "自由市来自凡尔赛条约，不是德国或波兰的普通省份。",
+          "from": "1920-01-10",
+          "text": "第 100 条写德国放弃这一地区的一切权利和权原。第 102 条写主要协约国承允设立自由市。自由市成立日是 1920-11-15。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
-          ]
+            "https://austlii.edu.au/au/other/dfat/treaties/1920/1.html",
+            "https://www.un.org/unispal/document/auto-insert-210766/"
+          ],
+          "until": "1939-09-01"
         },
         {
           "role": "recognition",
           "from": "1939-09-01",
-          "text": "1939-09-01 的合并没有写成被各国接受。1945-08-02 以后是波兰行政。市界待考，不画。",
+          "text": "1939-09-01 的合并没有写成被各国接受。1945-08-02 以后是波兰行政，西部边界的最后划定仍待和约。市界待考，不画。",
           "sources": [
-            "https://en.wikipedia.org/wiki/Free_City_of_Danzig",
-            "https://en.wikipedia.org/wiki/Potsdam_Agreement"
+            "https://www.verfassungen.de/de33-45/danzig39.htm",
+            "https://history.state.gov/historicaldocuments/frus1945Berlinv02/d1384"
           ]
         }
       ]
@@ -5822,6 +5843,321 @@
           "sources": [
             "https://www.state.gov/wp-content/uploads/2026/01/2025_09_29_H20250001486_006866_Tab_1_Updated_Report_Text_Fisheries_Canada-HRC1281755-Accessi.pdf",
             "https://www.state.gov/wp-content/uploads/2026/05/Report-to-Congress-International-Fisheries-Management-Coordination-in-the-Gulf-of-Maine-HRC1.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trieste",
+      "name_zh": "的里雅斯特自由区",
+      "geom": null,
+      "precision_zh": "1947 年和约第 21 条指向第 4 条和第 22 条的界线。A 区和 B 区的分界、1954 年备忘录附图和 1975 年条约附图都没有收进几何。不拿今天的的里雅斯特市代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1947-09-15",
+          "text": "对意和约 1947-09-15 生效。第 21 条写：设立的里雅斯特自由区，意大利主权终止，并按临时规约治理。临时规约有没有实际施行，和约本身没有写，标待考。两区分界不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf",
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%20235/v235.pdf"
+          ],
+          "until": "1954-10-05"
+        },
+        {
+          "role": "control",
+          "from": "1954-10-05",
+          "text": "1954-10-05 伦敦备忘录写：英美把新界以北地区的行政交给意大利，意大利和南斯拉夫各自把民政扩展到自己负责的地区。这是备忘录里的安排，不是已经画出的界线。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%20235/v235.pdf"
+          ],
+          "until": "1977-04-03"
+        },
+        {
+          "role": "control",
+          "from": "1954-10-05",
+          "text": "同一备忘录把另一区的民政交给南斯拉夫。不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%20235/v235.pdf"
+          ],
+          "until": "1977-04-03",
+          "party": {
+            "qid": "Q83286",
+            "zh": "南斯拉夫"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1977-04-03",
+          "text": "奥西莫条约 1977-04-03 生效。第 1 条标定 1947 年和约没有写成两国边界的那一段。第 7 条写：条约生效日，1954 年备忘录在意大利和南斯拉夫之间停止效力。界线不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201466/volume-1466-I-24848-English.pdf"
+          ],
+          "party": {
+            "qid": "Q38",
+            "zh": "意大利"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1947-09-15",
+          "text": "第 21 条写自由区的完整和独立由安全理事会保障，并且不按割让领土处理。常设规约要等安全理事会所定日期才生效。这份和约没有写出那个日期，标待考。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf"
+          ],
+          "until": "1954-10-05"
+        },
+        {
+          "role": "recognition",
+          "from": "1954-10-05",
+          "text": "备忘录写明这些行动不把自由区条款已经实行。备忘录 1954-10-05 签字生效。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%20235/v235.pdf"
+          ],
+          "until": "1977-04-03"
+        },
+        {
+          "role": "recognition",
+          "from": "1977-04-03",
+          "text": "奥西莫条约把未标定的一段定为意大利和南斯拉夫的边界。1975-11-10 是签字日，不是生效日。界线不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201466/volume-1466-I-24848-English.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new_hebrides",
+      "name_zh": "新赫布里底共管",
+      "geom": null,
+      "precision_zh": "共管范围是新赫布里底群岛，包括班克斯群岛和托雷斯群岛。今天的瓦努阿图国界不能回贴到 1907 年。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1907-01-09",
+          "text": "1906-10-20 专约第 1 条写：新赫布里底群岛，包括班克斯群岛和托雷斯群岛，为共同影响地区，任何一方都不单独管治全群岛。专约写明 1907-01-09 交换批准。不画。",
+          "sources": [
+            "https://www.thegazette.co.uk/London/issue/28080/data.pdf"
+          ],
+          "until": "1980-07-30"
+        },
+        {
+          "role": "control",
+          "from": "1980-07-30",
+          "text": "瓦努阿图宪法写明 1980-07-30 开始施行。1979-10-23 换文写：独立日起，1914 年议定书停止效力。独立日在换文里只写 1980 年里另定，具体日子以宪法施行日为准。不画。",
+          "sources": [
+            "https://ombudsman.gov.vu/images/docs/legislation/Constitution%20of%20the%20Republic%20of%20Vanuatu/Constitution%20of%20the%20Republic%20of%20Vanuatu.pdf",
+            "https://mansfield.bailii.org/uk/other/UKTS/1979/TS0017_A.pdf"
+          ],
+          "party": {
+            "qid": "Q686",
+            "zh": "瓦努阿图"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1907-01-09",
+          "text": "英国和法国各自保留对本国国民的管辖。这不是一方单独的主权。",
+          "sources": [
+            "https://www.thegazette.co.uk/London/issue/28080/data.pdf"
+          ],
+          "until": "1980-07-30",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1907-01-09",
+          "text": "法国同样保留对本国国民的管辖。",
+          "sources": [
+            "https://www.thegazette.co.uk/London/issue/28080/data.pdf"
+          ],
+          "until": "1980-07-30",
+          "party": {
+            "qid": "Q142",
+            "zh": "法国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1907-01-09",
+          "text": "1906 年专约把群岛写成共同影响地区。1914 年议定书这时还没有签订。",
+          "sources": [
+            "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/british-government-protocol-respecting-new-hebrides-signed-at-london-on-august-6-1914-by-representatives-of-british-and-french-governments-ratification"
+          ],
+          "until": "1980-07-30"
+        },
+        {
+          "role": "recognition",
+          "from": "1980-07-30",
+          "text": "1914-08-06 议定书取代先前安排。目录写批准书 1922-03-18 交换。独立日起这份议定书停止效力。不画。",
+          "sources": [
+            "https://mansfield.bailii.org/uk/other/UKTS/1979/TS0017_A.pdf",
+            "https://ombudsman.gov.vu/images/docs/legislation/Constitution%20of%20the%20Republic%20of%20Vanuatu/Constitution%20of%20the%20Republic%20of%20Vanuatu.pdf"
+          ]
+        },
+        {
+          "role": "recognition",
+          "from": "1922-03-18",
+          "until": "1980-07-30",
+          "text": "1914-08-06 议定书取代先前安排。目录写批准书 1922-03-18 交换。议定书仍写任何一方都不单独对群岛行使权力。",
+          "sources": [
+            "https://asiapacific.anu.edu.au/pambu/catalogue/index.php/british-government-protocol-respecting-new-hebrides-signed-at-london-on-august-6-1914-by-representatives-of-british-and-french-governments-ratification"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canton_enderbury",
+      "name_zh": "坎顿和恩德伯里",
+      "geom": "canton_enderbury",
+      "precision_zh": "只画基里巴斯多边形里的坎顿和恩德伯里。凤凰群岛其余岛屿不在这一层。现代岸线。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1939-04-06",
+          "text": "1939-04-06 换文写：美英两国在不妨害各自权利主张的前提下，对坎顿和恩德伯里实行共同管制，为期五十年。不把两岛填成一方。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1939v02/ch11subch7"
+          ],
+          "until": "1979-07-12"
+        },
+        {
+          "role": "control",
+          "from": "1979-07-12",
+          "text": "基里巴斯独立令 1979-07-12 施行。宪法附表把坎顿和恩德伯里列入基里巴斯领土。填色是这两岛。美国是否已经放弃主张，独立令没有写，标待考。",
+          "sources": [
+            "https://www.legislation.gov.uk/uksi/1979/719/made"
+          ],
+          "party": {
+            "qid": "Q710",
+            "zh": "基里巴斯"
+          },
+          "draw": "fill",
+          "label": "基里巴斯实控",
+          "color_kind": "de_facto"
+        },
+        {
+          "role": "claim",
+          "from": "1939-04-06",
+          "text": "换文写共同管制不妨害两国各自的权利主张。虚线不是单独实控。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1939v02/ch11subch7"
+          ],
+          "until": "1983-09-23",
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          },
+          "draw": "dash",
+          "label": "美英各自保留主张"
+        },
+        {
+          "role": "claim",
+          "from": "1939-04-06",
+          "text": "英国的主张同样被保留。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1939v02/ch11subch7"
+          ],
+          "until": "1979-07-12",
+          "party": {
+            "qid": "Q145",
+            "zh": "英国"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1979-07-12",
+          "text": "独立令把两岛列入基里巴斯。美国 1979-09-20 签订友好条约，承认基里巴斯对这些岛的主权。条约第 7 条写交换批准书之日生效。",
+          "sources": [
+            "https://www.legislation.gov.uk/uksi/1979/719/made",
+            "https://faolex.fao.org/docs/pdf/bi-67019.pdf"
+          ],
+          "until": "1983-09-23"
+        },
+        {
+          "role": "recognition",
+          "from": "1983-09-23",
+          "text": "同一文本的经过写：批准书 1983-09-23 在苏瓦交换，条约当天生效。第 7 条把生效日定在交换批准书之日。页首另写 1983-09-20，与交换日不一致，本层用交换日。第 1 条的承认不因条约终止而失效。",
+          "sources": [
+            "https://faolex.fao.org/docs/pdf/bi-67019.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panama_canal_zone",
+      "name_zh": "巴拿马运河区",
+      "geom": null,
+      "precision_zh": "1903 年专约第 2 条写的是运河中心线两侧各五英里，并排除巴拿马城和科隆。这条地带没有收进几何。不拿今天的巴拿马省界代替。不画。",
+      "statements": [
+        {
+          "role": "control",
+          "from": "1904-02-26",
+          "text": "专约 1903-11-18 签字，批准书 1904-02-26 交换。第 2 条把运河区的使用、占有和控制永久给美国。这是使用和管治，条文没有写成把主权割让。地带不画。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1904/d542"
+          ],
+          "until": "1979-10-01",
+          "party": {
+            "qid": "Q30",
+            "zh": "美国"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1979-10-01",
+          "text": "1977 年运河条约 1979-10-01 生效。第 1 条写：条约生效时，1903 年专约终止。巴拿马作为领土主权者，在条约期间把经营运河所需的权利给美国。地带仍不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201280/volume-1280-I-21086-English.pdf"
+          ],
+          "until": "1999-12-31",
+          "party": {
+            "qid": "Q804",
+            "zh": "巴拿马"
+          }
+        },
+        {
+          "role": "control",
+          "from": "1999-12-31",
+          "text": "条约第 2 条写：条约在巴拿马时间 1999-12-31 正午终止。这一天起不再记美国在运河区的条约权利。不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201280/volume-1280-I-21086-English.pdf"
+          ],
+          "party": {
+            "qid": "Q804",
+            "zh": "巴拿马"
+          }
+        },
+        {
+          "role": "claim",
+          "from": "1904-02-26",
+          "text": "巴拿马授予的是使用、占有和控制。领土主权是否仍在巴拿马，第 2 条没有用割让一词。标待考。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1904/d542"
+          ],
+          "until": "1979-10-01",
+          "party": {
+            "qid": "Q804",
+            "zh": "巴拿马"
+          }
+        },
+        {
+          "role": "recognition",
+          "from": "1904-02-26",
+          "text": "第 2 条排除巴拿马城、科隆及其邻近港口。排除范围没有几何，不画。",
+          "sources": [
+            "https://history.state.gov/historicaldocuments/frus1904/d542"
+          ],
+          "until": "1979-10-01"
+        },
+        {
+          "role": "recognition",
+          "from": "1979-10-01",
+          "text": "条约写巴拿马是领土主权者。美国的权利随条约在 1999-12-31 正午终止。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%201280/volume-1280-I-21086-English.pdf"
           ]
         }
       ]

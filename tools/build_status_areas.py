@@ -235,6 +235,13 @@ def isla_de_aves():
     return country_parts("VEN", box(-63.66, 15.68, -63.62, 15.72), 1)
 
 
+def canton_enderbury():
+    """坎顿和恩德伯里。基里巴斯多边形里这两块，不含凤凰群岛其余岛屿。"""
+    canton = country_parts("KIR", box(-171.75, -2.90, -171.60, -2.75), 1)
+    enderbury = country_parts("KIR", box(-171.15, -3.20, -171.00, -3.05), 1)
+    return make_valid(unary_union([canton, enderbury]))
+
+
 def _wedge(lon0, lon1):
     """南纬 60 度到南极点的经度扇区。lon0 < lon1，不跨日期变更线。"""
     n = max(4, int(abs(lon1 - lon0)))
@@ -337,6 +344,7 @@ def main():
         ("perejil", perejil(), "Natural Earth 1:10m Spain fragment, Perejil"),
         ("navassa", navassa(), "Natural Earth 1:10m US Minor Outlying Islands, Navassa"),
         ("isla_de_aves", isla_de_aves(), "Natural Earth 1:10m Venezuela fragment, Isla de Aves"),
+        ("canton_enderbury", canton_enderbury(), "Natural Earth 1:10m Kiribati fragments, Canton and Enderbury"),
         ("ant_uk", antarctic_sector([(-80, -20)]), "NE Antarctica land inside 20W-80W"),
         ("ant_ar", antarctic_sector([(-74, -25)]), "NE Antarctica land inside 25W-74W"),
         ("ant_cl", antarctic_sector([(-90, -53)]), "NE Antarctica land inside 53W-90W"),
