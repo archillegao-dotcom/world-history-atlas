@@ -7115,7 +7115,6 @@
      "mcgd:s1139",
      "mcgd:s1141",
      "mcgd:s1145",
-     "mcgd:s115",
      "mcgd:s1171",
      "mcgd:s1173",
      "mcgd:s1175",
@@ -7149,8 +7148,6 @@
      "mcgd:s1828",
      "mcgd:s1839",
      "mcgd:s1859",
-     "mcgd:s1868",
-     "mcgd:s1869",
      "mcgd:s1872",
      "mcgd:s1925",
      "mcgd:s1926",
@@ -7207,7 +7204,6 @@
      "mcgd:s387",
      "mcgd:s388",
      "mcgd:s389",
-     "mcgd:s390",
      "mcgd:s391",
      "mcgd:s392",
      "mcgd:s395",
@@ -7732,7 +7728,6 @@
      "mcgd:s1139",
      "mcgd:s1141",
      "mcgd:s1145",
-     "mcgd:s115",
      "mcgd:s117",
      "mcgd:s1171",
      "mcgd:s1173",
@@ -7773,8 +7768,6 @@
      "mcgd:s1864",
      "mcgd:s1865",
      "mcgd:s1866",
-     "mcgd:s1868",
-     "mcgd:s1869",
      "mcgd:s1872",
      "mcgd:s1875",
      "mcgd:s1925",
@@ -7840,7 +7833,6 @@
      "mcgd:s387",
      "mcgd:s388",
      "mcgd:s389",
-     "mcgd:s390",
      "mcgd:s391",
      "mcgd:s392",
      "mcgd:s395",
@@ -8368,7 +8360,6 @@
      "mcgd:s1139",
      "mcgd:s1141",
      "mcgd:s1145",
-     "mcgd:s115",
      "mcgd:s117",
      "mcgd:s1171",
      "mcgd:s1173",
@@ -8409,8 +8400,6 @@
      "mcgd:s1864",
      "mcgd:s1865",
      "mcgd:s1866",
-     "mcgd:s1868",
-     "mcgd:s1869",
      "mcgd:s1872",
      "mcgd:s1875",
      "mcgd:s1925",
@@ -8477,7 +8466,6 @@
      "mcgd:s387",
      "mcgd:s388",
      "mcgd:s389",
-     "mcgd:s390",
      "mcgd:s391",
      "mcgd:s392",
      "mcgd:s395",
@@ -9014,7 +9002,6 @@
      "mcgd:s1139",
      "mcgd:s1141",
      "mcgd:s1145",
-     "mcgd:s115",
      "mcgd:s117",
      "mcgd:s1171",
      "mcgd:s1173",
@@ -9055,8 +9042,6 @@
      "mcgd:s1864",
      "mcgd:s1865",
      "mcgd:s1866",
-     "mcgd:s1868",
-     "mcgd:s1869",
      "mcgd:s1872",
      "mcgd:s1875",
      "mcgd:s1925",
@@ -9123,7 +9108,6 @@
      "mcgd:s387",
      "mcgd:s388",
      "mcgd:s389",
-     "mcgd:s390",
      "mcgd:s391",
      "mcgd:s392",
      "mcgd:s395",
@@ -15331,6 +15315,266 @@
    "dates_note": "代县 1937-10-01 起，收到 1937-10-28。已核對印页四九〇。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1547_1942-01-25_博罗",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（博罗）",
+   "name_en": "日军占领区（博罗）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1942-01-25",
+   "until": "1942-01-30",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1547"
+    ]
+   },
+   "approx": true,
+   "note": "博罗县域。已核對《中華民國史事紀要》民國三十一年一月至三月，印页二五四（PDF 第262页），页眉一月二十九日，追述二十五日晨由石龙、增城分犯博罗，傍晚博罗沦陷。印页二五八（PDF 第266页），页眉一月三十日，写本日午后克复博罗城。印页三〇三（PDF 第311页），页眉二月四日，追述三十一日攻克博罗。史事纪要内记载不一。地图用较早且写本日的一月三十日。收到一月三十日。不在既有大块里。二月四日页写博罗复陷，没有锁到一天，不另画。大致。县域为治所泰森多边形近似。",
+   "dates_note": "博罗 1942-01-25 起，收到 1942-01-30。已核對《中華民國史事紀要》。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13326.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s917_1942-02-05_惠阳",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（惠阳）",
+   "name_en": "日军占领区（惠阳）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1942-02-05",
+   "until": "1942-02-07",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s917"
+    ]
+   },
+   "approx": true,
+   "note": "惠阳县域。已核對《中華民國史事紀要》民國三十一年一月至三月，印页三六一（PDF 第369页），页眉二月九日，追述五日晨侵入惠阳城内，七日上午三时克复。印页四一九（PDF 第427页），页眉二月十三日，写五日拂晓窜入惠阳城，本周惠阳与博罗同时克复。五日两处一致。收到二月七日。一九三八年十月那一格仍收到十一月十二日。不在既有大块里。大致。县域为治所泰森多边形近似。",
+   "dates_note": "惠阳 1942-02-05 起，收到 1942-02-07。已核對《中華民國史事紀要》。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13326.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1821_1942-03-22_赤溪",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（赤溪）",
+   "name_en": "日军占领区（赤溪）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1942-03-22",
+   "until": "1942-03-23",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1821"
+    ]
+   },
+   "approx": true,
+   "note": "赤溪县域。已核對《中華民國史事紀要》民國三十一年一月至三月，印页七七二（PDF 第780页），页眉三月二十六、二十七日，写二十二日晨向赤溪附近登陆，窜入县城，二十三日晨八时将该城完全克复。十七日只写向中山县境沿海进犯，不画中山。收到三月二十三日。不在既有大块里。大致。县域为治所泰森多边形近似。",
+   "dates_note": "赤溪 1942-03-22 起，收到 1942-03-23。已核對《中華民國史事紀要》。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13326.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1467_1942-05-22_永康",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（永康）",
+   "name_en": "日军占领区（永康）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1942-05-22",
+   "until": "1942-08-31",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1467"
+    ]
+   },
+   "approx": true,
+   "note": "永康县域。已核對《中華民國史事紀要》民國三十一年四月至六月，印页四八七（PDF 第495页），页眉五月二十四日，写二十二日侵入永康城内。民國三十一年七月至九月，印页五四五（PDF 第552页），页眉九月二日，追述八月三十一日午克复永康、武义。武义的失陷日没有锁，不画武义。收到八月三十一日。不在既有大块里。大致。县域为治所泰森多边形近似。",
+   "dates_note": "永康 1942-05-22 起，收到 1942-08-31。已核對《中華民國史事紀要》。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13326.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s478_1943-03-10_华容",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（华容）",
+   "name_en": "日军占领区（华容）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1943-03-10",
+   "until": "1943-03-20",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s478"
+    ]
+   },
+   "approx": true,
+   "note": "华容县域。已核對《中華民國史事紀要》民國三十二年一月至六月，印页六一三（PDF 第620页），页眉三月二十、二十一日。华容这一条在二十一日驻苏大使那一条之前，写本月十日华容失陷，十九日午冲入县城东北角，本日城外东北高地支援，终于克复华容县城。本日是二十日。注里的三月二十一日是《中央日报》的出版日。十九日午只写入东北角，不把这一天写成已经克复。收到三月二十日。不在既有大块里。大致。县域为治所泰森多边形近似。",
+   "dates_note": "华容 1943-03-10 起，收到 1943-03-20。已核對《中華民國史事紀要》。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13326.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s580_1943-05-24_长阳",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（长阳）",
+   "name_en": "日军占领区（长阳）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "大日本帝国"
+   },
+   "from": "1943-05-24",
+   "until": "1943-06-02",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s580"
+    ]
+   },
+   "approx": true,
+   "note": "长阳县域。已核對《中華民國史事紀要》民國三十二年一月至六月，印页九二八（PDF 第934页），页眉五月二十四日，标题湖北省西部长阳失陷，写宜都西北及花桥附近日军侵入长阳，守军巷战，午后日军一部向三里店、凤凰山进犯。印页九七九（PDF 第984页），页眉六月二、三日。克复这一条接在六月二日的标题之后、三日的考试条之前，写本日克复湖北省西部长阳、枝江。本日是六月二日。枝江的失陷写在印页八六三，十三日拂晓进犯、午夜城陷，没有锁成一天，不画枝江。收到六月二日。不在既有大块里。大致。县域为治所泰森多边形近似。",
+   "dates_note": "长阳 1943-05-24 起，收到 1943-06-02。已核對《中華民國史事紀要》。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13331.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1869_1942-05-17_罗山",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（罗山）",
+   "name_en": "汪精卫政权（罗山）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1940-03-30",
+   "until": "1942-05-17",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1869"
+    ]
+   },
+   "approx": true,
+   "note": "罗山县域。已核對《中華民國史事紀要》民國三十一年四月至六月，印页五四六（PDF 第554页），页眉五月二十八日，追述十七日晨分路向罗山围击，一举攻抵城关，残敌突围西窜，该城完全克复。县在汪精卫政权大块里，收到一九四二年五月十七日。一九三八年九月那一格仍收到十月二十五日。大致。县域为治所泰森多边形近似。",
+   "dates_note": "罗山收到 1942-05-17。已核對《中華民國史事紀要》。追述见原文。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13327.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s1868_1943-01-09_商城",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（商城）",
+   "name_en": "汪精卫政权（商城）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1940-03-30",
+   "until": "1943-01-09",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1868"
+    ]
+   },
+   "approx": true,
+   "note": "商城县域。已核對《中華民國史事紀要》民國三十二年一月至六月，印页九八（PDF 第106页），页眉一月九日，写七日晚向商城反攻，激战至本日，城被克复，敌军窜向光山。印页一七二（PDF 第180页），页眉一月十二日，追述九日克商城。两处都是一月九日。县在汪精卫政权大块里，收到一九四三年一月九日。失陷日没有锁，不另起一格。大致。县域为治所泰森多边形近似。",
+   "dates_note": "商城收到 1943-01-09。已核對《中華民國史事紀要》。追述见原文。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13331.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s115_1943-01-11_光山",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（光山）",
+   "name_en": "汪精卫政权（光山）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1940-03-30",
+   "until": "1943-01-11",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s115"
+    ]
+   },
+   "approx": true,
+   "note": "光山县域。已核對《中華民國史事紀要》民國三十二年一月至六月，印页一七二（PDF 第180页），页眉一月十二日，追述十一日克复光山，日军向罗山逃窜。县在汪精卫政权大块里，收到一九四三年一月十一日。失陷日没有锁，不另起一格。大致。县域为治所泰森多边形近似。",
+   "dates_note": "光山收到 1943-01-11。已核對《中華民國史事紀要》。追述见原文。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13331.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
+   "id": "sjw_cell_mcgd:s390_1943-01-11_太湖",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "汪精卫政权（太湖）",
+   "name_en": "汪精卫政权（太湖）",
+   "controller": {
+    "qid": "Q696242",
+    "zh": "汪精卫政权"
+   },
+   "from": "1940-03-30",
+   "until": "1943-01-11",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s390"
+    ]
+   },
+   "approx": true,
+   "note": "太湖县域。已核對《中華民國史事紀要》民國三十二年一月至六月，印页一五四（PDF 第162页），页眉一月十一日，写本月二日由宿松侵入太湖，本日皖西国军克复太湖县。印页二〇一（PDF 第209页），页眉一月十五日，追述十二月二十六日连陷宿松、太湖、潜山，其后克复太湖、潜山，没有写克复日；又写元月二日再陷太湖。再陷与一月十一日页的本月二日一致。克复用一月十一日本日。一九三八年七月那一格仍收到八月二十七日。县在汪精卫政权大块里，收到一九四三年一月十一日。印页一七二写再陷太湖，没有日子，不另画。大致。县域为治所泰森多边形近似。",
+   "dates_note": "太湖收到 1943-01-11。已核對《中華民國史事紀要》。追述见原文。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13331.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   }
