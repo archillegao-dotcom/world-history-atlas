@@ -238,6 +238,14 @@ for aid, date, needle in (
     ("kasikili", "1999-12-13", "博茨瓦纳"),
     ("benin_niger_islands", "2005-07-12", "莱特贡古"),
     ("burkina_mali", "1986-12-22", "点 M"),
+    ("saudi_yemen", "1934-06-22", "纳季兰"),
+    ("saudi_yemen", "2000-06-12", "还没有生效"),
+    ("saudi_yemen", "2000-07-04", "16°24′14.8″"),
+    ("iraq_kuwait_boundary", "1991-04-03", "687"),
+    ("iraq_kuwait_boundary", "1993-05-27", "162"),
+    ("burkina_niger", "2013-04-16", "塔奥"),
+    ("somalia_kenya_maritime", "2021-10-12", "114"),
+    ("rann_of_kutch", "1968-02-19", "恰德贝特"),
 ):
     a = area(date, aid)
     blob = text(a["rows"])
@@ -316,6 +324,17 @@ check("2012 卡菲亚金吉写公报第947号和1960-06-15，原件未核", "947
 il = area("2000-06-01", "ilemi")
 check("2000 伊勒米写事实文件端点、1914线、红线和巡逻线，仍不画", il["probe"] is None and "4°37′41″" in text(il["rows"]) and "1914" in text(il["rows"]) and "红线" in text(il["rows"]) and "1950" in text(il["rows"]) and "不画" in text(il["rows"]) and "待考" in text(il["rows"]) and "1914 年线的南缘" not in text(il["rows"]), text(il["rows"])[:200])
 check("锡亚琴不写成克什米尔全境", "不是克什米尔全境" in text(area("1990-06-01", "siachen")["rows"]), "siachen scope")
+sy = text(area("2000-07-04", "saudi_yemen")["rows"])
+check("2000-07-04 吉达条约写第二段尚未划定，附件坐标未转写", "尚未划定" in sy and "没有转写" in sy and "不画" in sy and area("2000-07-04", "saudi_yemen")["probe"] is None, sy[:200])
+check("1934 塔伊夫不把英文译文的西北和法文译文的东北并成一句", "西北" in text(area("1934-06-22", "saudi_yemen")["rows"]) and "东北" in text(area("1934-06-22", "saudi_yemen")["rows"]) and "待考" in text(area("1934-06-22", "saudi_yemen")["rows"]), "taif turn")
+ik = text(area("1993-05-27", "iraq_kuwait_boundary")["rows"])
+check("1993 伊科边界写最终标定且不改 1990 占领层", "最终" in ik and "不是重新分配领土" in ik and "30°06′13.3181″" in ik and area("1990-08-03", "kuwait_1990")["rows"], ik[:200])
+bn = text(area("2013-04-16", "burkina_niger")["rows"])
+check("2013 布基纳—尼日尔写主文坐标，塔奥坐标留给双方", "14°24′53.2″" in bn and "留给双方" in bn and "待考" in bn, bn[:200])
+sk = text(area("2021-10-12", "somalia_kenya_maritime")["rows"])
+check("2021 索肯海上边界驳回纬线，点 B 坐标在", "1°39′43.2″" in sk and "3°4′21.3″" in sk and "不画" in sk, sk[:200])
+rk = text(area("1968-02-19", "rann_of_kutch")["rows"])
+check("1968 卡奇兰恩不写百分比，锡尔克里克另条", "百分比" in rk and "锡尔克里克" in rk and "不画" in rk, rk[:200])
 check("1990 锡亚琴实控写印度", "印度" in text(area("1990-06-01", "siachen")["rows"]) and "巴基斯坦" in text(area("1990-06-01", "siachen")["rows"]), "siachen parties")
 
 print(f"FAILS {len(fails)}")
