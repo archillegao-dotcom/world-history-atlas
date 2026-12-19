@@ -8299,5 +8299,514 @@
     "sources": [
       "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800d4f86"
     ]
+  },
+  "Q4601753": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 2006,
+      "m": 11,
+      "d": 12,
+      "p": 11
+    },
+    "summary_zh": "2003年11月28日在日内瓦通过，2006年11月12日生效。",
+    "status": "signed_then_effective",
+    "note": "战争遗留爆炸物议定书，特定常规武器公约第五号议定书。联合国条约集登记号22495，第2399卷第1页。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002801801c8"
+    ],
+    "adopted": {
+      "y": 2003,
+      "m": 11,
+      "d": 28,
+      "p": 11
+    }
+  },
+  "Q19084784": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 2020,
+      "m": 12,
+      "d": 31,
+      "p": 11
+    },
+    "summary_zh": "2012年12月8日在多哈通过，2020年12月31日生效。",
+    "status": "signed_then_effective",
+    "note": "京都议定书多哈修正。联合国条约集第二十七章第7号c，登记号30822。",
+    "sources": [
+      "https://treaties.un.org/pages/ShowMTDSGDetails.aspx?chapter=27&lang=en&mtdsg_no=XXVII-7-c&src=UNTSONLINE&tabid=2"
+    ],
+    "adopted": {
+      "y": 2012,
+      "m": 12,
+      "d": 8,
+      "p": 11
+    }
+  },
+  "Q7251922": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1949,
+      "m": 12,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1948年11月19日在巴黎订立，1949年12月1日生效。",
+    "status": "signed_then_effective",
+    "note": "将1931年公约范围以外的药物纳入国际管制的议定书。联合国条约集第六章第13号，登记号688，第44卷第277页。后来被取代，取代年份不写入摘要。",
+    "sources": [
+      "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=6&mtdsg_no=VI-13&src=TREATY"
+    ],
+    "signed": {
+      "y": 1948,
+      "m": 11,
+      "d": 19,
+      "p": 11
+    }
+  },
+  "Q119238635": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 2004,
+      "m": 6,
+      "d": 19,
+      "p": 11
+    },
+    "summary_zh": "2000年9月5日在檀香山开放签署，2004年6月19日生效。",
+    "status": "signed_then_effective",
+    "note": "中西太平洋高度洄游鱼类种群养护与管理公约。联合国条约集登记号40532，第2275卷第43页，第36条。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280074802"
+    ],
+    "signed": {
+      "y": 2000,
+      "m": 9,
+      "d": 5,
+      "p": 11
+    }
+  },
+  "Q23930958": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "关于实施1994年关税与贸易总协定第七条的协定。马拉喀什协定的多边附件，登记号31874。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q24874374": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日与建立世界贸易组织的协定一起生效。",
+    "status": "signed_then_effective",
+    "note": "关于实施1994年关税与贸易总协定第六条的协定。马拉喀什协定的多边附件，登记号31874。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800ade6c",
+      "https://www.wto.org/english/res_e/publications_e/ai17_e/wto_agree_art14_oth.pdf"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q30101455": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 2002,
+      "m": 10,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年6月21日在卢森堡订立，2002年10月1日生效。",
+    "status": "signed_then_effective",
+    "note": "欧洲学校章程公约。荷兰条约库第005451号。",
+    "sources": [
+      "https://verdragenbank.overheid.nl/en/Treaty/Details/005451.html"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 6,
+      "d": 21,
+      "p": 11
+    }
+  },
+  "Q16257909": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1983,
+      "m": 12,
+      "d": 2,
+      "p": 11
+    },
+    "summary_zh": "1980年10月10日在日内瓦订立，1983年12月2日生效。",
+    "status": "signed_then_effective",
+    "note": "地雷、诱杀装置和其他装置议定书，特定常规武器公约原来的第二号议定书。联合国条约集写明公约连同三项议定书于该日生效，登记号22495，第1342卷第137页。后来修正的文本不写入这一条。",
+    "sources": [
+      "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-2&chapter=26&clang=_en",
+      "https://treaties.un.org/doc/publication/unts/volume%201342/volume-1342-i-22495-english.pdf"
+    ],
+    "signed": {
+      "y": 1980,
+      "m": 10,
+      "d": 10,
+      "p": 11
+    }
+  },
+  "Q2996247": {
+    "batch": "2026-12-19-b",
+    "adopted": {
+      "y": 2009,
+      "m": 10,
+      "d": 9,
+      "p": 11
+    },
+    "summary_zh": "2009年10月9日在日内瓦通过。统法协会写明尚未生效。",
+    "status": "signed_never_effective",
+    "note": "中介证券实体规则日内瓦公约。统法协会状态页：通过日日内瓦，生效写明否，第42条第1款要三份批准。",
+    "sources": [
+      "https://www.unidroit.org/instruments/capital-markets/geneva-convention/status/"
+    ]
+  },
+  "Q3908322": {
+    "batch": "2026-12-19-b",
+    "adopted": {
+      "y": 1977,
+      "m": 4,
+      "d": 2,
+      "p": 11
+    },
+    "summary_zh": "1977年4月2日通过。国际海事组织写明该公约不大可能生效。",
+    "status": "signed_never_effective",
+    "note": "托雷莫利诺斯渔船安全公约。国际海事组织公约页写明通过日，并写明不大可能生效。后来的议定书不写入。",
+    "sources": [
+      "https://www.imo.org/en/about/conventions/pages/the-torremolinos-international-convention-for-the-safety-of-fishing-vessels.aspx"
+    ]
+  },
+  "Q600315": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 2007,
+      "m": 6,
+      "d": 15,
+      "p": 11
+    },
+    "summary_zh": "2005年5月23日在日内瓦订立，2007年6月15日生效。",
+    "status": "signed_then_effective",
+    "note": "记录题名没有年份。日期按联合国条约集所载2005年国际卫生条例，登记号44861，第2509卷第79页，第59条。",
+    "sources": [
+      "https://treaties.un.org/pages/showDetails.aspx?objid=08000002801d31cc"
+    ],
+    "signed": {
+      "y": 2005,
+      "m": 5,
+      "d": 23,
+      "p": 11
+    }
+  },
+  "Q6048126": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1962,
+      "m": 7,
+      "d": 23,
+      "p": 11
+    },
+    "summary_zh": "1962年7月23日在日内瓦签署，同日生效。",
+    "status": "signed_then_effective",
+    "note": "老挝中立宣言及议定书。联合国条约集登记号6564，第456卷。宣言写明签署时生效。",
+    "sources": [
+      "https://treaties.un.org/doc/Publication/UNTS/Volume%20456/volume-456-I-6564-English.pdf"
+    ],
+    "signed": {
+      "y": 1962,
+      "m": 7,
+      "d": 23,
+      "p": 11
+    }
+  },
+  "Q16840768": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1907,
+      "m": 3,
+      "d": 26,
+      "p": 11
+    },
+    "summary_zh": "1904年12月21日在海牙订立，1907年3月26日生效。",
+    "status": "signed_then_effective",
+    "note": "医院船免税公约。荷兰条约库第003276号，保存机关是荷兰。",
+    "sources": [
+      "https://verdragenbank.overheid.nl/en/Treaty/Details/003276.html",
+      "https://www.fedlex.admin.ch/eli/treaty/1904/00121001/en"
+    ],
+    "signed": {
+      "y": 1904,
+      "m": 12,
+      "d": 21,
+      "p": 11
+    }
+  },
+  "Q115518541": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 2004,
+      "m": 6,
+      "d": 2,
+      "p": 11
+    },
+    "summary_zh": "2001年6月29日在维也纳订立，2004年6月2日生效。",
+    "status": "signed_then_effective",
+    "note": "前南斯拉夫继承问题协定。联合国条约集第二十九章第1号，登记号40296，第2262卷第251页，第12条第1款。若干条款签署后临时适用，不另写成生效日。",
+    "sources": [
+      "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=29&clang=_en&mtdsg_no=XXIX-1&src=TREATY"
+    ],
+    "signed": {
+      "y": 2001,
+      "m": 6,
+      "d": 29,
+      "p": 11
+    }
+  },
+  "Q2000336": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1994,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年1月1日生效。签署日这页没有写。",
+    "note": "北美环境合作协定。美国贸易代表办公室所附已生效协定清单写明该日生效。后来被取代的年份不写入。",
+    "sources": [
+      "https://ustr.gov/sites/default/files/Annex%20III_1.pdf"
+    ]
+  },
+  "Q3480718": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1987,
+      "m": 3,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1981年6月17日在斯瓦内克订立，1987年3月1日生效。",
+    "status": "signed_then_effective",
+    "note": "北欧语言公约。联合国条约集登记号40541，第2276卷，第9条。北欧合作页所载日期相同。",
+    "sources": [
+      "https://treaties.un.org/doc/publication/UNTS/Volume%202276/v2276.pdf",
+      "https://www.norden.org/en/treaties-and-agreements/nordic-language-convention"
+    ],
+    "signed": {
+      "y": 1981,
+      "m": 6,
+      "d": 17,
+      "p": 11
+    }
+  },
+  "Q1164531": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1974,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1973年12月20日在日内瓦订立，1974年1月1日生效。",
+    "status": "signed_then_effective",
+    "note": "国际纺织品贸易安排，即多种纤维协定。联合国条约集登记号814，第930卷，第14条。后来终止的年份不写入。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028001a2f3"
+    ],
+    "signed": {
+      "y": 1973,
+      "m": 12,
+      "d": 20,
+      "p": 11
+    }
+  },
+  "Q4668269": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1958,
+      "m": 6,
+      "d": 7,
+      "p": 11
+    },
+    "summary_zh": "1955年6月21日在日内瓦通过，1958年6月7日生效。",
+    "status": "signed_then_effective",
+    "note": "第104号废除刑事制裁公约。联合国条约集登记号4423，第305卷。劳工组织名册生效日相同。",
+    "sources": [
+      "https://treaties.un.org/doc/Publication/UNTS/Volume%20305/volume-305-I-4423-English.pdf",
+      "https://webapps.ilo.org/public/english/standards/relm/ilc/ilc90/pdf/rep-iii-2.pdf"
+    ],
+    "adopted": {
+      "y": 1955,
+      "m": 6,
+      "d": 21,
+      "p": 11
+    }
+  },
+  "Q5165697": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1953,
+      "m": 2,
+      "d": 13,
+      "p": 11
+    },
+    "summary_zh": "1947年7月11日在日内瓦通过，1953年2月13日生效。",
+    "status": "signed_then_effective",
+    "note": "第86号雇用合同公约。联合国条约集编年索引，登记号2125，第161卷。劳工组织名册生效日相同。",
+    "sources": [
+      "https://treaties.un.org/doc/Publication/Cumulative%20Index/UNTS%20Volume%20No%202251-2300/cumindex.chrono.en.pdf",
+      "https://webapps.ilo.org/public/english/standards/relm/ilc/ilc90/pdf/rep-iii-2.pdf"
+    ],
+    "adopted": {
+      "y": 1947,
+      "m": 7,
+      "d": 11,
+      "p": 11
+    }
+  },
+  "Q17013654": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1948,
+      "m": 7,
+      "d": 8,
+      "p": 11
+    },
+    "summary_zh": "1939年6月27日在日内瓦通过，1948年7月8日生效。",
+    "status": "signed_then_effective",
+    "note": "第65号刑事制裁公约。联合国条约集登记号640，第40卷第311页。劳工组织名册生效日相同。另一份编年索引作另一生效日，不采用。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280160a0b",
+      "https://webapps.ilo.org/public/english/standards/relm/ilc/ilc90/pdf/rep-iii-2.pdf"
+    ],
+    "adopted": {
+      "y": 1939,
+      "m": 6,
+      "d": 27,
+      "p": 11
+    }
+  },
+  "Q5913477": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1955,
+      "m": 3,
+      "d": 18,
+      "p": 11
+    },
+    "summary_zh": "1939年通过，1955年3月18日生效。通过日未在名册里写明。",
+    "status": "signed_then_effective",
+    "note": "第67号公路运输工时公约。美国外交文件名册写明1939年。劳工组织名册写明生效日。",
+    "sources": [
+      "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch22subsubch2",
+      "https://webapps.ilo.org/public/english/standards/relm/ilc/ilc90/pdf/rep-iii-2.pdf"
+    ],
+    "adopted": {
+      "y": 1939,
+      "m": 0,
+      "d": 0,
+      "p": 9
+    }
+  },
+  "Q6054047": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 2011,
+      "m": 12,
+      "d": 7,
+      "p": 11
+    },
+    "summary_zh": "2006年1月27日在日内瓦通过，2011年12月7日确定生效。",
+    "status": "signed_then_effective",
+    "note": "2006年国际热带木材协定。联合国条约集第十九章第46号，登记号49197，第2797卷第75页。后来延长的年份不写入。",
+    "sources": [
+      "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XIX-46&chapter=19&clang=_en"
+    ],
+    "adopted": {
+      "y": 2006,
+      "m": 1,
+      "d": 27,
+      "p": 11
+    }
+  },
+  "Q2940517": {
+    "batch": "2026-12-19-b",
+    "adopted": {
+      "y": 1889,
+      "m": 2,
+      "d": 13,
+      "p": 11
+    },
+    "summary_zh": "1889年2月13日在蒙得维的亚通过。美洲国家组织页没有写统一生效日。",
+    "note": "蒙得维的亚国际私法条约附加议定书。美洲国家组织页作02/13/89，按月/日读，年份按记录题名的1889年。生效日空白。",
+    "sources": [
+      "https://www.oas.org/juridico/spanish/firmas/f-9.html"
+    ]
+  },
+  "Q6050066": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1995,
+      "m": 1,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1994年4月15日在马拉喀什订立，1995年1月1日生效。",
+    "status": "signed_then_effective",
+    "note": "国际乳品协定。联合国条约集登记号31874，第1895卷。世界贸易组织法律文本写明已终止，终止年份不写入摘要。",
+    "sources": [
+      "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800aa7db",
+      "https://www.wto.org/english/docs_e/legal_e/ida-94_01_e.htm"
+    ],
+    "signed": {
+      "y": 1994,
+      "m": 4,
+      "d": 15,
+      "p": 11
+    }
+  },
+  "Q5166309": {
+    "batch": "2026-12-19-b",
+    "effective": {
+      "y": 1964,
+      "m": 10,
+      "d": 1,
+      "p": 11
+    },
+    "summary_zh": "1962年11月13日在布鲁塞尔订立，1964年10月1日生效。",
+    "status": "signed_then_effective",
+    "note": "荷属安的列斯与欧洲经济共同体联系公约。荷兰条约库第004713号。后来终止适用的年份不写入。",
+    "sources": [
+      "https://treatydatabase.overheid.nl/en/Treaty/Details/004713"
+    ],
+    "signed": {
+      "y": 1962,
+      "m": 11,
+      "d": 13,
+      "p": 11
+    }
   }
 }
