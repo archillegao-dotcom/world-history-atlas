@@ -12503,6 +12503,38 @@
    "sources": ["https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw", "https://zenodo.org/records/5721459"]
   },
   {
+   "id": "sjw_cell_s908_1937-09-19_广灵",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（广灵）",
+   "name_en": "日军占领区（广灵）",
+   "controller": {"qid": "Q188712", "zh": "大日本帝国"},
+   "from": "1937-09-19",
+   "until": "1937-10-28",
+   "geometry": {"roc_counties": ["mcgd:s908"]},
+   "approx": true,
+   "note": "广灵县域。已核對《中華民國史事紀要》民國二十六年七月至十二月，印页四四六（PDF 第454页），页眉九月二十、二十一日，写本月十九日日军第五师团第二十一旅团侵占广灵，随即转向灵丘。十九日写明，不把二十日写成侵占广灵的日子。同页写本日灵丘失守。页眉是二十、二十一日两天，本日没有拆开，灵丘不入库。1937-10-28 起并入蒙古联盟自治政府，不把这一格提前记成那个政府。不写解放军。大致。县域为治所泰森多边形近似。",
+   "dates_note": "广灵 1937-09-19 起，收到 1937-10-28。已核對印页四四六。",
+   "sources": ["https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw", "https://zenodo.org/records/5721459"]
+  },
+  {
+   "id": "sjw_cell_s934_1937-10-01_代县",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（代县）",
+   "name_en": "日军占领区（代县）",
+   "controller": {"qid": "Q188712", "zh": "大日本帝国"},
+   "from": "1937-10-01",
+   "until": "1937-10-28",
+   "geometry": {"roc_counties": ["mcgd:s934"]},
+   "approx": true,
+   "note": "代县县域。已核對《中華民國史事紀要》民國二十六年七月至十二月，印页四九〇（PDF 第498页），页眉十月一、二日，写昨（一）日代县失守，日军继续南犯。一日写在括号里，不把二日写成失守的日子。1937-10-28 起并入蒙古联盟自治政府，不把这一格提前记成那个政府。不写解放军。大致。县域为治所泰森多边形近似。",
+   "dates_note": "代县 1937-10-01 起，收到 1937-10-28。已核對印页四九〇。",
+   "sources": ["https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw", "https://zenodo.org/records/5721459"]
+  },
+  {
    "id": "sjw_cell_mcgd:s797_1939-07-11_武乡",
    "group": "sino_japanese_war",
    "kind": "occupied",
