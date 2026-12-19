@@ -12885,32 +12885,6 @@
    ]
   },
   {
-   "id": "sjw_cell_mcgd:s908_1937-09-14_广灵",
-   "group": "sino_japanese_war",
-   "kind": "occupied",
-   "as_polity": true,
-   "name_zh": "日军占领区（广灵）",
-   "name_en": "日军占领区（广灵）",
-   "controller": {
-    "qid": "Q188712",
-    "zh": "日军占领区"
-   },
-   "from": "1937-09-14",
-   "until": "1937-10-28",
-   "geometry": {
-    "roc_counties": [
-     "mcgd:s908"
-    ]
-   },
-   "approx": true,
-   "note": "广灵县域。已核對《中華民國史事紀要》民國26年7–12月，印页四四〇（PDF 第448页），页眉九月十七日，追述十四日广灵失守。同页写十三日大同沦陷，大同仍是十三日。收到下一块。大致。县域为治所泰森多边形近似。",
-   "dates_note": "广灵 1937-09-14 起，收到 1937-10-28。已核對印页四四〇。",
-   "sources": [
-    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
-    "https://zenodo.org/records/5721459"
-   ]
-  },
-  {
    "id": "sjw_cell_mcgd:s1161_1937-09-12_商都",
    "group": "sino_japanese_war",
    "kind": "occupied",
@@ -13165,32 +13139,6 @@
    "approx": true,
    "note": "长兴县域。已核對《中華民國史事紀要》民國26年7–12月，印页六八四（PDF 第692页），页眉十一月二十五日，写本日无锡、长兴失守。印页六九〇（PDF 第698页）页眉十一月二十八日，又写本日长兴失守，并写二十五日侵佔长兴。史事纪要内记载不一。地图用较早且写本日的十一月二十五日。收到下一块。大致。县域为治所泰森多边形近似。",
    "dates_note": "长兴 1937-11-25 起，收到 1937-12-14。已核對印页六八四。",
-   "sources": [
-    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
-    "https://zenodo.org/records/5721459"
-   ]
-  },
-  {
-   "id": "sjw_cell_mcgd:s534_1937-11-11_大名",
-   "group": "sino_japanese_war",
-   "kind": "occupied",
-   "as_polity": true,
-   "name_zh": "日军占领区（大名）",
-   "name_en": "日军占领区（大名）",
-   "controller": {
-    "qid": "Q188712",
-    "zh": "日军占领区"
-   },
-   "from": "1937-11-11",
-   "until": "1937-11-12",
-   "geometry": {
-    "roc_counties": [
-     "mcgd:s534"
-    ]
-   },
-   "approx": true,
-   "note": "大名县域。已核對《中華民國史事紀要》民國26年7–12月，印页六四七（PDF 第655页），页眉十一月十一日，十一日这一条写平汉线上日军侵陷大名。收到下一块。大致。县域为治所泰森多边形近似。",
-   "dates_note": "大名 1937-11-11 起，收到 1937-11-12。已核對印页六四七。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
@@ -13847,58 +13795,6 @@
    ]
   },
   {
-   "id": "sjw_cell_mcgd:s1459_1937-11-02_寿阳",
-   "group": "sino_japanese_war",
-   "kind": "occupied",
-   "as_polity": true,
-   "name_zh": "日军占领区（寿阳）",
-   "name_en": "日军占领区（寿阳）",
-   "controller": {
-    "qid": "Q188712",
-    "zh": "日军占领区"
-   },
-   "from": "1937-11-02",
-   "until": "1937-11-12",
-   "geometry": {
-    "roc_counties": [
-     "mcgd:s1459"
-    ]
-   },
-   "approx": true,
-   "note": "寿阳县域。已核對《中華民國史事紀要》民國26年7–12月，印页五九二（PDF 第600页），页眉十一月二日，二日这一条写本日寿阳、昔阳失陷。这一页的娘子关、平定、阳泉没有锁成一天。平定的日子见印页五八四。阳泉不是一九三一年的县。收到下一块。大致。县域为治所泰森多边形近似。",
-   "dates_note": "寿阳 1937-11-02 起，收到 1937-11-12。已核對印页五九二。",
-   "sources": [
-    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
-    "https://zenodo.org/records/5721459"
-   ]
-  },
-  {
-   "id": "sjw_cell_mcgd:s785_1937-11-02_昔阳",
-   "group": "sino_japanese_war",
-   "kind": "occupied",
-   "as_polity": true,
-   "name_zh": "日军占领区（昔阳）",
-   "name_en": "日军占领区（昔阳）",
-   "controller": {
-    "qid": "Q188712",
-    "zh": "日军占领区"
-   },
-   "from": "1937-11-02",
-   "until": "1937-11-12",
-   "geometry": {
-    "roc_counties": [
-     "mcgd:s785"
-    ]
-   },
-   "approx": true,
-   "note": "昔阳县域。已核對《中華民國史事紀要》民國26年7–12月，印页五九二（PDF 第600页），页眉十一月二日，二日这一条写本日寿阳、昔阳失陷。收到下一块。大致。县域为治所泰森多边形近似。",
-   "dates_note": "昔阳 1937-11-02 起，收到 1937-11-12。已核對印页五九二。",
-   "sources": [
-    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
-    "https://zenodo.org/records/5721459"
-   ]
-  },
-  {
    "id": "sjw_cell_mcgd:s95_1938-06-04_尉氏",
    "group": "sino_japanese_war",
    "kind": "occupied",
@@ -14029,32 +13925,6 @@
    ]
   },
   {
-   "id": "sjw_cell_mcgd:s1619_1937-10-29_平定",
-   "group": "sino_japanese_war",
-   "kind": "occupied",
-   "as_polity": true,
-   "name_zh": "日军占领区（平定）",
-   "name_en": "日军占领区（平定）",
-   "controller": {
-    "qid": "Q188712",
-    "zh": "日军占领区"
-   },
-   "from": "1937-10-29",
-   "until": "1937-11-12",
-   "geometry": {
-    "roc_counties": [
-     "mcgd:s1619"
-    ]
-   },
-   "approx": true,
-   "note": "平定县域。已核對《中華民國史事紀要》民國26年7–12月，印页五八四（PDF 第592页），页眉十月三十一日，追述昨（二十九）日自柏木井陷平定。本日陷阳泉。阳泉不是一九三一年的县，不另画。收到下一块。大致。县域为治所泰森多边形近似。",
-   "dates_note": "平定 1937-10-29 起，收到 1937-11-12。已核對印页五八四。",
-   "sources": [
-    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
-    "https://zenodo.org/records/5721459"
-   ]
-  },
-  {
    "id": "sjw_cell_mcgd:s206_1937-11-13_广平",
    "group": "sino_japanese_war",
    "kind": "occupied",
@@ -14129,32 +13999,6 @@
    "dates_note": "济宁 1938-01-10 起，收到 1938-06-06。已核對印页二七〇。",
    "sources": [
     "https://www.drnh.gov.tw/p/404-1003-13313.php?Lang=zh-tw",
-    "https://zenodo.org/records/5721459"
-   ]
-  },
-  {
-   "id": "sjw_cell_mcgd:s934_1937-10-01_代县",
-   "group": "sino_japanese_war",
-   "kind": "occupied",
-   "as_polity": true,
-   "name_zh": "日军占领区（代县）",
-   "name_en": "日军占领区（代县）",
-   "controller": {
-    "qid": "Q188712",
-    "zh": "日军占领区"
-   },
-   "from": "1937-10-01",
-   "until": "1937-10-28",
-   "geometry": {
-    "roc_counties": [
-     "mcgd:s934"
-    ]
-   },
-   "approx": true,
-   "note": "代县县域。已核對《中華民國史事紀要》民國26年7–12月，印页四九〇（PDF 第498页），页眉十月二日，二日这一条追述昨（一）日代县失守。平型关是关，忻口不是县，不画。收到下一块。大致。县域为治所泰森多边形近似。",
-   "dates_note": "代县 1937-10-01 起，收到 1937-10-28。已核對印页四九〇。",
-   "sources": [
-    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
     "https://zenodo.org/records/5721459"
    ]
   },
