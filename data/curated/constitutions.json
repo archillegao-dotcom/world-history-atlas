@@ -1423,6 +1423,24 @@
       "spans": [{"qid": "Q35", "from": "1849-06-05", "until": "1866-07-28"}]
     },
     {
+      "id": "pt_1822",
+      "title_zh": "1822年葡萄牙宪法",
+      "title_orig": "Constituição de 1822",
+      "kind": "formal",
+      "adopted": "1822-09-23",
+      "promulgated": null,
+      "effective": "1822-09-23",
+      "repealed": "1823-06-03",
+      "summary_zh": "葡萄牙议会页面写，宪法在1822年9月23日通过。国王在1822年10月1日到议会接受并宣誓遵守。页面写这部宪法有效不到一年，从1822年9月23日到1823年6月3日。1836年九月革命后还有一段，从1836年9月10日到1838年4月4日，后一天是1838年宪法的宣誓日。1838年宪法本文这一批没有打开。两段都挂在葡萄牙王国编号上。",
+      "sources": [
+        {"label": "葡萄牙议会：1822年宪法，1822年9月23日通过，有效至1823年6月3日", "url": "https://www.parlamento.pt/Parlamento/Paginas/Constituicao-1822.aspx"}
+      ],
+      "spans": [
+        {"qid": "Q45670", "from": "1822-09-23", "until": "1823-06-04"},
+        {"qid": "Q45670", "from": "1836-09-10", "until": "1838-04-04"}
+      ]
+    },
+    {
       "id": "pt_1976",
       "title_zh": "1976年葡萄牙共和国宪法",
       "title_orig": "Constituição da República Portuguesa",
