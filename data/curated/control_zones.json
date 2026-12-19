@@ -12061,6 +12061,69 @@
     "https://en.wikipedia.org/wiki/Far_Eastern_Republic",
     "https://en.wikipedia.org/wiki/Vladivostok"
    ]
+  },
+  {
+   "id": "id_yogya_kraai_1948",
+   "group": "indonesian_revolution",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "日惹活动点（荷军入城）",
+   "name_en": "Yogyakarta activity point, Dutch entry",
+   "controller": {"qid": null, "zh": "荷兰军入城当天，不是印尼全境"},
+   "from": "1948-12-19",
+   "until": "1948-12-20",
+   "geometry": {"polygon": [[110.34444, -7.82139], [110.38444, -7.82139], [110.38444, -7.78139], [110.34444, -7.78139], [110.34444, -7.82139]]},
+   "activity_points": [{"name_zh": "日惹", "lat": -7.80139, "lon": 110.36444, "source": "https://en.wikipedia.org/wiki/Yogyakarta"}],
+   "approx": true,
+   "dates_note": "1948年12月19日荷军占领日惹。澳大利亚外交部电报写城在下午1时至3时之间陷落。日惹省文化页写约16时入城。时刻两说并存，不择一。日子一致，只标这一天。不把后来的游击战写成仍占全城。",
+   "note": "活动点，不是辖境。不是日惹苏丹国的旧界，也不用今天的省界。名义上的印尼共和国底图不改。",
+   "sources": [
+    "https://www.dfat.gov.au/about-us/publications/historical-documents/Pages/volume-13/397-cutts-to-department-of-external-affairs",
+    "https://jogjabudaya.jogjaprov.go.id/pencarian/hasil/1/1151"
+   ]
+  },
+  {
+   "id": "ng_enugu_1967",
+   "group": "biafra",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "埃努古活动点（联邦军入城）",
+   "name_en": "Enugu activity point, federal entry",
+   "controller": {"qid": null, "zh": "尼日利亚联邦军入城当天，不是比夫拉全境"},
+   "from": "1967-10-04",
+   "until": "1967-10-05",
+   "geometry": {"polygon": [[7.49111, 6.43278], [7.53111, 6.43278], [7.53111, 6.47278], [7.49111, 6.47278], [7.49111, 6.43278]]},
+   "activity_points": [{"name_zh": "埃努古", "lat": 6.45278, "lon": 7.51111, "source": "https://en.wikipedia.org/wiki/Enugu_(city)"}],
+   "approx": true,
+   "dates_note": "英文维基「Fall of Enugu」写比夫拉方面10月3日开始撤出首都，联邦军次日入城，抵抗很小。只标1967年10月4日。9月12日从恩苏卡出发的进军不写成已经入城。",
+   "note": "活动点，不是辖境。不把比夫拉宣布的范围画成州界。名义所属的尼日利亚底图不改。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fall_of_Enugu",
+    "https://en.wikipedia.org/wiki/Enugu_(city)"
+   ]
+  },
+  {
+   "id": "cr_sanjose_1948",
+   "group": "costa_rica_1948",
+   "kind": "armed_presence",
+   "as_polity": false,
+   "activity_only": true,
+   "name_zh": "圣何塞活动点（菲格雷斯部入城）",
+   "name_en": "San Jose activity point, Figueres entry",
+   "controller": {"qid": null, "zh": "民族解放军入城当天，不是哥斯达黎加全境"},
+   "from": "1948-04-24",
+   "until": "1948-04-25",
+   "geometry": {"polygon": [[-84.1, 9.9125], [-84.06, 9.9125], [-84.06, 9.9525], [-84.1, 9.9525], [-84.1, 9.9125]]},
+   "activity_points": [{"name_zh": "圣何塞", "lat": 9.9325, "lon": -84.08, "source": "https://en.wikipedia.org/wiki/San_Jos%C3%A9,_Costa_Rica"}],
+   "approx": true,
+   "dates_note": "美国驻圣何塞大使1948年4月24日上午10时电报写菲格雷斯的部队于当天凌晨入城。英文维基同一天。只标这一天。4月19日的墨西哥使馆协议是停火，不写成已经入城。",
+   "note": "活动点，不是辖境。不用今天的省界。名义所属仍是哥斯达黎加。",
+   "sources": [
+    "https://history.state.gov/historicaldocuments/frus1948v09/d382",
+    "https://en.wikipedia.org/wiki/Costa_Rican_Civil_War"
+   ]
   }
  ]
 }

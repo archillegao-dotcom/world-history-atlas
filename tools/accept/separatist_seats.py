@@ -127,8 +127,21 @@ check("1600-10-21 有关原", "jp_sekigahara_1600" in sk, sk)
 _, sk2 = ids("1600-10-22")
 check("10月22日不留关原", "jp_sekigahara_1600" not in sk2, sk2)
 
+_, yg = ids("1948-12-19")
+check("12月19日有日惹入城点", "id_yogya_kraai_1948" in yg, yg)
+_, yg2 = ids("1948-12-20")
+check("12月20日不顺延日惹", "id_yogya_kraai_1948" not in yg2, yg2)
+_, en = ids("1967-10-04")
+check("10月4日有埃努古", "ng_enugu_1967" in en, en)
+_, en2 = ids("1967-10-03")
+check("10月3日还不标埃努古入城", "ng_enugu_1967" not in en2, en2)
+_, sj = ids("1948-04-24")
+check("4月24日有圣何塞", "cr_sanjose_1948" in sj, sj)
+_, sj2 = ids("1948-04-23")
+check("4月23日还不标圣何塞入城", "cr_sanjose_1948" not in sj2, sj2)
+
 undrawn = {i["id"] for i in pack.get("undrawn") or []}
-for key in ("mx-carranza", "mx-zapata", "mx-obregon", "ru-denikin", "ru-wrangel", "ru-green", "ru-fer", "ru-ethnic", "jp-sengoku"):
+for key in ("mx-carranza", "mx-zapata", "mx-obregon", "ru-denikin", "ru-wrangel", "ru-green", "ru-fer", "ru-ethnic", "jp-sengoku", "mm-civil", "ye-om-civil", "cd-katanga-end", "py-1947"):
     check(f"未画清单有{key}", key in undrawn, sorted(undrawn))
 blob = json.dumps(pack.get("undrawn"), ensure_ascii=False)
 check("未画清单写明待考", "待考" in blob and "不画" in blob, blob[:180])

@@ -87,6 +87,44 @@
         "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
         "https://en.wikipedia.org/wiki/Battle_of_Nagashino"
       ]
+    },
+    {
+      "id": "mm-civil",
+      "name": "缅甸内战",
+      "nominal": "缅甸",
+      "actual": "待考",
+      "why": "这一批没有打开写明某一城在某一天易手的原文。不画，也不用今天的省界或邦界。",
+      "sources": []
+    },
+    {
+      "id": "ye-om-civil",
+      "name": "也门内战、阿曼佐法尔",
+      "nominal": "也门、阿曼",
+      "actual": "待考",
+      "why": "没有打开写明萨那、亚丁或萨拉拉在某一天易手的原文。不画。",
+      "sources": []
+    },
+    {
+      "id": "cd-katanga-end",
+      "name": "加丹加结束日",
+      "nominal": "刚果共和国",
+      "actual": "待考",
+      "why": "结束日有1963年1月15日、1月17日签字和1月21日三说，不择一，不画伊丽莎白维尔或科卢韦齐。南开赛8月8日是宣告，不是一座城的易手日，不画。",
+      "sources": [
+        "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/news/chronology-of-the-democratic-republic-of-congo-zaire-1960-1997/",
+        "https://en.wikipedia.org/wiki/Operation_Grandslam"
+      ]
+    },
+    {
+      "id": "py-1947",
+      "name": "巴拉圭1947年内战",
+      "nominal": "巴拉圭",
+      "actual": "待考",
+      "why": "叛军进入亚松森后被击败的日子，文化部写8月15日，英文维基把战争结束写到8月20日。入城日没有锁到一天。不画。",
+      "sources": [
+        "https://cultura.gov.py/2011/05/la-guerra-civil-de-1947/",
+        "https://en.wikipedia.org/wiki/Paraguayan_Civil_War_(1947)"
+      ]
     }
   ]
 }
