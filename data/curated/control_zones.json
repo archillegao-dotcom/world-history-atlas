@@ -13529,6 +13529,32 @@
    ]
   },
   {
+   "id": "sjw_cell_mcgd:s1651_1937-09-29_繁峙",
+   "group": "sino_japanese_war",
+   "kind": "occupied",
+   "as_polity": true,
+   "name_zh": "日军占领区（繁峙）",
+   "name_en": "日军占领区（繁峙）",
+   "controller": {
+    "qid": "Q188712",
+    "zh": "日军占领区"
+   },
+   "from": "1937-09-29",
+   "until": "1937-11-12",
+   "geometry": {
+    "roc_counties": [
+     "mcgd:s1651"
+    ]
+   },
+   "approx": true,
+   "note": "繁峙县域。已核對《中華民國史事紀要》民國26年7–12月，印页四八三（PDF 第491页），页眉九月二十九日，二十九日这一条写本日日军侵占铁角岭及繁峙。铁角岭不是县。同页新乐、清苑、东光没有写本日，不另画。收到下一块。大致。县域为治所泰森多边形近似。",
+   "dates_note": "繁峙 1937-09-29 起，收到 1937-11-12。已核對印页四八三。",
+   "sources": [
+    "https://www.drnh.gov.tw/p/404-1003-13312.php?Lang=zh-tw",
+    "https://zenodo.org/records/5721459"
+   ]
+  },
+  {
    "id": "sjw_cell_s453_1938-06-13_安庆",
    "group": "sino_japanese_war",
    "kind": "occupied",
