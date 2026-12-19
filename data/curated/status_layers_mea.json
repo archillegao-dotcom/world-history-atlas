@@ -1762,14 +1762,17 @@
           "from": "1971-11-30",
           "until": "1992-04",
           "party": {"zh": "伊朗"},
-          "text": "1971-11-30 伊朗进占大通布、小通布，并按前一天与沙迦统治者的备忘录登上阿布穆萨。备忘录是共管安排，不是阿联酋放弃该岛。通布两岛没有这种备忘录。4 月 1 日不是 1992 年改共管的日子。不画。",
-          "sources": ["https://en.wikipedia.org/wiki/Seizure_of_Abu_Musa_and_the_Greater_and_Lesser_Tunbs"]
+          "text": "联合国条约登记第 55801 号收录阿布穆萨谅解备忘录。备忘录写明伊朗和沙迦都不放弃对阿布穆萨的主张，也不承认对方的主张。伊朗部队将登上该岛，占领附图上议定的区域，并在该区域有完全管辖权；其余部分仍由沙迦管辖。附图是示意图，没有可转写的坐标，不按这张图描岛界。备忘录没有写登陆日。1971-11-30 的登陆日不在这份登记文本里，标待考。通布两岛不在这份备忘录里。不画。",
+          "sources": [
+            "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/55801/Part/I-55801-080000028035885f.pdf",
+            "https://en.wikipedia.org/wiki/Seizure_of_Abu_Musa_and_the_Greater_and_Lesser_Tunbs"
+          ]
         },
         {
           "role": "control",
           "from": "1992-04",
           "party": {"zh": "伊朗"},
-          "text": "1992 年 4 月伊朗把阿布穆萨也收为单独管治，沙迦人员离开。4 月 1 日不是公告日。三岛此后都在伊朗实际控制下。不画。",
+          "text": "1992 年 4 月伊朗把阿布穆萨也收为单独管治，这一句仍只见于二手记载，登记的 1971 年备忘录没有写到 1992 年，标待考。4 月 1 日不是公告日。三岛此后的实际控制记为伊朗，标大致。不画。",
           "sources": ["https://en.wikipedia.org/wiki/Abu_Musa"]
         },
         {
@@ -1803,9 +1806,9 @@
         {
           "role": "control",
           "from": "1960-10-01",
-          "until": "2008-08-14",
+          "until": "2006-06-12",
           "party": {"zh": "尼日利亚"},
-          "text": "尼日利亚长期实际管治半岛。2002-10-10 国际法院把主权判给喀麦隆之后，尼日利亚仍留到 2008-08-14 才完成移交。法律归属和撤军不是同一天。不画。",
+          "text": "尼日利亚长期实际管治半岛。2002-10-10 国际法院以十三票对三票判定巴卡西半岛的主权属于喀麦隆，并要求尼日利亚撤出行政、军队和警察。判决日不是撤出日。法律归属和地面管治不是同一天。不画。",
           "sources": [
             "https://www.icj-cij.org/case/94",
             "https://en.wikipedia.org/wiki/Bakassi"
@@ -1813,9 +1816,20 @@
         },
         {
           "role": "control",
+          "from": "2006-06-12",
+          "until": "2008-08-14",
+          "party": {"zh": "尼日利亚"},
+          "text": "2006-06-12 格林特里协定：尼日利亚在签署后六十天内撤出全部武装部队；武装部队撤完后，尼日利亚民事行政和维持秩序所需的警察再留两年，不可延长。这两年里半岛仍由尼日利亚民事行政。六十天和两年的截止日协定没有写成日历上的某一天，不另填一天。不画。",
+          "sources": [
+            "https://www.prc.cm/files/40/12/6d/6e6212ff88836dfb2287b4f36374264a.pdf",
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%202542/v2542.pdf"
+          ]
+        },
+        {
+          "role": "control",
           "from": "2008-08-14",
           "party": {"zh": "喀麦隆"},
-          "text": "2008-08-14 尼日利亚完成撤军，此后记喀麦隆实际控制。不画半岛。",
+          "text": "2008-08-14 完成移交只见于二手记载，联合国或两国的交接公报这次没有打开，标待考。此后记喀麦隆实际控制，标大致。不画半岛。",
           "sources": ["https://en.wikipedia.org/wiki/Bakassi"]
         },
         {
@@ -1836,17 +1850,25 @@
         {
           "role": "recognition",
           "from": "2002-10-10",
+          "until": "2006-06-12",
+          "text": "国际法院 2002-10-10 的判决确定主权在喀麦隆。判决日不是撤出日。",
+          "sources": ["https://www.icj-cij.org/case/94"]
+        },
+        {
+          "role": "recognition",
+          "from": "2006-06-12",
           "until": "2008-08-14",
-          "text": "国际法院 2002-10-10 的判决确定主权在喀麦隆。2006-06-12 格林特里协定安排移交。到 2008-08-14 以前，承认的是喀麦隆的主权，实际控制仍是尼日利亚。",
+          "text": "2006-06-12 格林特里协定第 1 条写明尼日利亚按该判决承认喀麦隆对巴卡西半岛的主权，协定签署日生效。联合国条约集第 2542 卷第 13 页登记为第 45354 号。协定第 7 条写明它不是对判决的解释或修改。",
           "sources": [
             "https://www.icj-cij.org/case/94",
-            "https://en.wikipedia.org/wiki/Bakassi"
+            "https://www.prc.cm/files/40/12/6d/6e6212ff88836dfb2287b4f36374264a.pdf",
+            "https://treaties.un.org/doc/Publication/UNTS/Volume%202542/v2542.pdf"
           ]
         },
         {
           "role": "recognition",
           "from": "2008-08-14",
-          "text": "撤军完成后，主权和实际控制都在喀麦隆。本层不再把这里写成未决争议。",
+          "text": "判决确定的主权仍在喀麦隆。2008-08-14 是否已经完成移交，官方交接记录没有打开，标待考。本层不再把主权写成未决。",
           "sources": ["https://en.wikipedia.org/wiki/Bakassi"]
         }
       ]
@@ -2417,6 +2439,121 @@
           "from": "2008-06-10",
           "text": "第 1862（2009）号决议要求和平解决边界争议，没有把杜梅拉角或杜梅拉岛判给吉布提或厄立特里亚。不画。",
           "sources": ["https://documents.un.org/doc/UNDOC/GEN/N09/208/38/PDF/N0920838.PDF"]
+        }
+      ]
+    },
+    {
+      "id": "hawar",
+      "name_zh": "哈瓦尔群岛",
+      "geom": null,
+      "precision_zh": "判决没有附可转写的岛界坐标。不把巴林或卡塔尔全境拿来代替。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "2001-03-16",
+          "text": "国际法院 2001-03-16 判决，载《国际法院报告》2001 年第 40 页。主文第 252 段：以十二票对五票判定巴林对哈瓦尔群岛有主权；以十三票对四票判定卡塔尔对贾南岛、包括哈德贾南有主权。祖巴拉属卡塔尔。贾南岛不并进哈瓦尔群岛。地面由谁驻守，判决没有另作驻军记载，标待考。不画。",
+          "sources": ["https://www.icj-cij.org/case/87"]
+        },
+        {
+          "role": "claim",
+          "from": "2001-03-16",
+          "party": {"zh": "巴林"},
+          "text": "判决以后，哈瓦尔群岛的主权记为巴林。这不是把贾南岛也划给巴林。不画。",
+          "sources": ["https://www.icj-cij.org/case/87"]
+        },
+        {
+          "role": "control",
+          "from": "2001-03-16",
+          "text": "主权判决不是一份驻军公报。谁在岛上行政，这次没有打开行政记录，标待考，不画。",
+          "sources": ["https://www.icj-cij.org/case/87"]
+        }
+      ]
+    },
+    {
+      "id": "hanish",
+      "name_zh": "哈尼什群岛",
+      "geom": null,
+      "precision_zh": "1998-10-09 裁决按岛名分配主权，没有附可转写的岛界。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1998-10-09",
+          "text": "厄立特里亚与也门仲裁庭 1998-10-09 在伦敦作出第一阶段裁决，载《国际仲裁裁决汇编》第 XXII 卷第 330–331 页，第 527 段。祖盖尔—哈尼什群，包括大哈尼什、小哈尼什、祖盖尔岛等，主权属也门。莫哈巴卡群和海科克群主权属厄立特里亚。贾巴尔塔伊尔岛和祖贝尔群主权属也门。也门主权之下，传统捕鱼制度继续，厄立特里亚和也门渔民都可进入。第 528 段要求裁决在九十天内执行。九十天不是某一座岛的交接公报日。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1998-10-09",
+          "party": {"zh": "也门"},
+          "text": "裁决把祖盖尔—哈尼什群的主权判给也门。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1998-10-09",
+          "party": {"zh": "厄立特里亚"},
+          "text": "裁决把莫哈巴卡群和海科克群的主权判给厄立特里亚。这不是把大哈尼什也判给厄立特里亚。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1998-10-09",
+          "text": "裁决不是当天的驻军公报。各岛由谁驻守，这次没有打开交接记录，标待考，不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XXII/209-332.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "sir_creek",
+      "name_zh": "锡尔克里克",
+      "geom": null,
+      "precision_zh": "没有河口界线的开放几何。不把古吉拉特或信德整片拿来代替。不画。",
+      "statements": [
+        {
+          "role": "recognition",
+          "from": "1968-02-19",
+          "text": "印度与巴基斯坦西部边界仲裁庭 1968-02-19 的裁决，载《国际仲裁裁决汇编》第 XVII 卷。裁决书写明：双方同意提交仲裁的边界从蓝虚线与紫线的交点起算，锡尔克里克这一段边界不在提交事项之内，因此不予考虑。1968 年的裁决没有划定锡尔克里克。1914 年孟买决议原文这次没有打开，东岸线还是主航道，不择一，标待考。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        },
+        {
+          "role": "claim",
+          "from": "1968-02-19",
+          "party": {"zh": "印度与巴基斯坦"},
+          "text": "双方对河口界线的主张这次没有打开各自的照会原文，不写成已经核对，标待考。不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1968-02-19",
+          "text": "河口由谁实际控制，没有打开行政记录，标待考，不画。",
+          "sources": ["https://legal.un.org/riaa/cases/vol_XVII/1-576.pdf"]
+        }
+      ]
+    },
+    {
+      "id": "kalapani",
+      "name_zh": "卡拉帕尼",
+      "geom": null,
+      "precision_zh": "条约只写以迦利河为界，没有写卡拉帕尼，也没有坐标。不画。",
+      "statements": [
+        {
+          "role": "claim",
+          "from": "1816-03-04",
+          "party": {"zh": "尼泊尔与印度"},
+          "text": "艾奇逊条约集所收塞哥里条约，1815-12-02 订于塞哥里。第 5 条：尼泊尔放弃迦利河以西各地的一切主张。条约末尾写明，1816-03-04 下午两点半在马克万普尔收到尼泊尔方面交来的条约，并交付英方文本。条约没有写卡拉帕尼，也没有写迦利河的哪一条源头是正源。哪一条是界河，标待考。不画。",
+          "sources": ["https://dl.tufts.edu/downloads/f7623q75r?filename=q811kw83k.pdf"]
+        },
+        {
+          "role": "control",
+          "from": "1816-03-04",
+          "text": "条约没有写卡拉帕尼由谁驻守。今天由谁行政，这次没有打开官方记录，标待考，不画。",
+          "sources": ["https://dl.tufts.edu/downloads/f7623q75r?filename=q811kw83k.pdf"]
+        },
+        {
+          "role": "recognition",
+          "from": "1816-03-04",
+          "text": "条约把迦利河写成尼泊尔西界，没有把卡拉帕尼判给一方。不画。",
+          "sources": ["https://dl.tufts.edu/downloads/f7623q75r?filename=q811kw83k.pdf"]
         }
       ]
     }

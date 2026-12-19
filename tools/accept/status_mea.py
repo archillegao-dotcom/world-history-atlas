@@ -230,6 +230,10 @@ for aid, date, needle in (
     ("heglig", "2012-09-26", "不画"),
     ("eebc_2002", "2002-04-13", "14°15.4"),
     ("doumeira", "2008-06-10", "不画"),
+    ("hawar", "2001-03-16", "贾南"),
+    ("hanish", "1998-10-09", "大哈尼什"),
+    ("sir_creek", "1968-02-19", "不予考虑"),
+    ("kalapani", "1816-03-04", "迦利河"),
 ):
     a = area(date, aid)
     blob = text(a["rows"])
@@ -285,7 +289,7 @@ abm = area("1980-06-01", "abu_musa_tunbs")
 check("1980 阿布穆萨与通布不画，伊朗实控、阿联酋声索", abm["probe"] is None and "不画" in text(abm["rows"]) and "伊朗" in text(abm["rows"]) and "阿拉伯联合酋长国" in text(abm["rows"]), text(abm["rows"])[:160])
 bk = area("2006-06-01", "bakassi")
 check("2006 巴卡西实控尼日利亚、判决已给喀麦隆、不画", bk["probe"] is None and "尼日利亚" in text(bk["rows"]) and "2002-10-10" in text(bk["rows"]) and "不画" in text(bk["rows"]), text(bk["rows"])[:180])
-check("2008-08-14 巴卡西改记喀麦隆", "喀麦隆" in text(area("2008-08-14", "bakassi")["rows"]) and "完成撤军" in text(area("2008-08-14", "bakassi")["rows"]), "bakassi 2008")
+check("2008-08-14 巴卡西改记喀麦隆，移交日标待考", "喀麦隆" in text(area("2008-08-14", "bakassi")["rows"]) and "待考" in text(area("2008-08-14", "bakassi")["rows"]) and "2006-06-12" in text(area("2007-06-01", "bakassi")["rows"]), "bakassi 2008")
 es = area("2020-06-01", "essequibo")
 check("2020 埃塞奎博不画，圭亚那管治、委内瑞拉声索，判决未出", es["probe"] is None and "不画" in text(es["rows"]) and "圭亚那" in text(es["rows"]) and "委内瑞拉" in text(es["rows"]) and "还没有就" in text(es["rows"]), text(es["rows"])[:180])
 ee = area("1995-06-01", "tamil_eelam")
