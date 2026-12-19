@@ -10,7 +10,7 @@
       "promulgated": null,
       "effective": "1973-08-14",
       "repealed": null,
-      "summary_zh": "已打开的英文本写明：于一千九百七十三年八月十四日生效，或由总统以官方公报提前指定的日子生效，该日称为 commencing day。本批没有打开提前指定的公报，所以从条文所写的1973年8月14日起列入。8月13日还不列入。比较宪法项目年表把1973年记为新宪法的颁布年，并把1977年、1999年记为中止、1985年、2002年记为恢复。中止和恢复没有写到日，本图不另选一天把条目撤下，也不把中止写成这部宪法已经废止。1956年和1962年的文本本批没有打开到日。",
+      "summary_zh": "已打开的英文本写明：于一千九百七十三年八月十四日生效，或由总统以官方公报提前指定的日子生效，该日称为 commencing day。本批没有打开提前指定的公报，所以从条文所写的1973年8月14日起列入。8月13日还不列入。国民议会沿革页把1956年宪法的施行写为1956年3月23日、废止写为1958年10月7日，把1962年宪法写为1962年3月1日交给国家；另一份议会出版物把1962年宪法的废止写为1969年3月25日。中止和恢复的年表没有写到日，本图不另选一天把1973年条目撤下。",
       "sources": [
         {"label": "Constitute：巴基斯坦1973年宪法（2018年修订本）生效条文", "url": "https://www.constituteproject.org/constitution/Pakistan_2018?lang=en"},
         {"label": "Elkins, Ginsburg, Melton 2026：宪法事件年表第6版（只到年）", "url": "https://comparativeconstitutionsproject.org/download-data/"}
@@ -504,6 +504,175 @@
       "spans": [{"qid": "Q155", "from": "1988-10-05", "until": null}]
     },
     {
+      "id": "ext_br_1824",
+      "title_zh": "1824年巴西帝国宪法",
+      "title_orig": "Constituição Política do Império do Brasil",
+      "kind": "imperial",
+      "adopted": "1824-03-25",
+      "promulgated": "1824-03-25",
+      "effective": "1824-03-25",
+      "repealed": null,
+      "summary_zh": "总统府法律库所刊文本题为1824年3月25日的法律状，写明皇帝宣誓遵守并使人遵守，从此成为帝国宪法。1824年3月25日里约点到的是巴西总督辖区，不套到那里。只挂在后来地图上的巴西帝国，到1889年11月15日共和国出现为止。",
+      "sources": [
+        {"label": "巴西总统府法律库：1824年3月25日帝国宪法", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm"}
+      ],
+      "spans": [{"qid": "Q217230", "from": "1824-03-25", "until": "1889-11-15"}]
+    },
+    {
+      "id": "ext_br_1891",
+      "title_zh": "1891年巴西合众国宪法",
+      "title_orig": "Constituição da República dos Estados Unidos do Brasil",
+      "kind": "formal",
+      "adopted": "1891-02-24",
+      "promulgated": "1891-02-24",
+      "effective": "1891-02-24",
+      "repealed": null,
+      "summary_zh": "总统府法律库所刊文本落款里约热内卢制宪国会会议厅，1891年2月24日，并注明该文本不代替同日联邦官报所刊文本。官报日和落款是同一天。1934年7月16日的宪法起不再列入。1889年11月15日至这一天以前的法令没有打开成一部宪法。",
+      "sources": [
+        {"label": "巴西总统府法律库：1891年2月24日宪法，同日官报", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm"}
+      ],
+      "spans": [
+        {"qid": "Q2414171", "from": "1891-02-24", "until": "1930-11-03"},
+        {"qid": "Q155", "from": "1930-11-03", "until": "1934-07-16"}
+      ]
+    },
+    {
+      "id": "ext_br_1934",
+      "title_zh": "1934年巴西合众国宪法",
+      "title_orig": "Constituição da República dos Estados Unidos do Brasil",
+      "kind": "formal",
+      "adopted": "1934-07-16",
+      "promulgated": "1934-07-16",
+      "effective": "1934-07-16",
+      "repealed": null,
+      "summary_zh": "总统府法律库所刊文本写明：由制宪会议主席团在出席议员签署后颁布，自公布之日起生效。会议厅落款是1934年7月16日，并注明官报为1934年7月16日。1937年11月10日起不再列入。",
+      "sources": [
+        {"label": "巴西总统府法律库：1934年7月16日宪法，自公布之日起生效", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao34.htm"}
+      ],
+      "spans": [{"qid": "Q155", "from": "1934-07-16", "until": "1937-11-10"}]
+    },
+    {
+      "id": "ext_br_1937",
+      "title_zh": "1937年巴西合众国宪法",
+      "title_orig": "Constituição dos Estados Unidos do Brasil",
+      "kind": "formal",
+      "adopted": "1937-11-10",
+      "promulgated": "1937-11-10",
+      "effective": "1937-11-10",
+      "repealed": null,
+      "summary_zh": "总统府法律库所刊文本第187条写明：本宪法自其日期起生效。落款是里约热内卢1937年11月10日，官报注明同日。后来的再刊不是另一个生效日。1946年宪法自公布之日起生效，官报日是1946年9月19日，从那一天起不再列入。",
+      "sources": [
+        {"label": "巴西总统府法律库：1937年11月10日宪法第187条", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao37.htm"}
+      ],
+      "spans": [{"qid": "Q155", "from": "1937-11-10", "until": "1946-09-19"}]
+    },
+    {
+      "id": "ext_br_1946",
+      "title_zh": "1946年巴西合众国宪法",
+      "title_orig": "Constituição dos Estados Unidos do Brasil",
+      "kind": "formal",
+      "adopted": "1946-09-18",
+      "promulgated": "1946-09-18",
+      "effective": "1946-09-19",
+      "repealed": null,
+      "summary_zh": "总统府法律库所刊文本第218条写明：本宪法经制宪会议主席团颁布，自公布之日起生效。颁布状落款是1946年9月18日。同页注明该文本不代替1946年9月19日联邦官报所刊文本。两天都保留：9月18日是颁布状的日期，9月19日是官报公布日，本图从公布日起列入。1967年宪法写明1967年3月15日生效，从那一天起不再列入。",
+      "sources": [
+        {"label": "巴西总统府法律库：1946年宪法第218条，颁布状9月18日，官报9月19日", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm"}
+      ],
+      "spans": [{"qid": "Q155", "from": "1946-09-19", "until": "1967-03-15"}]
+    },
+    {
+      "id": "ext_br_1967",
+      "title_zh": "1967年巴西联邦共和国宪法",
+      "title_orig": "Constituição da República Federativa do Brasil",
+      "kind": "formal",
+      "adopted": "1967-01-24",
+      "promulgated": "1967-01-24",
+      "effective": "1967-03-15",
+      "repealed": null,
+      "summary_zh": "总统府法律库所刊文本第189条写明：本宪法由国会两院主席团同时颁布，于1967年3月15日生效。落款是巴西利亚1967年1月24日，官报同日。3月14日仍列1946年宪法。1969年10月17日的第1号宪法修正案不是这部页面写成的另一部宪法。1988年10月5日起不再列入。",
+      "sources": [
+        {"label": "巴西总统府法律库：1967年宪法第189条，1月24日颁布，3月15日生效", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao67.htm"}
+      ],
+      "spans": [{"qid": "Q155", "from": "1967-03-15", "until": "1988-10-05"}]
+    },
+    {
+      "id": "ext_pe_1993",
+      "title_zh": "1993年秘鲁政治宪法",
+      "title_orig": "Constitución Política del Perú",
+      "kind": "formal",
+      "adopted": "1993-10-31",
+      "promulgated": "1993-12-29",
+      "effective": "1993-12-31",
+      "repealed": null,
+      "summary_zh": "官方公报《秘鲁人报》所刊文本写：1993年12月29日颁布，1993年12月30日公布，自1993年12月31日起生效。宪法过渡条款写：一经民主制宪国会通过，即按宪法性法律规定的公投结果生效；一经颁布，即取代1979年宪法。公投日写为1993年10月31日。三个日子都不并成一天。12月30日还不列入。",
+      "sources": [
+        {"label": "秘鲁官方公报：1993年宪法，12月29日颁布、12月30日公布、12月31日起生效", "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=1"}
+      ],
+      "spans": [{"qid": "Q419", "from": "1993-12-31", "until": null}]
+    },
+    {
+      "id": "ext_co_1991",
+      "title_zh": "1991年哥伦比亚政治宪法",
+      "title_orig": "Constitución Política de Colombia",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "1991-07-07",
+      "effective": "1991-07-07",
+      "repealed": null,
+      "summary_zh": "宪法法院判决写明：法院把1991年7月7日定为这部宪法开始遵守的日期，因为官方文本于该日在《宪法公报》第114号公布。已打开的宪法文本把7月4日写成特别委员会开会的日子，不当作生效日。7月6日还不列入。",
+      "sources": [
+        {"label": "哥伦比亚宪法法院：1991年7月7日《宪法公报》第114号公布后开始遵守", "url": "https://www.corteconstitucional.gov.co/relatoria/1993/c-143-93.htm"}
+      ],
+      "spans": [{"qid": "Q739", "from": "1991-07-07", "until": null}]
+    },
+    {
+      "id": "ext_ke_2010",
+      "title_zh": "2010年肯尼亚宪法",
+      "title_orig": "Constitution of Kenya",
+      "kind": "formal",
+      "adopted": null,
+      "promulgated": "2010-08-27",
+      "effective": "2010-08-27",
+      "repealed": null,
+      "summary_zh": "肯尼亚法律数据库所刊文本第263条写明：本宪法自总统颁布之日起生效，或自批准它的公投最终结果在公报公布之日起十四日期满时生效，以较早者为准。同一页把开始施行标为2010年8月27日、方式是颁布，并把《肯尼亚公报》第112卷第88号的刊登标为2010年9月3日。本图采用该页所标的颁布施行日。8月26日还不列入。9月3日是同一页上的刊登日，不是另一个施行日。",
+      "sources": [
+        {"label": "肯尼亚法律数据库：2010年宪法第263条，8月27日颁布施行", "url": "https://new.kenyalaw.org/akn/ke/act/2010/constitution"}
+      ],
+      "spans": [{"qid": "Q114", "from": "2010-08-27", "until": null}]
+    },
+    {
+      "id": "ext_pk_1956",
+      "title_zh": "1956年巴基斯坦宪法",
+      "title_orig": "Constitution of Pakistan",
+      "kind": "formal",
+      "adopted": "1956-02-29",
+      "promulgated": "1956-03-02",
+      "effective": "1956-03-23",
+      "repealed": null,
+      "summary_zh": "国民议会沿革页写：草案1956年1月9日提交，2月29日通过，总督3月2日同意，自3月23日起施行。3月22日卡拉奇点到的还不是这个巴基斯坦，不套到那一天。10月7日总统废止这部宪法。议会另一份出版物把印度政府法的沿用写到1956年3月1日，和本页的3月23日施行不是同一句话，不把3月1日写成这部宪法的施行日。",
+      "sources": [
+        {"label": "巴基斯坦国民议会：1956年宪法2月29日通过、3月2日同意、3月23日施行，10月7日废止", "url": "https://na.gov.pk/en/content.php?id=75"}
+      ],
+      "spans": [{"qid": "Q843", "from": "1956-03-23", "until": "1958-10-07"}]
+    },
+    {
+      "id": "ext_pk_1962",
+      "title_zh": "1962年巴基斯坦宪法",
+      "title_orig": "Constitution of Pakistan",
+      "kind": "formal",
+      "adopted": "1962-03-01",
+      "promulgated": "1962-03-01",
+      "effective": "1962-03-01",
+      "repealed": null,
+      "summary_zh": "国民议会沿革页写：1962年3月1日把新宪法交给国家。议会出版物写1962年宪法于1969年3月25日废止；沿革页写同一天实行第二次戒严。2月28日仍是1958年废止后的空档。3月25日起不再列入。1972年临时宪法在已打开的议会页上只有年份，不另编一天。",
+      "sources": [
+        {"label": "巴基斯坦国民议会：1962年3月1日交给国家", "url": "https://na.gov.pk/en/content.php?id=75"},
+        {"label": "巴基斯坦国民议会出版物：1962年宪法1969年3月25日废止", "url": "https://www.na.gov.pk/uploads/documents/1308928052_477.pdf"}
+      ],
+      "spans": [{"qid": "Q843", "from": "1962-03-01", "until": "1969-03-25"}]
+    },
+    {
       "id": "ext_mn_1992",
       "title_zh": "1992年蒙古国宪法",
       "title_orig": "Монгол Улсын Үндсэн Хууль",
@@ -906,10 +1075,10 @@
       "note": "已核对。这一段是大国民议会政府。1921年组织法从沿革页的1921年1月20日起列入。官方公报的公布日是1337年2月7日，已打开的页面没有写成公历。"
     },
     {
-      "qids": ["Q155"],
-      "from": null,
-      "until": "1988-10-05",
-      "note": "已核对。总统府法律库文本的署名日是1988年10月5日，这一天还没到。更早各部宪法的生效日没有打开。"
+      "qids": ["Q2414171"],
+      "from": "1889-11-15",
+      "until": "1891-02-24",
+      "note": "已核对。1891年2月24日的宪法还没到。1889年11月15日的共和国法令没有打开成一部宪法。1824年宪法不套到这一段。"
     },
     {
       "qids": ["Q414"],
@@ -1005,7 +1174,7 @@
       "qids": ["Q6392538", "Q114"],
       "from": null,
       "until": null,
-      "note": "已核对肯尼亚。第263条写明：于总统公布之日生效，或于公投结果在公报公布之日起十四日届满时生效，以较早者为准。两个日子都没有写在已打开的文本里。比较宪法项目年表把1963年和2010年记为新宪法。不列出标题。"
+      "note": "已核对。肯尼亚法律数据库把2010年宪法的颁布施行标为8月27日，这一天还没到。1963年宪法的日子本批没有打开。"
     },
     {
       "qids": ["Q262"],
@@ -1075,9 +1244,15 @@
     },
     {
       "qids": ["Q843"],
-      "from": "1956-03-23",
+      "from": "1958-10-07",
+      "until": "1962-03-01",
+      "note": "已核对。国民议会页写1956年宪法于1958年10月7日废止。1962年3月1日的宪法还没到。"
+    },
+    {
+      "qids": ["Q843"],
+      "from": "1969-03-25",
       "until": "1973-08-14",
-      "note": "已核对。1973年宪法写明1973年8月14日生效，这一天还没到。1956年和1962年文本的生效日没有打开。"
+      "note": "已核对。议会出版物写1962年宪法于1969年3月25日废止。1973年8月14日的宪法还没到。1972年临时宪法只有年份，不另编一天。"
     },
     {
       "qids": ["Q902"],
@@ -1125,13 +1300,13 @@
       "qids": ["Q739"],
       "from": null,
       "until": null,
-      "note": "已核对哥伦比亚。已打开的1991年文本把1991年7月4日写为特别委员会开会的日子，不是宪法生效日。比较宪法项目年表把1886年和1991年记为新宪法。不列出标题。"
+      "note": "已核对。宪法法院把开始遵守写为1991年7月7日《宪法公报》第114号公布之日。7月4日是已打开文本里委员会开会的日子，不是生效日。这一天还没到7月7日。"
     },
     {
       "qids": ["Q419"],
       "from": null,
       "until": null,
-      "note": "已核对秘鲁。过渡条款写明：一经民主制宪国会通过，即按宪法性法律规定的公投结果生效；一经公布，即取代1979年宪法。公投和公布的日历日没有写在已打开的文本里。比较宪法项目年表把1933、1979、1993年记为新宪法。不列出标题。"
+      "note": "已核对。官方公报写1993年12月29日颁布、12月30日公布、12月31日起生效。这一天还没到12月31日。1933年和1979年的日子本批没有打开。"
     },
     {
       "qids": ["Q5848651"],
