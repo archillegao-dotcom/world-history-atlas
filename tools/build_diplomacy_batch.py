@@ -1377,9 +1377,12 @@ def seato_org() -> dict:
     return _linked_org(
         "seato", "东南亚条约组织", "Southeast Asia Treaty Organization",
         "1955-02-19", "1954-09-08",
-        "东南亚集体防务条约1954年9月8日在马尼拉签署。条约集脚注写1955年2月19日对七国生效。巴基斯坦代表签字是送回政府审议，这一卷没有写巴基斯坦的批准日，不列入。解散日这一卷没有写。",
-        "写入7行。巴基斯坦不写入。解散日待考。",
-        [{"label": "联合国条约集第209卷：东南亚集体防务条约生效脚注", "url": url}],
+        "东南亚集体防务条约1954年9月8日在马尼拉签署。条约集脚注写1955年2月19日对七国生效。英国条约集第63号（1957）批准表写巴基斯坦批准书1955年2月19日交存，条约集生效名单没有巴基斯坦。两说不择一，巴基斯坦仍不写入。解散日这一批没有核到条约集或官方公报原文。",
+        "写入7行。巴基斯坦不写入：英国条约集写1955年2月19日交存批准书，联合国条约集生效名单没有它。解散日待考。",
+        [
+            {"label": "联合国条约集第209卷：东南亚集体防务条约生效脚注", "url": url},
+            {"label": "英国条约集第63号（1957）：批准书交存表", "url": "https://treaties.fcdo.gov.uk/data/Library2/pdf/1957-TS0063.pdf"},
+        ],
         members,
     )
 
@@ -1401,12 +1404,81 @@ def cento_org() -> dict:
             f"{name} 这一行从 {day} 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 {url}"
         ),
     )
-    return _linked_org(
+    end = "https://treaties.un.org/doc/publication/unts/volume%201254/volume-1254-i-20550-english.pdf"
+    status = "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002801471cf"
+    for row in members:
+        if row["name"] in ("Iran", "Pakistan"):
+            row["until"] = "1979-03-12"
+            row["how"] = "withdraw"
+            row["note"] += (
+                " 联合国条约集第1254卷第20550号脚注：伊朗和巴基斯坦1979年3月12日退出公约和地位协定。"
+                "脚注写这一情况由英国提供。 "
+                + end
+            )
+        else:
+            row["note"] += (
+                " 同一卷照会写：代表理事会1979年4月30日决定解散中央条约组织，公约条文从这一决定日起在清算所需范围内终止。"
+                "终止照会1979年10月9日生效。联合国条约现状表把伊拉克和土耳其的终止日写成1979年10月9日。"
+                "两说不择一，不设停止日。 "
+                + end + " " + status
+            )
+    org = _linked_org(
         "cento", "中央条约组织", "Central Treaty Organization",
         "1955-04-15", "1955-02-24",
-        "伊拉克和土耳其1955年2月24日在巴格达签署互助合作公约。条约集脚注写1955年4月15日生效。英国、巴基斯坦、伊朗按脚注的加入书写入。解散日这一卷没有写。",
-        "写入5行。解散日待考。",
-        [{"label": "联合国条约集第233卷：巴格达条约生效与加入脚注", "url": url}],
+        "伊拉克和土耳其1955年2月24日在巴格达签署互助合作公约。条约集脚注写1955年4月15日生效。伊朗和巴基斯坦按第1254卷脚注从1979年3月12日起退出。解散决定日和终止照会生效日不一致，组织不设停止日。",
+        "写入5行。伊朗、巴基斯坦1979年3月12日退出。其余三国不设停止日：照会写1979年4月30日决定解散，现状表写1979年10月9日终止。",
+        [
+            {"label": "联合国条约集第233卷：巴格达条约生效与加入脚注", "url": url},
+            {"label": "联合国条约集第1254卷：终止巴格达条约的照会", "url": end},
+            {"label": "联合国条约现状：巴格达条约", "url": status},
+        ],
+        members,
+    )
+    return org
+
+
+def sco_org() -> dict:
+    about = "https://eng.sectsco.org/20170109/192193.html"
+    astana = "https://eng.sectsco.org/files/297146/297146"
+    iran = "https://eng.sectsco.org/20230704/Regular-SCO-Heads-of-State-Council-Meeting-948760.html"
+    belarus = "https://eng.sectsco.org/20240704/1445827.html"
+    founders = (
+        "Republic of Kazakhstan",
+        "People's Republic of China",
+        "Kyrgyz Republic",
+        "Russian Federation",
+        "Republic of Tajikistan",
+        "Republic of Uzbekistan",
+    )
+    members = _rows(tuple((n, "2001-06-15") for n in founders), lambda name, day: (
+        f"上海合作组织介绍页写：2001年6月15日，六国元首在上海决定成立本组织。{name} 是这六国之一。"
+        f"宪章2002年6月7日签署，2003年9月19日生效。会籍从成立决定日写，不从宪章生效日另起。 {about}"
+    ))
+    members += _rows(
+        (("Republic of India", "2017-06-09"), ("Islamic Republic of Pakistan", "2017-06-09")),
+        lambda name, day: (
+            f"阿斯塔纳宣言写：国家元首理事会2017年6月9日在阿斯塔纳开会，并强调给予 {name} 正式会员资格。 {astana}"
+        ),
+    )
+    members += _rows(
+        (("Islamic Republic of Iran", "2023-07-04"),),
+        lambda name, day: f"秘书处2023年7月4日消息：这次峰会完成了接纳伊朗为成员国的程序。 {iran}",
+    )
+    members += _rows(
+        (("Republic of Belarus", "2024-07-04"),),
+        lambda name, day: f"秘书处2024年7月4日消息：这次会议完成了白俄罗斯的加入程序，成员国增至十个。 {belarus}",
+    )
+    return _linked_org(
+        "sco", "上海合作组织", "Shanghai Cooperation Organisation",
+        "2001-06-15", "2001-06-15",
+        "介绍页写组织史从2001年6月15日六国决定成立开始。宪章2002年6月7日签署，2003年9月19日生效。印度、巴基斯坦、伊朗、白俄罗斯按秘书处宣言和峰会消息的日子写入。宪章第21条写加入国在交存后第三十日生效，交存日这一批没有核到。",
+        "写入10行。观察员和对话伙伴不写入。",
+        [
+            {"label": "上海合作组织介绍页", "url": about},
+            {"label": "2017年6月9日阿斯塔纳宣言", "url": astana},
+            {"label": "2023年7月4日元首理事会会议", "url": iran},
+            {"label": "2024年7月4日元首理事会会议", "url": belarus},
+        ],
         members,
     )
 
@@ -1742,6 +1814,7 @@ def main():
     _upsert(data, seato_org(), "coe")
     _upsert(data, cento_org(), "seato")
     _upsert(data, eu_org(), "cento")
+    _upsert(data, sco_org(), "eu")
 
     dip_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

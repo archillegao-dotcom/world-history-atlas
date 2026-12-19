@@ -12473,13 +12473,17 @@
           "text": "这一份来源没有写总部启用日。"
         }
       ],
-      "summary": "东南亚集体防务条约1954年9月8日在马尼拉签署。条约集脚注写1955年2月19日对七国生效。巴基斯坦代表签字是送回政府审议，这一卷没有写巴基斯坦的批准日，不列入。解散日这一卷没有写。",
+      "summary": "东南亚集体防务条约1954年9月8日在马尼拉签署。条约集脚注写1955年2月19日对七国生效。英国条约集第63号（1957）批准表写巴基斯坦批准书1955年2月19日交存，条约集生效名单没有巴基斯坦。两说不择一，巴基斯坦仍不写入。解散日这一批没有核到条约集或官方公报原文。",
       "incomplete": true,
-      "list_note": "写入7行。巴基斯坦不写入。解散日待考。加入日当天能唯一对上政权编号的有7行，对不上的0行不挂。",
+      "list_note": "写入7行。巴基斯坦不写入：英国条约集写1955年2月19日交存批准书，联合国条约集生效名单没有它。解散日待考。加入日当天能唯一对上政权编号的有7行，对不上的0行不挂。",
       "sources": [
         {
           "label": "联合国条约集第209卷：东南亚集体防务条约生效脚注",
           "url": "https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf"
+        },
+        {
+          "label": "英国条约集第63号（1957）：批准书交存表",
+          "url": "https://treaties.fcdo.gov.uk/data/Library2/pdf/1957-TS0063.pdf"
         }
       ],
       "members": [
@@ -12585,13 +12589,21 @@
           "text": "这一份来源没有写总部启用日。"
         }
       ],
-      "summary": "伊拉克和土耳其1955年2月24日在巴格达签署互助合作公约。条约集脚注写1955年4月15日生效。英国、巴基斯坦、伊朗按脚注的加入书写入。解散日这一卷没有写。",
+      "summary": "伊拉克和土耳其1955年2月24日在巴格达签署互助合作公约。条约集脚注写1955年4月15日生效。伊朗和巴基斯坦按第1254卷脚注从1979年3月12日起退出。解散决定日和终止照会生效日不一致，组织不设停止日。",
       "incomplete": true,
-      "list_note": "写入5行。解散日待考。加入日当天能唯一对上政权编号的有4行，对不上的1行不挂。",
+      "list_note": "写入5行。伊朗、巴基斯坦1979年3月12日退出。其余三国不设停止日：照会写1979年4月30日决定解散，现状表写1979年10月9日终止。加入日当天能唯一对上政权编号的有4行，对不上的1行不挂。",
       "sources": [
         {
           "label": "联合国条约集第233卷：巴格达条约生效与加入脚注",
           "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf"
+        },
+        {
+          "label": "联合国条约集第1254卷：终止巴格达条约的照会",
+          "url": "https://treaties.un.org/doc/publication/unts/volume%201254/volume-1254-i-20550-english.pdf"
+        },
+        {
+          "label": "联合国条约现状：巴格达条约",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002801471cf"
         }
       ],
       "members": [
@@ -12601,7 +12613,7 @@
           "track": "dated",
           "hide_before": true,
           "role": "成员国",
-          "note": "联合国条约集第233卷第3264号脚注：巴格达条约1955年4月15日因互换批准书而生效。Iraq 是缔约双方之一。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有伊拉克。",
+          "note": "联合国条约集第233卷第3264号脚注：巴格达条约1955年4月15日因互换批准书而生效。Iraq 是缔约双方之一。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf 同一卷照会写：代表理事会1979年4月30日决定解散中央条约组织，公约条文从这一决定日起在清算所需范围内终止。终止照会1979年10月9日生效。联合国条约现状表把伊拉克和土耳其的终止日写成1979年10月9日。两说不择一，不设停止日。 https://treaties.un.org/doc/publication/unts/volume%201254/volume-1254-i-20550-english.pdf https://treaties.un.org/Pages/showDetails.aspx?objid=08000002801471cf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有伊拉克。",
           "qid": "Q796",
           "match": [
             "Q796"
@@ -12613,7 +12625,7 @@
           "track": "dated",
           "hide_before": true,
           "role": "成员国",
-          "note": "联合国条约集第233卷第3264号脚注：巴格达条约1955年4月15日因互换批准书而生效。Turkey 是缔约双方之一。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf编号：加入日当天政权链只有土耳其共和国。https://en.wikipedia.org/wiki/Turkey",
+          "note": "联合国条约集第233卷第3264号脚注：巴格达条约1955年4月15日因互换批准书而生效。Turkey 是缔约双方之一。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf 同一卷照会写：代表理事会1979年4月30日决定解散中央条约组织，公约条文从这一决定日起在清算所需范围内终止。终止照会1979年10月9日生效。联合国条约现状表把伊拉克和土耳其的终止日写成1979年10月9日。两说不择一，不设停止日。 https://treaties.un.org/doc/publication/unts/volume%201254/volume-1254-i-20550-english.pdf https://treaties.un.org/Pages/showDetails.aspx?objid=08000002801471cf编号：加入日当天政权链只有土耳其共和国。https://en.wikipedia.org/wiki/Turkey",
           "qid": "Q43",
           "match": [
             "Q43"
@@ -12625,7 +12637,7 @@
           "track": "dated",
           "hide_before": true,
           "role": "成员国",
-          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。United Kingdom of Great Britain and Northern Ireland 这一行从 1955-04-15 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有英国。",
+          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。United Kingdom of Great Britain and Northern Ireland 这一行从 1955-04-15 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf 同一卷照会写：代表理事会1979年4月30日决定解散中央条约组织，公约条文从这一决定日起在清算所需范围内终止。终止照会1979年10月9日生效。联合国条约现状表把伊拉克和土耳其的终止日写成1979年10月9日。两说不择一，不设停止日。 https://treaties.un.org/doc/publication/unts/volume%201254/volume-1254-i-20550-english.pdf https://treaties.un.org/Pages/showDetails.aspx?objid=08000002801471cf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有英国。",
           "qid": "Q145",
           "match": [
             "Q145"
@@ -12637,7 +12649,9 @@
           "track": "dated",
           "hide_before": true,
           "role": "成员国",
-          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。Pakistan 这一行从 1955-09-23 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有巴基斯坦。",
+          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。Pakistan 这一行从 1955-09-23 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf 联合国条约集第1254卷第20550号脚注：伊朗和巴基斯坦1979年3月12日退出公约和地位协定。脚注写这一情况由英国提供。 https://treaties.un.org/doc/publication/unts/volume%201254/volume-1254-i-20550-english.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有巴基斯坦。",
+          "until": "1979-03-12",
+          "how": "withdraw",
           "qid": "Q843",
           "match": [
             "Q843"
@@ -12649,7 +12663,9 @@
           "track": "dated",
           "hide_before": true,
           "role": "成员国",
-          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。Iran 这一行从 1955-11-03 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf"
+          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。Iran 这一行从 1955-11-03 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf 联合国条约集第1254卷第20550号脚注：伊朗和巴基斯坦1979年3月12日退出公约和地位协定。脚注写这一情况由英国提供。 https://treaties.un.org/doc/publication/unts/volume%201254/volume-1254-i-20550-english.pdf",
+          "until": "1979-03-12",
+          "how": "withdraw"
         }
       ]
     },
@@ -13035,6 +13051,162 @@
           "qid": "Q224",
           "match": [
             "Q224"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sco",
+      "zh": "上海合作组织",
+      "en": "Shanghai Cooperation Organisation",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "2001-06-15",
+      "until": null,
+      "signed": "2001-06-15",
+      "effective": "2001-06-15",
+      "headquarters": [
+        {
+          "from": "2001-06-15",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "介绍页写组织史从2001年6月15日六国决定成立开始。宪章2002年6月7日签署，2003年9月19日生效。印度、巴基斯坦、伊朗、白俄罗斯按秘书处宣言和峰会消息的日子写入。宪章第21条写加入国在交存后第三十日生效，交存日这一批没有核到。",
+      "incomplete": true,
+      "list_note": "写入10行。观察员和对话伙伴不写入。加入日当天能唯一对上政权编号的有9行，对不上的1行不挂。",
+      "sources": [
+        {
+          "label": "上海合作组织介绍页",
+          "url": "https://eng.sectsco.org/20170109/192193.html"
+        },
+        {
+          "label": "2017年6月9日阿斯塔纳宣言",
+          "url": "https://eng.sectsco.org/files/297146/297146"
+        },
+        {
+          "label": "2023年7月4日元首理事会会议",
+          "url": "https://eng.sectsco.org/20230704/Regular-SCO-Heads-of-State-Council-Meeting-948760.html"
+        },
+        {
+          "label": "2024年7月4日元首理事会会议",
+          "url": "https://eng.sectsco.org/20240704/1445827.html"
+        }
+      ],
+      "members": [
+        {
+          "name": "Republic of Kazakhstan",
+          "from": "2001-06-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "上海合作组织介绍页写：2001年6月15日，六国元首在上海决定成立本组织。Republic of Kazakhstan 是这六国之一。宪章2002年6月7日签署，2003年9月19日生效。会籍从成立决定日写，不从宪章生效日另起。 https://eng.sectsco.org/20170109/192193.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有哈萨克斯坦。",
+          "qid": "Q232",
+          "match": [
+            "Q232"
+          ]
+        },
+        {
+          "name": "People's Republic of China",
+          "from": "2001-06-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "上海合作组织介绍页写：2001年6月15日，六国元首在上海决定成立本组织。People's Republic of China 是这六国之一。宪章2002年6月7日签署，2003年9月19日生效。会籍从成立决定日写，不从宪章生效日另起。 https://eng.sectsco.org/20170109/192193.html"
+        },
+        {
+          "name": "Kyrgyz Republic",
+          "from": "2001-06-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "上海合作组织介绍页写：2001年6月15日，六国元首在上海决定成立本组织。Kyrgyz Republic 是这六国之一。宪章2002年6月7日签署，2003年9月19日生效。会籍从成立决定日写，不从宪章生效日另起。 https://eng.sectsco.org/20170109/192193.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有吉尔吉斯斯坦。",
+          "qid": "Q813",
+          "match": [
+            "Q813"
+          ]
+        },
+        {
+          "name": "Russian Federation",
+          "from": "2001-06-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "上海合作组织介绍页写：2001年6月15日，六国元首在上海决定成立本组织。Russian Federation 是这六国之一。宪章2002年6月7日签署，2003年9月19日生效。会籍从成立决定日写，不从宪章生效日另起。 https://eng.sectsco.org/20170109/192193.html编号：加入日当天政权链只有俄罗斯联邦。https://en.wikipedia.org/wiki/Russia",
+          "qid": "Q159",
+          "match": [
+            "Q159"
+          ]
+        },
+        {
+          "name": "Republic of Tajikistan",
+          "from": "2001-06-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "上海合作组织介绍页写：2001年6月15日，六国元首在上海决定成立本组织。Republic of Tajikistan 是这六国之一。宪章2002年6月7日签署，2003年9月19日生效。会籍从成立决定日写，不从宪章生效日另起。 https://eng.sectsco.org/20170109/192193.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有塔吉克斯坦。",
+          "qid": "Q863",
+          "match": [
+            "Q863"
+          ]
+        },
+        {
+          "name": "Republic of Uzbekistan",
+          "from": "2001-06-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "上海合作组织介绍页写：2001年6月15日，六国元首在上海决定成立本组织。Republic of Uzbekistan 是这六国之一。宪章2002年6月7日签署，2003年9月19日生效。会籍从成立决定日写，不从宪章生效日另起。 https://eng.sectsco.org/20170109/192193.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有乌兹别克斯坦。",
+          "qid": "Q265",
+          "match": [
+            "Q265"
+          ]
+        },
+        {
+          "name": "Republic of India",
+          "from": "2017-06-09",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "阿斯塔纳宣言写：国家元首理事会2017年6月9日在阿斯塔纳开会，并强调给予 Republic of India 正式会员资格。 https://eng.sectsco.org/files/297146/297146编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有印度。",
+          "qid": "Q668",
+          "match": [
+            "Q668"
+          ]
+        },
+        {
+          "name": "Islamic Republic of Pakistan",
+          "from": "2017-06-09",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "阿斯塔纳宣言写：国家元首理事会2017年6月9日在阿斯塔纳开会，并强调给予 Islamic Republic of Pakistan 正式会员资格。 https://eng.sectsco.org/files/297146/297146编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有巴基斯坦。",
+          "qid": "Q843",
+          "match": [
+            "Q843"
+          ]
+        },
+        {
+          "name": "Islamic Republic of Iran",
+          "from": "2023-07-04",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "秘书处2023年7月4日消息：这次峰会完成了接纳伊朗为成员国的程序。 https://eng.sectsco.org/20230704/Regular-SCO-Heads-of-State-Council-Meeting-948760.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有伊朗。",
+          "qid": "Q794",
+          "match": [
+            "Q794"
+          ]
+        },
+        {
+          "name": "Republic of Belarus",
+          "from": "2024-07-04",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "秘书处2024年7月4日消息：这次会议完成了白俄罗斯的加入程序，成员国增至十个。 https://eng.sectsco.org/20240704/1445827.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有白俄罗斯。",
+          "qid": "Q184",
+          "match": [
+            "Q184"
           ]
         }
       ]
