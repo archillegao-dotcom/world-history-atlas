@@ -1170,6 +1170,131 @@ def arab_org() -> dict:
     )
 
 
+def oecd_org() -> dict:
+    url = "https://www.oecd.org/en/about/legal.html"
+    pairs = (
+        ("Australia", "1971-06-07"), ("Austria", "1961-09-30"), ("Belgium", "1961-09-30"),
+        ("Canada", "1961-09-30"), ("Chile", "2010-05-07"), ("Colombia", "2020-04-28"),
+        ("Costa Rica", "2021-05-25"), ("Czech Republic", "1995-12-21"), ("Denmark", "1961-09-30"),
+        ("Estonia", "2010-12-09"), ("Finland", "1969-01-28"), ("France", "1961-09-30"),
+        ("Germany", "1961-09-30"), ("Greece", "1961-09-30"), ("Hungary", "1996-05-07"),
+        ("Iceland", "1961-09-30"), ("Ireland", "1961-09-30"), ("Israel", "2010-09-07"),
+        ("Italy", "1962-03-29"), ("Japan", "1964-04-28"), ("Korea", "1996-12-12"),
+        ("Latvia", "2016-07-01"), ("Lithuania", "2018-07-05"), ("Luxembourg", "1961-12-07"),
+        ("Mexico", "1994-05-18"), ("Netherlands", "1961-11-13"), ("New Zealand", "1973-05-29"),
+        ("Norway", "1961-09-30"), ("Poland", "1996-11-22"), ("Portugal", "1961-09-30"),
+        ("Slovak Republic", "2000-12-14"), ("Slovenia", "2010-07-21"), ("Spain", "1961-09-30"),
+        ("Sweden", "1961-09-30"), ("Switzerland", "1961-09-30"), ("Türkiye", "1961-09-30"),
+        ("United Kingdom", "1961-09-30"), ("United States", "1961-09-30"),
+    )
+    members = _rows(pairs, lambda name, day: (
+        f"经合组织法律框架页写 {name} 的公约生效日是 {day}。页上写这一天是经合组织公约对该国生效的日子。 {url}"
+    ))
+    return _linked_org(
+        "oecd", "经济合作与发展组织", "Organisation for Economic Co-operation and Development",
+        "1961-09-30", "1960-12-14",
+        "经合组织公约1960年12月14日在巴黎签署，1961年9月30日生效。页上列出38个会员，括号里是公约对该国生效的日子。退出和暂停这一页没有写。",
+        "写入38行，与页上的会员数一致。",
+        [{"label": "经合组织法律框架：会员及公约生效日", "url": url}],
+        members,
+    )
+
+
+def coe_org() -> dict:
+    url = "https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+    res = "https://rm.coe.int/0900001680a5da51"
+    members = []
+    for rec in read_tsv(SRC / "coe_members.tsv"):
+        note = f"欧洲人权法院2010年展览页写 {rec['name']} 加入欧洲委员会的日子是 {rec['member_since']}。 {url}"
+        row = {
+            "name": rec["name"],
+            "from": rec["member_since"],
+            "track": "dated",
+            "hide_before": True,
+            "role": "成员国",
+            "note": note,
+        }
+        if rec["name"] == "Greece":
+            row["note"] += "议会大会史页写希腊1970年被迫退出，为期四年，没有写到日，不设停止日。"
+        if rec["name"] == "Russian Federation":
+            row["until"] = "2022-03-16"
+            row["how"] = "expel"
+            row["special_from"] = "2022-02-25"
+            row["special_status"] = "代表权已暂停"
+            row["note"] += (
+                "部长委员会2022年3月16日第CM/Res(2022)2号决议：俄罗斯联邦从2022年3月16日起不再是会员。"
+                "决议回顾2022年2月25日已暂停其代表权。 "
+                + res
+            )
+        members.append(row)
+    org = _linked_org(
+        "coe", "欧洲委员会", "Council of Europe",
+        "1949-05-05", "1949-05-05",
+        "议会大会史页写1949年5月5日十国在伦敦签署欧洲委员会规约。会员加入日用欧洲人权法院2010年展览页。俄罗斯从2022年3月16日起不再是会员。",
+        "写入47行，是展览页上的47国。希腊1970年退出只有年，不设停止日，所以这一行仍会显示为会员。",
+        [
+            {"label": "欧洲人权法院展览：会员加入日", "url": url},
+            {"label": "部长委员会第CM/Res(2022)2号决议", "url": res},
+            {"label": "议会大会：欧洲委员会起源", "url": "https://pace.coe.int/en/pages/brief-origins"},
+        ],
+        members,
+    )
+    return org
+
+
+def seato_org() -> dict:
+    url = "https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf"
+    pairs = (
+        ("Thailand", "1955-02-19"),
+        ("Australia", "1955-02-19"),
+        ("France", "1955-02-19"),
+        ("New Zealand", "1955-02-19"),
+        ("Philippines", "1955-02-19"),
+        ("United States of America", "1955-02-19"),
+        ("United Kingdom of Great Britain and Northern Ireland", "1955-02-19"),
+    )
+    members = _rows(pairs, lambda name, day: (
+        f"联合国条约集第209卷第2819号脚注：条约1955年2月19日生效。{name} 在这一天的生效名单里。"
+        "泰国批准书交存日是1954年12月2日，会籍从生效日算。 "
+        + url
+    ))
+    return _linked_org(
+        "seato", "东南亚条约组织", "Southeast Asia Treaty Organization",
+        "1955-02-19", "1954-09-08",
+        "东南亚集体防务条约1954年9月8日在马尼拉签署。条约集脚注写1955年2月19日对七国生效。巴基斯坦代表签字是送回政府审议，这一卷没有写巴基斯坦的批准日，不列入。解散日这一卷没有写。",
+        "写入7行。巴基斯坦不写入。解散日待考。",
+        [{"label": "联合国条约集第209卷：东南亚集体防务条约生效脚注", "url": url}],
+        members,
+    )
+
+
+def cento_org() -> dict:
+    url = "https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf"
+    members = _rows(
+        (("Iraq", "1955-04-15"), ("Turkey", "1955-04-15")),
+        lambda name, day: f"联合国条约集第233卷第3264号脚注：巴格达条约1955年4月15日因互换批准书而生效。{name} 是缔约双方之一。 {url}",
+    )
+    members += _rows(
+        (
+            ("United Kingdom of Great Britain and Northern Ireland", "1955-04-15"),
+            ("Pakistan", "1955-09-23"),
+            ("Iran", "1955-11-03"),
+        ),
+        lambda name, day: (
+            f"同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。"
+            f"{name} 这一行从 {day} 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 {url}"
+        ),
+    )
+    return _linked_org(
+        "cento", "中央条约组织", "Central Treaty Organization",
+        "1955-04-15", "1955-02-24",
+        "伊拉克和土耳其1955年2月24日在巴格达签署互助合作公约。条约集脚注写1955年4月15日生效。英国、巴基斯坦、伊朗按脚注的加入书写入。解散日这一卷没有写。",
+        "写入5行。解散日待考。",
+        [{"label": "联合国条约集第233卷：巴格达条约生效与加入脚注", "url": url}],
+        members,
+    )
+
+
 def main():
     dip_path = CUR / "diplomacy.json"
     data = json.loads(dip_path.read_text(encoding="utf-8"))
@@ -1430,6 +1555,10 @@ def main():
     _upsert(data, warsaw_org(), "asean")
     _upsert(data, oas_org(), "warsaw")
     _upsert(data, arab_org(), "oas")
+    _upsert(data, oecd_org(), "arab")
+    _upsert(data, coe_org(), "oecd")
+    _upsert(data, seato_org(), "coe")
+    _upsert(data, cento_org(), "seato")
 
     dip_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

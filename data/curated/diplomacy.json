@@ -10984,6 +10984,1238 @@
           "note": "联合国条约集第70卷第248页：阿拉伯国家联盟公约对 Yemen 从 1946-02-24 起生效。名称用这一页的写法。 https://treaties.un.org/doc/Publication/UNTS/Volume%2070/v70.pdf"
         }
       ]
+    },
+    {
+      "id": "oecd",
+      "zh": "经济合作与发展组织",
+      "en": "Organisation for Economic Co-operation and Development",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1961-09-30",
+      "until": null,
+      "signed": "1960-12-14",
+      "effective": "1961-09-30",
+      "headquarters": [
+        {
+          "from": "1961-09-30",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "经合组织公约1960年12月14日在巴黎签署，1961年9月30日生效。页上列出38个会员，括号里是公约对该国生效的日子。退出和暂停这一页没有写。",
+      "incomplete": true,
+      "list_note": "写入38行，与页上的会员数一致。加入日当天能唯一对上政权编号的有33行，对不上的5行不挂。",
+      "sources": [
+        {
+          "label": "经合组织法律框架：会员及公约生效日",
+          "url": "https://www.oecd.org/en/about/legal.html"
+        }
+      ],
+      "members": [
+        {
+          "name": "Australia",
+          "from": "1971-06-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Australia 的公约生效日是 1971-06-07。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有澳大利亚。",
+          "qid": "Q408",
+          "match": [
+            "Q408"
+          ]
+        },
+        {
+          "name": "Austria",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Austria 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天政权链只有奥地利共和国。https://en.wikipedia.org/wiki/Austria",
+          "qid": "Q40",
+          "match": [
+            "Q40"
+          ]
+        },
+        {
+          "name": "Belgium",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Belgium 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有比利时。",
+          "qid": "Q31",
+          "match": [
+            "Q31"
+          ]
+        },
+        {
+          "name": "Canada",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Canada 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有加拿大。",
+          "qid": "Q16",
+          "match": [
+            "Q16"
+          ]
+        },
+        {
+          "name": "Chile",
+          "from": "2010-05-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Chile 的公约生效日是 2010-05-07。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有智利。",
+          "qid": "Q298",
+          "match": [
+            "Q298"
+          ]
+        },
+        {
+          "name": "Colombia",
+          "from": "2020-04-28",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Colombia 的公约生效日是 2020-04-28。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有哥伦比亚。",
+          "qid": "Q739",
+          "match": [
+            "Q739"
+          ]
+        },
+        {
+          "name": "Costa Rica",
+          "from": "2021-05-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Costa Rica 的公约生效日是 2021-05-25。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有哥斯达黎加。",
+          "qid": "Q800",
+          "match": [
+            "Q800"
+          ]
+        },
+        {
+          "name": "Czech Republic",
+          "from": "1995-12-21",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Czech Republic 的公约生效日是 1995-12-21。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有捷克。",
+          "qid": "Q213",
+          "match": [
+            "Q213"
+          ]
+        },
+        {
+          "name": "Denmark",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Denmark 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html"
+        },
+        {
+          "name": "Estonia",
+          "from": "2010-12-09",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Estonia 的公约生效日是 2010-12-09。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有爱沙尼亚。",
+          "qid": "Q191",
+          "match": [
+            "Q191"
+          ]
+        },
+        {
+          "name": "Finland",
+          "from": "1969-01-28",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Finland 的公约生效日是 1969-01-28。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有芬兰。",
+          "qid": "Q33",
+          "match": [
+            "Q33"
+          ]
+        },
+        {
+          "name": "France",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 France 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天政权链只有法兰西第五共和国。https://en.wikipedia.org/wiki/French_Fifth_Republic",
+          "qid": "Q200686",
+          "match": [
+            "Q200686"
+          ]
+        },
+        {
+          "name": "Germany",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Germany 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html"
+        },
+        {
+          "name": "Greece",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Greece 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有希腊。",
+          "qid": "Q41",
+          "match": [
+            "Q41"
+          ]
+        },
+        {
+          "name": "Hungary",
+          "from": "1996-05-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Hungary 的公约生效日是 1996-05-07。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有匈牙利。",
+          "qid": "Q28",
+          "match": [
+            "Q28"
+          ]
+        },
+        {
+          "name": "Iceland",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Iceland 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有冰岛。",
+          "qid": "Q189",
+          "match": [
+            "Q189"
+          ]
+        },
+        {
+          "name": "Ireland",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Ireland 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有爱尔兰。",
+          "qid": "Q27",
+          "match": [
+            "Q27"
+          ]
+        },
+        {
+          "name": "Israel",
+          "from": "2010-09-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Israel 的公约生效日是 2010-09-07。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有以色列。",
+          "qid": "Q801",
+          "match": [
+            "Q801"
+          ]
+        },
+        {
+          "name": "Italy",
+          "from": "1962-03-29",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Italy 的公约生效日是 1962-03-29。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天政权链只有意大利共和国。https://en.wikipedia.org/wiki/Italy",
+          "qid": "Q38",
+          "match": [
+            "Q38"
+          ]
+        },
+        {
+          "name": "Japan",
+          "from": "1964-04-28",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Japan 的公约生效日是 1964-04-28。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天政权链只有日本国。https://en.wikipedia.org/wiki/Japan",
+          "qid": "Q17",
+          "match": [
+            "Q17"
+          ]
+        },
+        {
+          "name": "Korea",
+          "from": "1996-12-12",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Korea 的公约生效日是 1996-12-12。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html"
+        },
+        {
+          "name": "Latvia",
+          "from": "2016-07-01",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Latvia 的公约生效日是 2016-07-01。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有拉脱维亚。",
+          "qid": "Q211",
+          "match": [
+            "Q211"
+          ]
+        },
+        {
+          "name": "Lithuania",
+          "from": "2018-07-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Lithuania 的公约生效日是 2018-07-05。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有立陶宛。",
+          "qid": "Q37",
+          "match": [
+            "Q37"
+          ]
+        },
+        {
+          "name": "Luxembourg",
+          "from": "1961-12-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Luxembourg 的公约生效日是 1961-12-07。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有卢森堡。",
+          "qid": "Q32",
+          "match": [
+            "Q32"
+          ]
+        },
+        {
+          "name": "Mexico",
+          "from": "1994-05-18",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Mexico 的公约生效日是 1994-05-18。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html"
+        },
+        {
+          "name": "Netherlands",
+          "from": "1961-11-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Netherlands 的公约生效日是 1961-11-13。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html"
+        },
+        {
+          "name": "New Zealand",
+          "from": "1973-05-29",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 New Zealand 的公约生效日是 1973-05-29。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有新西兰。",
+          "qid": "Q664",
+          "match": [
+            "Q664"
+          ]
+        },
+        {
+          "name": "Norway",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Norway 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有挪威。",
+          "qid": "Q20",
+          "match": [
+            "Q20"
+          ]
+        },
+        {
+          "name": "Poland",
+          "from": "1996-11-22",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Poland 的公约生效日是 1996-11-22。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天政权链只有波兰共和国（第三共和国）。https://en.wikipedia.org/wiki/Poland",
+          "qid": "Q36",
+          "match": [
+            "Q36"
+          ]
+        },
+        {
+          "name": "Portugal",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Portugal 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有葡萄牙。",
+          "qid": "Q45",
+          "match": [
+            "Q45"
+          ]
+        },
+        {
+          "name": "Slovak Republic",
+          "from": "2000-12-14",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Slovak Republic 的公约生效日是 2000-12-14。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有斯洛伐克。",
+          "qid": "Q214",
+          "match": [
+            "Q214"
+          ]
+        },
+        {
+          "name": "Slovenia",
+          "from": "2010-07-21",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Slovenia 的公约生效日是 2010-07-21。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有斯洛文尼亚。",
+          "qid": "Q215",
+          "match": [
+            "Q215"
+          ]
+        },
+        {
+          "name": "Spain",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Spain 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天政权链只有佛朗哥时期的西班牙。https://en.wikipedia.org/wiki/Francoist_Spain",
+          "qid": "Q13474305",
+          "match": [
+            "Q13474305"
+          ]
+        },
+        {
+          "name": "Sweden",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Sweden 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有瑞典。",
+          "qid": "Q34",
+          "match": [
+            "Q34"
+          ]
+        },
+        {
+          "name": "Switzerland",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Switzerland 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有瑞士。",
+          "qid": "Q39",
+          "match": [
+            "Q39"
+          ]
+        },
+        {
+          "name": "Türkiye",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 Türkiye 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天政权链只有土耳其共和国。https://en.wikipedia.org/wiki/Turkey",
+          "qid": "Q43",
+          "match": [
+            "Q43"
+          ]
+        },
+        {
+          "name": "United Kingdom",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 United Kingdom 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有英国。",
+          "qid": "Q145",
+          "match": [
+            "Q145"
+          ]
+        },
+        {
+          "name": "United States",
+          "from": "1961-09-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "经合组织法律框架页写 United States 的公约生效日是 1961-09-30。页上写这一天是经合组织公约对该国生效的日子。 https://www.oecd.org/en/about/legal.html编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有美国。",
+          "qid": "Q30",
+          "match": [
+            "Q30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coe",
+      "zh": "欧洲委员会",
+      "en": "Council of Europe",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1949-05-05",
+      "until": null,
+      "signed": "1949-05-05",
+      "effective": "1949-05-05",
+      "headquarters": [
+        {
+          "from": "1949-05-05",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "议会大会史页写1949年5月5日十国在伦敦签署欧洲委员会规约。会员加入日用欧洲人权法院2010年展览页。俄罗斯从2022年3月16日起不再是会员。",
+      "incomplete": true,
+      "list_note": "写入47行，是展览页上的47国。希腊1970年退出只有年，不设停止日，所以这一行仍会显示为会员。加入日当天能唯一对上政权编号的有39行，对不上的8行不挂。",
+      "sources": [
+        {
+          "label": "欧洲人权法院展览：会员加入日",
+          "url": "https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        },
+        {
+          "label": "部长委员会第CM/Res(2022)2号决议",
+          "url": "https://rm.coe.int/0900001680a5da51"
+        },
+        {
+          "label": "议会大会：欧洲委员会起源",
+          "url": "https://pace.coe.int/en/pages/brief-origins"
+        }
+      ],
+      "members": [
+        {
+          "name": "Germany",
+          "from": "1950-07-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Germany 加入欧洲委员会的日子是 1950-07-13。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        },
+        {
+          "name": "Lithuania",
+          "from": "1993-05-14",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Lithuania 加入欧洲委员会的日子是 1993-05-14。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有立陶宛。",
+          "qid": "Q37",
+          "match": [
+            "Q37"
+          ]
+        },
+        {
+          "name": "Latvia",
+          "from": "1995-02-10",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Latvia 加入欧洲委员会的日子是 1995-02-10。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有拉脱维亚。",
+          "qid": "Q211",
+          "match": [
+            "Q211"
+          ]
+        },
+        {
+          "name": "Estonia",
+          "from": "1993-05-14",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Estonia 加入欧洲委员会的日子是 1993-05-14。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有爱沙尼亚。",
+          "qid": "Q191",
+          "match": [
+            "Q191"
+          ]
+        },
+        {
+          "name": "Georgia",
+          "from": "1999-04-27",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Georgia 加入欧洲委员会的日子是 1999-04-27。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        },
+        {
+          "name": "Armenia",
+          "from": "2001-01-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Armenia 加入欧洲委员会的日子是 2001-01-25。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有亚美尼亚。",
+          "qid": "Q399",
+          "match": [
+            "Q399"
+          ]
+        },
+        {
+          "name": "Andorra",
+          "from": "1994-11-10",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Andorra 加入欧洲委员会的日子是 1994-11-10。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有安道尔。",
+          "qid": "Q228",
+          "match": [
+            "Q228"
+          ]
+        },
+        {
+          "name": "Poland",
+          "from": "1991-11-26",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Poland 加入欧洲委员会的日子是 1991-11-26。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天政权链只有波兰共和国（第三共和国）。https://en.wikipedia.org/wiki/Poland",
+          "qid": "Q36",
+          "match": [
+            "Q36"
+          ]
+        },
+        {
+          "name": "Belgium",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Belgium 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有比利时。",
+          "qid": "Q31",
+          "match": [
+            "Q31"
+          ]
+        },
+        {
+          "name": "France",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 France 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天政权链只有法兰西第四共和国。https://en.wikipedia.org/wiki/French_Fourth_Republic",
+          "qid": "Q69829",
+          "match": [
+            "Q69829"
+          ]
+        },
+        {
+          "name": "Monaco",
+          "from": "2004-10-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Monaco 加入欧洲委员会的日子是 2004-10-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有摩纳哥。",
+          "qid": "Q235",
+          "match": [
+            "Q235"
+          ]
+        },
+        {
+          "name": "Moldova",
+          "from": "1995-07-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Moldova 加入欧洲委员会的日子是 1995-07-13。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有摩尔多瓦。",
+          "qid": "Q217",
+          "match": [
+            "Q217"
+          ]
+        },
+        {
+          "name": "Albania",
+          "from": "1995-07-13",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Albania 加入欧洲委员会的日子是 1995-07-13。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有阿尔巴尼亚。",
+          "qid": "Q222",
+          "match": [
+            "Q222"
+          ]
+        },
+        {
+          "name": "Portugal",
+          "from": "1976-09-22",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Portugal 加入欧洲委员会的日子是 1976-09-22。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有葡萄牙。",
+          "qid": "Q45",
+          "match": [
+            "Q45"
+          ]
+        },
+        {
+          "name": "Spain",
+          "from": "1977-11-24",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Spain 加入欧洲委员会的日子是 1977-11-24。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天政权链只有西班牙王国。https://en.wikipedia.org/wiki/Spain",
+          "qid": "Q29",
+          "match": [
+            "Q29"
+          ]
+        },
+        {
+          "name": "Liechtenstein",
+          "from": "1978-11-23",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Liechtenstein 加入欧洲委员会的日子是 1978-11-23。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有列支敦士登。",
+          "qid": "Q347",
+          "match": [
+            "Q347"
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "from": "1995-11-09",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Ukraine 加入欧洲委员会的日子是 1995-11-09。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有乌克兰。",
+          "qid": "Q212",
+          "match": [
+            "Q212"
+          ]
+        },
+        {
+          "name": "Ireland",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Ireland 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有爱尔兰。",
+          "qid": "Q27",
+          "match": [
+            "Q27"
+          ]
+        },
+        {
+          "name": "Iceland",
+          "from": "1950-03-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Iceland 加入欧洲委员会的日子是 1950-03-07。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有冰岛。",
+          "qid": "Q189",
+          "match": [
+            "Q189"
+          ]
+        },
+        {
+          "name": "Italy",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Italy 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天政权链只有意大利共和国。https://en.wikipedia.org/wiki/Italy",
+          "qid": "Q38",
+          "match": [
+            "Q38"
+          ]
+        },
+        {
+          "name": "Greece",
+          "from": "1949-08-09",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Greece 加入欧洲委员会的日子是 1949-08-09。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG议会大会史页写希腊1970年被迫退出，为期四年，没有写到日，不设停止日。编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有希腊。",
+          "qid": "Q41",
+          "match": [
+            "Q41"
+          ]
+        },
+        {
+          "name": "Montenegro",
+          "from": "2007-05-11",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Montenegro 加入欧洲委员会的日子是 2007-05-11。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有黑山。",
+          "qid": "Q236",
+          "match": [
+            "Q236"
+          ]
+        },
+        {
+          "name": "Croatia",
+          "from": "1996-11-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Croatia 加入欧洲委员会的日子是 1996-11-06。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有克罗地亚。",
+          "qid": "Q224",
+          "match": [
+            "Q224"
+          ]
+        },
+        {
+          "name": "Cyprus",
+          "from": "1961-05-24",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Cyprus 加入欧洲委员会的日子是 1961-05-24。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有塞浦路斯。",
+          "qid": "Q229",
+          "match": [
+            "Q229"
+          ]
+        },
+        {
+          "name": "Bulgaria",
+          "from": "1992-05-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Bulgaria 加入欧洲委员会的日子是 1992-05-07。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        },
+        {
+          "name": "Bosnia and Herzegovina",
+          "from": "2002-04-24",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Bosnia and Herzegovina 加入欧洲委员会的日子是 2002-04-24。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有波斯尼亚和黑塞哥维那。",
+          "qid": "Q225",
+          "match": [
+            "Q225"
+          ]
+        },
+        {
+          "name": "Malta",
+          "from": "1965-04-29",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Malta 加入欧洲委员会的日子是 1965-04-29。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有马耳他。",
+          "qid": "Q233",
+          "match": [
+            "Q233"
+          ]
+        },
+        {
+          "name": "Switzerland",
+          "from": "1963-05-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Switzerland 加入欧洲委员会的日子是 1963-05-06。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有瑞士。",
+          "qid": "Q39",
+          "match": [
+            "Q39"
+          ]
+        },
+        {
+          "name": "San Marino",
+          "from": "1988-11-16",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 San Marino 加入欧洲委员会的日子是 1988-11-16。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有圣马力诺。",
+          "qid": "Q238",
+          "match": [
+            "Q238"
+          ]
+        },
+        {
+          "name": "Russian Federation",
+          "from": "1996-02-28",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Russian Federation 加入欧洲委员会的日子是 1996-02-28。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG部长委员会2022年3月16日第CM/Res(2022)2号决议：俄罗斯联邦从2022年3月16日起不再是会员。决议回顾2022年2月25日已暂停其代表权。 https://rm.coe.int/0900001680a5da51编号：加入日当天政权链只有俄罗斯联邦。https://en.wikipedia.org/wiki/Russia",
+          "until": "2022-03-16",
+          "how": "expel",
+          "special_from": "2022-02-25",
+          "special_status": "代表权已暂停",
+          "qid": "Q159",
+          "match": [
+            "Q159"
+          ]
+        },
+        {
+          "name": "the former Yugoslav Republic of Macedonia",
+          "from": "1995-11-09",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 the former Yugoslav Republic of Macedonia 加入欧洲委员会的日子是 1995-11-09。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        },
+        {
+          "name": "Austria",
+          "from": "1956-04-16",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Austria 加入欧洲委员会的日子是 1956-04-16。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天政权链只有奥地利共和国。https://en.wikipedia.org/wiki/Austria",
+          "qid": "Q40",
+          "match": [
+            "Q40"
+          ]
+        },
+        {
+          "name": "Slovenia",
+          "from": "1993-05-14",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Slovenia 加入欧洲委员会的日子是 1993-05-14。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有斯洛文尼亚。",
+          "qid": "Q215",
+          "match": [
+            "Q215"
+          ]
+        },
+        {
+          "name": "Slovakia",
+          "from": "1993-06-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Slovakia 加入欧洲委员会的日子是 1993-06-30。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有斯洛伐克。",
+          "qid": "Q214",
+          "match": [
+            "Q214"
+          ]
+        },
+        {
+          "name": "Hungary",
+          "from": "1990-11-06",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Hungary 加入欧洲委员会的日子是 1990-11-06。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有匈牙利。",
+          "qid": "Q28",
+          "match": [
+            "Q28"
+          ]
+        },
+        {
+          "name": "Romania",
+          "from": "1993-10-07",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Romania 加入欧洲委员会的日子是 1993-10-07。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有罗马尼亚。",
+          "qid": "Q218",
+          "match": [
+            "Q218"
+          ]
+        },
+        {
+          "name": "Azerbaijan",
+          "from": "2001-01-25",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Azerbaijan 加入欧洲委员会的日子是 2001-01-25。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        },
+        {
+          "name": "Czech Republic",
+          "from": "1993-06-30",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Czech Republic 加入欧洲委员会的日子是 1993-06-30。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有捷克。",
+          "qid": "Q213",
+          "match": [
+            "Q213"
+          ]
+        },
+        {
+          "name": "Serbia",
+          "from": "2003-04-03",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Serbia 加入欧洲委员会的日子是 2003-04-03。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        },
+        {
+          "name": "Luxembourg",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Luxembourg 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有卢森堡。",
+          "qid": "Q32",
+          "match": [
+            "Q32"
+          ]
+        },
+        {
+          "name": "Netherlands",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Netherlands 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        },
+        {
+          "name": "United Kingdom",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 United Kingdom 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有英国。",
+          "qid": "Q145",
+          "match": [
+            "Q145"
+          ]
+        },
+        {
+          "name": "Turkey",
+          "from": "1949-08-09",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Turkey 加入欧洲委员会的日子是 1949-08-09。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天政权链只有土耳其共和国。https://en.wikipedia.org/wiki/Turkey",
+          "qid": "Q43",
+          "match": [
+            "Q43"
+          ]
+        },
+        {
+          "name": "Norway",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Norway 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有挪威。",
+          "qid": "Q20",
+          "match": [
+            "Q20"
+          ]
+        },
+        {
+          "name": "Sweden",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Sweden 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有瑞典。",
+          "qid": "Q34",
+          "match": [
+            "Q34"
+          ]
+        },
+        {
+          "name": "Finland",
+          "from": "1989-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Finland 加入欧洲委员会的日子是 1989-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有芬兰。",
+          "qid": "Q33",
+          "match": [
+            "Q33"
+          ]
+        },
+        {
+          "name": "Denmark",
+          "from": "1949-05-05",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "欧洲人权法院2010年展览页写 Denmark 加入欧洲委员会的日子是 1949-05-05。 https://www.echr.coe.int/documents/d/echr/2010_Expo_50years_02_ENG"
+        }
+      ]
+    },
+    {
+      "id": "seato",
+      "zh": "东南亚条约组织",
+      "en": "Southeast Asia Treaty Organization",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1955-02-19",
+      "until": null,
+      "signed": "1954-09-08",
+      "effective": "1955-02-19",
+      "headquarters": [
+        {
+          "from": "1955-02-19",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "东南亚集体防务条约1954年9月8日在马尼拉签署。条约集脚注写1955年2月19日对七国生效。巴基斯坦代表签字是送回政府审议，这一卷没有写巴基斯坦的批准日，不列入。解散日这一卷没有写。",
+      "incomplete": true,
+      "list_note": "写入7行。巴基斯坦不写入。解散日待考。加入日当天能唯一对上政权编号的有7行，对不上的0行不挂。",
+      "sources": [
+        {
+          "label": "联合国条约集第209卷：东南亚集体防务条约生效脚注",
+          "url": "https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf"
+        }
+      ],
+      "members": [
+        {
+          "name": "Thailand",
+          "from": "1955-02-19",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第209卷第2819号脚注：条约1955年2月19日生效。Thailand 在这一天的生效名单里。泰国批准书交存日是1954年12月2日，会籍从生效日算。 https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有泰国。",
+          "qid": "Q869",
+          "match": [
+            "Q869"
+          ]
+        },
+        {
+          "name": "Australia",
+          "from": "1955-02-19",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第209卷第2819号脚注：条约1955年2月19日生效。Australia 在这一天的生效名单里。泰国批准书交存日是1954年12月2日，会籍从生效日算。 https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有澳大利亚。",
+          "qid": "Q408",
+          "match": [
+            "Q408"
+          ]
+        },
+        {
+          "name": "France",
+          "from": "1955-02-19",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第209卷第2819号脚注：条约1955年2月19日生效。France 在这一天的生效名单里。泰国批准书交存日是1954年12月2日，会籍从生效日算。 https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf编号：加入日当天政权链只有法兰西第四共和国。https://en.wikipedia.org/wiki/French_Fourth_Republic",
+          "qid": "Q69829",
+          "match": [
+            "Q69829"
+          ]
+        },
+        {
+          "name": "New Zealand",
+          "from": "1955-02-19",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第209卷第2819号脚注：条约1955年2月19日生效。New Zealand 在这一天的生效名单里。泰国批准书交存日是1954年12月2日，会籍从生效日算。 https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有新西兰。",
+          "qid": "Q664",
+          "match": [
+            "Q664"
+          ]
+        },
+        {
+          "name": "Philippines",
+          "from": "1955-02-19",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第209卷第2819号脚注：条约1955年2月19日生效。Philippines 在这一天的生效名单里。泰国批准书交存日是1954年12月2日，会籍从生效日算。 https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有菲律宾。",
+          "qid": "Q928",
+          "match": [
+            "Q928"
+          ]
+        },
+        {
+          "name": "United States of America",
+          "from": "1955-02-19",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第209卷第2819号脚注：条约1955年2月19日生效。United States of America 在这一天的生效名单里。泰国批准书交存日是1954年12月2日，会籍从生效日算。 https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有美国。",
+          "qid": "Q30",
+          "match": [
+            "Q30"
+          ]
+        },
+        {
+          "name": "United Kingdom of Great Britain and Northern Ireland",
+          "from": "1955-02-19",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第209卷第2819号脚注：条约1955年2月19日生效。United Kingdom of Great Britain and Northern Ireland 在这一天的生效名单里。泰国批准书交存日是1954年12月2日，会籍从生效日算。 https://treaties.un.org/doc/publication/unts/volume%20209/volume-209-i-2819-english.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有英国。",
+          "qid": "Q145",
+          "match": [
+            "Q145"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cento",
+      "zh": "中央条约组织",
+      "en": "Central Treaty Organization",
+      "type": "organization",
+      "type_zh": "正式国际组织",
+      "from": "1955-04-15",
+      "until": null,
+      "signed": "1955-02-24",
+      "effective": "1955-04-15",
+      "headquarters": [
+        {
+          "from": "1955-04-15",
+          "text": "这一份来源没有写总部启用日。"
+        }
+      ],
+      "summary": "伊拉克和土耳其1955年2月24日在巴格达签署互助合作公约。条约集脚注写1955年4月15日生效。英国、巴基斯坦、伊朗按脚注的加入书写入。解散日这一卷没有写。",
+      "incomplete": true,
+      "list_note": "写入5行。解散日待考。加入日当天能唯一对上政权编号的有4行，对不上的1行不挂。",
+      "sources": [
+        {
+          "label": "联合国条约集第233卷：巴格达条约生效与加入脚注",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf"
+        }
+      ],
+      "members": [
+        {
+          "name": "Iraq",
+          "from": "1955-04-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第233卷第3264号脚注：巴格达条约1955年4月15日因互换批准书而生效。Iraq 是缔约双方之一。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有伊拉克。",
+          "qid": "Q796",
+          "match": [
+            "Q796"
+          ]
+        },
+        {
+          "name": "Turkey",
+          "from": "1955-04-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "联合国条约集第233卷第3264号脚注：巴格达条约1955年4月15日因互换批准书而生效。Turkey 是缔约双方之一。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf编号：加入日当天政权链只有土耳其共和国。https://en.wikipedia.org/wiki/Turkey",
+          "qid": "Q43",
+          "match": [
+            "Q43"
+          ]
+        },
+        {
+          "name": "United Kingdom of Great Britain and Northern Ireland",
+          "from": "1955-04-15",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。United Kingdom of Great Britain and Northern Ireland 这一行从 1955-04-15 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有英国。",
+          "qid": "Q145",
+          "match": [
+            "Q145"
+          ]
+        },
+        {
+          "name": "Pakistan",
+          "from": "1955-09-23",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。Pakistan 这一行从 1955-09-23 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf编号：加入日当天名称与这一行相同、而且存续盖住这一天的政权只有巴基斯坦。",
+          "qid": "Q843",
+          "match": [
+            "Q843"
+          ]
+        },
+        {
+          "name": "Iran",
+          "from": "1955-11-03",
+          "track": "dated",
+          "hide_before": true,
+          "role": "成员国",
+          "note": "同一脚注写加入书交存日：英国1955年4月5日，巴基斯坦1955年9月23日，伊朗1955年11月3日。Iran 这一行从 1955-11-03 起。英国交存在条约生效之前，会籍不早于1955年4月15日。 https://treaties.un.org/doc/Publication/UNTS/Volume%20233/v233.pdf"
+        }
+      ]
     }
   ]
 }
