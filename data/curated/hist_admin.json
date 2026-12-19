@@ -3,7 +3,7 @@
   "source": "OpenHistoricalMap CC0；美国州和领地补 Newberry Atlas（现行许可 CC0，见国会图书馆 2018487899）",
   "license": "CC0 1.0",
   "license_url": "https://www.openhistoricalmap.org/copyright",
-  "feature_total": 1355,
+  "feature_total": 1402,
   "counts": {
     "british_india": 26,
     "ceylon": 8,
@@ -25,7 +25,7 @@
     "canada": 22,
     "mexico": 80,
     "brazil": 87,
-    "argentina": 21,
+    "argentina": 23,
     "australia": 20,
     "new_spain": 28,
     "viceroyalty_plata": 3,
@@ -34,7 +34,7 @@
     "levant_mandate": 17,
     "oceania": 8,
     "concession": 9,
-    "south_america": 156,
+    "south_america": 201,
     "central_america": 11
   },
   "not_used": [
